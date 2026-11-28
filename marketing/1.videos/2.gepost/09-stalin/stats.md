@@ -7,3 +7,7 @@
 ## Meting 2026-11-26
 
 YT lang 59 weergaven, 317 vertoningen, CTR 3,8%, 13,6% bekeken. Short: YT 1.198 (58,7%), IG 12.930 / 164 delen / 33 follows, TikTok 528 (0:03 55%).
+
+## Meting 2026-11-28
+
+Zie marketing/2.stats/stats-2026-11-28.md.
