@@ -15,6 +15,7 @@ import { BLAUW as BW_BLAUW, BW as BW_P, GOUD_VLAG as BW_GOUD } from './WatAlsBal
 import { Muur as BW_Muur, Stad as BW_Stad, RIDDER as BW_RIDDER } from '../lang/SaladinScenes';
 import { Geweer, MAARSCHALK_P, OSM_SOLDAAT, Kalpak, TurkseVlag } from '../lang/AtaturkKit';
 import { OmslagCastroScène } from './WatAlsCastro';
+import { OmslagDianaScène } from './WatAlsDiana';
 
 /**
  * Omslagen voor de "What if"-video's: held in close-up in zijn eigen scène, titel groot bovenaan.
@@ -241,5 +242,22 @@ export const OmslagCastroB = () => (
 export const OmslagCastroC = () => (
   <Omslag naam="CASTRO?" focus={[0, 2.2, 0.3]}>
     <OmslagCastroScène hook="C" />
+  </Omslag>
+);
+
+/** Diana, drie omslagen voor de trial reels (28 nov): A = de bruiloft, B = de handdruk, C = het aanzoek. */
+export const OmslagDianaA = () => (
+  <Omslag naam="DIANA?" focus={[0, 2.3, 0]}>
+    <OmslagDianaScène hook="A" />
+  </Omslag>
+);
+export const OmslagDianaB = () => (
+  <Omslag naam="DIANA?" focus={[0, 2.0, 0]}>
+    <OmslagDianaScène hook="B" />
+  </Omslag>
+);
+export const OmslagDianaC = () => (
+  <Omslag naam="DIANA?" focus={[0, 2.0, 0]}>
+    <OmslagDianaScène hook="C" />
   </Omslag>
 );
