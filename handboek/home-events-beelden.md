@@ -1,0 +1,120 @@
+# Home/reiskaart, events, beelden
+
+> Uit de root-CLAUDE.md gehaald op 2026-12-02 (regels 1076-1192), tekst ongewijzigd.
+
+### Home: de reis van Rome tot vandaag (`reis-kaart.tsx`, `getTijdlijn`/`bepaalReis` in `queries.ts`, 1.4.2)
+
+Bovenaan Home staat één kaart met één actie (wens van de eigenaar, 2026-10-26). Hij vervangt de
+redactionele hero ("Featured", `getUitgelichtVerhaal`), `RecommendedStoryCard` en de vaste rij
+"Continue reading".
+
+- **Alle verhalen vormen één tijdlijn** (`getTijdlijn()`): op tijdperk (`Tijdperk.nummer`), dan op
+  **`Verhaal.beginJaar`**, dan op id. Het eerste verhaal is `rome-rise` (753 v.Chr.).
+- **`beginJaar` is verplicht** (geboortejaar of begin van de gebeurtenis, negatief = v.Chr.) — een
+  nieuw verhaal zonder valt dus niet stilletjes buiten de volgorde maar is een compileerfout, en
+  `validate:content` keurt een `beginJaar` na `jaar` af. `jaar` blijft het eindpunt.
+- **`bepaalReis(progress, completedStories)`** is zuiver en sinds 1.4.4 **strikt chronologisch**: de
+  kaart toont altijd het eerste niet-uitgelezen verhaal op de tijdlijn — `begin`, `volgende`, of
+  `verder` ("Chapter n of 8") als juist dát verhaal half gelezen is — en `klaar` als alles uit is.
+  Tot 1.4.3 ging elk half open verhaal vóór; dat haalde de reis uit volgorde (wens van de eigenaar).
+  `bepaalRoute` volgt dezelfde regel voor de volgende halte.
+- **"Pick up where you left off" (`OppakKaart`, `bepaalOppakken`)** staat direct onder de reiskaart:
+  het half gelezen verhaal dat níét op de reiskaart staat, het laatst gelezen eerst. Dat moment is
+  `StoryProgress.laatstGelezenOp` (gezet in `completeChapter`), **alleen lokaal** — `updated_at` op
+  de server is onbruikbaar, want elke push schrijft alle verhalen met dezelfde tijd. Zonder moment
+  (oude voortgang, ander toestel) beslist de tijdlijn. De rij "Continue reading" is daarmee weg.
+- **De kaart wacht op de hydratie** van `story-progress-store` en `voortgang-store`, en tikken gaat
+  naar het hoofdstukkenoverzicht (`/verhaal/[id]`), niet de reader in: daar staan de poorten.
+- **Volgorde op Home:** reiskaart → oppak-tegel → nieuw-kaart(en) → advertentie → één
+  **`TijdperkTegel`** per tijdperk, onder elkaar (scène + waas in de tijdperkkleur + "x/y read"
+  geen pijltje: de hele tegel is aan te tikken). Sinds 1.4.3 zónder Phoxy-kop (wens van de eigenaar: scène plus vos maakte Home te druk). De carrousels per tijdperk (`TijdperkRij`) zijn weg.
+- **"New hot topics" is weg (1.4.3).** Die rij toonde wekenlang dezelfde zes verhalen. In de plaats:
+  **`NieuwVerhaalKaart`** ("New story: …") voor elk verhaal dat in de laatste **`NIEUW_DAGEN` (7)** dagen
+  is toegevoegd (`isNieuw`/`getNieuweVerhalen` in `queries.ts`, op `Verhaal.toegevoegdOp`), plus een
+  labeltje "New" op de `TijdperkTegel` en op de halte in de routekaart. Alles verdwijnt na een week vanzelf;
+  er is niets op te ruimen. Hooguit twee kaarten (de nieuwste), anders wordt Home een lijst bij een release van meerdere
+  verhalen tegelijk. De kaart blijft weg voor een uitgelezen verhaal en als de reiskaart al hetzelfde
+  verhaal noemt. `vandaag` komt uit **`useVandaag()`** (lokale datumsleutel, opnieuw gemeten bij elke
+  terugkeer naar de voorgrond), niet uit een `new Date()` tijdens het renderen. **Zet bij een nieuw verhaal
+  `toegevoegdOp` op de dag dat het live gaat**, niet de dag dat je het schrijft — anders is de week al
+  half om voordat iemand het ziet. `validate:content` weigert een datum in de toekomst.
+  `getNieuwToegevoegd()` bestaat nog als sortering eronder.
+- **`tijdperk/[id]` is een routekaart** (`bepaalRoute()`): de haltes zigzaggen van boven naar
+  beneden, verbonden door een SVG-pad (`react-native-svg`), doorgetrokken na een uitgelezen
+  verhaal en gestippeld daarna. De volgende halte pulseert en daar staat Phoxy (`ROUTE_VOS`, op weg met kaart en
+  tas, uit `scripts/prepare-route-fox.mjs`). **Elke halte is vrij aan te klikken** — de route is een volgorde, geen
+  slot. Bovenaan "Start at the beginning" / "Continue the route".
+- **Het pad is `components/route-pad.tsx` (`RoutePad`)**, gedeeld met `verhaal/[id]/chapters` (1.4.3):
+  ook de hoofdstukken van een verhaal zijn een routekaart in plaats van een raster van tegels. Daar is
+  een halte **wél** een slot — een `RouteHalte` zonder `onPress` is gedimd en niet aan te tikken — en
+  een vergrendeld hoofdstuk toont een slot in plaats van zijn scène. Wijzig het pad op één plek.
+
+### Events (`soort: 'gebeurtenis'`, `events-sectie.tsx`, `isEvent`/`bepaalEvents` in `queries.ts`, 2026-10-28)
+
+Gebeurtenissen zijn sinds 2026-10-28 **losse events** (wens van de eigenaar, naar Historo/Paladin):
+korter (4-5 hoofdstukken, ~5 min), **geen halte** op de routekaarten van Explore of op de reiskaart,
+en **geen personage**. Zes stuks: `rome-rise` ("The Founding of Rome") en `pompeii-disaster` (beide
+herschreven, zelfde id's), `fall-of-constantinople`, `black-death` (`middeleeuwen/gebeurtenissen.ts`),
+`fall-of-the-berlin-wall`, `moon-landing` (`twintigste-eeuw/gebeurtenissen.ts`).
+
+- **`getReisTijdlijn()` is de tijdlijn zonder events**; `bepaalReis`, `bepaalRoute` (dus ook
+  `TijdperkTegel`) en `bepaalInstapVerhaal` (de intro) gebruiken hem — een event is dus nooit het
+  eerste verhaal na de intro. `getTijdlijn()` houdt alles, onder meer voor de "New"-sortering.
+- **Home: `EventsSectie`** onder de oppak-tegel: één uitgelicht event (het nieuwste dat je niet uit
+  hebt, label "New event" binnen `NIEUW_DAGEN`) en een rij met de rest, gelezen met een vinkje.
+  `bepaalOppakken` en de `NieuwVerhaalKaart` op Explore slaan events over, anders staan ze dubbel.
+- **Reader**: de laatste knop is "Finish event" (`handleRondEventAf`): uitgelezen + de 40 Dukaten van
+  het verhaal, geen `unlockCharacter`, geen venster. `personage.naam` blijft verplicht en draagt de titel.
+- **Profiel**: de collectie telt en toont alleen verhalen over personen. Wie Rome of Pompeii vóór deze
+  wijziging ontgrendelde houdt die rij in `character-unlock-store`, en **die blijven meetellen voor de
+  mijlpalen** — de badges worden afgeleid, dus wegfilteren zou een behaalde badge terug op slot zetten.
+- Events houden hun `tijdperkId` (kleur, en de trivia leest het tijdperk uit `story_catalog`).
+- **Nieuw event = het recept "Adding a story"**, met `soort: 'gebeurtenis'`, 4-5 hoofdstukken en in
+  `<era>/gebeurtenissen.ts`; 16:9-beelden (4 scènes + omslag, 7,5 credits). De oude quizrijen van
+  Rome h5-8 en Pompeii h6-8 staan nog in `story_quizzes` (feitelijk juist, dus nuttig voor de trivia);
+  hun h1-4/h1-5 zijn via `correctie` op dezelfde id's vervangen.
+
+### Images (portretten + scènes — gebundeld, LAUNCH-PLAN.md B1/B2)
+
+Two separate image sets, same pattern: an explicit `require()` map in `src/constants/`, files
+named after the id, no remote URLs anywhere in `src/`.
+
+**Portraits** — one per story, `assets/images/characters/<verhaal-id>.webp` →
+`CHARACTER_IMAGES` (details below).
+
+**Scenes** — one per chapter, `assets/images/scenes/<verhaal-id>-<chapter-id>.webp` →
+`SCENE_IMAGES` in `src/constants/scene-images.ts`. Each scene is used **twice**: as the chapter's
+opening `{ type: 'afbeelding' }` block (16:9 `expo-image` with caption) and as
+`Chapter.afbeelding`, which `hoofdstuk-tegel.tsx` draws behind the Roman numeral under a 45%
+scrim. The tile only shows it when the chapter is **unlocked** — a locked tile stays flat grey, so
+unlocking the next chapter literally reveals a picture. **All 20 stories (160 chapters) have a
+scene** — Ashoka's eight closed the last gap — the Oudheid landed in B2, the other 15 in B2b. A chapter without one would just render
+text, so nothing breaks if a future story arrives before its images. Generation:
+`npm run generate:images:scenes` (`scripts/generate-scene-images.mjs` — same download/`--only`/
+`--force` approach as the portrait script, `aspect_ratio: '16:9'`, one shared style suffix, and it
+survives a single failed prompt instead of aborting the batch).
+
+All 20 portraits are **local bundled assets** (20 files, 20 `require()` entries, no gaps). `assets/images/characters/<verhaal-id>.webp` — the
+filename is always exactly the `Verhaal.id` slug — is `require()`d by
+`src/constants/character-images.ts`, and every story sets
+`afbeelding: CHARACTER_IMAGES['<its-id>']`. `Verhaal.afbeelding` is typed `ImageSourcePropType`,
+not `string`. There are no remote image URLs left in `src/`.
+
+Consumers (`verhaal-kaart.tsx`, `verhaal-carousel-kaart.tsx`, `character-grid.tsx`,
+`character-unlock-modal.tsx`) render with **`expo-image`** (`contentFit`/`transition`, not RN
+`Image`/`resizeMode`), falling back to a `portretKleur` block or `Illustratie` when `afbeelding`
+is absent.
+
+`src/constants/generated-images.ts` is now a re-export shim for `CHARACTER_IMAGES` (the 4
+expiring `replicate.delivery` URLs are gone); import `CHARACTER_IMAGES` in new code.
+
+Adding a portrait: drop `assets/images/characters/<verhaal-id>.webp`, add the `require()` line to
+`CHARACTER_IMAGES` (the map is deliberately explicit, not `require.context`, so a missing file is
+a build error rather than a blank card), then point the story's `afbeelding` at it. Generation:
+`npm run generate:images:r9` (`scripts/generate-portrait-images.mjs` — downloads the bytes into
+`assets/`, supports `--list` / `--only <ids>` / `--force`) and `orchestration-controller.mjs`.
+
+**Node scripts that load the content need `scripts/asset-require-shim.mjs`** — `require()` does
+not exist in Node's ESM scope and a `.webp` isn't importable there, so the shim stubs `require` to
+return the path. `validate-content.mjs` and `recalculate-read-times.mjs` already import it; any new
+content-loading script must too.
