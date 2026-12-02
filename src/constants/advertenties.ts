@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+
 /**
  * De AdMob-instellingen, op één plek (v1.2).
  *
@@ -11,22 +13,33 @@
  *
  * Het **app-ID** staat niet hier maar in `app.json` (plugin `react-native-google-mobile-ads`),
  * want het moet in het manifest staan vóórdat er één regel JS draait: `ca-app-pub-5960565412463172~2661644668`
- * (account Demore, sinds 2026-10-22). Het iOS-ID daar is nog het voorbeeld-ID van Google; er is geen iOS-app.
+ * (account Demore, sinds 2026-10-22). Het iOS-app-ID (`~1209743414`) staat er ook, sinds 1.5.2.
  *
  * **Het app-ID staat twee keer in `app.json`, en beide moeten gelijk blijven**: in het plugin-blok
  * (`androidAppId`, voor het manifest) én als top-level-sleutel `react-native-google-mobile-ads`
- * (`android_app_id`). Die tweede is een omweg om een bug in 17.2.0 heen: zonder die sleutel zet
+ * (`android_app_id`; `ios_app_id` ernaast voor de symmetrie). Die tweede is een omweg om een bug in 17.2.0 heen: zonder die sleutel zet
  * `android/app-json.gradle` een variabele met een tikfout (`googleAdsJson`), en dan faalt
  * `build.gradle` op "Cannot get property 'googleMobileAdsJson'". Expo meldt bij elk commando dat het
  * die extra sleutel negeert. Dat klopt, want hij is alleen voor Gradle bedoeld.
  */
-export const ADMOB_EENHEDEN: { banner: string | null; interstitial: string | null; beloond: string | null } = {
+type Eenheden = { banner: string | null; interstitial: string | null; beloond: string | null };
+
+const ANDROID: Eenheden = {
   banner: 'ca-app-pub-5960565412463172/4405971174', // banner-main
   interstitial: 'ca-app-pub-5960565412463172/3587713526', // interstitial-story-end
   // "Watch an ad for +1 life" op Explore (1.4.3). Op `null` zetten haalt de knop uit een
   // productiebuild; in `__DEV__` draait hij altijd op Google's test-eenheid.
   beloond: 'ca-app-pub-5960565412463172/3973568784', // rewarded-trivia-life
 };
+
+/** iOS-eenheden (aangemaakt 2026-12-02, sinds 1.5.2). */
+const IOS: Eenheden = {
+  banner: 'ca-app-pub-5960565412463172/3109982599', // banner-main-ios
+  interstitial: 'ca-app-pub-5960565412463172/4485362186', // interstitial-story-end-ios
+  beloond: 'ca-app-pub-5960565412463172/5822494582', // rewarded-trivia-life-ios
+};
+
+export const ADMOB_EENHEDEN: Eenheden = Platform.OS === 'ios' ? IOS : ANDROID;
 
 /**
  * De vaste banner op Home en op het tijdperk-scherm. Bewust **niet** in de reader: daar is de

@@ -20,8 +20,7 @@ Pro sees none of the three.
 - **`ADMOB_EENHEDEN` in `constants/advertenties.ts` holds the real unit IDs, and `null` means nothing
   shows in a production build.** `__DEV__` always uses Google's `TestIds`, even when the real IDs are
   filled in: tapping your own live ad is invalid traffic and gets accounts suspended. The **app ID** is
-  in `app.json` (plugin block), because it has to be in the manifest. It is still Google's sample ID
-  there: replace both together.
+  in `app.json` (plugin block), because it has to be in the manifest. Both platform IDs are real now (iOS since 1.5.2).
 - `AdBanner` renders **nothing** until an ad has actually loaded (no grey placeholder strip), and it
   takes its width from its own layout, not the screen.
 - `toonInterstitial()` always resolves: `false` straight away if nothing is preloaded, so the reader
@@ -32,6 +31,17 @@ Pro sees none of the three.
 - The SDK merges the **`AD_ID` permission**. Data Safety, the privacy policy and Play's "Contains ads"
   must match. See the 1.2 compliance list in `docs/README.md` / `store/listing.md`.
 - `ad-modal.tsx` (the 30-second placeholder) is **orphaned** since v1.2.
+- **iOS ads since 1.5.2.** `laadAdSdk()` is open for `android` and `ios`; `ADMOB_EENHEDEN` picks
+  `ANDROID` or `IOS` by `Platform.OS` (iOS units `banner-main-ios` `.../3109982599`,
+  `interstitial-story-end-ios` `.../4485362186`, `rewarded-trivia-life-ios` `.../5822494582`).
+  iOS app ID `ca-app-pub-5960565412463172~1209743414` is in `app.json` (plugin `iosAppId` + top-level
+  `ios_app_id`). **ATT:** the plugin sets `NSUserTrackingUsageDescription` (`userTrackingUsageDescription`);
+  the prompt itself comes from UMP `gatherConsent()` and only appears once an IDFA explainer message is
+  published in AdMob (Privacy & messaging). No `expo-tracking-transparency` needed. **SKAdNetwork:** plugin
+  17.2.0 adds **none** by default, so Google's list is in the plugin option `skAdNetworkItems` (re-check
+  against Google's published list now and then). `app.config.js` only strips `@react-native-firebase/*`
+  on iOS, never the ads plugin; Firebase stays off on iOS (no `GoogleService-Info.plist`).
+  The iOS AdMob app needs verification (App Store Marketing URL + app-ads.txt) before ads fill.
 - **1.4.3: banners also on Profiel (under the character collection) and at the bottom of the Shop**,
   and a **rewarded ad on Explore** ("Watch an ad for +1 life", only in the no-lives panel, only when
   one is preloaded — `beloondKlaar` in `advertentie-store`). **Still no banner on the trivia screen**

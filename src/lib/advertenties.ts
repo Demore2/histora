@@ -34,8 +34,8 @@ let interstitialGeladen = false;
 let beloond: Beloond | null = null;
 
 export function laadAdSdk(): AdSdk | null {
-  // Alleen Android: er is geen iOS-app, en dus ook geen iOS-app-ID in AdMob.
-  if (Platform.OS !== 'android') return null;
+  // Android en iOS (iOS sinds 1.5.2); op web bestaat de native SDK niet.
+  if (Platform.OS !== 'android' && Platform.OS !== 'ios') return null;
   if (sdk === null) return null;
 
   try {
@@ -80,6 +80,7 @@ export function startAdvertenties(): Promise<boolean> {
     if (!ad) return false;
 
     try {
+      // Op iOS toont `gatherConsent` ook de ATT-prompt, mits in AdMob een IDFA-bericht is gepubliceerd.
       // Laat ook bij een mislukte toestemmingsronde de oude stand gelden: `gatherConsent` gooit
       // bijvoorbeeld offline, terwijl een eerder gegeven toestemming nog gewoon geldt.
       let info;
