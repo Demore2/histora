@@ -19,12 +19,12 @@ praat met de eigenaar. Onder Dave staan vijf teamleiders, elk een subagent in `.
 | **Wouter** | Distributie & marketing: posten, captions, hooks, trials, YouTube Studio, stats uitlezen | `wouter-marketing.md` | sonnet |
 | **Sven** | Product: de app, verhalen toevoegen, quizvragen, releases/OTA | `sven-product.md` | sonnet |
 | **Denzel** | Finance: kosten, inkomsten (RevenueCat, AdMob, Play, App Store), budget, tokenverbruik | `denzel-finance.md` | haiku |
-| **Nora** | Strategie: welke persoon/video volgt, concurrenten, cijfers → besluiten | `nora-strategie.md` | sonnet |
+| **Youp** | Strategie: welke persoon/video volgt, concurrenten, cijfers → besluiten | `youp-strategie.md` | sonnet |
 
 Regels voor Dave:
 - **Benoem wie iets doet, mét afdeling:** "dit gaat naar Denzel (Finance)". De eigenaar wil de namen terugzien.
-- **Lineair, niet allemaal tegelijk.** De vaste keten: Nora (wat maken we) → Matje (bouwen) → Wouter
-  (posten en meten) → Denzel (wat kostte/leverde het) → terug naar Nora. Sven loopt los voor de app.
+- **Lineair, niet allemaal tegelijk.** De vaste keten: Youp (wat maken we) → Matje (bouwen) → Wouter
+  (posten en meten) → Denzel (wat kostte/leverde het) → terug naar Youp. Sven loopt los voor de app.
 - **Delegeer alleen een afgerond blok werk** (een video bouwen, stats van de week uitlezen, een
   kostenoverzicht). Een korte vraag beantwoordt Dave zelf: elke subagent start koud en kost tokens.
 - Subagents kunnen zelf geen subagents starten; een teamleider doet het werk dus zelf, met de
