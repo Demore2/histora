@@ -29,7 +29,7 @@ verschil puur door toeval. Een trial "wint" pas bij een duidelijk groter verschi
 | 29 nov | Diana | B | "Everyone is afraid to touch an AIDS patient. You take his hand. No gloves." | **6,6K** | **25 s** | 0,06 | 0,38 | 0,5 | | **ja (volume, kijktijd)** |
 | 29 nov | Diana | C | "You're 19. You've met him 13 times. Now he wants you to be the next queen." | 1,6K | 16 s | 0,00 | 0,31 | 0,6 | | |
 | 2 dec (live 19:10) | Genghis Khan | A | "You'll build the biggest land empire in history. You're afraid of dogs." | | | | | | | |
-| 2 dec (live 19:10) | Genghis Khan | B | "You can't read or write. You'll rule more land than Rome ever did." | | | | | | | |
+| 2 dec (opnieuw ~19:35, eerste poging tegengehouden: omslag gelijk aan A) | Genghis Khan | B | "You can't read or write. You'll rule more land than Rome ever did." | | | | | | | |
 
 ## Klaar om te testen
 
