@@ -23,3 +23,7 @@ Zwakke start: op TikTok haakt bijna iedereen af bij 0:01, op IG nauwelijks buite
 ## Meting 2026-11-26
 
 YT 1.169, IG 434, TikTok 557 (0:03 42%).
+
+## Meting 2026-11-29
+
+- YT 1.192; IG 866.

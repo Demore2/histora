@@ -16,6 +16,8 @@ import { Muur as BW_Muur, Stad as BW_Stad, RIDDER as BW_RIDDER } from '../lang/S
 import { Geweer, MAARSCHALK_P, OSM_SOLDAAT, Kalpak, TurkseVlag } from '../lang/AtaturkKit';
 import { OmslagCastroScène } from './WatAlsCastro';
 import { OmslagDianaScène } from './WatAlsDiana';
+import { OmslagAttilaScène } from './WatAlsAttila';
+import { OmslagGenghisScène } from './WatAlsGenghis';
 
 /**
  * Omslagen voor de "What if"-video's: held in close-up in zijn eigen scène, titel groot bovenaan.
@@ -261,3 +263,33 @@ export const OmslagDianaC = () => (
     <OmslagDianaScène hook="C" />
   </Omslag>
 );
+
+/** Attila, drie omslagen voor de trial reels (30 nov): A = te paard met het goud, B = de huwelijksbeker, C = de twee tronen. */
+export const OmslagAttilaA = () => (
+  <Omslag naam="ATTILA?" focus={[0, 3.0, 0]}>
+    <OmslagAttilaScène hook="A" />
+  </Omslag>
+);
+export const OmslagAttilaB = () => (
+  <Omslag naam="ATTILA?" focus={[0, 2.0, 0]}>
+    <OmslagAttilaScène hook="B" />
+  </Omslag>
+);
+export const OmslagAttilaC = () => (
+  <Omslag naam="ATTILA?" focus={[0, 2.0, 0]}>
+    <OmslagAttilaScène hook="C" />
+  </Omslag>
+);
+
+/** Genghis, twee omslagen voor de trial reels (3 dec): A = zwaard en hond, B = de rol (kon niet lezen). */
+export const OmslagGenghisA = () => (
+  <Omslag naam="GENGHIS?" grootte={170} focus={[0, 3.0, 0]}>
+    <OmslagGenghisScène hook="A" />
+  </Omslag>
+);
+export const OmslagGenghisB = () => (
+  <Omslag naam="GENGHIS?" grootte={170} focus={[0, 1.75, 0]}>
+    <OmslagGenghisScène hook="B" />
+  </Omslag>
+);
+

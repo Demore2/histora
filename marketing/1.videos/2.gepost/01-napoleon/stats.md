@@ -40,3 +40,7 @@ Staat stil; de thumbnail klikt wel het best van de drie lange video's.
 ## Meting 2026-11-26
 
 YT lang 80 weergaven.
+
+## Meting 2026-11-29
+
+- YT short 1.641 (55,2%); lang 81.

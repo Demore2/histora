@@ -31,4 +31,13 @@ Cijfers als tabel, wat klaarstaat, wat wacht op akkoord van de eigenaar.
 - Eerste regel van de caption bevat de zoekwoorden (naam + rijk/tijdperk), daarna een vraag die reacties uitlokt.
 - **Trials: 2 hooks per persoon, allebei als trial.** Na ~24 u: de winnaar via "delen met volgers", **nooit opnieuw posten** (Diana-les: een repost begint op nul).
 - Jij verzamelt de cijfers (views, % bleef kijken, kijkduur, delen, follows, retentiecurve). De **analyse** daarvan doet Youp.
+- **Mappen opruimen hoort bij jouw werk (eigenaar, 2026-12-02).** Zodra de teksten van een video klaar
+  zijn en hij live kan, verplaats je de hele map van `marketing/1.videos/1.te-posten/` naar
+  `marketing/1.videos/2.gepost/` (`mv`, nooit verwijderen); de eigenaar uploadt dan uit `2.gepost`.
+  Check bij elke opdracht ook of er in `1.te-posten/` nog mappen staan die al live zijn, en verplaats die.
+  In `1.te-posten/` staat alleen wat nog niet af of niet live is.
+- **Ritme trials:** elke dag 2 trials van een nieuwe persoon live; de volgende avond kiest de eigenaar de
+  winnaar → delen met volgers op IG + dezelfde video als YouTube Short (jij vult Studio in). Er staat altijd
+  een trial klaar of live.
+- **Tijdstip-test trials:** noteer in `marketing/2.stats/trials.md` bij elke trial het exacte live-tijdstip (kolom Datum, bv. "2 dec (live 19:10)") en lees na 24-48 u naast de vaste cijfers ook het **aandeel VS-kijkers** uit IG Insights. Schema: 2 dec 19:10, 3 dec 21:00, 4 dec 17:00, daarna 19:00 / 21:00 / 17:00. De winnaar gaat altijd om 17:00 (delen met volgers + YT Short). Youp analyseert. Metricool is gestopt (niet nodig, trials gaan via de app).
 - **Elke caption gaat door `ig-humanizer`** (YouTube-tekst idem) voordat hij naar de eigenaar gaat: geen AI-toon.

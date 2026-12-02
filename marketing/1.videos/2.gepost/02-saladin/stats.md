@@ -43,3 +43,8 @@ Gepost 2026-11-17 16:00 NL op YouTube + TikTok, Instagram 2026-11-18 06:00 NL.
 ## Meting 2026-11-26
 
 YT lang 106 weergaven, 949 vertoningen, CTR 1,4%.
+
+## Meting 2026-11-29
+
+- YT short 1.228; lang 110.
+- IG 12.890, 24 s, 53 delen, 31 follows.

@@ -14,3 +14,7 @@ Ingepland op zo 22 nov 2026 om 17:00 NL.
 ## Meting 2026-11-26
 
 YT 1.157, IG 2.247 / 3 follows, TikTok 650 (0:03 31%).
+
+## Meting 2026-11-29
+
+- YT 1.260; IG 3.073.

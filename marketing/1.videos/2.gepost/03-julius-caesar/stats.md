@@ -42,3 +42,8 @@ YouTube blijft hangen op de klik (CTR 1,2%).
 ## Meting 2026-11-26
 
 YT lang 20 weergaven, 9,6% bekeken.
+
+## Meting 2026-11-29
+
+- YT short 1.375; lang 21.
+- IG 880.

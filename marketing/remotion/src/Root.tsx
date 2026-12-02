@@ -8,16 +8,20 @@ import { NAPOLEON_DUUR, WatAlsNapoleon } from './watals/WatAlsNapoleon';
 import { KHALID_DUUR, WatAlsKhalid } from './watals/WatAlsKhalid';
 import { MEHMED_DUUR, WatAlsMehmed } from './watals/WatAlsMehmed';
 import { SALADIN_KORT_DUUR, WatAlsSaladin } from './watals/WatAlsSaladin';
-import { OmslagDianaA, OmslagDianaB, OmslagDianaC, OmslagCastroA, OmslagCastroB, OmslagCastroC, OmslagBaldwin, OmslagAtaturk, OmslagLeonidas, OmslagBaibars, OmslagBarsbek, OmslagWillem, OmslagStalin, OmslagCaesar, OmslagKhalid, OmslagMehmed, OmslagNapoleon, OmslagSaladin } from './watals/Omslagen';
+import { OmslagAttilaA, OmslagAttilaB, OmslagAttilaC, OmslagDianaA, OmslagDianaB, OmslagDianaC, OmslagCastroA, OmslagCastroB, OmslagCastroC, OmslagBaldwin, OmslagAtaturk, OmslagLeonidas, OmslagBaibars, OmslagBarsbek, OmslagWillem, OmslagStalin, OmslagCaesar, OmslagKhalid, OmslagMehmed, OmslagNapoleon, OmslagSaladin } from './watals/Omslagen';
 import { BAIBARS_SHORT_DUUR, WatAlsBaibars } from './watals/WatAlsBaibars';
 import { BARSBEK_DUUR, WatAlsBarsbek } from './watals/WatAlsBarsbek';
 import { WILLEM_DUUR, WatAlsWillem } from './watals/WatAlsWillem';
 import { LEONIDAS_SHORT_DUUR, WatAlsLeonidas } from './watals/WatAlsLeonidas';
 import { ATATURK_SHORT_DUUR, WatAlsAtaturk } from './watals/WatAlsAtaturk';
+import { ATATURK_REMAKE_DUUR, OmslagAtaturkRemake, WatAlsAtaturkRemake } from './watals/WatAlsAtaturkRemake';
 import { BALDWIN_DUUR, WatAlsBaldwin } from './watals/WatAlsBaldwin';
 import { STALIN_DUUR, WatAlsStalin } from './watals/WatAlsStalin';
 import { CASTRO_DUUR, WatAlsCastro } from './watals/WatAlsCastro';
 import { DIANA_DUUR, WatAlsDiana } from './watals/WatAlsDiana';
+import { GENGHIS_DUUR, WatAlsGenghis } from './watals/WatAlsGenghis';
+import { OmslagGenghisA, OmslagGenghisB } from './watals/Omslagen';
+import { ATTILA_DUUR, attilaStemDuur, WatAlsAttila } from './watals/WatAlsAttila';
 import { NAPOLEON_LANG_DUUR, NapoleonLang } from './lang/NapoleonLang';
 import { NapoleonThumb } from './lang/Thumbnail';
 import { SALADIN_LANG_DUUR, SaladinLang } from './lang/SaladinLang';
@@ -71,6 +75,8 @@ export const Root = () => (
     <Composition id="watals-baldwin-stil" component={WatAlsBaldwin} durationInFrames={BALDWIN_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
     {(["B", "C"] as const).map((h) => <Composition key={`baldwin-${h}`} id={`watals-baldwin-stil-${h}`} component={WatAlsBaldwin} durationInFrames={BALDWIN_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: h }} />)}
     <Still id="watals-omslag-ataturk" component={OmslagAtaturk} width={W} height={H} />
+    <Still id="watals-omslag-ataturk-remake" component={OmslagAtaturkRemake} width={W} height={H} />
+    <Composition id="watals-ataturk-remake-stil" component={WatAlsAtaturkRemake} durationInFrames={ATATURK_REMAKE_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 40 }} />
     <Composition id="watals-ataturk" component={WatAlsAtaturk} durationInFrames={ATATURK_SHORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true, muziekVanaf: 14 }} />
     <Composition id="watals-ataturk-stil" component={WatAlsAtaturk} durationInFrames={ATATURK_SHORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
     {(["B", "C"] as const).map((h) => <Composition key={`ataturk-${h}`} id={`watals-ataturk-stil-${h}`} component={WatAlsAtaturk} durationInFrames={ATATURK_SHORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: h }} />)}
@@ -78,6 +84,18 @@ export const Root = () => (
     <Composition id="watals-leonidas-stil" component={WatAlsLeonidas} durationInFrames={LEONIDAS_SHORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
     <Composition id="watals-willem" component={WatAlsWillem} durationInFrames={WILLEM_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true, muziekVanaf: 14 }} />
     <Composition id="watals-willem-stil" component={WatAlsWillem} durationInFrames={WILLEM_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
+    <Still id="watals-omslag-genghis-A" component={OmslagGenghisA} width={W} height={H} />
+    <Still id="watals-omslag-genghis-B" component={OmslagGenghisB} width={W} height={H} />
+    {(["A", "B"] as const).map((h) => <Composition key={`genghis-${h}`} id={`watals-genghis-stil-${h}`} component={WatAlsGenghis} durationInFrames={GENGHIS_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h }} />)}
+    <Still id="watals-omslag-attila" component={OmslagAttilaA} width={W} height={H} />
+    <Still id="watals-omslag-attila-B" component={OmslagAttilaB} width={W} height={H} />
+    <Still id="watals-omslag-attila-C" component={OmslagAttilaC} width={W} height={H} />
+    <Composition id="watals-attila" component={WatAlsAttila} durationInFrames={ATTILA_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true, muziekVanaf: 14 }} />
+    <Composition id="watals-attila-stil" component={WatAlsAttila} durationInFrames={ATTILA_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
+    {(["B", "C"] as const).map((h) => <Composition key={`attila-${h}`} id={`watals-attila-stil-${h}`} component={WatAlsAttila} durationInFrames={ATTILA_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: h }} />)}
+    <Composition id="watals-attila-stem-B" component={WatAlsAttila} durationInFrames={attilaStemDuur('B')} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: 'B' as const, stem: true }} />
+    <Composition id="watals-attila-stem-B-bed1" component={WatAlsAttila} durationInFrames={attilaStemDuur('B')} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: 'B' as const, stem: true, bed: 'lokaal/caesar-muziek/m7.mp3' }} />
+    <Composition id="watals-attila-stem-B-bed2" component={WatAlsAttila} durationInFrames={attilaStemDuur('B')} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14, hook: 'B' as const, stem: true, bed: 'lokaal/saladin-muziek/h4.mp3' }} />
     <Still id="watals-omslag-diana" component={OmslagDianaA} width={W} height={H} />
     <Still id="watals-omslag-diana-B" component={OmslagDianaB} width={W} height={H} />
     <Still id="watals-omslag-diana-C" component={OmslagDianaC} width={W} height={H} />

@@ -1,4 +1,4 @@
-# Scorebord trial reels (Instagram)
+ 1,6K | 16 s | 0,00 | 0,31 | 0,6 | | |**6,6K** | **25 s** | 0,06 | 0,38 | 0,5 | | **ja (volume, kijktijd)** |3,0K (30 nov) | 21 s | 0,20 | 0,33 | 0,3 | | |# Scorebord trial reels (Instagram)
 
 Plan en drempels: `../trial-reels-plan.md`. Meten 24-48 uur na posten (`/social-stats`). Een trial wint als hij
 **alle vier** de drempels haalt: kijktijd ≥ 20 s, delen ≥ 0,5%, opslagen ≥ 0,7%, follows ≥ 2 per 1K weergaven.
@@ -19,12 +19,17 @@ Renderen: `node marketing/remotion/scripts/trial-hooks.mjs <id>` → `marketing/
 **Ruismeting (27 nov):** Stalin B stond per ongeluk twee keer live. Dezelfde video haalde 3,1K en 2,1K, dus ~1,5×
 verschil puur door toeval. Een trial "wint" pas bij een duidelijk groter verschil dan dat, of op de percentages
 (kijktijd, delen, opslagen) in plaats van op weergaven.
-| 27 nov | Baldwin IV | A | "What if you were the Leper King?" | | | | | | | |
-| 27 nov | Baldwin IV | B | "You're 16. You have leprosy. 26,000 men are coming for you." | | | | | | | |
-| 27 nov | Baldwin IV | C | "You can't feel pain. Sounds like a superpower. It's leprosy." | | | | | | | |
-| 28 nov | Castro | A | "What if you were Fidel Castro?" (49 years) | | | | | | | |
-| 28 nov | Castro | B | "You're 32. You started with 82 men. Now you rule Cuba." | | | | | | | |
-| 28 nov | Castro | C | "The CIA planned to kill you with an exploding cigar." (638) | | | | | | | |
+| 27 nov | Baldwin IV | A | "What if you were the Leper King?" | 3,6K (29 nov) | 19 s | 0,76 | 1,07 | 2,8 | | |
+| 27 nov | Baldwin IV | B | "You're 16. You have leprosy. 26,000 men are coming for you." | 1,8K | 17 s | 0,46 | 0,57 | 1,1 | | |
+| 27 nov | Baldwin IV | C | "You can't feel pain. Sounds like a superpower. It's leprosy." | **51,2K** | **30 s** | 0,28 | 0,53 | 0,9 | | **ja (volume)** |
+| 28 nov | Castro | A | "What if you were Fidel Castro?" (49 years) | 2,8K (29 nov) | 22 s | 0,46 | 0,49 | 1,4 | | |
+| 28 nov | Castro | B | "You're 32. You started with 82 men. Now you rule Cuba." | 3,1K | 17 s | 0,48 | 0,87 | 1,3 | | gedeeld, geen doorbraak |
+| 28 nov | Castro | C | "The CIA planned to kill you with an exploding cigar." (638) | 1,9K | 20 s | 0,11 | 0,85 | 0,5 | | |
+| 29 nov | Diana | A | "At 19 you work in a kindergarten. A year later, the whole world watches you marry a prince." | 3,0K (30 nov) | 21 s | 0,20 | 0,33 | 0,3 | | |
+| 29 nov | Diana | B | "Everyone is afraid to touch an AIDS patient. You take his hand. No gloves." | **6,6K** | **25 s** | 0,06 | 0,38 | 0,5 | | **ja (volume, kijktijd)** |
+| 29 nov | Diana | C | "You're 19. You've met him 13 times. Now he wants you to be the next queen." | 1,6K | 16 s | 0,00 | 0,31 | 0,6 | | |
+| 2 dec (live 19:10) | Genghis Khan | A | "You'll build the biggest land empire in history. You're afraid of dogs." | | | | | | | |
+| 2 dec (live 19:10) | Genghis Khan | B | "You can't read or write. You'll rule more land than Rome ever did." | | | | | | | |
 
 ## Klaar om te testen
 

@@ -11,3 +11,12 @@ YT lang 10 weergaven, 24 vertoningen, CTR 8,3%, 4,5% bekeken. Short: YT 815 (53%
 ## Meting 2026-11-28
 
 Zie marketing/2.stats/stats-2026-11-28.md.
+
+## Meting 2026-11-29
+
+- YT short 1.210 (37,0%); lang 59.
+- IG 9.923, 21 s, 84 delen, 17 follows.
+
+## Meting 2026-11-30 (~12:00)
+
+- YT short 1.212, lang 59. IG 10.130 (+207), 84 delen, 17 follows.
