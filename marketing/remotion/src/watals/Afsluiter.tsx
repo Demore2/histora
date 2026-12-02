@@ -19,7 +19,10 @@ export const APP_IN_BEELD = false;
  */
 export const MAX_SHORT_FRAMES = 58 * 30;
 
-export const Afsluiter = () => {
+/** `dm` = IG-variant (iOS live, 2 dec 2026): "Comment HISTORY and I'll send you the app." Standaard blijft "Follow for more." */
+export type AfsluiterCta = 'standaard' | 'dm';
+
+export const Afsluiter = ({ cta = 'standaard' }: { cta?: AfsluiterCta }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const scrim = interpolate(frame, [0, 12], [0, 0.6], { extrapolateRight: 'clamp' });
@@ -38,8 +41,17 @@ export const Afsluiter = () => {
         }}
       />
       <div style={{ position: 'absolute', top: 1010, width: '100%', textAlign: 'center', transform: `scale(${tekst})`, fontFamily: FONT, fontWeight: 900, color: KLEUR.wit, textShadow: TEKST_SCHADUW }}>
-        <div style={{ fontSize: 76, lineHeight: 1.1 }}>{APP_IN_BEELD ? 'The full story is in' : 'Who should be next?'}</div>
-        <div style={{ fontSize: 76, lineHeight: 1.1, color: KLEUR.oranje }}>{APP_IN_BEELD ? 'Histora.' : 'Follow for more.'}</div>
+        {cta === 'dm' ? (
+          <>
+            <div style={{ fontSize: 84, lineHeight: 1.1 }}>Comment <span style={{ color: KLEUR.oranje }}>HISTORY</span></div>
+            <div style={{ fontSize: 62, lineHeight: 1.2 }}>and I'll send you the app.</div>
+          </>
+        ) : (
+          <>
+            <div style={{ fontSize: 76, lineHeight: 1.1 }}>{APP_IN_BEELD ? 'The full story is in' : 'Who should be next?'}</div>
+            <div style={{ fontSize: 76, lineHeight: 1.1, color: KLEUR.oranje }}>{APP_IN_BEELD ? 'Histora.' : 'Follow for more.'}</div>
+          </>
+        )}
       </div>
       {APP_IN_BEELD && <div style={{ position: 'absolute', top: 1250, width: '100%', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 26, transform: `scale(${icoon})`, fontFamily: FONT }}>
         <Img src={staticFile('app-icon.png')} style={{ width: 120, height: 120, borderRadius: 28, boxShadow: '0 8px 24px rgba(0,0,0,0.5)' }} />

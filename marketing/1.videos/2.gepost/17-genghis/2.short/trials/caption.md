@@ -57,3 +57,9 @@ Let op: het sturen van mensen naar naam-reacties past bij ons publiek (fanverzoe
 - Niets is gepost of gepland. Wacht op expliciet "ja" van de eigenaar.
 - Check de definitieve hooktekst van Matje tegen de eerste regel hierboven.
 - Geen FB-pagina koppelen, muziek via Edits-app (zie bestaande afspraken).
+
+---
+
+## Notitie B v2 (Matje, 2 dec)
+
+B v2 - opnieuw gemaakt 2 dec wegens duplicaat (IG zag B als kopie van A). Nieuwe hook-B.mp4: eigen eerste scene (te voet, avondrood, lage hoek, rol), warmere kleur, 5% ingezoomd, 3% sneller (56,1 s), geluidjes 7 frames verschoven. Hooktekst en verhaal ongewijzigd, captions hierboven blijven geldig. Oude B staat in trials/archief/hook-B-v1.mp4. Muziek gaat er in de IG-app op: kies voor B een ander fragment dan bij A (minstens 8 s verder in het nummer).

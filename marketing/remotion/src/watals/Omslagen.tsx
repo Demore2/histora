@@ -18,6 +18,7 @@ import { OmslagCastroScène } from './WatAlsCastro';
 import { OmslagDianaScène } from './WatAlsDiana';
 import { OmslagAttilaScène } from './WatAlsAttila';
 import { OmslagGenghisScène } from './WatAlsGenghis';
+import { OmslagHenryScène } from './WatAlsHenry';
 
 /**
  * Omslagen voor de "What if"-video's: held in close-up in zijn eigen scène, titel groot bovenaan.
@@ -293,3 +294,15 @@ export const OmslagGenghisB = () => (
   </Omslag>
 );
 
+
+/** Henry VIII, twee omslagen voor de trial reels (3 dec): A = jonge koning op het toernooiveld, B = oude koning bij kaarslicht met de zes portretten. */
+export const OmslagHenryA = () => (
+  <Omslag naam="HENRY VIII?" grootte={150} focus={[0, 2.2, 0]}>
+    <OmslagHenryScène hook="A" />
+  </Omslag>
+);
+export const OmslagHenryB = () => (
+  <Omslag naam="HENRY VIII?" grootte={150} focus={[0, 1.7, 0]}>
+    <OmslagHenryScène hook="B" />
+  </Omslag>
+);

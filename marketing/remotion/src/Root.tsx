@@ -1,4 +1,6 @@
 import { Composition, Still } from 'remotion';
+import { StoryAankondiging, StoryAndroid, StoryIphone } from './watals/StoriesLive';
+import { CoverApp, CoverLegends, CoverVolgende, CoverVoorbeeld } from './watals/HighlightCovers';
 import { Cover } from './sjabloon/Cover';
 import { ThirtySeconds } from './sjabloon/ThirtySeconds';
 import { FPS, H, W } from './sjabloon/theme';
@@ -19,8 +21,10 @@ import { BALDWIN_DUUR, WatAlsBaldwin } from './watals/WatAlsBaldwin';
 import { STALIN_DUUR, WatAlsStalin } from './watals/WatAlsStalin';
 import { CASTRO_DUUR, WatAlsCastro } from './watals/WatAlsCastro';
 import { DIANA_DUUR, WatAlsDiana } from './watals/WatAlsDiana';
-import { GENGHIS_DUUR, WatAlsGenghis } from './watals/WatAlsGenghis';
-import { OmslagGenghisA, OmslagGenghisB } from './watals/Omslagen';
+import { GENGHIS_DUUR, genghisDuur, WatAlsGenghis } from './watals/WatAlsGenghis';
+import { VARIANT_B } from './watals/Variant';
+import { OmslagGenghisA, OmslagGenghisB, OmslagHenryA, OmslagHenryB } from './watals/Omslagen';
+import { HENRY_DUUR, WatAlsHenry } from './watals/WatAlsHenry';
 import { ATTILA_DUUR, attilaStemDuur, WatAlsAttila } from './watals/WatAlsAttila';
 import { NAPOLEON_LANG_DUUR, NapoleonLang } from './lang/NapoleonLang';
 import { NapoleonThumb } from './lang/Thumbnail';
@@ -67,6 +71,13 @@ export const Root = () => (
     <Composition id="watals-saladin" component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} />
     <Composition id="watals-saladin-amour" component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ amour: true }} />
     <Composition id="watals-saladin-muziek"component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true }} />
+    <Still id="highlight-app" component={CoverApp} width={W} height={H} />
+    <Still id="highlight-legends" component={CoverLegends} width={W} height={H} />
+    <Still id="highlight-volgende" component={CoverVolgende} width={W} height={H} />
+    <Still id="highlight-voorbeeld" component={CoverVoorbeeld} width={1100} height={500} />
+    <Still id="story-live-aankondiging"component={StoryAankondiging} width={W} height={H} />
+    <Still id="story-live-iphone" component={StoryIphone} width={W} height={H} />
+    <Still id="story-live-android" component={StoryAndroid} width={W} height={H} />
     <Still id="watals-omslag-khalid" component={OmslagKhalid} width={W} height={H} />
     <Still id="watals-omslag-willem" component={OmslagWillem} width={W} height={H} />
     <Still id="watals-omslag-leonidas" component={OmslagLeonidas} width={W} height={H} />
@@ -87,6 +98,11 @@ export const Root = () => (
     <Still id="watals-omslag-genghis-A" component={OmslagGenghisA} width={W} height={H} />
     <Still id="watals-omslag-genghis-B" component={OmslagGenghisB} width={W} height={H} />
     {(["A", "B"] as const).map((h) => <Composition key={`genghis-${h}`} id={`watals-genghis-stil-${h}`} component={WatAlsGenghis} durationInFrames={GENGHIS_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h }} />)}
+    <Composition id="watals-genghis-stil-B-v2" component={WatAlsGenghis} durationInFrames={genghisDuur(VARIANT_B)} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: 'B' as const, variant: VARIANT_B }} />
+    <Still id="watals-omslag-henry-A" component={OmslagHenryA} width={W} height={H} />
+    <Still id="watals-omslag-henry-B" component={OmslagHenryB} width={W} height={H} />
+    {(["A", "B"] as const).map((h) => <Composition key={`henry-dm-${h}`} id={`watals-henry-dm-${h}`} component={WatAlsHenry} durationInFrames={HENRY_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h, cta: 'dm' as const }} />)}
+    {(["A", "B"] as const).map((h) => <Composition key={`henry-${h}`} id={`watals-henry-stil-${h}`} component={WatAlsHenry} durationInFrames={HENRY_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h }} />)}
     <Still id="watals-omslag-attila" component={OmslagAttilaA} width={W} height={H} />
     <Still id="watals-omslag-attila-B" component={OmslagAttilaB} width={W} height={H} />
     <Still id="watals-omslag-attila-C" component={OmslagAttilaC} width={W} height={H} />

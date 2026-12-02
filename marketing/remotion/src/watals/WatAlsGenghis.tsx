@@ -6,6 +6,7 @@ import { ARMEN_GEKRUIST, Blok, Figuur, omhoog, Rol, wijs, type Kleding, type V3 
 import { Afsluiter, MAX_SHORT_FRAMES } from './Afsluiter';
 import { Onderschrift, Teller, Vignet, Watermerk, type Deel } from './Hud';
 import { Eskadron, Joert, Sabel } from '../lang/BaibarsKit';
+import { tempoDuur, VariantLaag, VariantProvider, type Variant } from './Variant';
 
 /**
  * "What if you were Genghis Khan?" — 14 scènes, 1730 frames = 57,7 s (2 dec 2026). Twee IG-trials, A en B, die
@@ -42,11 +43,13 @@ const Scène = ({ children, focus, scherpte = 3, mist, teller, tekst, eerste = f
   const { width, height } = useVideoConfig();
   return (
     <AbsoluteFill>
-      <ThreeCanvas width={width} height={height} shadows="soft" gl={{ antialias: true }} camera={{ fov: 35, near: 0.3, far: 400 }}>
-        {mist && <fog attach="fog" args={mist} />}
-        {children}
-        <Scherpte focus={focus} sterkte={scherpte} />
-      </ThreeCanvas>
+      <VariantLaag>
+        <ThreeCanvas width={width} height={height} shadows="soft" gl={{ antialias: true }} camera={{ fov: 35, near: 0.3, far: 400 }}>
+          {mist && <fog attach="fog" args={mist} />}
+          {children}
+          <Scherpte focus={focus} sterkte={scherpte} />
+        </ThreeCanvas>
+      </VariantLaag>
       <Vignet />
       {teller && <Teller label={teller.label} waarde={teller.waarde} pil={teller.pil} start={eerste ? -12 : 3} />}
       {tekst && <Onderschrift start={eerste ? -15 : 9} delen={tekst} />}
@@ -137,6 +140,20 @@ const S1 = ({ hook }: { hook: GenghisHook }) => {
   const f = useCurrentFrame();
   const t = f / 30;
   const h = GENGHIS_HOOKS[hook];
+  if (hook === 'B') {
+    /* B (2 dec, tweede keer): eigen openingsshot. Te voet in avondrood, lage hoek van opzij, open rol naar de kijker; A is dag, te paard, frontaal. */
+    return (
+      <Scène eerste focus={[0, 2.5, 0]} scherpte={2.5} mist={['#C86A50', 18, 120]} teller={h.teller} tekst={h.tekst}>
+        <Lucht boven="#3A2A5A" horizon="#E8784A" />
+        <Zon position={[26, 6, -140]} grootte={16} kleur="#FF9A5A" />
+        <Camera pos={[ease(f, 0, 150, -2.6, -1.0), ease(f, 0, 150, 1.2, 1.7), ease(f, 0, 150, 8.6, 7.2)]} kijk={[0, 2.3, 0]} fov={36} />
+        <Daglicht zon={[14, 6, 8]} kleur="#FFB080" kracht={1.8} />
+        <Grond kleur="#8A6A48" />
+        <Eskadron rijen={4} kolommen={12} position={[-3, 0, -12]} rotation={[0, 0.3, 0]} soort="mongool" kleuren={KLEUREN} t={t} />
+        <Figuur {...GH} position={[0, 0, 0]} rotation={[0, -0.3, 0]} pose={{ armR: wijs(1.25), hoofd: [0.1, -0.1, 0], mond: 'open', wenk: 0.2 }} inHand={<Rol />} />
+      </Scène>
+    );
+  }
   return (
     <Scène eerste focus={[0, 3.0, 0]} scherpte={2.5} mist={['#F0D0A0', 30, 170]} teller={h.teller} tekst={h.tekst}>
       <Lucht boven="#6E8CC0" horizon="#F6D49A" />
@@ -146,9 +163,9 @@ const S1 = ({ hook }: { hook: GenghisHook }) => {
       <Grond kleur="#A8A060" />
       <Heuvels kleur="#7A7A48" z={-80} />
       <Eskadron rijen={3} kolommen={11} position={[-8, 0, -10]} soort="mongool" kleuren={KLEUREN} t={t} />
-      {hook === 'A' && <Hond position={[-2.2, 0, 4.2]} rotation={[0, 0.5, 0]} schaal={1.3} />}
+      <Hond position={[-2.2, 0, 4.2]} rotation={[0, 0.5, 0]} schaal={1.3} />
       <Paard position={[0, 0, 0]} rotation={[0, Math.PI - 0.1, 0]} {...PAARD} t={t}
-        ruiter={<Figuur {...GH} pose={{ hoofd: [0, 0.05, 0], armR: omhoog(), wenk: 0.4, mond: 'lach' }} inHand={hook === 'B' ? <Rol /> : undefined} />} />
+        ruiter={<Figuur {...GH} pose={{ hoofd: [0, 0.05, 0], armR: omhoog(), wenk: 0.4, mond: 'lach' }} />} />
     </Scène>
   );
 };
@@ -427,9 +444,9 @@ export const OmslagGenghisScène = ({ hook = 'A' }: { hook?: GenghisHook }) => h
     <Daglicht zon={[-12, 10, 8]} kleur="#FFD8A0" />
     <Grond kleur="#A8A060" />
     <Eskadron rijen={3} kolommen={10} position={[-7, 0, -9]} soort="mongool" kleuren={KLEUREN} />
-    {hook === 'A' && <Hond position={[-2.0, 0, 4.6]} rotation={[0, 0.6, 0]} schaal={1.5} />}
+    <Hond position={[-2.0, 0, 4.6]} rotation={[0, 0.6, 0]} schaal={1.5} />
     <Paard position={[0, 0, 0]} rotation={[0, Math.PI - 0.08, 0]} {...PAARD}
-      ruiter={<Figuur {...GH} levend={false} pose={{ armR: omhoog(), wenk: 0.4, mond: 'lach' }} inHand={hook === 'B' ? <Rol /> : undefined} />} />
+      ruiter={<Figuur {...GH} levend={false} pose={{ armR: omhoog(), wenk: 0.4, mond: 'lach' }} />} />
   </>
 );
 
@@ -439,11 +456,12 @@ const SCÈNES: ((p: { hook: GenghisHook }) => ReactNode)[] = [
   (p) => <S1 {...p} />, () => <S4 />, () => <S5 />, () => <S6 />, () => <S3 />, () => <S7 />, () => <S2 />,
   () => <S8 />, () => <S9 />, () => <S10 />, () => <S11 />, () => <S12 />, () => <S13 />, () => <S14 />,
 ];
-const DUUR = [145, 115, 115, 115, 115, 115, 115, 120, 115, 115, 115, 105, 120, 205];
-export const GENGHIS_DUUR = DUUR.reduce((a, b) => a + b, 0);
+const DUUR_BASIS = [145, 115, 115, 115, 115, 115, 115, 120, 115, 115, 115, 105, 120, 205];
+export const GENGHIS_DUUR = DUUR_BASIS.reduce((a, b) => a + b, 0);
+/** Totale lengte onder een variant (tempo), voor `durationInFrames` in Root. */
+export const genghisDuur = (variant?: Variant) => tempoDuur(DUUR_BASIS, variant?.tempo).reduce((a, b) => a + b, 0);
 if (GENGHIS_DUUR > MAX_SHORT_FRAMES) throw new Error(`GENGHIS_DUUR is ${GENGHIS_DUUR} frames, max ${MAX_SHORT_FRAMES} (58 s)`);
-const STARTS = DUUR.map((_, i) => DUUR.slice(0, i).reduce((a, b) => a + b, 0));
-const AFSLUITER_VANAF = GENGHIS_DUUR - 90;
+const startsVan = (d: number[]) => d.map((_, i) => d.slice(0, i).reduce((a, b) => a + b, 0));
 
 type Klank = { s: number; bij?: number; src: string; vol: number; lus?: boolean };
 const sfx = (n: string) => staticFile(`watals-sfx/${n}.wav`);
@@ -474,23 +492,32 @@ const KLANKEN: Klank[] = [
   { s: 13, bij: 6, src: 'glans', vol: 0.14 },
 ];
 
-export const WatAlsGenghis = ({ muziek = false, muziekVanaf = 14, hook = 'A' }: { muziek?: boolean; muziekVanaf?: number; hook?: GenghisHook }) => (
+export const WatAlsGenghis = ({ muziek = false, muziekVanaf = 14, hook = 'A', variant }: { muziek?: boolean; muziekVanaf?: number; hook?: GenghisHook; variant?: Variant }) => {
+  const DUUR = tempoDuur(DUUR_BASIS, variant?.tempo);
+  const STARTS = startsVan(DUUR);
+  const TOTAAL = DUUR.reduce((a, b) => a + b, 0);
+  if (TOTAAL > MAX_SHORT_FRAMES) throw new Error(`Genghis variant is ${TOTAAL} frames, max ${MAX_SHORT_FRAMES}`);
+  const AFSLUITER_VANAF = TOTAAL - 90;
+  const SV = variant?.sfxVerschuif ?? 0;
+  const vanaf = variant?.muziekVanaf ?? muziekVanaf;
+  return (
+  <VariantProvider variant={variant}>
   <AbsoluteFill style={{ background: '#000' }}>
     {SCÈNES.map((C, i) => (
       <Sequence key={i} from={STARTS[i]} durationInFrames={DUUR[i]}>{C({ hook })}</Sequence>
     ))}
     <Sequence from={AFSLUITER_VANAF}>
       <Afsluiter />
-      <Audio src={sfx('afsluiter')} volume={0.22} />
+      <Sequence from={SV}><Audio src={sfx('afsluiter')} volume={0.22} /></Sequence>
     </Sequence>
     <Watermerk />
     {STARTS.filter((s) => s > 0).map((st, i) => (
-      <Sequence key={`w${i}`} from={st - 12} durationInFrames={24}>
+      <Sequence key={`w${i}`} from={st - 12 + SV} durationInFrames={24}>
         <Audio src={sfx('whoosh')} volume={0.1} />
       </Sequence>
     ))}
     {KLANKEN.map((k, i) => {
-      const van = STARTS[k.s] + Math.min(k.bij ?? 0, Math.max(0, DUUR[k.s] - 20));
+      const van = STARTS[k.s] + Math.min(k.bij ?? 0, Math.max(0, DUUR[k.s] - 20)) + (k.lus ? 0 : SV);
       const lengte = k.lus ? DUUR[k.s] : Math.max(10, Math.min(60, DUUR[k.s] - (k.bij ?? 0)));
       return (
         <Sequence key={`k${i}`} from={van} durationInFrames={lengte}>
@@ -499,7 +526,9 @@ export const WatAlsGenghis = ({ muziek = false, muziekVanaf = 14, hook = 'A' }: 
       );
     })}
     {muziek && (
-      <Audio src={staticFile('lokaal/amour-plastique.mp3')} startFrom={Math.round(muziekVanaf * 30)} volume={(fr) => interpolate(fr, [0, 10, GENGHIS_DUUR - 45, GENGHIS_DUUR], [0, 0.9, 0.9, 0], { extrapolateRight: 'clamp' })} />
+      <Audio src={staticFile('lokaal/amour-plastique.mp3')} startFrom={Math.round(vanaf * 30)} volume={(fr) => interpolate(fr, [0, 10, TOTAAL - 45, TOTAAL], [0, 0.9, 0.9, 0], { extrapolateRight: 'clamp' })} />
     )}
   </AbsoluteFill>
-);
+  </VariantProvider>
+  );
+};
