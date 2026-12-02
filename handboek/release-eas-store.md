@@ -13,8 +13,16 @@ it from the launch after that.
   `expo.version`. So: a native change (new package, icon, permission, plugin) = bump the version **and**
   build; content and JS = keep the version and `update:production`. Never publish an update after
   bumping the version without building, or it reaches nobody.
-- **The script passes `--platform android`.** Without it EAS exports web too, and that fails on
-  `react-native-google-mobile-ads` (native-only). There is no iOS or web app to update anyway.
+- **The scripts pass an explicit `--platform`.** `update:production` = `--platform all` (Android + iOS, since
+  iOS 1.5.1 build 7 went live on 2026-12-02); `update:production:android` and `update:production:ios` publish to one
+  platform. Never publish without `--platform`: EAS then exports web too, and that fails on
+  `react-native-google-mobile-ads` (native-only). There is no web app to update.
+- **iOS OTA check (2026-12-02):** channel `production` (set in `eas.json`, profile `production`), runtime `1.5.1`
+  on both platforms (policy `appVersion`, `app.json` version 1.5.1). `app.config.js` only strips Firebase plugins
+  (native build config), not `updates`/`runtimeVersion`, so iOS builds receive updates. Before the first iOS OTA,
+  check with `npm run eas -- channel:view production` and `git diff <build-commit>..HEAD -- src app.json assets`
+  that the JS differs from what the store build contains (iOS build 7 = commit e66f097, 2026-11-23).
+  Real users get an iOS OTA, so a native change (new package/plugin) still needs a version bump + build first.
 - **Builds with an older version (≤ 1.4.3, no `expo-updates`) never get updates.** They update through
   Play as before.
 - `eas.json` sets `channel` per build profile (`production`, `preview`); `--environment production`
