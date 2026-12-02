@@ -2454,10 +2454,13 @@
     if (laadtOverzicht || !staat.ik) return;
     laadtOverzicht = true;
     const keuze = platformSleutel();
-    const [st, ko] = await Promise.all([
+    const [st, ko, pp] = await Promise.all([
       rpcPerPlatform('beheer_statistieken', { p_intern_meetellen: staat.internMeetellen }),
       sb.rpc('beheer_kosten_lijst'),
+      // Lezers per platform (ronde 13); zonder die migratie blijft de oude subregel staan.
+      sb.rpc('beheer_lezers_per_platform', { p_intern_meetellen: staat.internMeetellen }),
     ]);
+    staat.perPlatform = pp.error ? null : pp.data;
     // Tijdens het laden een vinkje omgezet: dit antwoord hoort bij de vorige keuze.
     if (keuze !== platformSleutel()) { laadtOverzicht = false; return laadOverzicht(stil); }
     if (!st.error && st.data?.oudeVorm && gekozenPlatformen().length < 2 && !stil) {
@@ -2636,7 +2639,12 @@
 
       $('#ov-lezers').replaceChildren(
         kpi({ icoon: '👥', label: 'Lezers', waarde: getalFmt.format(totaal),
-          sub: t.gasten != null ? `accounts · plus ${getalFmt.format(t.gasten)} gast(en)` : 'accounts in totaal',
+          sub: staat.perPlatform
+            ? `🍎 iOS ${getalFmt.format(staat.perPlatform.lezers.ios)} · 🤖 Android ${getalFmt.format(staat.perPlatform.lezers.android)}`
+              + (staat.perPlatform.lezers.beide ? ` (${staat.perPlatform.lezers.beide} op beide)` : '')
+              + (staat.perPlatform.lezers.zonder_spoor ? ` · ${staat.perPlatform.lezers.zonder_spoor} zonder spoor, als Android geteld` : '')
+              + ` · plus ${getalFmt.format(staat.perPlatform.gasten.totaal)} gast(en) (iOS ${getalFmt.format(staat.perPlatform.gasten.ios)}, Android ${getalFmt.format(staat.perPlatform.gasten.android)})`
+            : t.gasten != null ? `accounts · plus ${getalFmt.format(t.gasten)} gast(en)` : 'accounts in totaal',
           reeks: punten.map((x) => x.totaal) }),
         kpi({ icoon: '✨', label: 'Nieuw', waarde: getalFmt.format(nieuw), sub: p.label, delta: nieuwDelta,
           reeks: punten.map((x) => x.nieuw), kleurNaam: '--serie-2' }),
@@ -2719,7 +2727,12 @@
         if (b.naam === 'Kosten') { label = 'Handmatig'; klasse = ' hand'; }
       } else {
         const st = staat.extern?.bronnen?.[b.sleutel];
-        if (st?.status === 'ok') {
+        if (st?.status === 'ok' && st.data?.wacht_op_rapport) {
+          // Apple: nog geen verkooprapport (eerste download komt ~1 dag later binnen). Geen storing.
+          label = 'Wacht';
+          klasse = ' hand';
+          wat = 'Eerste Apple-rapport komt binnen ~1 dag · ' + (st.data.apple_melding || '');
+        } else if (st?.status === 'ok') {
           wat = `${b.wat} · ${new Date(st.opgehaald_op).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })}`;
         } else {
           label = !staat.extern ? '…' : st?.status === 'fout' ? 'Fout' : 'Uit';
@@ -2799,7 +2812,8 @@
     const delen = [];
     if (pl) delen.push(`Android ${getalFmt.format(pl.totaal.installaties)} (${getalFmt.format(pl.totaal.verwijderingen)} verwijderd)`);
     else if (toontAndroid()) delen.push('Android: ' + (externReden('play') || 'niet gekoppeld'));
-    if (as) delen.push(`iOS ${getalFmt.format(as.totaal.installaties + as.totaal.herdownloads)}`
+    if (as?.wacht_op_rapport) delen.push('iOS: eerste Apple-rapport komt binnen ~1 dag');
+    else if (as) delen.push(`iOS ${getalFmt.format(as.totaal.installaties + as.totaal.herdownloads)}`
       + ((PERIODE_DAGEN[staat.periode] || 30) > as.dagen_gemeten ? ` (laatste ${as.dagen_gemeten} dagen)` : ''));
     else if (toontIos()) delen.push('iOS: ' + (externReden('appstore') || 'niet gekoppeld'));
     const laatste = [pl?.laatste_dag, as?.laatste_dag].filter(Boolean).sort()[0];

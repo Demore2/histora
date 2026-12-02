@@ -141,7 +141,13 @@ async function synchroniseer(
   const actief = recht !== undefined && (eind === null || new Date(eind as string).getTime() > nu);
 
   if (actief && recht) {
-    const abonnement = klant.subscriber.subscriptions?.[recht.product_identifier];
+    // Zoek het abonnement op sleutel; valt die anders uit dan het entitlement (Google: `histora_pro`
+    // met `:plan`), neem dan het abonnement met hetzelfde basis-id. Anders blijft `winkel` leeg en
+    // weet de premium-melding niet of het iOS of Android is.
+    const subs = klant.subscriber.subscriptions ?? {};
+    const basis = recht.product_identifier.split(':')[0];
+    const abonnement = subs[recht.product_identifier]
+      ?? Object.entries(subs).find(([sleutel]) => sleutel.split(':')[0] === basis)?.[1];
     const eindMoment = eind ?? LEVENSLANG;
     // Google kent één abonnement (`histora_pro`) met twee basisplannen; zonder het plan erbij is
     // een jaarabonnement niet van een maandabonnement te onderscheiden — en dat doen zowel de

@@ -192,6 +192,26 @@ lokaal: `npx http-server docs -p 5510`.
   `service_role_key`). Sinds `-2.sql` (2026-10-29) staat de gebruikersnaam erin (uit
   `raw_user_meta_data`: `username`, anders Google's `full_name`/`name`); nog steeds geen e-mail of id; beheerders en `is_testaccount` tellen
   niet mee en blijven stil. Tijdelijk bedoeld voor de beginperiode — uitzetten staat bovenaan het bestand.
+- **Meldingen per platform (2026-12-02).** Nieuw-account: `nieuwe-lezer-melding-migratie-3.sql`
+  zet 🤖 Android / 🍎 iOS / ❓ Onbekend in het bericht; iOS gaat naar Vault-geheim
+  `discord_webhook_nieuwe_lezers_ios` (terugval: het gewone geheim). Platform komt uit
+  `platform_sporen(uid)` (intro_stappen, feedback, sessie-user-agent, Apple-identiteit /
+  `@privaterelay.appleid.com`, `user_subscriptions.winkel`) **zonder** android-terugval: geen spoor =
+  "Onbekend" (een directe registratie zonder gast heeft bij de insert nog geen spoor; vanaf 1.5.0
+  begint elke lezer als gast, dus bij het bewaren is er wel een). `nieuwe_lezer_na_bewaren` heeft
+  geen `update of is_anonymous`-lijst meer maar een `when (old.is_anonymous and not new.is_anonymous)`:
+  de kolomlijst vuurt alleen als de UPDATE de kolom zelf zet, en dat is bij `linkIdentity` (Apple/
+  Google op een gast) niet bewezen. Een lezer die gast blijft (reviewer, "Get started" zonder
+  bewaren) blijft bewust stil. Abonnement: `send-premium-discord` kiest op `user_subscriptions.winkel`
+  (APP_STORE → secret `DISCORD_WEBHOOK_PREMIUM_IOS`, terugval `DISCORD_WEBHOOK_PREMIUM`) en toont
+  het platform als veld; `revenuecat-sync` filtert niet op winkel en schrijft Apple-aankopen gewoon
+  (nu ook met `winkel` als het abonnement onder een andere sleutel staat dan het entitlement).
+  `-13.sql`: `platformen_van` gebruikt `platform_sporen` (Apple/winkel tellen mee, terugval android
+  blijft) en `beheer_lezers_per_platform` voedt de subregel van de Lezers-kaart (iOS / Android /
+  op beide / zonder spoor / gasten). App Store-bron: "Invalid vendor number" op **alle** dagen geeft
+  nu `wacht_op_rapport` (bord: label "Wacht", "eerste Apple-rapport komt binnen ~1 dag", mét Apple's
+  eigen tekst); elke andere Apple-fout blijft "Fout". Blijft het >3 dagen na de eerste download staan,
+  dan klopt `ASC_VENDOR_NUMBER` echt niet.
 - **Statistieken tellen accounts, geen downloads** (die staan in Google Play), en "actief" is elke
   schrijfactie of login in de periode; de app openen zonder iets te doen telt niet. Beheerders en
   test- en robotaccounts tellen standaard niet mee. Welke dat zijn staat op één plek:

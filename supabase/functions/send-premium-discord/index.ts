@@ -20,6 +20,8 @@
  *   `discord_id` — via `allowed_mentions.users`, zodat niets anders kan pingen.
  * - **De webhook staat in de secret `DISCORD_WEBHOOK_PREMIUM`**, niet in de code: deze repository
  *   is publiek. Ontbreekt hij, dan een 200 met `overgeslagen` — geen terugkerend alarm.
+ * - **iOS heeft een eigen kanaal**: een aankoop met `winkel = APP_STORE` gaat naar
+ *   `DISCORD_WEBHOOK_PREMIUM_IOS`, terugval op `DISCORD_WEBHOOK_PREMIUM`. Het platform staat ook als veld.
  */
 
 import { createClient } from 'jsr:@supabase/supabase-js@2';
@@ -71,12 +73,6 @@ Deno.serve(async (req: Request) => {
   const serviceKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
   if (!url || !serviceKey) return antwoord(500, { error: 'server_niet_geconfigureerd' });
 
-  const webhook = Deno.env.get('DISCORD_WEBHOOK_PREMIUM')?.trim();
-  if (!webhook) {
-    console.error('[send-premium-discord] secret DISCORD_WEBHOOK_PREMIUM ontbreekt');
-    return antwoord(200, { ok: true, overgeslagen: 'webhook_niet_ingesteld' });
-  }
-
   let userId = '';
   let gebeurtenis: Gebeurtenis | null = null;
   try {
@@ -97,9 +93,22 @@ Deno.serve(async (req: Request) => {
 
   const { data: abo } = await admin
     .from('user_subscriptions')
-    .select('tier, product_id, trial_ends_at, subscription_ends_at, auto_renew')
+    .select('tier, product_id, winkel, trial_ends_at, subscription_ends_at, auto_renew')
     .eq('user_id', userId)
     .maybeSingle();
+
+  // Het platform volgt de winkel waar RevenueCat de aankoop zag (`winkel`, geschreven door
+  // `revenuecat-sync`): APP_STORE = iOS, PLAY_STORE = Android. iOS heeft een eigen kanaal
+  // (`DISCORD_WEBHOOK_PREMIUM_IOS`); ontbreekt die, dan valt het terug op het gewone kanaal.
+  const winkel = String(abo?.winkel ?? '').toUpperCase();
+  const isIos = winkel === 'APP_STORE' || winkel === 'MAC_APP_STORE';
+  const platformNaam = isIos ? '🍎 iOS (App Store)' : winkel === 'PLAY_STORE' ? '🤖 Android (Google Play)' : '❓ Onbekend';
+  const gewoon = Deno.env.get('DISCORD_WEBHOOK_PREMIUM')?.trim();
+  const webhook = (isIos ? Deno.env.get('DISCORD_WEBHOOK_PREMIUM_IOS')?.trim() : '') || gewoon;
+  if (!webhook) {
+    console.error('[send-premium-discord] secret DISCORD_WEBHOOK_PREMIUM ontbreekt');
+    return antwoord(200, { ok: true, overgeslagen: 'webhook_niet_ingesteld' });
+  }
   const { data: gebruiker } = await admin.auth.admin.getUserById(userId);
   const email = gebruiker?.user?.email ?? null;
 
@@ -113,6 +122,7 @@ Deno.serve(async (req: Request) => {
 
   const opmaak = OPMAAK[gebeurtenis];
   const velden = [
+    { name: 'Platform', value: platformNaam, inline: true },
     { name: 'Plan', value: plan(abo?.product_id ?? null), inline: true },
     { name: 'Product', value: PRODUCTNAAM, inline: true },
   ];

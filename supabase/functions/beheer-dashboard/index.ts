@@ -483,7 +483,24 @@ async function haalAppStore(dagen: number): Promise<unknown> {
   const reeks: AppStoreDag[] = [];
   for (let i = 0; i < datums.length; i += 8) reeks.push(...await Promise.all(datums.slice(i, i + 8).map(dag)));
   // Geen enkele dag geaccepteerd: dan ligt het niet aan de datum maar aan bijv. het vendornummer.
-  if (ongeldig.length === datums.length) throw new Error(`Apple weigert elke dag (${ongeldig.at(-1)})`);
+  if (ongeldig.length === datums.length) {
+    const laatste = ongeldig.at(-1) ?? '';
+    // "Invalid vendor number": Apple kent het verkooprapport van een account pas na de eerste
+    // download/verkoop (rapporten komen met ~1 dag vertraging). Het nummer zelf klopt (zie handboek),
+    // dus dit is "nog geen rapport", geen storing. We melden het als stand, mét Apple's eigen tekst,
+    // zodat een écht verkeerd nummer niet verstopt raakt. Elke andere weigering blijft een fout.
+    if (/vendor/i.test(laatste)) {
+      return {
+        totaal: { installaties: 0, herdownloads: 0 },
+        dagen_gemeten: n,
+        laatste_dag: null,
+        reeks: [],
+        wacht_op_rapport: true,
+        apple_melding: laatste,
+      };
+    }
+    throw new Error(`Apple weigert elke dag (${laatste})`);
+  }
   return {
     totaal: {
       installaties: reeks.reduce((s, r) => s + r.installaties, 0),
