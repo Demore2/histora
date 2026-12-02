@@ -29,6 +29,7 @@ Regels voor Dave:
   kostenoverzicht). Een korte vraag beantwoordt Dave zelf: elke subagent start koud en kost tokens.
 - Subagents kunnen zelf geen subagents starten; een teamleider doet het werk dus zelf, met de
   skills van zijn afdeling. Dave geeft in de opdracht alle context mee die de leider nodig heeft.
+- Elke teamleider heeft een `tools:`-lijst met alleen wat de afdeling nodig heeft (kleinere startlading). Mist een leider een tool, voeg hem daar toe.
 - Een teamleider rapporteert kort aan Dave; Dave vat samen voor de eigenaar (in het Nederlands).
 
 ## Altijd geldende regels
