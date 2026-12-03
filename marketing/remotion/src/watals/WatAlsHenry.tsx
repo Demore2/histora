@@ -1,9 +1,10 @@
 import { ThreeCanvas } from '@remotion/three';
-import type { ReactNode } from 'react';
+import { createContext, useContext, type ReactNode } from 'react';
 import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Avondlicht, Bed, Binnenlicht, Camera, Daglicht, Fakkel, Grond, Heuvels, Kathedraal, Lucht, Menigte, Rivier, Scherpte, Tent, TekstVlak, Zon, Zuil, Banier } from './Decor';
-import { Blok, Figuur, Kroon, omhoog, PAUS, Rol, wijs, type Kleding, type V3 } from './Figuur';
+import { ARMEN_GEKRUIST, Blok, Figuur, Kroon, omhoog, PAUS, Rol, wijs, type Kleding, type V3 } from './Figuur';
 import { Afsluiter, MAX_SHORT_FRAMES, type AfsluiterCta } from './Afsluiter';
+import { HENRY_STEM } from './henry-stem';
 import { Onderschrift, SERIF, Teller, Vignet, Watermerk, type Deel } from './Hud';
 
 /**
@@ -16,9 +17,14 @@ import { Onderschrift, SERIF, Teller, Vignet, Watermerk, type Deel } from './Hud
  */
 
 /** DE HOOKS — hier wisselen. */
-export type HenryHook = 'A' | 'B';
+export type HenryHook = 'A' | 'B' | 'S';
 export const HENRY_HOOKS: Record<HenryHook, { tekst: Deel[]; teller: { label: string; waarde: string; pil: string } }> = {
   A: {
+    tekst: [{ t: "You're the handsomest king in Europe. Your waist will hit " }, { t: '54 inches.', accent: true }],
+    teller: { label: 'What if you were', waarde: 'Henry VIII', pil: 'born 1491' },
+  },
+  /** S = stemversie van A: dezelfde tekst, andere eerste scène (zonsondergang, schuine hoek, armen over elkaar). */
+  S: {
     tekst: [{ t: "You're the handsomest king in Europe. Your waist will hit " }, { t: '54 inches.', accent: true }],
     teller: { label: 'What if you were', waarde: 'Henry VIII', pil: 'born 1491' },
   },
@@ -34,8 +40,15 @@ const ease = (f: number, a: number, b: number, from: number, to: number) =>
 type TellerDef = { label: string; waarde: string; pil?: string };
 type SceneProps = { children: ReactNode; focus: V3; scherpte?: number; mist?: [string, number, number]; teller?: TellerDef; tekst?: Deel[]; eerste?: boolean; achter?: string };
 
+/** Stemversie: per scène-index het onderschrift = de uitgesproken zin. */
+const NrCtx = createContext<number>(-1);
+const TekstCtx = createContext<Deel[][] | null>(null);
+
 const Scène = ({ children, focus, scherpte = 3, mist, teller, tekst, eerste = false, achter }: SceneProps) => {
   const { width, height } = useVideoConfig();
+  const nr = useContext(NrCtx);
+  const st = useContext(TekstCtx);
+  if (st && st[nr]) tekst = st[nr];
   return (
     <AbsoluteFill>
       <ThreeCanvas width={width} height={height} shadows="soft" gl={{ antialias: true }} camera={{ fov: 35, near: 0.3, far: 400 }}>
@@ -157,6 +170,27 @@ const HenryA = () => (
   <Figuur {...HJ} pose={{ hoofd: [0, 0.05, 0], mond: 'lach', wenk: 0 }} inHand={<Lans />} rotation={[0, -0.12, 0]} />
 );
 
+/** Hook-scène S (stemversie van A): dezelfde jonge koning, maar op een terras bij zonsondergang; ver weg, lage camera, smalle lens, drie kwart gedraaid. */
+const OpeningS = ({ t }: { t: number }) => (
+  <>
+    <Lucht boven="#4A3A7A" horizon="#F4A860" />
+    <Zon position={[-35, 8, -120]} grootte={9} kleur="#FFD890" />
+    <Avondlicht />
+    <hemisphereLight args={['#FFC890', '#4A3A28', 0.5]} />
+    <Grond kleur="#6E7A44" />
+    <Blok p={[0, 2.6, -8]} s={[40, 5.2, 0.6]} c="#A8503A" rough={0.95} />
+    {[-16, -12, -8, -4, 0, 4, 8, 12, 16].map((x) => <Blok key={x} p={[x, 5.5, -8]} s={[1.2, 0.7, 0.7]} c="#A8503A" rough={0.95} />)}
+    {[-6, 6].map((x) => <Blok key={x} p={[x, 3.6, -7.6]} s={[0.9, 1.6, 0.1]} c="#FFD890" emissive="#F0A860" />)}
+    <Blok p={[0, 0.3, -5.2]} s={[26, 0.6, 0.5]} c="#CDBFA2" rough={0.9} />
+    {[-3.4, 3.4].map((x, i) => <Fakkel key={x} position={[x, 0, -4.2]} t={t + i} />)}
+    <Banier position={[-8, 0, -6]} kleur="#B02A2A" t={t} />
+    <Banier position={[8, 0, -6]} kleur="#2F5FA8" t={t + 1} />
+  </>
+);
+const HenryS = ({ levend = true }: { levend?: boolean }) => (
+  <Figuur {...HJ} levend={levend} pose={{ hoofd: [-0.06, -0.12, 0], mond: 'lach', ...ARMEN_GEKRUIST }} rotation={[0, 0.5, 0]} />
+);
+
 /** Hook-scène B: de oude, dikke koning binnen bij kaarslicht, zes portretten, het derde licht op. Hoge camera. */
 const OpeningB = ({ t }: { t: number }) => (
   <>
@@ -183,6 +217,22 @@ const S1 = ({ hook }: { hook: HenryHook }) => {
   const t = f / 30;
   const { width, height } = useVideoConfig();
   const h = HENRY_HOOKS[hook];
+  if (hook === 'S') {
+    return (
+      <AbsoluteFill>
+        <ThreeCanvas width={width} height={height} shadows="soft" gl={{ antialias: true }} camera={{ fov: 30, near: 0.3, far: 400 }}>
+          <fog attach="fog" args={['#F0B888', 45, 200]} />
+          <OpeningS t={t} />
+          <Camera pos={[ease(f, 0, 150, 3.8, 2.8), ease(f, 0, 150, 0.8, 1.1), ease(f, 0, 150, 11.6, 10.2)]} kijk={[0, 2.5, 0]} fov={30} />
+          <HenryS />
+          <Scherpte focus={[0, 2.0, 0]} sterkte={2.2} />
+        </ThreeCanvas>
+        <Vignet />
+        <Teller label={h.teller.label} waarde={h.teller.waarde} pil={h.teller.pil} start={-12} />
+        <Onderschrift start={-15} delen={h.tekst} />
+      </AbsoluteFill>
+    );
+  }
   if (hook === 'A') {
     return (
       <AbsoluteFill>
@@ -482,7 +532,15 @@ const S14 = () => {
 };
 
 /** Omslag per hook: dezelfde sets als de eerste scène, maar nader en met de held in beeld onder de titel. */
-export const OmslagHenryScène = ({ hook = 'A' }: { hook?: HenryHook }) => hook === 'A' ? (
+export const OmslagHenryScène = ({ hook = 'A' }: { hook?: HenryHook }) => hook === 'S' ? (
+  <>
+    <fog attach="fog" args={['#F0B888', 45, 200]} />
+    <OpeningS t={0.4} />
+    {/* andere kant dan omslag A: camera links, ver weg, smalle lens (geen vervorming) */}
+    <Camera pos={[-3.0, 1.0, 10.2]} kijk={[0, 2.7, 0]} fov={30} />
+    <group rotation={[0, -1, 0]}><HenryS levend={false} /></group>
+  </>
+) : hook === 'A' ? (
   <>
     <fog attach="fog" args={['#CFE4FA', 40, 200]} />
     <OpeningA t={0.4} />
@@ -494,7 +552,8 @@ export const OmslagHenryScène = ({ hook = 'A' }: { hook?: HenryHook }) => hook 
     <color attach="background" args={['#120A0C']} />
     <fog attach="fog" args={['#241418', 14, 40]} />
     <OpeningB t={0.4} />
-    <Camera pos={[-3.0, 3.2, 8.8]} kijk={[0, 2.5, 0]} fov={38} />
+    {/* 3 dec: lager en verder weg met smallere lens; van boven + groothoek maakte hem gedrongen ("misvormd") */}
+    <Camera pos={[-2.2, 1.9, 13.5]} kijk={[0, 2.6, 0]} fov={30} />
     <Dik d={1.55} rotation={[0, 0.12, 0]}>
       <Figuur {...HO} levend={false} pose={{ hoofd: [0.1, 0, 0], mond: 'dicht', wenk: 0.3, armR: wijs(0.5) }} inHand={<Rol />} />
     </Dik>
@@ -574,3 +633,97 @@ export const WatAlsHenry = ({ muziek = false, muziekVanaf = 14, hook = 'A', cta 
     )}
   </AbsoluteFill>
 );
+
+
+/* ================= stemversie van hook A (3 dec 2026): Chatterbox-stem + eigen muziekbed, geen IG-bibliotheeknummer ================= */
+
+const STEM_TEKST: Deel[][] = [
+  [{ t: "You're the handsomest king in Europe. Your waist will hit " }, { t: '54 inches.', accent: true }],
+  [{ t: "You take the throne at 17 and marry your brother's " }, { t: 'widow', accent: true }],
+  [{ t: 'No son after 18 years. You ask the pope to end the ' }, { t: 'marriage', accent: true }],
+  [{ t: 'The pope says no. You break with Rome and head the English ' }, { t: 'church', accent: true }],
+  [{ t: 'A joust knocks you out for two hours. The leg never ' }, { t: 'heals', accent: true }],
+  [{ t: 'Anne Boleyn gives you a daughter. In 1536 you have her ' }, { t: 'executed', accent: true }],
+  [{ t: 'Jane Seymour gives you a son. Twelve days later she is ' }, { t: 'dead', accent: true }],
+  [{ t: 'Wife four lasts six months. Wife five is ' }, { t: 'executed', accent: true }],
+  [{ t: 'Your sixth wife, Catherine Parr, ' }, { t: 'outlives', accent: true }, { t: ' you' }],
+  [{ t: 'You grow so heavy you need mechanical ' }, { t: 'devices', accent: true }, { t: ' to move' }],
+  [{ t: 'You die at 55, asking to be buried beside ' }, { t: 'Jane', accent: true }],
+  [{ t: 'You lie beside Jane. Your other five wives lie ' }, { t: 'elsewhere', accent: true }],
+  [{ t: 'Your son dies at 15. Anne Boleyn’s daughter ' }, { t: 'Elizabeth', accent: true }, { t: ' rules for 44 years' }],
+  [{ t: 'You rule for 37 years. The world remembers the six ' }, { t: 'wives', accent: true }],
+];
+const STEM_VOOR = 2;
+const STEM_VOOR_OPENER = 2;
+const STEM_NA = 4;
+const stemDuurBerekend = (): number[] => DUUR.map((d, i) => {
+  const z = HENRY_STEM[i];
+  const v = Math.ceil((z.eind - z.begin) * 30);
+  const voor = i === 0 ? STEM_VOOR_OPENER : STEM_VOOR;
+  return i === DUUR.length - 1 ? voor + v + 8 + 90 : voor + v + STEM_NA;
+});
+const STEM_DUUR = stemDuurBerekend();
+export const HENRY_STEM_DUUR = STEM_DUUR.reduce((a, b) => a + b, 0);
+if (HENRY_STEM_DUUR > MAX_SHORT_FRAMES) throw new Error(`HENRY_STEM_DUUR is ${HENRY_STEM_DUUR} frames, max ${MAX_SHORT_FRAMES} (58 s)`);
+const CTA_FR = 63; // henry-cta.wav = 2,09 s
+const BED_VOL = 0.22;
+const BED_ONDER = 0.09;
+const BED_GLIJ = 6;
+
+export const WatAlsHenryStem = ({ bed = 'lokaal/caesar-muziek/m7.mp3', cta = 'dm' }: { bed?: string; cta?: AfsluiterCta }) => {
+  const starts = STEM_DUUR.map((_, i) => STEM_DUUR.slice(0, i).reduce((a, b) => a + b, 0));
+  const totaal = HENRY_STEM_DUUR;
+  const spreekt = HENRY_STEM.map((z, i) => {
+    const van = starts[i] + (i === 0 ? STEM_VOOR_OPENER : STEM_VOOR);
+    return [van, van + Math.ceil((z.eind - z.begin) * 30)] as const;
+  });
+  // afsluiter-zin: de stem zegt de CTA zodra de dm-afsluiter in beeld komt
+  const ctaVan = totaal - 90 + 6;
+  spreekt.push([ctaVan, ctaVan + CTA_FR] as const);
+  const niveau = (fr: number) => {
+    let d = Infinity;
+    for (const [a, b] of spreekt) d = Math.min(d, fr < a ? a - fr : fr > b ? fr - b : 0);
+    const v = interpolate(d, [0, BED_GLIJ], [BED_ONDER, BED_VOL], { extrapolateRight: 'clamp' });
+    return v * interpolate(fr, [0, 12, totaal - 40, totaal], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  };
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      <TekstCtx.Provider value={STEM_TEKST}>
+        {SCÈNES.map((C, i) => (
+          <Sequence key={i} from={starts[i]} durationInFrames={STEM_DUUR[i]}><NrCtx.Provider value={i}>{C({ hook: 'S' })}</NrCtx.Provider></Sequence>
+        ))}
+      </TekstCtx.Provider>
+      {HENRY_STEM.map((z, i) => {
+        const lengte = Math.ceil((z.eind - z.begin) * 30) + 4;
+        return (
+          <Sequence key={`s${i}`} from={starts[i] + (i === 0 ? STEM_VOOR_OPENER : STEM_VOOR)} durationInFrames={lengte}>
+            <Audio src={staticFile('lokaal/henry-stem.wav')} startFrom={Math.round(z.begin * 30)} endAt={Math.round(z.begin * 30) + lengte} volume={1} />
+          </Sequence>
+        );
+      })}
+      <Audio src={staticFile(bed)} volume={niveau} />
+      <Sequence from={totaal - 90 + 6} durationInFrames={CTA_FR + 4}>
+        <Audio src={staticFile('lokaal/henry-cta.wav')} volume={1} />
+      </Sequence>
+      <Sequence from={totaal - 90}>
+        <Afsluiter cta={cta} />
+        <Audio src={sfx('afsluiter')} volume={0.22} />
+      </Sequence>
+      <Watermerk />
+      {starts.filter((s) => s > 0).map((st, i) => (
+        <Sequence key={`w${i}`} from={st - 12} durationInFrames={24}>
+          <Audio src={sfx('whoosh')} volume={0.1} />
+        </Sequence>
+      ))}
+      {KLANKEN.map((k, i) => {
+        const van = starts[k.s] + Math.min(k.bij ?? 0, Math.max(0, STEM_DUUR[k.s] - 20));
+        const lengte = k.lus ? STEM_DUUR[k.s] : Math.max(10, Math.min(60, STEM_DUUR[k.s] - (k.bij ?? 0)));
+        return (
+          <Sequence key={`k${i}`} from={van} durationInFrames={lengte}>
+            <Audio src={sfx(k.src)} loop={k.lus} volume={(fr) => (k.lus ? interpolate(fr, [0, 8, lengte - 8, lengte], [0, k.vol, k.vol, 0], { extrapolateRight: 'clamp' }) : k.vol)} />
+          </Sequence>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};

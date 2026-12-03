@@ -244,3 +244,46 @@ lokaal: `npx http-server docs -p 5510`.
   `push-sweep` gebruikt. Weet wat die kolom vandaag waard is: niets in de app schrijft hem na het
   aanmaken van de rij, dus hij draagt de waarde van dat moment. Dat is het bekende gat onder
   "Known gaps", geen reden om hier een tweede bron te verzinnen.
+
+### Trial reel engine (`ig-trial-post`, `marketing/ig-trial.mjs`, fase 1, 2026-12-03)
+
+Zet een Instagram **trial reel** online via de officiële API (*Instagram API with Instagram Login*,
+host `graph.instagram.com`, geen Facebook-pagina). Gebouwd en getest op alles behalve de echte
+Instagram-aanroepen; nog **nooit echt gepost**.
+
+```
+ig-trial.mjs --(upload_url)--> ig-trial-post --> bucket ig-trials (publiek)
+             --(PUT)---------> bucket
+             --(post)--------> ig-trial-post: POST /{ig}/media (REELS + trial_params MANUAL)
+                               -> poll status_code=FINISHED -> POST /{ig}/media_publish
+                               -> permalink -> (eerste reactie) -> rij in public.ig_trials
+```
+
+- **Eenmalig (eigenaar):** `supabase/ig-trials-migratie.sql` draaien in de SQL Editor (bucket +
+  tabel); edge-secrets `IG_ACCESS_TOKEN` (langlevende Instagram-user-token), `IG_USER_ID` (zonder
+  die valt de function terug op `me`) en `IG_TRIAL_SECRET` (zelf gekozen, lang, willekeurig; dezelfde
+  waarde ook in `.env.local` als `IG_TRIAL_SECRET`). Deploy:
+  `npx supabase functions deploy ig-trial-post --project-ref nxwdhuuouhbmykgykbov --no-verify-jwt`
+  (`--no-verify-jwt` hoort erbij: het script heeft geen JWT, de function controleert zelf het
+  geheim of de service role).
+- **Gebruik:** `node marketing/ig-trial.mjs <video.mp4> --caption-file caption.txt [--omslag x.png]
+  [--reactie-file r.txt]` is een **droge run** (uploadt, controleert of Meta de bestanden kan halen en
+  of de sleutel werkt, post niets). Met `--post` gaat hij echt. `--lokaal` controleert alleen de
+  bestanden. Het script weigert video's > 58 s en zet een png-omslag om naar jpeg (Meta eist jpeg).
+- **Graduation is altijd `MANUAL`** (hardcoded): de reel gaat nooit vanzelf naar volgers; dat doe je
+  in de Instagram-app. De waarde `SS_PERFORMANCE` bestaat (automatisch bij goede prestaties), maar
+  we gebruiken hem niet.
+- **Limieten (Meta):** 100 via de API gepubliceerde posts per 24 uur, 400 containers per 24 uur;
+  reel: mp4/mov, H264/HEVC, AAC, 3 s tot 15 min, max 300 MB, cover = jpeg max 8 MB. Een container
+  verloopt na 24 uur zonder publiceren.
+- **Rechten:** `instagram_business_basic` + `instagram_business_content_publish`; de eerste reactie
+  vraagt ook `instagram_business_manage_comments` (mislukt die, dan blijft de post staan en staat de
+  reden in `ig_trials.fout`). In ontwikkelmodus werkt dit voor accounts met een rol op de app.
+- **Sleutel vernieuwen (nog handmatig):** `GET https://graph.instagram.com/refresh_access_token
+  ?grant_type=ig_refresh_token&access_token=<token>`: werkt op een langlevende token die minstens 24 uur
+  oud en nog niet verlopen is; geldt daarna weer 60 dagen. Verlopen = opnieuw inloggen via Business
+  Login. De nieuwe token zet de eigenaar zelf in `IG_ACCESS_TOKEN`.
+- **Valkuil:** lange verwerking. Duurt Meta's verwerking > ~110 s, dan antwoordt de function
+  `status: 'verwerken'` en roept het script zelf `verder` aan (de rij staat dan in `ig_trials`).
+- **Nog niet gebouwd (fase 2):** wachtrij met `publish_at` + pg_cron voor meerdere trials per dag,
+  en automatisch vernieuwen van de sleutel.

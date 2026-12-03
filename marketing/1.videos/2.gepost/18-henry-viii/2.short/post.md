@@ -90,7 +90,39 @@ Tijdstip: 3 dec 21:00 live. Noteer in `marketing/2.stats/trials.md` "3 dec (live
 
 Geen tweede bron gezocht of gevonden (geen stevige bron; alleen Wikipedia "mechanical devices"). In geen enkele caption staat een lift of machine. De 54-inch-taille staat ook niet in een caption (alleen in de hook in beeld).
 
-## Trial A, DM-variant (hoofd)
+## NIEUW (3 dec): captions in het vaste format (zoekregel, teaser, 1 CTA "comment HISTORY", hashtags)
+
+Format staat in `marketing/hashtags.md` (sectie Captionformat). Geen tweede vraag naast de CTA; "Who should be next?" gaat in de vastgezette reactie. Alleen feiten uit deze post.md.
+
+### Trial A (bij `hook-A-dm.mp4`)
+
+```
+Henry VIII and his six wives: Europe's handsomest king at 28, a 54-inch waist at the end.
+
+He took the throne at 17, broke with Rome and ended up needing mechanical devices to get around. Here is what it's like to be him.
+
+Comment HISTORY and I'll DM you the free app.
+
+#henryviii #tudorhistory #englishmonarchy #historyedits
+```
+
+### Trial B (bij `hook-B-dm.mp4`)
+
+```
+Henry VIII and Jane Seymour: the wife he chose to be buried beside.
+
+Six wives, and only the third gave him the son he wanted. Twelve days later she was dead.
+
+Comment HISTORY and I'll DM you the free app.
+
+#janeseymour #tudordynasty #windsorcastle #historynerd
+```
+
+Vastgezette reactie (beide): "Who should be next? Reply with a name."
+
+## oud (vervangen op 3 dec, blijft ter referentie)
+
+### Trial A, DM-variant (oud)
 
 Bij `hook-A-dm.mp4`
 

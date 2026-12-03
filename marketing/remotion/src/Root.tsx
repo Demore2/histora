@@ -23,8 +23,8 @@ import { CASTRO_DUUR, WatAlsCastro } from './watals/WatAlsCastro';
 import { DIANA_DUUR, WatAlsDiana } from './watals/WatAlsDiana';
 import { GENGHIS_DUUR, genghisDuur, WatAlsGenghis } from './watals/WatAlsGenghis';
 import { VARIANT_B } from './watals/Variant';
-import { OmslagGenghisA, OmslagGenghisB, OmslagHenryA, OmslagHenryB } from './watals/Omslagen';
-import { HENRY_DUUR, WatAlsHenry } from './watals/WatAlsHenry';
+import { OmslagGenghisA, OmslagGenghisB, OmslagHenryA, OmslagHenryB, OmslagHenryS } from './watals/Omslagen';
+import { HENRY_DUUR, HENRY_STEM_DUUR, WatAlsHenry, WatAlsHenryStem } from './watals/WatAlsHenry';
 import { ATTILA_DUUR, attilaStemDuur, WatAlsAttila } from './watals/WatAlsAttila';
 import { NAPOLEON_LANG_DUUR, NapoleonLang } from './lang/NapoleonLang';
 import { NapoleonThumb } from './lang/Thumbnail';
@@ -101,6 +101,8 @@ export const Root = () => (
     <Composition id="watals-genghis-stil-B-v2" component={WatAlsGenghis} durationInFrames={genghisDuur(VARIANT_B)} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: 'B' as const, variant: VARIANT_B }} />
     <Still id="watals-omslag-henry-A" component={OmslagHenryA} width={W} height={H} />
     <Still id="watals-omslag-henry-B" component={OmslagHenryB} width={W} height={H} />
+    <Still id="watals-omslag-henry-S" component={OmslagHenryS} width={W} height={H} />
+    <Composition id="watals-henry-stem-A" component={WatAlsHenryStem} durationInFrames={HENRY_STEM_DUUR} fps={FPS} width={W} height={H} />
     {(["A", "B"] as const).map((h) => <Composition key={`henry-dm-${h}`} id={`watals-henry-dm-${h}`} component={WatAlsHenry} durationInFrames={HENRY_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h, cta: 'dm' as const }} />)}
     {(["A", "B"] as const).map((h) => <Composition key={`henry-${h}`} id={`watals-henry-stil-${h}`} component={WatAlsHenry} durationInFrames={HENRY_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, hook: h }} />)}
     <Still id="watals-omslag-attila" component={OmslagAttilaA} width={W} height={H} />

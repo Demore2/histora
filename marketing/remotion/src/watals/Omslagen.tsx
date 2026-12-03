@@ -301,6 +301,11 @@ export const OmslagHenryA = () => (
     <OmslagHenryScène hook="A" />
   </Omslag>
 );
+export const OmslagHenryS = () => (
+  <Omslag naam="HENRY VIII?" grootte={150} focus={[0, 2.2, 0]}>
+    <OmslagHenryScène hook="S" />
+  </Omslag>
+);
 export const OmslagHenryB = () => (
   <Omslag naam="HENRY VIII?" grootte={150} focus={[0, 1.7, 0]}>
     <OmslagHenryScène hook="B" />

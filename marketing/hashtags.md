@@ -144,3 +144,24 @@ Gekozen op: past bij ons publiek (Turks/Indiaas/Iraans, mannelijk, 25-34), niche
 5. **#alternatehistory** (what-if is ons format, aansluiting bij de alt-history community)
 
 Reserve: #romanhistory, #medievalwarfare, #ancientpersia (Iran 4%), #coldwarhistory.
+
+## Captionformat (vast, eigenaar 3 dec 2026)
+
+Doel: elke caption stuurt op de comment-loop. Mensen reageren HISTORY, ManyChat laat ze volgen en stuurt een DM met de gratis app (Android/iPhone). Daaruit komen gebruikers, feedback en nieuwe personen.
+
+Volgorde, altijd:
+1. **Eerste regel = doorzoekbaar onderwerp** (wat iemand in IG zou intypen, bv. "Henry VIII and his six wives"), binnen 125 tekens.
+2. **Hook / korte teaser** (1-2 zinnen, alleen geverifieerde feiten uit de post.md).
+3. **Eén CTA: "Comment HISTORY and I'll DM you the free app."** Geen tweede vraag ernaast. HISTORY moet iets opleveren (de app), geen kale "comment YES". "Who should be next?" staat in de vastgezette reactie.
+4. **Hashtags** (3-5, volgens de regels hierboven).
+
+Voorbeeld:
+```
+Henry VIII and Jane Seymour: the wife he chose to be buried beside.
+
+Six wives, and only the third gave him the son he wanted. Twelve days later she was dead.
+
+Comment HISTORY and I'll DM you the free app.
+
+#janeseymour #tudordynasty #windsorcastle #historynerd
+```

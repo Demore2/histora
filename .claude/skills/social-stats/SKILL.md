@@ -61,8 +61,9 @@ Countries are empty below ~100 views. Channel totals: the channel dashboard `get
 - **Not on the web:** retention at 0:03 and countries per Reel. Ask the owner for app
   screenshots only if that is really needed.
 - Shares differ between MBS and instagram.com: report the MBS value.
-- **Trial reels:** the owner wants to use them as soon as the account passes **200 followers** (187 on
-  2026-11-26). Report the follower count against 200, and once past it, whether the trial option is visible.
+- **Trial reels** (in use since 27 Nov): they are NOT in the instagram.com grid and the web has no
+  professional dashboard, but MBS → Content → Posts & reels lists them with all columns. Read trials there.
+  MBS still works after the FB Page was unlinked (2 Dec).
 
 ## Writing it down
 
