@@ -92,7 +92,7 @@ export const Daglicht = ({ zon = [10, 14, 8], kleur = '#FFE4BE', kracht = 2.0, o
 export const Binnenlicht = ({ zon = [-6, 9, 6] as V3, kleur = '#FFDDB0' }) => (
   <>
     <hemisphereLight args={['#F6E6CC', '#5A4636', 0.9]} />
-    <directionalLight position={zon} intensity={1.7} color={kleur} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-radius={5}
+    <directionalLight position={zon} intensity={1.7} color={kleur} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.02} shadow-radius={5}
       shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} />
   </>
 );
@@ -332,10 +332,12 @@ export const Paard = ({
         <Blok p={[0, 1.55, 0.05]} s={[0.92, 0.5, 1.0]} c={dek} />
         <Blok p={[0, 1.83, 0.05]} s={[0.6, 0.12, 0.7]} c="#5A3B24" />
         {/* nek + hoofd */}
-        <group position={[0, 1.8, -0.95]} rotation={[0.55 + knik, 0, 0]}>
+        {/* 3 dec 2026: de nek leunde +0,55 achterover (over de ruiter) en het hoofd zakte in de schouders ("ingedoken");
+            nu leunt hij naar voren (-z) en hangt het hoofd ~45 graden omlaag, zoals een paard dat draagt. */}
+        <group position={[0, 1.8, -0.95]} rotation={[-0.45 + knik, 0, 0]}>
           <Blok p={[0, 0.4, 0]} s={[0.5, 0.95, 0.5]} c={kleur} />
           <Blok p={[0, 0.45, 0.28]} s={[0.14, 0.95, 0.12]} c={manen} />
-          <group position={[0, 0.85, -0.1]} rotation={[-1.1, 0, 0]}>
+          <group position={[0, 0.85, -0.1]} rotation={[-0.35, 0, 0]}>
             <Blok p={[0, 0, -0.32]} s={[0.42, 0.42, 0.85]} c={kleur} />
             <Blok p={[0, -0.05, -0.74]} s={[0.36, 0.34, 0.12]} c="#241A14" />
             {[-0.16, 0.16].map((x) => (

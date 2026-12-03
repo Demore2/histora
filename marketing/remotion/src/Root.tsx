@@ -45,6 +45,12 @@ import { CAESAR_TRAILER_DUUR, WatAlsCaesarTrailer } from './watals/WatAlsCaesarT
 import { CAESAR_SHORT_DUUR, WatAlsCaesarShort } from './watals/WatAlsCaesarShort';
 import { NapoleonThumbStaand } from './lang/ThumbnailStaand';
 import { KanaalBanner } from './lang/Banner';
+import { QaBaard, QaPaard } from './watals/KwaliteitProef';
+import { BALDWIN_STEM_A_DUUR, BALDWIN_STEM_B_DUUR, WatAlsBaldwinStem } from './watals/WatAlsBaldwinStem';
+import { ATATURK_STEM_A_DUUR, ATATURK_STEM_B_DUUR, WatAlsAtaturkStem } from './watals/WatAlsAtaturkStem';
+import { CHURCHILL_STEM_A_DUUR, CHURCHILL_STEM_B_DUUR, CHURCHILL_STEM_C_DUUR, CHURCHILL_STEM_D_DUUR, WatAlsChurchillStem } from './watals/WatAlsChurchillStem';
+import { OmslagChurchillStemA, OmslagChurchillStemB, OmslagChurchillStemC, OmslagChurchillStemD } from './watals/OmslagenStem';
+import { OmslagAtaturkStemA, OmslagAtaturkStemB, OmslagBaldwinStemA, OmslagBaldwinStemB, OmslagBaldwinStemB2 } from './watals/OmslagenStem';
 
 export const Root = () => (
   <>
@@ -194,6 +200,25 @@ export const Root = () => (
     <Still id="lang-napoleon-omslag-916" component={NapoleonOmslagSmal} width={1920} height={1080} />
     <Still id="kanaal-banner" component={KanaalBanner} width={2560} height={1440} />
     <Still id="lang-napoleon-thumb-staand" component={NapoleonThumbStaand} width={1080} height={1920} />
+    {(["A", "B"] as const).map((h) => <Composition key={`baldwin-stem-${h}`} id={`watals-baldwin-stem-${h}`} component={WatAlsBaldwinStem} durationInFrames={h === 'A' ? BALDWIN_STEM_A_DUUR : BALDWIN_STEM_B_DUUR} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    {(["A", "B"] as const).map((h) => <Composition key={`ataturk-stem-${h}`} id={`watals-ataturk-stem-${h}`} component={WatAlsAtaturkStem} durationInFrames={h === 'A' ? ATATURK_STEM_A_DUUR : ATATURK_STEM_B_DUUR} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    <Still id="watals-omslag-baldwin-stem-A" component={OmslagBaldwinStemA} width={W} height={H} />
+    <Still id="watals-omslag-baldwin-stem-B" component={OmslagBaldwinStemB} width={W} height={H} />
+    <Still id="watals-omslag-baldwin-stem-B2" component={OmslagBaldwinStemB2} width={W} height={H} />
+    <Composition id="watals-baldwin-stem-B2" component={WatAlsBaldwinStem} durationInFrames={BALDWIN_STEM_B_DUUR} fps={FPS} width={W} height={H} defaultProps={{ hook: 'B2' as const }} />
+    <Still id="watals-omslag-ataturk-stem-A" component={OmslagAtaturkStemA} width={W} height={H} />
+    <Still id="watals-omslag-ataturk-stem-B" component={OmslagAtaturkStemB} width={W} height={H} />
+    {(["A", "B", "C", "D"] as const).map((h) => <Composition key={`churchill-stem-${h}`} id={`watals-churchill-stem-${h}`} component={WatAlsChurchillStem} durationInFrames={{ A: CHURCHILL_STEM_A_DUUR, B: CHURCHILL_STEM_B_DUUR, C: CHURCHILL_STEM_C_DUUR, D: CHURCHILL_STEM_D_DUUR }[h]} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    <Still id="watals-omslag-churchill-stem-A" component={OmslagChurchillStemA} width={W} height={H} />
+    <Still id="watals-omslag-churchill-stem-B" component={OmslagChurchillStemB} width={W} height={H} />
+    <Still id="watals-omslag-churchill-stem-C" component={OmslagChurchillStemC} width={W} height={H} />
+    <Still id="watals-omslag-churchill-stem-D" component={OmslagChurchillStemD} width={W} height={H} />
+    <Still id="qa-paard" component={QaPaard} width={W} height={H} />
+    <Still id="qa-paard-3k" component={QaPaard} width={W} height={H} defaultProps={{ hoek: 0.9 }} />
+    <Still id="qa-baard" component={QaBaard} width={W} height={H} />
+    <Still id="qa-baard-zij" component={QaBaard} width={W} height={H} defaultProps={{ kant: 0.9 }} />
+    <Still id="qa-baard-kin" component={QaBaard} width={W} height={H} defaultProps={{ kin: 0.4 }} />
+    <Still id="qa-baard-zij2" component={QaBaard} width={W} height={H} defaultProps={{ kant: 1.5 }} />
     <Composition id="watals-caesar-stil" component={WatAlsCaesar} durationInFrames={CAESAR_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
   </>
 );

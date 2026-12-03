@@ -46,3 +46,31 @@ Doel: Amerikaanse/Europese volgers. IG-volgers nu: Turkije 18,3%, India 13,2%, V
 - Alternatieven: Marie Antoinette (fanverzoek; "let them eat cake" is een mythe = tegenverwachting), Vlad the Impaler (Dracula-bekendheid).
 - Reserve (volgorde): Churchill, Christopher Columbus, Joan of Arc, Ivan the Terrible, Abraham Lincoln.
 - Bewijs/kosten: geen kosten van Denzel beschikbaar; bouw is code, marginale kosten ~0. Meet na 48-72 u: kijktijd >= 20 s, delen >= 0,5%, VS-aandeel volgers, follows/1K.
+
+## Stemherrun Atatürk + Baldwin (3 dec)
+Doel: twee stemversies (Chatterbox ref-dylan 1.12x, eigen bed, gesproken CTA, max 58 s), elk met NIEUWE eerste scène + eigen omslag. Hook = 1-2 gesproken zinnen, 8-12 woorden, je-vorm, geen "What if you were X?" (les 2, 9, 12).
+
+**Waar het origineel verloor**
+- Atatürk (IG 88K, gem. 21 s, 99,6% niet-volgers, gedragen door Turks delen: 885 delen): opent met naam + vraag (scène 1, 4 s), daarna 6 scènes jeugd/biografie (vader sterft, kraaien, school, Kemal, Saloniki, bal) tot Gallipoli op ~0:23. Gem. kijktijd 21 s = de kijker haakt af vlak vóór de sterkste scène (les 8). YT: 47-53% bleef kijken, ~1.080 weergaven. De remake met Sultan-hook (4,7K / 17 s) toont dat een hook rond "Sultan/doodvonnis" niet draagt; het was ook weer biografische context voor niet-Turken.
+- Baldwin A (naam-opener): 3,4K / 19 s. Trial C (verkeerde verwachting) 54K / 30 s. De lijsthook B (26.000 mannen) 1,8K / 17 s. Nieuwe hooks moeten dus een verkeerde verwachting zijn, geen stakes-lijst, en NIET de C-zin herhalen (herhaling = repost-risico).
+
+**Atatürk (Turkse wet 5816: geen spot, geen beledigende beelden; held kijkt naar camera)**
+- **A** "You tell your men: I don't order you to attack. I order you to die."
+  - Frame 1: Atatürk, luitenant-kolonel 1915, kalpak, op de bergrug bij zonsopgang, kijkt in de camera met het zakhorloge in de hand, soldaten achter hem (geen geweld in beeld). Omslag: "I ORDER YOU TO DIE" + "GALLIPOLI 1915".
+  - Waarom: schokdetail, opent een vraag (waarom zegt een bevelhebber dat?), geen Sultan, geen naamkaart. Gallipoli staat nu pas op 0:23, hier op 0:00. Volgorde in de bouw: Gallipoli, zakhorloge, dan terug naar de jeugd in maximaal 1 scène.
+  - CHECK: citaat is overgeleverd (57e regiment, 25 april 1915, Conk Bayırı); noem het "he says", niet "he said on record".
+- **B** "You run a country. Then you stand at a chalkboard and teach it the alphabet."
+  - Frame 1: Atatürk 1928, witte jas, krijt in de hand, kijkt in de camera, krijtbord op een Turks plein met volk. Omslag: "HEAD TEACHER" + "1928" (CHECK titel Başöğretmen, 1928).
+  - Waarom: verkeerde verwachting (een staatshoofd als schoolmeester), Amerikaans/Europees herkenbaar, geen Turks-nationalistische lading. Risico: minder schokkend dan A, minder Turkse deelkracht.
+  - Feit: Latijns alfabet nov 1928 (klopt, Krijtbord-scène staat al in de code).
+
+**Baldwin IV (Leper King)**
+- **A** "At sixteen, you crush Saladin. You can't feel your own right arm."
+  - Frame 1: Baldwin 16, maliënkolder, woestijnrug, Jeruzalem-banier, kijkt in de camera; rechterarm slap langs zijn lijf. Omslag: "AGE 16" + "VS SALADIN".
+  - Waarom: zelfde mechanisme als C (kracht-gevoel breekt) maar andere zin; zet de overwinning vóór de ziekte. Feiten: Montgisard 25 nov 1177, hij is geboren 1161 = 16 (klopt). Gevoelloze arm: William of Tyre.
+- **B** "You're blind. You can't walk. So why is Saladin backing away from you?"
+  - Frame 1: Baldwin op een draagbaar, vier mannen dragen hem, gezicht half bedekt, kijkt in de camera, Kerak-kasteel op de achtergrond. Omslag: "BLIND KING" + "AGE 22".
+  - Waarom: vraag-hook, antwoord pas halverwege (les 7). Feit: Kerak 1183, Saladin trekt zich terug (klopt). CHECK: "blind" in 1183 is overgeleverd; gebruik de bestaande scène S_Blind als bron.
+
+**Aanbeveling: eerst live = Baldwin A.** Reden: het enige hookmechanisme met bewijs (verkeerde verwachting, 11-22x op IG); Baldwin trekt Amerikaans/Europees publiek (Kingdom of Heaven); Atatürk-bereik is vooral Turks (VS-doel 11,7%). Alternatief: Atatürk A (grootste fanbase, schokdetail nog nooit als opener getest).
+Meten na 48-72 u: gem. kijktijd >= 25 s (Baldwin C 30 s, Atatürk 21 s), delen >= 0,5%, follows/1K, aandeel VS-kijkers. Kosten: marginaal ~0 (code + lokale stem); geen cijfers van Denzel.

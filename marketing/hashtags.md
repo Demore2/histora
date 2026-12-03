@@ -155,6 +155,8 @@ Volgorde, altijd:
 3. **Eén CTA: "Comment HISTORY and I'll DM you the free app."** Geen tweede vraag ernaast. HISTORY moet iets opleveren (de app), geen kale "comment YES". "Who should be next?" staat in de vastgezette reactie.
 4. **Hashtags** (3-5, volgens de regels hierboven).
 
+**Aanvulling eigenaar 3 dec 2026 (IG én TikTok):** elke post krijgt een **prikkelende vraag** waar mensen het over oneens kunnen zijn, bv. "Hero or tyrant?" of "Who was greater, Baldwin or Saladin?". Op IG gaat die vraag in de vastgezette reactie, in plaats van alleen "Who should be next?", zodat de caption maar één CTA (HISTORY) houdt. Op TikTok staat hij in de caption zelf, want daar is geen HISTORY-CTA. **Op reacties reageren we altijd**, op TikTok bij voorkeur met een video-antwoord.
+
 Voorbeeld:
 ```
 Henry VIII and Jane Seymour: the wife he chose to be buried beside.

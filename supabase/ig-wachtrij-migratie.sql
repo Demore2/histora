@@ -3,7 +3,7 @@
 -- =============================================================================================
 --
 -- Uitvoeren: Supabase-dashboard -> SQL Editor -> plak dit hele bestand -> Run. Idempotent.
--- Vereist: `ig-trials-migratie.sql` (fase 1) is al gedraaid, Vault-secret `service_role_key` bestaat
+-- Vereist: `ig-trials-migratie.sql` (fase 1) is al gedraaid, Vault-secret `ig_trial_secret` bestaat (= waarde van het edge-secret IG_TRIAL_SECRET; maak aan met vault.create_secret('<waarde>', 'ig_trial_secret'))
 -- (staat er al voor de push- en feedback-triggers), en pg_cron + pg_net staan aan (push-sweep).
 --
 -- Wat dit doet
@@ -18,7 +18,8 @@
 --    Of zet het edge-secret `DISCORD_WEBHOOK_IG` (die wint van Vault).
 -- 4. pg_cron-job `ig-wachtrij-elke-5-min`: roept elke 5 minuten de actie `wachtrij` van
 --    `ig-trial-post` aan, maar alleen als er iets te doen is (een rij die klaar is om te posten of die
---    nog bezig is). Hij gebruikt het Vault-secret `service_role_key`: geen geheim in deze file.
+--    nog bezig is). Hij stuurt het Vault-secret `ig_trial_secret` mee als x-trial-secret: geen geheim in deze file.
+--    (3 dec 2026: service_role_key als Bearer gaf 403, de function vergelijkt met een andere sleutelvorm.)
 --
 -- Uit te zetten: select cron.unschedule('ig-wachtrij-elke-5-min');
 -- Controleren:   select jobname, schedule, active from cron.job where jobname like 'ig-%';
@@ -92,13 +93,13 @@ begin
         url     := 'https://nxwdhuuouhbmykgykbov.supabase.co/functions/v1/ig-trial-post',
         headers := jsonb_build_object(
           'Content-Type', 'application/json',
-          'Authorization', 'Bearer ' || s.decrypted_secret
+          'x-trial-secret', s.decrypted_secret
         ),
         body    := jsonb_build_object('action', 'wachtrij'),
         timeout_milliseconds := 140000
       )
       from vault.decrypted_secrets s
-      where s.name = 'service_role_key'
+      where s.name = 'ig_trial_secret'
         and exists (
           select 1 from public.ig_trials t
            where t.gepland_op is not null

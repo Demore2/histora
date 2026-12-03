@@ -260,8 +260,10 @@ export const Figuur = ({
           <>
             <Blok p={[0, 0.12, 0.27]} s={[0.6, 0.2, 0.06]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
             <Blok p={[0, 0.03, 0.22]} s={[0.4, 0.12, 0.1]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
-            <Blok p={[-0.29, 0.25, 0.1]} s={[0.05, 0.3, 0.36]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
-            <Blok p={[0.29, 0.25, 0.1]} s={[0.05, 0.3, 0.36]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
+            {/* 3 dec 2026: de wangbaard viel met zijn voorvlak (z 0,28) exact samen met het gezicht = z-fighting (flikkerende
+                strepen). Nu steekt hij 0,01 voor het gezicht uit (z 0,29) en 0,01 achter de kinbaard (z 0,30), en 0,01 breder. */}
+            <Blok p={[-0.295, 0.25, 0.085]} s={[0.05, 0.3, 0.41]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
+            <Blok p={[0.295, 0.25, 0.085]} s={[0.05, 0.3, 0.41]} c={haar === 'grijs' ? '#B9B4AA' : k.haar} o={o} />
           </>
         )}
         {hoofddeksel === 'krans' &&
