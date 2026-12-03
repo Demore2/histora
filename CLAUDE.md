@@ -47,7 +47,7 @@ Regels voor Dave:
 - `docs/` is **publiek** (GitHub Pages). Zet daar nooit iets intern neer.
 - `com.chronicles.historyapp`, keystore-alias `chronicles`, EAS-slug `chronicles-app`: identiteit,
   niet hernoemen.
-- Native wijziging = versie ophogen + build; JS/content = `npm run update:production -- "<msg>"` (Android + iOS; per platform: `:android` / `:ios`).
+- Native wijziging = versie ophogen + build; JS/content = `npm run update:production -- "<msg>"` (publiceert Android en iOS apart na elkaar via `scripts/update-production.mjs`, nooit `--platform all`: web breekt; per platform: `:android` / `:ios`).
 - Store-copy alleen Engels (en-US).
 
 ## Handboek-index (`handboek/`)

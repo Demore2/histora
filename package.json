@@ -95,7 +95,7 @@
     "eas": "npx --yes eas-cli@^27.3.0",
     "build:android:preview": "npm run eas -- build --profile preview --platform android",
     "build:android:prod": "npm run eas -- build --profile production --platform android",
-    "update:production": "npm run eas -- update --channel production --environment production --platform all --message",
+    "update:production": "node ./scripts/update-production.mjs",
     "update:production:android": "npm run eas -- update --channel production --environment production --platform android --message",
     "update:production:ios": "npm run eas -- update --channel production --environment production --platform ios --message",
     "submit:android": "npm run eas -- submit --profile internal --platform android",

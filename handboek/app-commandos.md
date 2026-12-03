@@ -29,7 +29,7 @@ npm run eas -- <cmd>           # eas-cli via npx (it is NOT a dependency — see
 npm run build:android:preview  # EAS APK build for your own device (needs `npm run eas -- login` first)
 npm run build:android:prod     # EAS AAB build for Play
 npm run submit:android         # eas submit → internal testing track
-npm run update:production -- "msg" # EAS Update, Android + iOS (--platform all); also :android and :ios
+npm run update:production -- "msg" # EAS Update: Android then iOS as separate runs (scripts/update-production.mjs); also :android and :ios
 ```
 
 There is no test suite in this repo — don't invent test commands. `npx tsc --noEmit` is the

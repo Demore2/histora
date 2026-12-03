@@ -285,5 +285,51 @@ ig-trial.mjs --(upload_url)--> ig-trial-post --> bucket ig-trials (publiek)
   Login. De nieuwe token zet de eigenaar zelf in `IG_ACCESS_TOKEN`.
 - **Valkuil:** lange verwerking. Duurt Meta's verwerking > ~110 s, dan antwoordt de function
   `status: 'verwerken'` en roept het script zelf `verder` aan (de rij staat dan in `ig_trials`).
-- **Nog niet gebouwd (fase 2):** wachtrij met `publish_at` + pg_cron voor meerdere trials per dag,
-  en automatisch vernieuwen van de sleutel.
+- **Nog niet gebouwd:** automatisch vernieuwen van de sleutel.
+
+#### Fase 2: wachtrij + planner (2026-12-03)
+
+Plan dagen vooruit; de planner post zelf, ook als de pc uit staat.
+
+```
+ig-trial.mjs --om "2026-12-05 17:00" --post   -> upload + rij status 'gepland' (gepland_op, soort)
+pg_cron  ig-wachtrij-elke-5-min  (alleen als er iets te doen is)
+   -> ig-trial-post {action:'wachtrij'}  (Bearer service_role_key uit Vault)
+      opruimen -> vervolgen wat nog verwerkt wordt -> anders de oudste rij met gepland_op <= nu
+      -> container (container_id meteen opgeslagen) -> pollen -> status 'publiceren' -> media_publish
+      -> permalink + eerste reactie (reactie_id) -> Discord
+```
+
+- **Eenmalig (eigenaar):** `supabase/ig-wachtrij-migratie.sql` in de SQL Editor (kolommen, statussen,
+  `ig_discord_webhook()`, cron-job). Daarna de function opnieuw deployen:
+  `npx supabase functions deploy ig-trial-post --project-ref nxwdhuuouhbmykgykbov --no-verify-jwt`.
+  Meldingen: Vault `discord_webhook_ig` of edge-secret `DISCORD_WEBHOOK_IG`, anders de bestaande
+  nieuwe-lezers-webhook uit Vault.
+- **CLI:** `--om "JJJJ-MM-DD UU:MM"` (Amsterdamse tijd) plant in; zonder `--post` blijft het een droge
+  run (uploadt, controleert, plant niets). `--reel` = gewone reel voor volgers (geen `trial_params`),
+  anders trial. `--droge-rij` zet een DROGE rij in de wachtrij (cron controleert alles, meldt het op
+  Discord, post niets): zo test je de planner. `--lijst`, `--annuleer <id>` (alleen status gepland),
+  `--opnieuw <id> [--om ..]` (alleen vanuit `controleren`/`mislukt`).
+- **Statussen:** `gepland` -> `verwerken` (container staat, Meta verwerkt) -> `publiceren` -> `gepubliceerd`.
+  Zijpaden: `controleren` (twijfel/fout), `mislukt` (zeker niets gepost: container ERROR/EXPIRED,
+  duplicaat), `geannuleerd`, `droog`. `claim_op` is het laatste moment waarop een run aan de rij werkte.
+- **Nooit automatisch opnieuw posten** (3 dec: een post gaf 546 WORKER_RESOURCE_LIMIT maar stond er wel op;
+  de herkansing werd een dubbele reel, door IG als repost gemarkeerd). Elke fout rond container maken of
+  publiceren geeft `controleren` + Discord-melding. Voordat dat gebeurt vraagt de function de Graph API of
+  de container `PUBLISHED` is en zoekt hij in de laatste 15 media een reel met dezelfde caption; staat hij er
+  wel, dan wordt de rij `gepubliceerd` (zonder eerste reactie). Een rij die in `publiceren` blijft hangen
+  (function gedood) wordt na 5 min door de opruimronde op dezelfde manier beoordeeld. `--opnieuw` is de enige
+  manier terug in de wachtrij en hoort pas na een blik in de Instagram-app.
+- **Eén tegelijk, ritme 5 min:** een geplande post gaat dus 0 tot 5 min na het tijdstip online. Duurt
+  Meta's verwerking langer dan een ronde (90 s pollen), dan vervolgt de volgende ronde dezelfde rij.
+  Trials met 90 min ertussen botsen niet.
+- **Eerste reactie:** het antwoord en de rij hebben nu `reactie_id`; mislukt de reactie of geeft Meta geen id,
+  dan staat dat in `opmerkingen`/`fout` (het oude "opmerkingen: []" terwijl hij er wel stond kwam doordat
+  alleen fouten werden gelogd, nooit het succes).
+- **546:** de function downloadt niets (alleen een HEAD op de publieke URL; Instagram haalt de video zelf) en
+  houdt per ronde maximaal 90 s een pollus. De oorzaak van de 546 van 3 dec is niet gereproduceerd.
+- **Toegang aangescherpt:** `Authorization: Bearer` telt alleen nog als hij exact gelijk is aan
+  `SUPABASE_SERVICE_ROLE_KEY` (voorheen werd een ongeverifieerde JWT alleen gedecodeerd, dus iedereen kon
+  `role: service_role` verzinnen). Het Vault-secret `service_role_key` moet dus de echte sleutel zijn.
+- **Beheer:** `select jobname, schedule, active from cron.job;`, `cron.job_run_details`, en
+  zie de kop van de migratie. Uitzetten: `select cron.unschedule('ig-wachtrij-elke-5-min');`

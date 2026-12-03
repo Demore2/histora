@@ -1,29 +1,41 @@
 /**
- * `ig-trial-post` — post een Instagram trial reel via de officiële API
- * ("Instagram API with Instagram Login", host graph.instagram.com, geen Facebook-pagina).
+ * `ig-trial-post` — post een Instagram trial reel (of gewone reel) via de officiële API, direct of
+ * op een geplande tijd uit een wachtrij.
  *
- * Eén function, drie acties (POST, JSON):
+ * Acties (POST, JSON):
  *   { action: 'upload_url', soort: 'video' | 'omslag' }
- *       -> { pad, upload_url, token, publieke_url }: het lokale script uploadt daar rechtstreeks heen
- *          (PUT), zodat de service-role-sleutel nooit op de pc hoeft te staan.
- *   { action: 'post', video_pad, omslag_pad?, caption, eerste_reactie?, thumb_offset_ms?, dry_run? }
- *       -> container maken (trial_params MANUAL), pollen tot FINISHED, publiceren, permalink ophalen,
- *          eventueel de eerste reactie plaatsen. Duurt de verwerking langer dan ~110 s, dan komt er
- *          { status: 'verwerken', id } terug en gaat het door met de actie 'verder'.
- *   { action: 'verder', id }
- *       -> hervat een rij die op 'verwerken' staat (pollen -> publiceren).
+ *       -> { pad, upload_url, token, publieke_url }: het lokale script uploadt daar rechtstreeks heen.
+ *   { action: 'plan', video_pad, omslag_pad?, caption, eerste_reactie?, thumb_offset_ms?, gepland_op (ISO),
+ *       soort?: 'trial' | 'reel', dry_run? }
+ *       -> zet een rij op status 'gepland'; er wordt niets gepost. De cron pakt hem op.
+ *   { action: 'wachtrij' }
+ *       -> door pg_cron elke 5 minuten aangeroepen (zie supabase/ig-wachtrij-migratie.sql). Eén rij
+ *          tegelijk: ruimt eerst vastgelopen rijen op, vervolgt anders een rij die nog verwerkt wordt,
+ *          anders pakt hij de oudste rij met gepland_op <= nu.
+ *   { action: 'lijst' } -> de wachtrij (geplande en recente rijen)
+ *   { action: 'annuleer', id } -> 'gepland' -> 'geannuleerd'
+ *   { action: 'opnieuw', id } -> 'controleren' | 'mislukt' -> 'gepland' (alleen nadat de eigenaar in de
+ *       Instagram-app heeft gezien dat de reel er NIET staat)
+ *   { action: 'post', video_pad, ..., soort?, dry_run? }
+ *       -> direct posten (fase 1): container, pollen tot FINISHED, publiceren. Duurt het > ~110 s dan
+ *          komt er { status: 'verwerken', id } terug en gaat het door met 'verder'.
+ *   { action: 'verder', id } -> hervat een directe rij die op 'verwerken' staat.
  *
  * Bewust zo:
- * - **Graduation is altijd MANUAL.** Een trial reel wordt dus nooit automatisch aan volgers getoond;
- *   de eigenaar kiest dat zelf in de Instagram-app. Niet instelbaar via de aanroep.
- * - **Toegang**: de service role, of de header `x-trial-secret` = secret `IG_TRIAL_SECRET`. De
- *   function draait met `verify_jwt = false` (deploy met --no-verify-jwt), want het script heeft
- *   geen JWT; de eigen controle hieronder is dus de enige poort.
- * - **De sleutel `IG_ACCESS_TOKEN` komt alleen uit de edge-secrets** en gaat in een
- *   Authorization-header, nooit in een URL, log of antwoord. `IG_USER_ID` idem (valt terug op `me`).
- * - **Nooit dubbel posten**: de rij wordt atomair geclaimd voor media_publish, en een video die al
- *   als 'gepubliceerd' in `ig_trials` staat wordt geweigerd (ook via een unieke index).
- * - **Logboek** in `public.ig_trials` (status, media_id, permalink, fout).
+ * - **Nooit automatisch opnieuw posten.** Op 3 dec 2026 gaf een post 546 WORKER_RESOURCE_LIMIT terug
+ *   terwijl hij toch gepubliceerd was; een tweede poging gaf een dubbele reel (IG: repost). Bij elke
+ *   fout of time-out rond het publiceren wordt de status 'controleren' en gaat er een Discord-melding
+ *   uit; er is geen herkansing. De container_id staat in de rij vóór er gepubliceerd wordt, en bij
+ *   twijfel (fout, of een rij die in 'publiceren' blijft hangen) vraagt de function eerst aan de Graph
+ *   API of de container al PUBLISHED is, en zoekt dan het media-object.
+ * - **Graduation van een trial is altijd MANUAL.** Een soort 'reel' is een gewone reel voor volgers.
+ * - **Toegang**: de header `x-trial-secret` = secret `IG_TRIAL_SECRET`, of `Authorization: Bearer
+ *   <SUPABASE_SERVICE_ROLE_KEY>` (exacte vergelijking; de JWT wordt niet alleen gedecodeerd). De
+ *   function draait met `verify_jwt = false`; deze controle is dus de enige poort.
+ * - **De sleutel `IG_ACCESS_TOKEN` komt alleen uit de edge-secrets** en gaat in een Authorization-header.
+ * - **Geen download in de function**: Instagram haalt de video zelf op via de publieke URL (alleen een HEAD).
+ * - **Logboek** in `public.ig_trials` (status, container_id, media_id, permalink, reactie_id, fout).
+ * - **Meldingen** naar Discord: secret `DISCORD_WEBHOOK_IG`, anders de Vault-webhook via `ig_discord_webhook()`.
  */
 
 import { createClient, type SupabaseClient } from 'jsr:@supabase/supabase-js@2';
@@ -39,8 +51,13 @@ const GRAPH_HOST = (Deno.env.get('IG_ACCESS_TOKEN') ?? '').trim().startsWith('EA
   : 'graph.instagram.com';
 const GRAPH = `https://${GRAPH_HOST}/${API_VERSIE}`;
 const BUCKET = 'ig-trials';
-const POLL_BUDGET_MS = 110_000; // edge functions hebben ~150 s; laat ruimte voor publiceren + reactie
+const POLL_BUDGET_MS = 110_000; // directe post: een function mag ~150 s
+const CRON_BUDGET_MS = 90_000; // cron-ronde: ruimte voor claim + container + publiceren + reactie
 const POLL_STAP_MS = 5_000;
+const MIN = 60_000;
+
+type Rij = Record<string, any>;
+type Uitkomst = Record<string, unknown>;
 
 function antwoord(status: number, body: Record<string, unknown>): Response {
   return new Response(JSON.stringify(body), {
@@ -60,16 +77,15 @@ function magAanroepen(req: Request): boolean {
   const secret = Deno.env.get('IG_TRIAL_SECRET')?.trim();
   const header = req.headers.get('x-trial-secret') ?? '';
   if (secret && header && gelijk(header, secret)) return true;
+  const service = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')?.trim();
   const auth = req.headers.get('Authorization') ?? '';
-  const jwt = auth.toLowerCase().startsWith('bearer ') ? auth.slice(7).trim() : '';
-  try {
-    return JSON.parse(atob(jwt.split('.')[1] ?? '')).role === 'service_role';
-  } catch {
-    return false;
-  }
+  const bearer = auth.toLowerCase().startsWith('bearer ') ? auth.slice(7).trim() : '';
+  return !!service && !!bearer && gelijk(bearer, service);
 }
 
 const slaap = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const iso = (ms: number) => new Date(ms).toISOString();
+const leeftijd = (t: string | null | undefined) => (t ? Date.now() - new Date(t).getTime() : Infinity);
 
 class GraphFout extends Error {}
 
@@ -103,6 +119,7 @@ async function graph(pad: string, init: { method?: string; body?: Record<string,
 }
 
 const igId = () => Deno.env.get('IG_USER_ID')?.trim() || 'me';
+const fouttekst = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
 function publiekeUrl(admin: SupabaseClient, pad: string): string {
   return admin.storage.from(BUCKET).getPublicUrl(pad).data.publicUrl;
@@ -117,86 +134,375 @@ async function bestaat(url: string): Promise<boolean> {
   }
 }
 
-async function zetFout(admin: SupabaseClient, id: string, fout: string) {
-  await admin.from('ig_trials').update({ status: 'mislukt', fout: fout.slice(0, 500) }).eq('id', id);
+// ---- Discord ---------------------------------------------------------------------------------
+
+async function meld(admin: SupabaseClient, tekst: string) {
+  try {
+    let hook = Deno.env.get('DISCORD_WEBHOOK_IG')?.trim() || '';
+    if (!hook) {
+      const { data } = await admin.rpc('ig_discord_webhook');
+      hook = typeof data === 'string' ? data : '';
+    }
+    if (!hook) {
+      console.error('[ig-trial-post] geen Discord-webhook beschikbaar; melding niet verstuurd:', tekst);
+      return;
+    }
+    const r = await fetch(hook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ content: tekst.slice(0, 1900) }),
+    });
+    if (!r.ok) console.error('[ig-trial-post] Discord antwoordde', r.status);
+  } catch (e) {
+    console.error('[ig-trial-post] Discord-melding mislukt:', fouttekst(e));
+  }
 }
 
-/** Pollen tot FINISHED, dan publiceren. Geeft het eindantwoord voor de client. */
-async function voltooi(admin: SupabaseClient, rij: any): Promise<Response> {
+const kort = (r: Rij) => `${r.soort} ${String(r.id).slice(0, 8)} "${String(r.caption ?? '').slice(0, 50).replace(/\n/g, ' ')}"`;
+
+// ---- statusovergangen ------------------------------------------------------------------------
+
+/** Twijfel of fout: NIET opnieuw posten, de eigenaar kijkt zelf. */
+async function naarControleren(admin: SupabaseClient, rij: Rij, reden: string): Promise<Uitkomst> {
+  const fout = reden.slice(0, 500);
+  await admin.from('ig_trials').update({ status: 'controleren', fout }).eq('id', rij.id);
+  await meld(
+    admin,
+    `⚠️ IG-wachtrij: ${kort(rij)} staat op CONTROLEREN. Er is NIET opnieuw gepost.\n${fout}\n` +
+      `Kijk in de Instagram-app of de reel er al staat. Staat hij er niet: node marketing/ig-trial.mjs --opnieuw ${rij.id}`,
+  );
+  return { ok: false, id: rij.id, status: 'controleren', fout };
+}
+
+/** Het is zeker dat er niets gepubliceerd is (container ERROR/EXPIRED, duplicaat, mislukte droge run). */
+async function naarMislukt(admin: SupabaseClient, rij: Rij, fout: string): Promise<Uitkomst> {
+  await admin.from('ig_trials').update({ status: 'mislukt', fout: fout.slice(0, 500) }).eq('id', rij.id);
+  await meld(admin, `❌ IG-wachtrij: ${kort(rij)} is mislukt, er is niets gepost.\n${fout.slice(0, 500)}`);
+  return { ok: false, id: rij.id, status: 'mislukt', fout };
+}
+
+type Controle = { gepubliceerd: boolean; media_id?: string; permalink?: string | null; detail: string };
+
+/** Zoekt in de laatste media van het account een reel die bij deze rij hoort (caption + tijdstip). */
+async function zoekMedia(rij: Rij): Promise<{ id: string; permalink: string | null } | null> {
+  const lijst = await graph(`/${igId()}/media?fields=id,caption,permalink,timestamp&limit=15`);
+  const sinds = new Date(rij.claim_op ?? rij.aangemaakt_op).getTime() - 15 * MIN;
+  const begin = String(rij.caption ?? '').trim().slice(0, 40);
+  for (const m of lijst?.data ?? []) {
+    if (new Date(m.timestamp).getTime() < sinds) continue;
+    if (begin && String(m.caption ?? '').trim().startsWith(begin)) return { id: String(m.id), permalink: m.permalink ?? null };
+  }
+  return null;
+}
+
+/** Bij twijfel: is de container al gepubliceerd, of staat het media-object al online? Alleen leesaanroepen. */
+async function controleerContainer(rij: Rij): Promise<Controle> {
+  const details: string[] = [];
+  let publishedOfOnbekend = true;
+  if (rij.container_id) {
+    try {
+      const st = await graph(`/${rij.container_id}?fields=status_code`);
+      details.push(`container ${st.status_code}`);
+      publishedOfOnbekend = st.status_code === 'PUBLISHED';
+    } catch (e) {
+      details.push(`container niet opvraagbaar: ${fouttekst(e)}`);
+    }
+  } else {
+    details.push('geen container_id bekend');
+  }
+  if (publishedOfOnbekend) {
+    try {
+      const m = await zoekMedia(rij);
+      if (m) return { gepubliceerd: true, media_id: m.id, permalink: m.permalink, detail: details.join('; ') };
+      details.push('media-object niet gevonden in de laatste 15 posts');
+    } catch (e) {
+      details.push(`media zoeken mislukt: ${fouttekst(e)}`);
+    }
+  }
+  return { gepubliceerd: false, detail: details.join('; ') };
+}
+
+/**
+ * Een gepubliceerde reel vastleggen: media_id eerst, dan permalink en (alleen bij een zeker verse
+ * publicatie) de eerste reactie. Het comment-id wordt teruggegeven en bewaard in `reactie_id`.
+ */
+async function afronden(
+  admin: SupabaseClient,
+  rij: Rij,
+  mediaId: string,
+  opties: { reactie: boolean; permalink?: string | null; herstel?: string },
+): Promise<Uitkomst> {
+  await admin
+    .from('ig_trials')
+    .update({ status: 'gepubliceerd', media_id: mediaId, gepost_op: new Date().toISOString() })
+    .eq('id', rij.id);
+
+  let permalink = opties.permalink ?? null;
+  const opmerkingen: string[] = [];
+  if (opties.herstel) opmerkingen.push(opties.herstel);
+  if (!permalink) {
+    try {
+      const m = await graph(`/${mediaId}?fields=permalink`);
+      permalink = m.permalink ?? null;
+    } catch (e) {
+      opmerkingen.push(`permalink: ${fouttekst(e)}`);
+    }
+  }
+  let reactieId: string | null = null;
+  if (rij.eerste_reactie && opties.reactie) {
+    try {
+      const c = await graph(`/${mediaId}/comments`, { method: 'POST', body: { message: rij.eerste_reactie } });
+      reactieId = c?.id ? String(c.id) : null;
+      if (!reactieId) opmerkingen.push('eerste reactie: Instagram gaf geen comment-id terug (controleer in de app)');
+    } catch (e) {
+      opmerkingen.push(`eerste reactie: ${fouttekst(e)}`);
+    }
+  } else if (rij.eerste_reactie && !opties.reactie) {
+    opmerkingen.push('eerste reactie niet geplaatst (herstelde publicatie; plaats hem zelf als hij ontbreekt)');
+  }
+  await admin
+    .from('ig_trials')
+    .update({ permalink, reactie_id: reactieId, fout: opmerkingen.length ? opmerkingen.join(' | ').slice(0, 500) : null })
+    .eq('id', rij.id);
+
+  if (rij.gepland_op) {
+    await meld(
+      admin,
+      `✅ IG-wachtrij: ${kort(rij)} staat online.\n${permalink ?? '(geen permalink)'}` +
+        (opmerkingen.length ? `\nLet op: ${opmerkingen.join(' | ')}` : ''),
+    );
+  }
+  return {
+    ok: true,
+    id: rij.id,
+    status: 'gepubliceerd',
+    media_id: mediaId,
+    permalink,
+    reactie_id: reactieId,
+    opmerkingen,
+  };
+}
+
+// ---- container + publiceren --------------------------------------------------------------------
+
+/** Maakt de container en legt de container_id vast, vóór er iets gepubliceerd wordt. */
+async function maakContainer(admin: SupabaseClient, rij: Rij) {
+  const videoUrl = publiekeUrl(admin, rij.pad);
+  const omslagUrl = rij.omslag_pad ? publiekeUrl(admin, rij.omslag_pad) : null;
+  const container = await graph(`/${igId()}/media`, {
+    method: 'POST',
+    body: {
+      media_type: 'REELS',
+      video_url: videoUrl,
+      caption: rij.caption,
+      ...(omslagUrl ? { cover_url: omslagUrl } : rij.thumb_offset_ms != null ? { thumb_offset: rij.thumb_offset_ms } : {}),
+      ...(rij.soort === 'reel' ? { share_to_feed: true } : { trial_params: { graduation_strategy: 'MANUAL' } }),
+    },
+  });
+  rij.container_id = String(container.id);
+  const { error } = await admin.from('ig_trials').update({ container_id: rij.container_id }).eq('id', rij.id);
+  if (error) throw new Error(`container_id niet opgeslagen (${error.message}); NIET publiceren, container ${rij.container_id}`);
+}
+
+/** Pollen tot FINISHED, dan publiceren (precies één poging). */
+async function voltooi(admin: SupabaseClient, rij: Rij, budget = POLL_BUDGET_MS): Promise<Uitkomst> {
   const start = Date.now();
-  let code = '';
+  let leesFouten = 0;
   while (true) {
-    const st = await graph(`/${rij.container_id}?fields=status_code,status`);
-    code = String(st.status_code ?? '');
+    let st: any;
+    try {
+      st = await graph(`/${rij.container_id}?fields=status_code,status`);
+      leesFouten = 0;
+    } catch (e) {
+      // Alleen lezen: een storinkje is niet gevaarlijk. Blijft het stuk, dan wordt het 'controleren'.
+      if (++leesFouten >= 3) return await naarControleren(admin, rij, `container-status ophalen mislukt: ${fouttekst(e)}`);
+      await slaap(POLL_STAP_MS);
+      continue;
+    }
+    const code = String(st.status_code ?? '');
     if (code === 'FINISHED') break;
     if (code === 'ERROR' || code === 'EXPIRED') {
-      const fout = `container ${code}: ${st.status ?? 'geen details'}`;
-      await zetFout(admin, rij.id, fout);
-      return antwoord(200, { ok: false, id: rij.id, status: 'mislukt', fout });
+      return await naarMislukt(admin, rij, `container ${code}: ${st.status ?? 'geen details'}`);
     }
-    if (Date.now() - start > POLL_BUDGET_MS) {
-      await admin.from('ig_trials').update({ status: 'verwerken' }).eq('id', rij.id);
-      return antwoord(200, { ok: true, id: rij.id, status: 'verwerken', container_status: code });
+    if (Date.now() - start > budget) {
+      await admin.from('ig_trials').update({ status: 'verwerken', claim_op: new Date().toISOString() }).eq('id', rij.id);
+      return { ok: true, id: rij.id, status: 'verwerken', container_status: code };
     }
     await slaap(POLL_STAP_MS);
   }
 
-  // Claim: alleen één aanroep mag publiceren.
+  // Claim: alleen één aanroep mag publiceren. Staat de rij daarna in 'publiceren' en komt er geen
+  // antwoord meer (546, time-out), dan beslist de opruimronde na 5 minuten via de Graph API.
   const { data: geclaimd } = await admin
     .from('ig_trials')
-    .update({ status: 'klaar' })
+    .update({ status: 'publiceren', claim_op: new Date().toISOString() })
     .eq('id', rij.id)
     .eq('status', 'verwerken')
     .select('id')
     .maybeSingle();
   if (!geclaimd) {
     const { data: nu } = await admin.from('ig_trials').select('*').eq('id', rij.id).single();
-    return antwoord(200, { ok: true, id: rij.id, status: nu?.status, media_id: nu?.media_id, permalink: nu?.permalink });
+    return { ok: true, id: rij.id, status: nu?.status, media_id: nu?.media_id, permalink: nu?.permalink };
   }
+  rij.claim_op = new Date().toISOString();
 
   let mediaId = '';
   try {
     const p = await graph(`/${igId()}/media_publish`, { method: 'POST', body: { creation_id: rij.container_id } });
     mediaId = String(p.id);
   } catch (e) {
-    const fout = (e as Error).message;
-    await zetFout(admin, rij.id, fout);
-    return antwoord(200, { ok: false, id: rij.id, status: 'mislukt', fout });
+    // Niet opnieuw proberen. Eerst kijken of Instagram hem toch heeft gepubliceerd.
+    const c = await controleerContainer(rij);
+    if (c.gepubliceerd && c.media_id) {
+      return await afronden(admin, rij, c.media_id, {
+        reactie: false,
+        permalink: c.permalink,
+        herstel: `publiceren gaf een fout (${fouttekst(e).slice(0, 120)}) maar de reel staat wel online`,
+      });
+    }
+    return await naarControleren(admin, rij, `publiceren gaf een fout: ${fouttekst(e)} | controle: ${c.detail}`);
   }
-  // media_id meteen vastleggen, ook als het ophalen van de permalink hierna misgaat.
-  await admin
-    .from('ig_trials')
-    .update({ status: 'gepubliceerd', media_id: mediaId, gepost_op: new Date().toISOString() })
-    .eq('id', rij.id);
+  return await afronden(admin, rij, mediaId, { reactie: true });
+}
 
-  let permalink: string | null = null;
-  const opmerkingen: string[] = [];
+// ---- de planner --------------------------------------------------------------------------------
+
+/** Droge wachtrijrij: alles controleren behalve het posten zelf. */
+async function droog(admin: SupabaseClient, rij: Rij): Promise<Uitkomst> {
+  const videoUrl = publiekeUrl(admin, rij.pad);
+  const omslagUrl = rij.omslag_pad ? publiekeUrl(admin, rij.omslag_pad) : null;
+  const problemen: string[] = [];
+  if (!(await bestaat(videoUrl))) problemen.push('video niet publiek bereikbaar');
+  if (omslagUrl && !(await bestaat(omslagUrl))) problemen.push('omslag niet publiek bereikbaar');
+  let account: unknown = null;
   try {
-    const m = await graph(`/${mediaId}?fields=permalink`);
-    permalink = m.permalink ?? null;
+    const velden = GRAPH_HOST === 'graph.facebook.com' ? 'id,username' : 'user_id,username,account_type';
+    account = await graph(`/${igId()}?fields=${velden}`);
   } catch (e) {
-    opmerkingen.push(`permalink: ${(e as Error).message}`);
+    problemen.push(`Instagram-account: ${fouttekst(e)}`);
   }
-  if (rij.eerste_reactie) {
-    try {
-      await graph(`/${mediaId}/comments`, { method: 'POST', body: { message: rij.eerste_reactie } });
-    } catch (e) {
-      opmerkingen.push(`eerste reactie: ${(e as Error).message}`);
+  if (problemen.length) return await naarMislukt(admin, rij, `droge run: ${problemen.join('; ')}`);
+  await admin.from('ig_trials').update({ status: 'droog', fout: null, gepost_op: null }).eq('id', rij.id);
+  await meld(admin, `🧪 IG-wachtrij: droge rij ${kort(rij)} door de cron opgepakt en gecontroleerd. Er is niets gepost.`);
+  return { ok: true, id: rij.id, status: 'droog', instagram_account: account };
+}
+
+async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
+  // 1. Opruimen: rijen waar een eerdere run is doodgegaan (546, time-out). Nooit opnieuw posten.
+  const { data: lopend } = await admin
+    .from('ig_trials')
+    .select('*')
+    .in('status', ['verwerken', 'publiceren'])
+    .not('gepland_op', 'is', null);
+  const opgeruimd: string[] = [];
+  for (const r of lopend ?? []) {
+    const oud = leeftijd(r.claim_op);
+    if (r.status === 'publiceren' && oud > 5 * MIN) {
+      const c = await controleerContainer(r);
+      if (c.gepubliceerd && c.media_id) {
+        await afronden(admin, r, c.media_id, {
+          reactie: false,
+          permalink: c.permalink,
+          herstel: 'publiceren onderbroken, maar de reel staat wel online (hersteld door de opruimronde)',
+        });
+      } else {
+        await naarControleren(admin, r, `publiceren onderbroken (546 of time-out); niet opnieuw gepost | ${c.detail}`);
+      }
+      opgeruimd.push(r.id);
+    } else if (r.status === 'verwerken' && !r.container_id && oud > 5 * MIN) {
+      const c = await controleerContainer(r);
+      if (c.gepubliceerd && c.media_id) {
+        await afronden(admin, r, c.media_id, { reactie: false, permalink: c.permalink, herstel: 'hersteld door de opruimronde' });
+      } else {
+        await naarControleren(admin, r, `containeraanmaak onderbroken, container onbekend; niet opnieuw gepost | ${c.detail}`);
+      }
+      opgeruimd.push(r.id);
+    } else if (r.status === 'verwerken' && r.container_id && oud > 30 * MIN) {
+      await naarControleren(admin, r, 'verwerking blijft hangen (> 30 min); niet opnieuw gepost');
+      opgeruimd.push(r.id);
     }
   }
-  await admin
-    .from('ig_trials')
-    .update({ permalink, fout: opmerkingen.length ? opmerkingen.join(' | ').slice(0, 500) : null })
-    .eq('id', rij.id);
 
-  return antwoord(200, {
-    ok: true,
-    id: rij.id,
-    status: 'gepubliceerd',
-    media_id: mediaId,
-    permalink,
-    opmerkingen,
-  });
+  // 2. Eén tegelijk: is er een rij die nog bezig is, vervolg die dan (of laat hem met rust).
+  const { data: bezig } = await admin
+    .from('ig_trials')
+    .select('*')
+    .in('status', ['verwerken', 'publiceren'])
+    .not('gepland_op', 'is', null)
+    .order('gepland_op', { ascending: true })
+    .limit(1);
+  if (bezig?.length) {
+    const r = bezig[0];
+    if (r.status === 'verwerken' && r.container_id && leeftijd(r.claim_op) > 60_000) {
+      const { data: g } = await admin
+        .from('ig_trials')
+        .update({ claim_op: new Date().toISOString() })
+        .eq('id', r.id)
+        .eq('status', 'verwerken')
+        .eq('claim_op', r.claim_op)
+        .select('*')
+        .maybeSingle();
+      if (!g) return { ok: true, actie: 'overgeslagen', reden: 'andere run was sneller', opgeruimd };
+      return { actie: 'vervolg', opgeruimd, ...(await voltooi(admin, g, CRON_BUDGET_MS)) };
+    }
+    return { ok: true, actie: 'wachten', id: r.id, status: r.status, opgeruimd };
+  }
+
+  // 3. De oudste rij die aan de beurt is.
+  const { data: aanDeBeurt } = await admin
+    .from('ig_trials')
+    .select('*')
+    .eq('status', 'gepland')
+    .lte('gepland_op', iso(Date.now()))
+    .order('gepland_op', { ascending: true })
+    .limit(1);
+  if (!aanDeBeurt?.length) return { ok: true, actie: 'niets_te_doen', opgeruimd };
+
+  const { data: rij } = await admin
+    .from('ig_trials')
+    .update({ status: 'verwerken', claim_op: new Date().toISOString(), fout: null })
+    .eq('id', aanDeBeurt[0].id)
+    .eq('status', 'gepland')
+    .select('*')
+    .maybeSingle();
+  if (!rij) return { ok: true, actie: 'overgeslagen', reden: 'andere run was sneller', opgeruimd };
+
+  if (rij.dry_run) return { actie: 'droog', opgeruimd, ...(await droog(admin, rij)) };
+
+  const { data: eerder } = await admin
+    .from('ig_trials')
+    .select('id')
+    .eq('pad', rij.pad)
+    .eq('soort', rij.soort)
+    .eq('status', 'gepubliceerd')
+    .maybeSingle();
+  if (eerder) return { actie: 'duplicaat', opgeruimd, ...(await naarMislukt(admin, rij, `video al gepubliceerd als ${rij.soort} (rij ${eerder.id})`)) };
+
+  try {
+    await maakContainer(admin, rij);
+  } catch (e) {
+    // Onzeker of er een container is ontstaan (time-out?): niet opnieuw proberen.
+    return { actie: 'container', opgeruimd, ...(await naarControleren(admin, rij, `container maken gaf een fout: ${fouttekst(e)}`)) };
+  }
+  return { actie: 'gepost_of_bezig', opgeruimd, ...(await voltooi(admin, rij, CRON_BUDGET_MS)) };
+}
+
+// ---- invoer ------------------------------------------------------------------------------------
+
+/** Valideert de gedeelde velden van 'post' en 'plan'. Geeft een fout of de schone waarden. */
+function leesInvoer(body: any): { fout: Response } | { v: Rij } {
+  const videoPad = String(body.video_pad ?? '');
+  const omslagPad = body.omslag_pad ? String(body.omslag_pad) : null;
+  const caption = String(body.caption ?? '').trim();
+  const reactie = body.eerste_reactie ? String(body.eerste_reactie).trim() : null;
+  const thumbOffset = Number.isFinite(Number(body.thumb_offset_ms)) && body.thumb_offset_ms != null ? Number(body.thumb_offset_ms) : null;
+  const soort = body.soort === 'reel' ? 'reel' : 'trial';
+
+  if (!/^[0-9a-f]{32}\.(mp4|mov)$/.test(videoPad)) return { fout: antwoord(400, { error: 'video_pad_ongeldig' }) };
+  if (omslagPad && !/^[0-9a-f]{32}\.jpe?g$/.test(omslagPad)) return { fout: antwoord(400, { error: 'omslag_pad_ongeldig' }) };
+  if (caption.length > 2200) return { fout: antwoord(400, { error: 'caption_te_lang', max: 2200 }) };
+  if ((caption.match(/#/g) ?? []).length > 30) return { fout: antwoord(400, { error: 'te_veel_hashtags', max: 30 }) };
+  return { v: { pad: videoPad, omslag_pad: omslagPad, caption, eerste_reactie: reactie, thumb_offset_ms: thumbOffset, soort } };
 }
 
 Deno.serve(async (req: Request) => {
@@ -231,38 +537,112 @@ Deno.serve(async (req: Request) => {
       });
     }
 
-    // ---- hervatten ----------------------------------------------------------------------------
+    // ---- de planner (pg_cron) -----------------------------------------------------------------
+    if (body?.action === 'wachtrij') {
+      return antwoord(200, await wachtrij(admin));
+    }
+
+    // ---- wachtrij beheren ---------------------------------------------------------------------
+    if (body?.action === 'lijst') {
+      const { data } = await admin
+        .from('ig_trials')
+        .select('id, soort, status, gepland_op, dry_run, gepost_op, permalink, reactie_id, fout, caption')
+        .not('gepland_op', 'is', null)
+        .order('gepland_op', { ascending: false })
+        .limit(40);
+      return antwoord(200, {
+        ok: true,
+        rijen: (data ?? []).map((r: Rij) => ({ ...r, caption: String(r.caption ?? '').slice(0, 60) })),
+      });
+    }
+
+    if (body?.action === 'annuleer') {
+      const { data } = await admin
+        .from('ig_trials')
+        .update({ status: 'geannuleerd' })
+        .eq('id', String(body.id ?? ''))
+        .eq('status', 'gepland')
+        .select('id')
+        .maybeSingle();
+      if (!data) return antwoord(409, { error: 'niet_te_annuleren', detail: 'alleen rijen met status gepland' });
+      return antwoord(200, { ok: true, id: data.id, status: 'geannuleerd' });
+    }
+
+    if (body?.action === 'opnieuw') {
+      // Bewust een aparte handeling van de eigenaar: pas na controle in de Instagram-app.
+      const wanneer = body.gepland_op ? new Date(String(body.gepland_op)) : new Date();
+      if (Number.isNaN(wanneer.getTime())) return antwoord(400, { error: 'gepland_op_ongeldig' });
+      const { data } = await admin
+        .from('ig_trials')
+        .update({ status: 'gepland', gepland_op: wanneer.toISOString(), container_id: null, fout: null })
+        .eq('id', String(body.id ?? ''))
+        .in('status', ['controleren', 'mislukt'])
+        .select('id, gepland_op')
+        .maybeSingle();
+      if (!data) return antwoord(409, { error: 'niet_opnieuw_te_plannen', detail: 'alleen rijen met status controleren of mislukt' });
+      return antwoord(200, { ok: true, id: data.id, status: 'gepland', gepland_op: data.gepland_op });
+    }
+
+    // ---- inplannen ----------------------------------------------------------------------------
+    if (body?.action === 'plan') {
+      const invoer = leesInvoer(body);
+      if ('fout' in invoer) return invoer.fout;
+      const wanneer = new Date(String(body.gepland_op ?? ''));
+      if (Number.isNaN(wanneer.getTime())) return antwoord(400, { error: 'gepland_op_ongeldig' });
+      if (wanneer.getTime() > Date.now() + 60 * 24 * 60 * MIN) return antwoord(400, { error: 'gepland_op_te_ver_weg', max_dagen: 60 });
+      const droogRij = body.dry_run === true;
+
+      const videoUrl = publiekeUrl(admin, invoer.v.pad);
+      if (!(await bestaat(videoUrl))) return antwoord(400, { error: 'video_niet_publiek_bereikbaar' });
+      if (invoer.v.omslag_pad && !(await bestaat(publiekeUrl(admin, invoer.v.omslag_pad)))) {
+        return antwoord(400, { error: 'omslag_niet_publiek_bereikbaar' });
+      }
+      if (!droogRij) {
+        const { data: dubbel } = await admin
+          .from('ig_trials')
+          .select('id, status, permalink')
+          .eq('pad', invoer.v.pad)
+          .eq('soort', invoer.v.soort)
+          .eq('dry_run', false)
+          .in('status', ['gepland', 'verwerken', 'publiceren', 'controleren', 'gepubliceerd'])
+          .limit(1);
+        if (dubbel?.length) return antwoord(409, { error: 'al_in_wachtrij_of_gepubliceerd', id: dubbel[0].id, status: dubbel[0].status });
+      }
+      const { data: rij, error } = await admin
+        .from('ig_trials')
+        .insert({ ...invoer.v, gepland_op: wanneer.toISOString(), dry_run: droogRij, status: 'gepland' })
+        .select('id, soort, status, gepland_op, dry_run')
+        .single();
+      if (error || !rij) return antwoord(500, { error: 'logboek_mislukt', detail: error?.message });
+      return antwoord(200, { ok: true, ...rij });
+    }
+
+    // ---- hervatten (directe post) -------------------------------------------------------------
     if (body?.action === 'verder') {
       const { data: rij } = await admin.from('ig_trials').select('*').eq('id', String(body.id ?? '')).maybeSingle();
       if (!rij) return antwoord(404, { error: 'rij_niet_gevonden' });
-      if (rij.status !== 'verwerken') {
-        return antwoord(200, { ok: true, id: rij.id, status: rij.status, media_id: rij.media_id, permalink: rij.permalink, fout: rij.fout });
+      if (rij.status !== 'verwerken' || rij.gepland_op) {
+        return antwoord(200, { ok: true, id: rij.id, status: rij.status, media_id: rij.media_id, permalink: rij.permalink, reactie_id: rij.reactie_id, fout: rij.fout });
       }
-      return await voltooi(admin, rij);
+      return antwoord(200, await voltooi(admin, rij));
     }
 
-    // ---- posten -------------------------------------------------------------------------------
+    // ---- direct posten ------------------------------------------------------------------------
     if (body?.action === 'post') {
-      const videoPad = String(body.video_pad ?? '');
-      const omslagPad = body.omslag_pad ? String(body.omslag_pad) : null;
-      const caption = String(body.caption ?? '').trim();
-      const reactie = body.eerste_reactie ? String(body.eerste_reactie).trim() : null;
-      const thumbOffset = Number.isFinite(Number(body.thumb_offset_ms)) ? Number(body.thumb_offset_ms) : null;
+      const invoer = leesInvoer(body);
+      if ('fout' in invoer) return invoer.fout;
+      const v = invoer.v;
 
-      if (!/^[0-9a-f]{32}\.(mp4|mov)$/.test(videoPad)) return antwoord(400, { error: 'video_pad_ongeldig' });
-      if (omslagPad && !/^[0-9a-f]{32}\.jpe?g$/.test(omslagPad)) return antwoord(400, { error: 'omslag_pad_ongeldig' });
-      if (caption.length > 2200) return antwoord(400, { error: 'caption_te_lang', max: 2200 });
-      if ((caption.match(/#/g) ?? []).length > 30) return antwoord(400, { error: 'te_veel_hashtags', max: 30 });
-
-      const videoUrl = publiekeUrl(admin, videoPad);
-      const omslagUrl = omslagPad ? publiekeUrl(admin, omslagPad) : null;
+      const videoUrl = publiekeUrl(admin, v.pad);
+      const omslagUrl = v.omslag_pad ? publiekeUrl(admin, v.omslag_pad) : null;
       if (!(await bestaat(videoUrl))) return antwoord(400, { error: 'video_niet_publiek_bereikbaar' });
       if (omslagUrl && !(await bestaat(omslagUrl))) return antwoord(400, { error: 'omslag_niet_publiek_bereikbaar' });
 
       const { data: eerder } = await admin
         .from('ig_trials')
         .select('id, permalink')
-        .eq('pad', videoPad)
+        .eq('pad', v.pad)
+        .eq('soort', v.soort)
         .eq('status', 'gepubliceerd')
         .maybeSingle();
       if (eerder) return antwoord(409, { error: 'al_gepubliceerd', id: eerder.id, permalink: eerder.permalink });
@@ -276,14 +656,15 @@ Deno.serve(async (req: Request) => {
           const velden = GRAPH_HOST === 'graph.facebook.com' ? 'id,username' : 'user_id,username,account_type';
           account = await graph(`/${igId()}?fields=${velden}`);
         } catch (e) {
-          accountFout = (e as Error).message;
+          accountFout = fouttekst(e);
         }
         return antwoord(200, {
           ok: !accountFout,
           dry_run: true,
+          soort: v.soort,
           video_url: videoUrl,
           omslag_url: omslagUrl,
-          caption_lengte: caption.length,
+          caption_lengte: v.caption.length,
           instagram_account: account,
           fout: accountFout,
         });
@@ -291,35 +672,22 @@ Deno.serve(async (req: Request) => {
 
       const { data: rij, error: insertFout } = await admin
         .from('ig_trials')
-        .insert({ pad: videoPad, omslag_pad: omslagPad, caption, eerste_reactie: reactie, status: 'verwerken' })
+        .insert({ ...v, status: 'verwerken', claim_op: new Date().toISOString() })
         .select('*')
         .single();
       if (insertFout || !rij) return antwoord(500, { error: 'logboek_mislukt', detail: insertFout?.message });
 
       try {
-        const container = await graph(`/${igId()}/media`, {
-          method: 'POST',
-          body: {
-            media_type: 'REELS',
-            video_url: videoUrl,
-            caption,
-            ...(omslagUrl ? { cover_url: omslagUrl } : thumbOffset !== null ? { thumb_offset: thumbOffset } : {}),
-            trial_params: { graduation_strategy: 'MANUAL' },
-          },
-        });
-        rij.container_id = String(container.id);
-        await admin.from('ig_trials').update({ container_id: rij.container_id }).eq('id', rij.id);
+        await maakContainer(admin, rij);
       } catch (e) {
-        const fout = (e as Error).message;
-        await zetFout(admin, rij.id, fout);
-        return antwoord(200, { ok: false, id: rij.id, status: 'mislukt', fout });
+        return antwoord(200, await naarControleren(admin, rij, `container maken gaf een fout: ${fouttekst(e)}`));
       }
-      return await voltooi(admin, rij);
+      return antwoord(200, await voltooi(admin, rij));
     }
 
     return antwoord(400, { error: 'onbekende_actie' });
   } catch (e) {
-    console.error('[ig-trial-post]', (e as Error).message);
-    return antwoord(500, { error: 'onverwachte_fout', detail: (e as Error).message.slice(0, 300) });
+    console.error('[ig-trial-post]', fouttekst(e));
+    return antwoord(500, { error: 'onverwachte_fout', detail: fouttekst(e).slice(0, 300) });
   }
 });
