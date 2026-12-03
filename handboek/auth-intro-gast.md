@@ -95,3 +95,12 @@ Fase 2 van het introplan. **Native** (Google Sign-In), dus versie 1.5.0 + EAS-bu
   *bewaren* (update `is_anonymous` true → false), en `beheer_statistieken`/`beheer_inzichten` slaan gasten
   over (aparte teller `gasten`).
 - Nog niet: CAPTCHA (Turnstile) voor anonieme sign-ins; opruimen van verlaten gastaccounts.
+
+### Verplichte gebruikersnaam (`/kies-naam`, 2026-12-03, OTA)
+
+- Elke lezer heeft een naam (gast, Apple, Google, e-mail). `AuthPoort` stuurt een sessie zonder naam naar
+  `/kies-naam` (`heeftGebruikersnaam` in `useAuth.ts`: `profiles.username` of `user_metadata.username`). Geen skip.
+- Gasten in de intro (of op een auth-scherm) worden met rust gelaten: de intro-stap "profiel" vraagt de naam al.
+  Een echt account zonder geladen `profiles`-rij (offline) telt als "heeft naam", anders zou het scherm ten onrechte opduiken.
+- Validatie: 3-20 tekens, letters/cijfers/underscore (`controleerKeuzenaam`); `wijzigGebruikersnaam(naam, true)` is de strenge variant. Instellingen blijft de losse variant (max 30).
+- Discord: `supabase/nieuwe-lezer-melding-migratie-4.sql` meldt pas zodra `username` gezet is (trigger `nieuwe_lezer_na_naam`). De eigenaar draait hem zelf.

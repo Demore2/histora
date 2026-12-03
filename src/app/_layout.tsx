@@ -29,7 +29,7 @@ import { Colors } from '@/constants/theme';
 import { useEffectieveKleurenSchema, useTheme } from '@/hooks/use-theme';
 import { useVoortgangSync } from '@/hooks/use-voortgang-sync';
 import { useAnalytics } from '@/hooks/useAnalytics';
-import { useAuth } from '@/hooks/useAuth';
+import { heeftGebruikersnaam, useAuth } from '@/hooks/useAuth';
 import { useAuthStore } from '@/store/auth-store';
 import { useOnboardingStore } from '@/store/onboarding-store';
 import { useSubscriptionStore } from '@/store/subscription-store';
@@ -153,6 +153,8 @@ export default function RootLayout() {
           {/* Een gastaccount bewaren (1.5.0). Geen auth-route: de poort laat hem met rust, zodat
               alleen het scherm zelf beslist waarheen na het koppelen. De kop zet het scherm zelf. */}
           <Stack.Screen name="account-bewaren" />
+          {/* Het verplichte naamscherm: de poort stuurt er elke lezer heen zonder gebruikersnaam. */}
+          <Stack.Screen name="kies-naam" options={{ headerShown: false, gestureEnabled: false }} />
           {/* Instellingen en de avatarkiezer horen bij de Profiel-tab, maar staan als
               stack-scherm *naast* de tabbladen — net als `verhaal/[id]`. Ze konden geen
               `(tabs)/profiel/settings.tsx` worden: dan zou `(tabs)/profiel.tsx` (dat niet
@@ -199,6 +201,7 @@ function AuthPoort() {
   // Leest de store rechtstreeks in plaats van `useAuth()`: die hook zet ook de sessie-listener
   // op en die hoort maar één keer te draaien (hierboven, in RootLayout).
   const user = useAuthStore((state) => state.user);
+  const profiel = useAuthStore((state) => state.profiel);
   const isLoading = useAuthStore((state) => state.isLoading);
   const segments = useSegments();
   // Zonder gemonteerde navigator gooit `replace()` "Attempted to navigate before mounting the
@@ -222,7 +225,13 @@ function AuthPoort() {
     // Een gast (1.5.0, anoniem account) heeft wél een sessie maar mag op de auth-schermen blijven:
     // de intro loopt als gast, en vanuit "inloggen" kan hij overstappen naar een bestaand account.
     const gast = user?.is_anonymous === true;
-    if (!user && !opAuthScherm) {
+    // Elke lezer heeft een gebruikersnaam (gast, Apple, Google of e-mail). Een gast midden in de intro
+    // vult hem daar in (stap "profiel"), dus die laat de poort met rust.
+    const naamOntbreekt =
+      !!user && !heeftGebruikersnaam(user, profiel) && (segments[0] as string) !== 'kies-naam' && !(gast && (opAuthScherm || !introGezien));
+    if (naamOntbreekt) {
+      router.replace('/kies-naam' as never);
+    } else if (!user && !opAuthScherm) {
       // Altijd het welkomstscherm, ook na uitloggen (wens van de eigenaar, 2026-10-28): daar kies
       // je zelf "Get started" of "I already have an account", in plaats van op een kaal inlogscherm.
       router.replace('/intro');
@@ -236,7 +245,7 @@ function AuthPoort() {
       // aanbod). Zonder dit blijft `afrondenOpen` voorgoed staan, en wachten de advertenties erop.
       router.replace('/intro-pro');
     }
-  }, [user, isLoading, navigatieKlaar, onboardingKlaar, introGezien, afrondenOpen, segments]);
+  }, [user, profiel, isLoading, navigatieKlaar, onboardingKlaar, introGezien, afrondenOpen, segments]);
 
   return null;
 }

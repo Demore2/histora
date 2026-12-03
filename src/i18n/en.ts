@@ -240,6 +240,8 @@ const en = {
       teLang: (max: number): string => `Keep it to ${max} characters.`,
       bezet: 'That name is already taken. Try another one.',
       mislukt: 'Your name could not be saved. Check your connection and try again.',
+      teKort: 'Use at least 3 characters.',
+      ongeldig: 'Only letters, numbers and underscores, please.',
     },
     wachtwoordWijzigen: 'Change password',
     uitnodigen: 'Invite friends',
@@ -1119,6 +1121,14 @@ const en = {
     inloggenUitleg: 'Signing in to an existing account brings what you read as a guest along.',
   },
   auth: {
+    kiesNaam: {
+      titel: 'Pick a username',
+      uitleg: 'Every reader needs a name. It shows on your profile and Phoxy greets you with it.',
+      label: 'Username',
+      placeholder: '3 to 20 characters',
+      hint: 'Letters, numbers and underscores.',
+      knop: 'Continue',
+    },
     loginTitel: 'Welcome back',
     loginOndertitel: 'Sign in to pick up where you left off.',
     signupTitel: 'Create an account',

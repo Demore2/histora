@@ -192,6 +192,8 @@ const de: DeepPartial<Vertalingen> = {
       teLang: (max: number): string => `Höchstens ${max} Zeichen.`,
       bezet: 'Dieser Name ist schon vergeben. Versuch einen anderen.',
       mislukt: 'Dein Name konnte nicht gespeichert werden. Prüfe deine Verbindung und versuch es noch einmal.',
+      teKort: 'Nutze mindestens 3 Zeichen.',
+      ongeldig: 'Bitte nur Buchstaben, Zahlen und Unterstriche.',
     },
     wachtwoordWijzigen: 'Passwort ändern',
     uitnodigen: 'Freunde einladen',
@@ -820,6 +822,14 @@ const de: DeepPartial<Vertalingen> = {
     inloggenUitleg: 'Wenn du dich bei einem bestehenden Konto anmeldest, nimmst du mit, was du als Gast gelesen hast.',
   },
   auth: {
+    kiesNaam: {
+      titel: 'Wähle einen Benutzernamen',
+      uitleg: 'Jeder Leser braucht einen Namen. Er steht auf deinem Profil und Phoxy begrüßt dich damit.',
+      label: 'Benutzername',
+      placeholder: '3 bis 20 Zeichen',
+      hint: 'Buchstaben, Zahlen und Unterstriche.',
+      knop: 'Weiter',
+    },
     loginTitel: 'Willkommen zurück',
     loginOndertitel: 'Melde dich an und lies dort weiter, wo du aufgehört hast.',
     signupTitel: 'Konto erstellen',

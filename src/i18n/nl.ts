@@ -188,6 +188,8 @@ const nl: DeepPartial<Vertalingen> = {
       teLang: (max: number): string => `Maximaal ${max} tekens.`,
       bezet: 'Die naam is al bezet. Probeer een andere.',
       mislukt: 'Je naam kon niet worden opgeslagen. Controleer je verbinding en probeer het opnieuw.',
+      teKort: 'Gebruik minstens 3 tekens.',
+      ongeldig: 'Alleen letters, cijfers en underscores, graag.',
     },
     wachtwoordWijzigen: 'Wachtwoord wijzigen',
     uitnodigen: 'Vrienden uitnodigen',
@@ -816,6 +818,14 @@ const nl: DeepPartial<Vertalingen> = {
     inloggenUitleg: 'Log je in op een bestaand account, dan neem je mee wat je als gast las.',
   },
   auth: {
+    kiesNaam: {
+      titel: 'Kies een gebruikersnaam',
+      uitleg: 'Elke lezer heeft een naam nodig. Hij staat op je profiel en Phoxy begroet je ermee.',
+      label: 'Gebruikersnaam',
+      placeholder: '3 tot 20 tekens',
+      hint: 'Letters, cijfers en underscores.',
+      knop: 'Verder',
+    },
     loginTitel: 'Welkom terug',
     loginOndertitel: 'Log in en lees verder waar je gebleven was.',
     signupTitel: 'Account aanmaken',

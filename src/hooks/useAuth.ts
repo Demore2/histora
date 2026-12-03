@@ -232,7 +232,37 @@ export async function zetGastNaam(naam: string): Promise<void> {
 /** Langer past niet in de profielkop en Phoxy's begroeting. */
 export const MAX_GEBRUIKERSNAAM = 30;
 
-export type NaamResultaat = { ok: true } | { ok: false; reden: 'leeg' | 'teLang' | 'bezet' | 'mislukt' };
+export type NaamResultaat =
+  | { ok: true }
+  | { ok: false; reden: 'leeg' | 'teLang' | 'teKort' | 'ongeldig' | 'bezet' | 'mislukt' };
+
+/** De verplichte keuzenaam (`/kies-naam`): 3 tot 20 tekens, letters, cijfers en underscore. */
+export const MIN_KEUZENAAM = 3;
+export const MAX_KEUZENAAM = 20;
+const KEUZENAAM_PATROON = /^[\p{L}\p{N}_]+$/u;
+
+/** Geldig voor het verplichte naamscherm? `null` = ja, anders de reden. */
+export function controleerKeuzenaam(naam: string): Extract<NaamResultaat, { ok: false }>['reden'] | null {
+  const schoon = naam.trim();
+  if (!schoon) return 'leeg';
+  if (schoon.length < MIN_KEUZENAAM) return 'teKort';
+  if (schoon.length > MAX_KEUZENAAM) return 'teLang';
+  if (!KEUZENAAM_PATROON.test(schoon)) return 'ongeldig';
+  return null;
+}
+
+/**
+ * Heeft deze lezer een gebruikersnaam? Elke lezer moet er een hebben (gast, Apple, Google of e-mail).
+ * Een echt account zonder geladen profielrij telt als "ja": dan is het ophalen mislukt (offline) en
+ * zou het scherm ten onrechte opduiken.
+ */
+export function heeftGebruikersnaam(user: User | null | undefined, profiel: Profiel | null): boolean {
+  if (!user) return true;
+  if (profiel?.username?.trim()) return true;
+  const meta = user.user_metadata?.username;
+  if (typeof meta === 'string' && meta.trim()) return true;
+  return !isGast(user) && profiel === null;
+}
 
 /**
  * Wijzigt de gebruikersnaam (Instellingen → Gebruikersnaam). Eerst de `profiles`-rij, pas daarna
@@ -240,10 +270,14 @@ export type NaamResultaat = { ok: true } | { ok: false; reden: 'leeg' | 'teLang'
  * niets veranderd. De metadata gaat mee omdat een gast nog geen rij heeft en de profielkop daarop
  * terugvalt. `.select()` na de update, want een update die door RLS nul rijen raakt geeft geen fout.
  */
-export async function wijzigGebruikersnaam(naam: string): Promise<NaamResultaat> {
+export async function wijzigGebruikersnaam(naam: string, streng = false): Promise<NaamResultaat> {
   const schoon = naam.trim();
   if (!schoon) return { ok: false, reden: 'leeg' };
   if (schoon.length > MAX_GEBRUIKERSNAAM) return { ok: false, reden: 'teLang' };
+  if (streng) {
+    const reden = controleerKeuzenaam(schoon);
+    if (reden) return { ok: false, reden };
+  }
 
   const store = useAuthStore.getState();
   const user = store.user;
