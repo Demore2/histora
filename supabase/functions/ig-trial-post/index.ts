@@ -427,7 +427,14 @@ async function schuifOp(admin: SupabaseClient, rij: Rij, telaat: number): Promis
   return { ok: true, id: rij.id, dagen };
 }
 
-/** Elke ochtend (pg_cron): zet de eerstvolgende video klaar zonder te publiceren, zo blijkt een blokkade ruim op tijd. */
+const waar = (r: Rij) => (r.soort === 'reel' ? 'op je account' : 'trial');
+const dagVan = (t: string | number) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Amsterdam' });
+const uurVan = (t: string) => new Date(t).toLocaleTimeString('nl-NL', { timeZone: 'Europe/Amsterdam', hour: '2-digit', minute: '2-digit' });
+
+/**
+ * Elke ochtend om 9:00 (pg_cron): de planning van vandaag, open fouten, en een echte test. Die test zet de
+ * eerstvolgende video klaar zonder te publiceren, zo blijkt een blokkade ruim op tijd.
+ */
 async function ochtendtest(admin: SupabaseClient): Promise<Uitkomst> {
   const { data } = await admin
     .from('ig_trials')
@@ -436,22 +443,74 @@ async function ochtendtest(admin: SupabaseClient): Promise<Uitkomst> {
     .eq('dry_run', false)
     .order('gepland_op', { ascending: true })
     .limit(50);
+  const { data: stuk } = await admin
+    .from('ig_trials')
+    .select('*')
+    .in('status', ['controleren', 'mislukt'])
+    .gt('gepland_op', iso(Date.now() - 2 * DAG))
+    .limit(5);
   const volgende = data?.[0];
+  const vandaag = (data ?? []).filter((r: Rij) => dagVan(r.gepland_op) === dagVan(Date.now()));
+  let fout: string | null = null;
+  let hulp = '';
   try {
     if (volgende) await nieuweContainer(admin, volgende);
     else await graph(`/${igId()}?fields=id`);
   } catch (e) {
-    const fout = fouttekst(e);
-    await meld(admin, `🔒 Ochtendtest: Instagram weigert.\n${isBlokkade(e) ? blokkadeHulp(fout) : 'Vraag Dave om mee te kijken.'}\n(${fout})`);
-    return { ok: false, fout };
+    fout = fouttekst(e);
+    hulp = isBlokkade(e) ? blokkadeHulp(fout) : 'Vraag Dave om mee te kijken.';
   }
-  await meld(
-    admin,
-    volgende
-      ? `☀️ Ochtendtest goed. Nog ${data!.length} gepland, eerstvolgende: ${titel(volgende)}, ${tijd(volgende.gepland_op)}.`
-      : '☀️ Ochtendtest goed, maar de wachtrij is leeg.',
-  );
-  return { ok: true, gepland: data?.length ?? 0 };
+
+  const regels = [
+    vandaag.length
+      ? `☀️ Goedemorgen! Vandaag ${vandaag.length === 1 ? 'staat er 1 video' : `staan er ${vandaag.length} video's`} gepland.`
+      : "☀️ Goedemorgen! Vandaag staan er geen video's gepland.",
+  ];
+  if (volgende) regels.push(`**Eerstvolgende:** ${titel(volgende)}, ${vandaag.length ? `om ${uurVan(volgende.gepland_op)}` : tijd(volgende.gepland_op)} (${waar(volgende)})`);
+  if (vandaag.length > 1) regels.push('', ...vandaag.map((r: Rij) => `• ${uurVan(r.gepland_op)} ${titel(r)} (${waar(r)})`));
+  regels.push('', fout ? `🔒 Instagram weigert op dit moment.\n${hulp}\n(${fout})` : '✅ Instagram werkt.');
+  for (const r of stuk ?? []) regels.push(`⚠️ Niet goed gegaan: ${titel(r)} (${tijd(r.gepland_op)}). ${String(r.fout ?? '').slice(0, 150)}`);
+  await meld(admin, regels.join('\n'));
+  return { ok: !fout, vandaag: vandaag.length, gepland: data?.length ?? 0, fout };
+}
+
+// ---- agenda-link (ICS) -------------------------------------------------------------------------
+
+/** De sleutel in de agenda-link is afgeleid van IG_TRIAL_SECRET: je kunt er alleen de planning mee lezen. */
+async function agendaSleutel(): Promise<string> {
+  const geheim = Deno.env.get('IG_TRIAL_SECRET')?.trim();
+  if (!geheim) return '';
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`agenda:${geheim}`));
+  return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 40);
+}
+
+async function agenda(admin: SupabaseClient): Promise<Response> {
+  const { data, error } = await admin
+    .from('ig_trials')
+    .select('id, caption, soort, status, gepland_op, permalink')
+    .eq('dry_run', false)
+    .in('status', ['gepland', 'verwerken', 'publiceren', 'gepubliceerd', 'controleren', 'mislukt'])
+    .gt('gepland_op', iso(Date.now() - 30 * DAG))
+    .order('gepland_op', { ascending: true })
+    .limit(500);
+  if (error) return antwoord(500, { error: 'agenda_mislukt' });
+  const stempel = (t: string | number) => new Date(t).toISOString().replace(/[-:]|\.\d{3}/g, '');
+  const veilig = (t: string) => t.replace(/[\\;,]/g, (c) => `\\${c}`).replace(/\r?\n/g, '\\n');
+  const teken = (st: string) => (st === 'gepubliceerd' ? '✅' : st === 'controleren' || st === 'mislukt' ? '⚠️' : '🎬');
+  const regels = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Histora//IG-wachtrij//NL', 'X-WR-CALNAME:Histora posts', 'REFRESH-INTERVAL;VALUE=DURATION:PT1H'];
+  for (const r of data ?? []) {
+    regels.push(
+      'BEGIN:VEVENT',
+      `UID:${r.id}@histora`,
+      `DTSTAMP:${stempel(Date.now())}`,
+      `DTSTART:${stempel(r.gepland_op)}`,
+      `DTEND:${stempel(new Date(r.gepland_op).getTime() + 30 * MIN)}`,
+      `SUMMARY:${veilig(`${teken(r.status)} ${titel(r)} (${waar(r)})`)}`,
+      ...(r.permalink ? [`DESCRIPTION:${veilig(r.permalink)}`] : []),
+      'END:VEVENT',
+    );
+  }
+  return new Response([...regels, 'END:VCALENDAR', ''].join('\r\n'), { headers: { 'Content-Type': 'text/calendar; charset=utf-8' } });
 }
 
 async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
@@ -607,13 +666,16 @@ function leesInvoer(body: any): { fout: Response } | { v: Rij } {
 }
 
 Deno.serve(async (req: Request) => {
-  if (req.method !== 'POST') return antwoord(405, { error: 'method_not_allowed' });
-  if (!magAanroepen(req)) return antwoord(403, { error: 'niet_toegestaan' });
+  const agendaCode = req.method === 'GET' ? new URL(req.url).searchParams.get('agenda') : null;
+  if (req.method !== 'POST' && !agendaCode) return antwoord(405, { error: 'method_not_allowed' });
+  if (agendaCode ? !gelijk(agendaCode, await agendaSleutel()) : !magAanroepen(req)) return antwoord(403, { error: 'niet_toegestaan' });
 
   const url = Deno.env.get('SUPABASE_URL');
   const serviceKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
   if (!url || !serviceKey) return antwoord(500, { error: 'server_niet_geconfigureerd' });
   const admin = createClient(url, serviceKey, { auth: { persistSession: false } });
+
+  if (agendaCode) return await agenda(admin);
 
   let body: any;
   try {
