@@ -270,6 +270,8 @@ const styles = StyleSheet.create({
   vul: {
     width: '100%',
     height: '100%',
+    // iOS knipt het kind op de buitenrand af, niet binnen de ring: zonder dit zie je vierkante hoeken.
+    borderRadius: KNOOP / 2,
   },
   midden: {
     alignItems: 'center',

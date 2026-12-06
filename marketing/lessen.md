@@ -74,3 +74,12 @@ Doel: twee stemversies (Chatterbox ref-dylan 1.12x, eigen bed, gesproken CTA, ma
 
 **Aanbeveling: eerst live = Baldwin A.** Reden: het enige hookmechanisme met bewijs (verkeerde verwachting, 11-22x op IG); Baldwin trekt Amerikaans/Europees publiek (Kingdom of Heaven); Atatürk-bereik is vooral Turks (VS-doel 11,7%). Alternatief: Atatürk A (grootste fanbase, schokdetail nog nooit als opener getest).
 Meten na 48-72 u: gem. kijktijd >= 25 s (Baldwin C 30 s, Atatürk 21 s), delen >= 0,5%, follows/1K, aandeel VS-kijkers. Kosten: marginaal ~0 (code + lokale stem); geen cijfers van Denzel.
+
+## Concurrenten 4 dec (Youp; volledig rapport: marketing/2.stats/concurrentie-2026-12-04.md)
+Bron: IG @verpaxen (4,7 mln Napoleon, 555K Diogenes), @clipology07 (186K Netaji), @borninlore (8,1 mln Kratos, nu 55K). Retentie niet gemeten (alleen IG-app).
+16. **Getal vooraan in frame 0 dat de tegenstelling noemt** ("1 jar" Diogenes 555K, "37" Hannibal, "almost 0%" Beethoven). Verpaxen doet dit op elke reel; Baldwin B2 (AGE 22 + tegenstelling) 73% op 0:03 tegen Atatürk A (groepsshot) 48%.
+17. **Held groot en alleen, nooit een groepsshot als opening**; bij heilige/nationale figuren een echte foto als omslag (clipology Tukaram 144K, Bhagat Singh 37K).
+18. **Mythe of mening in de hook** trekt reacties: Napoleon 4,7 mln, top-reactie "He was NOT short" 14.600 likes. Bekend maar zonder strijd (Kalam 1,5K, Midas 91K, Hannibal 69K) zakt in.
+19. **Fanbase draagt het formaat**: clipology 100K+ alleen bij Indiase helden, Hitler/Israel-Palestina 1-2K. Borninlore zakte van 8,1 mln naar 55K en post sinds 27 nov niet meer: een formaat zonder nieuwe truc loopt af.
+20. **Caption met feit + "Write X / who next?"** (clipology Tukaram: 80 reacties, 144K). Views per volger ligt bij alle drie rond 100-190, dus stuur op reacties/1K views en VS-aandeel, niet op views.
+21. Test: één 85 s-versie van een bekende held (clipology haalt 100K+ met 85-87 s); 58 s blijft de standaard.

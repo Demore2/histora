@@ -3,6 +3,7 @@ import { AbsoluteFill } from 'remotion';
 import { BaldwinOpeningA, BaldwinOpeningB, BaldwinOpeningB2 } from './WatAlsBaldwinStem';
 import { AtaturkOpeningA, AtaturkOpeningB } from './WatAlsAtaturkStem';
 import { ChurchillOpeningA, ChurchillOpeningB, ChurchillOpeningC, ChurchillOpeningD } from './ChurchillKit';
+import { LincolnOpeningA, LincolnOpeningB, LincolnOpeningC, LincolnOpeningD } from './LincolnKit';
 
 /**
  * Omslagen voor de stemversies van de IG-trials (3 dec 2026). Anders dan de gewone omslagen ("WHAT IF YOU WERE X?") staat hier de
@@ -36,7 +37,7 @@ const Titel = ({ klein, groot, grootte }: { klein: string; groot: string; groott
   </div>
 );
 
-const Kader = ({ klein, groot, grootte, children }: { klein: string; groot: string; grootte: number; children: React.ReactNode }) => (
+export const Kader = ({ klein, groot, grootte, children }: { klein: string; groot: string; grootte: number; children: React.ReactNode }) => (
   <AbsoluteFill style={{ background: '#1C1A16' }}>
     {children}
     <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(20,14,8,0.55) 0%, rgba(20,14,8,0) 38%, rgba(20,14,8,0) 80%, rgba(20,14,8,0.45) 100%)' }} />
@@ -88,5 +89,26 @@ export const OmslagChurchillStemC = () => (
 export const OmslagChurchillStemD = () => (
   <Kader klein="CHURCHILL" groot={'HERO OR\nVILLAIN?'} grootte={160}>
     <ChurchillOpeningD omslag />
+  </Kader>
+);
+
+export const OmslagLincolnStemA = () => (
+  <Kader klein="A BOOTH" groot={'SAVED\nHIS SON'} grootte={190}>
+    <LincolnOpeningA omslag />
+  </Kader>
+);
+export const OmslagLincolnStemB = () => (
+  <Kader klein="PATENT 6,469" groot={'LINCOLN\nINVENTOR'} grootte={170}>
+    <LincolnOpeningB omslag />
+  </Kader>
+);
+export const OmslagLincolnStemC = () => (
+  <Kader klein="GETTYSBURG 1863" groot={'2 MIN\nvs 2 HOURS'} grootte={150}>
+    <LincolnOpeningC omslag />
+  </Kader>
+);
+export const OmslagLincolnStemD = () => (
+  <Kader klein="LINCOLN" groot={'HERO OR\nTYRANT?'} grootte={170}>
+    <LincolnOpeningD omslag />
   </Kader>
 );

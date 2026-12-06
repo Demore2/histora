@@ -320,6 +320,13 @@ pg_cron  ig-wachtrij-elke-5-min  (alleen als er iets te doen is)
   wel, dan wordt de rij `gepubliceerd` (zonder eerste reactie). Een rij die in `publiceren` blijft hangen
   (function gedood) wordt na 5 min door de opruimronde op dezelfde manier beoordeeld. `--opnieuw` is de enige
   manier terug in de wachtrij en hoort pas na een blik in de Instagram-app.
+- **Blokkade van Meta = de enige uitzondering (6 dec 2026).** Weigert Meta de toegang bij het maken van de container
+  (code 200/5258005 "API access blocked", of 190 sleutel ongeldig), dan is er zeker niets gemaakt: de rij blijft
+  `gepland` met `fout` "GEBLOKKEERD: ...", de wachtrij pauzeert en probeert ongeveer elk half uur opnieuw. Eén
+  Discord-melding met https://developers.facebook.com/apps/ (eigenaar klikt Confirm Account). Daarna vanzelf verder:
+  tot 3 uur te laat = inhalen met minstens 45 min ertussen; later = de hele wachtrij schuift hele dagen op (`schuifOp`).
+- **Ochtendtest** (`ochtendtest`, pg_cron `ig-ochtendtest`, 08:00 UTC, `supabase/ig-ochtendtest-migratie.sql`): maakt
+  een container voor de eerstvolgende video zonder te publiceren en meldt het resultaat op Discord.
 - **Eén tegelijk, ritme 5 min:** een geplande post gaat dus 0 tot 5 min na het tijdstip online. Duurt
   Meta's verwerking langer dan een ronde (90 s pollen), dan vervolgt de volgende ronde dezelfde rij.
   Trials met 90 min ertussen botsen niet.

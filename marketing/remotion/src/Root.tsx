@@ -50,6 +50,8 @@ import { BALDWIN_STEM_A_DUUR, BALDWIN_STEM_B_DUUR, WatAlsBaldwinStem } from './w
 import { ATATURK_STEM_A_DUUR, ATATURK_STEM_B_DUUR, WatAlsAtaturkStem } from './watals/WatAlsAtaturkStem';
 import { CHURCHILL_STEM_A_DUUR, CHURCHILL_STEM_B_DUUR, CHURCHILL_STEM_C_DUUR, CHURCHILL_STEM_D_DUUR, WatAlsChurchillStem } from './watals/WatAlsChurchillStem';
 import { OmslagChurchillStemA, OmslagChurchillStemB, OmslagChurchillStemC, OmslagChurchillStemD } from './watals/OmslagenStem';
+import { LINCOLN_STEM_A_DUUR, LINCOLN_STEM_B_DUUR, LINCOLN_STEM_C_DUUR, LINCOLN_STEM_D_DUUR, LINCOLN_STEM_C85_DUUR, WatAlsLincolnStem } from './watals/WatAlsLincolnStem';
+import { OmslagLincolnStemA, OmslagLincolnStemB, OmslagLincolnStemC, OmslagLincolnStemD } from './watals/OmslagenStem';
 import { OmslagAtaturkStemA, OmslagAtaturkStemB, OmslagBaldwinStemA, OmslagBaldwinStemB, OmslagBaldwinStemB2 } from './watals/OmslagenStem';
 
 export const Root = () => (
@@ -213,6 +215,12 @@ export const Root = () => (
     <Still id="watals-omslag-churchill-stem-B" component={OmslagChurchillStemB} width={W} height={H} />
     <Still id="watals-omslag-churchill-stem-C" component={OmslagChurchillStemC} width={W} height={H} />
     <Still id="watals-omslag-churchill-stem-D" component={OmslagChurchillStemD} width={W} height={H} />
+    {(["A", "B", "C", "D"] as const).map((h) => <Composition key={`lincoln-stem-${h}`} id={`watals-lincoln-stem-${h}`} component={WatAlsLincolnStem} durationInFrames={{ A: LINCOLN_STEM_A_DUUR, B: LINCOLN_STEM_B_DUUR, C: LINCOLN_STEM_C_DUUR, D: LINCOLN_STEM_D_DUUR }[h]} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    <Composition id="watals-lincoln-stem-C85" component={WatAlsLincolnStem} durationInFrames={LINCOLN_STEM_C85_DUUR} fps={FPS} width={W} height={H} defaultProps={{ hook: "C85" as const }} />
+    <Still id="watals-omslag-lincoln-stem-A" component={OmslagLincolnStemA} width={W} height={H} />
+    <Still id="watals-omslag-lincoln-stem-B" component={OmslagLincolnStemB} width={W} height={H} />
+    <Still id="watals-omslag-lincoln-stem-C" component={OmslagLincolnStemC} width={W} height={H} />
+    <Still id="watals-omslag-lincoln-stem-D" component={OmslagLincolnStemD} width={W} height={H} />
     <Still id="qa-paard" component={QaPaard} width={W} height={H} />
     <Still id="qa-paard-3k" component={QaPaard} width={W} height={H} defaultProps={{ hoek: 0.9 }} />
     <Still id="qa-baard" component={QaBaard} width={W} height={H} />

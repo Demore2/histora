@@ -165,9 +165,9 @@ export const Plek = ({ children, cam, kijk, hemel = 'dag', licht = 'dag', grond 
   );
 };
 
-const Vloer = ({ kleur = '#5A4330', b = 40 }: { kleur?: string; b?: number }) => <Blok p={[0, -0.05, 0]} s={[b, 0.1, b]} c={kleur} rough={0.9} />;
-const Muur = ({ z = -6, kleur = '#4A3626', b = 40, h = 12 }: { z?: number; kleur?: string; b?: number; h?: number }) => <Blok p={[0, h / 2, z]} s={[b, h, 0.4]} c={kleur} rough={1} />;
-const Raam = ({ p, s = [1.2, 1.8] as [number, number], c = '#9CC2E8' }: { p: V3; s?: [number, number]; c?: string }) => (
+export const Vloer = ({ kleur = '#5A4330', b = 40 }: { kleur?: string; b?: number }) => <Blok p={[0, -0.05, 0]} s={[b, 0.1, b]} c={kleur} rough={0.9} />;
+export const Muur = ({ z = -6, kleur = '#4A3626', b = 40, h = 12 }: { z?: number; kleur?: string; b?: number; h?: number }) => <Blok p={[0, h / 2, z]} s={[b, h, 0.4]} c={kleur} rough={1} />;
+export const Raam = ({ p, s = [1.2, 1.8] as [number, number], c = '#9CC2E8' }: { p: V3; s?: [number, number]; c?: string }) => (
   <>
     <Blok p={p} s={[s[0], s[1], 0.1]} c={c} emissive={c} rough={0.3} />
     <Blok p={[p[0], p[1], p[2] + 0.02]} s={[0.07, s[1], 0.1]} c="#2A1E16" />

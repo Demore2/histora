@@ -55,6 +55,10 @@ const POLL_BUDGET_MS = 110_000; // directe post: een function mag ~150 s
 const CRON_BUDGET_MS = 90_000; // cron-ronde: ruimte voor claim + container + publiceren + reactie
 const POLL_STAP_MS = 5_000;
 const MIN = 60_000;
+const BLOKKADE_PAUZE = 25 * MIN; // zo lang wachten tussen twee pogingen tijdens een blokkade
+const INHAAL_RUIMTE = 45 * MIN; // minimaal tussen twee posts als er iets in te halen is
+const INHAAL_MAX = 180 * MIN; // later dan dit: de hele wachtrij schuift hele dagen op
+const DAG = 1440 * MIN;
 
 type Rij = Record<string, any>;
 type Uitkomst = Record<string, unknown>;
@@ -120,6 +124,12 @@ async function graph(pad: string, init: { method?: string; body?: Record<string,
 
 const igId = () => Deno.env.get('IG_USER_ID')?.trim() || 'me';
 const fouttekst = (e: unknown) => (e instanceof Error ? e.message : String(e));
+/** Meta weigert de toegang zelf (ontwikkelaarsaccount op slot, sleutel ongeldig): er is dan zeker niets gemaakt. */
+const isBlokkade = (e: unknown) => e instanceof GraphFout && /\(code (190(\/\d+)?|200\/5258005)\)/.test(e.message);
+const blokkadeHulp = (fout: string) =>
+  fout.includes('(code 190')
+    ? 'De Instagram-sleutel is ongeldig. Vraag Dave om een nieuwe sleutel.'
+    : 'Open deze link (kan op je telefoon) en klik op Confirm Account:\nhttps://developers.facebook.com/apps/';
 
 function publiekeUrl(admin: SupabaseClient, pad: string): string {
   return admin.storage.from(BUCKET).getPublicUrl(pad).data.publicUrl;
@@ -159,6 +169,10 @@ async function meld(admin: SupabaseClient, tekst: string) {
 }
 
 const kort = (r: Rij) => `${r.soort} ${String(r.id).slice(0, 8)} "${String(r.caption ?? '').slice(0, 50).replace(/\n/g, ' ')}"`;
+
+const titel = (r: Rij) => String(r.caption ?? '').trim().split('\n')[0].slice(0, 100);
+const tijd = (t: string) =>
+  new Date(t).toLocaleString('nl-NL', { timeZone: 'Europe/Amsterdam', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
 
 // ---- statusovergangen ------------------------------------------------------------------------
 
@@ -268,7 +282,7 @@ async function afronden(
   if (rij.gepland_op) {
     await meld(
       admin,
-      `✅ IG-wachtrij: ${kort(rij)} staat online.\n${permalink ?? '(geen permalink)'}` +
+      `✅ ${titel(rij)}: staat nu live (${rij.soort === 'reel' ? 'op je account' : 'trial'}).\n${permalink ?? '(geen permalink)'}` +
         (opmerkingen.length ? `\nLet op: ${opmerkingen.join(' | ')}` : ''),
     );
   }
@@ -285,8 +299,8 @@ async function afronden(
 
 // ---- container + publiceren --------------------------------------------------------------------
 
-/** Maakt de container en legt de container_id vast, vóór er iets gepubliceerd wordt. */
-async function maakContainer(admin: SupabaseClient, rij: Rij) {
+/** Zet de video klaar bij Meta. Zonder media_publish komt er niets online; de container verloopt na 24 uur. */
+async function nieuweContainer(admin: SupabaseClient, rij: Rij): Promise<string> {
   const videoUrl = publiekeUrl(admin, rij.pad);
   const omslagUrl = rij.omslag_pad ? publiekeUrl(admin, rij.omslag_pad) : null;
   const container = await graph(`/${igId()}/media`, {
@@ -299,7 +313,12 @@ async function maakContainer(admin: SupabaseClient, rij: Rij) {
       ...(rij.soort === 'reel' ? { share_to_feed: true } : { trial_params: { graduation_strategy: 'MANUAL' } }),
     },
   });
-  rij.container_id = String(container.id);
+  return String(container.id);
+}
+
+/** Maakt de container en legt de container_id vast, vóór er iets gepubliceerd wordt. */
+async function maakContainer(admin: SupabaseClient, rij: Rij) {
+  rij.container_id = await nieuweContainer(admin, rij);
   const { error } = await admin.from('ig_trials').update({ container_id: rij.container_id }).eq('id', rij.id);
   if (error) throw new Error(`container_id niet opgeslagen (${error.message}); NIET publiceren, container ${rij.container_id}`);
 }
@@ -387,6 +406,54 @@ async function droog(admin: SupabaseClient, rij: Rij): Promise<Uitkomst> {
   return { ok: true, id: rij.id, status: 'droog', instagram_account: account };
 }
 
+/**
+ * Na een lange blokkade: alles wat nog gepland staat schuift evenveel hele dagen op, zodat de vaste tijden
+ * en de volgorde blijven. De zojuist gemaakte container wordt niet gepubliceerd.
+ * shortcut: rekent met dagen van 24 uur, dus rond een zomertijdwissel schuift het een uur.
+ */
+async function schuifOp(admin: SupabaseClient, rij: Rij, telaat: number): Promise<Uitkomst> {
+  const dagen = Math.ceil(telaat / DAG);
+  const later = (t: string) => iso(new Date(t).getTime() + dagen * DAG);
+  const { data: rest } = await admin.from('ig_trials').select('id, gepland_op').eq('status', 'gepland');
+  for (const r of rest ?? []) {
+    const { error } = await admin.from('ig_trials').update({ gepland_op: later(r.gepland_op) }).eq('id', r.id).eq('status', 'gepland');
+    if (error) throw new Error(`opschuiven mislukt: ${error.message}`);
+  }
+  await admin
+    .from('ig_trials')
+    .update({ status: 'gepland', gepland_op: later(rij.gepland_op), container_id: null, fout: null })
+    .eq('id', rij.id);
+  await meld(admin, `🔓 Instagram werkt weer. De hele wachtrij is ${dagen} dag(en) opgeschoven.\nEerstvolgende: ${titel(rij)}, ${tijd(later(rij.gepland_op))}.`);
+  return { ok: true, id: rij.id, dagen };
+}
+
+/** Elke ochtend (pg_cron): zet de eerstvolgende video klaar zonder te publiceren, zo blijkt een blokkade ruim op tijd. */
+async function ochtendtest(admin: SupabaseClient): Promise<Uitkomst> {
+  const { data } = await admin
+    .from('ig_trials')
+    .select('*')
+    .eq('status', 'gepland')
+    .eq('dry_run', false)
+    .order('gepland_op', { ascending: true })
+    .limit(50);
+  const volgende = data?.[0];
+  try {
+    if (volgende) await nieuweContainer(admin, volgende);
+    else await graph(`/${igId()}?fields=id`);
+  } catch (e) {
+    const fout = fouttekst(e);
+    await meld(admin, `🔒 Ochtendtest: Instagram weigert.\n${isBlokkade(e) ? blokkadeHulp(fout) : 'Vraag Dave om mee te kijken.'}\n(${fout})`);
+    return { ok: false, fout };
+  }
+  await meld(
+    admin,
+    volgende
+      ? `☀️ Ochtendtest goed. Nog ${data!.length} gepland, eerstvolgende: ${titel(volgende)}, ${tijd(volgende.gepland_op)}.`
+      : '☀️ Ochtendtest goed, maar de wachtrij is leeg.',
+  );
+  return { ok: true, gepland: data?.length ?? 0 };
+}
+
 async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
   // 1. Opruimen: rijen waar een eerdere run is doodgegaan (546, time-out). Nooit opnieuw posten.
   const { data: lopend } = await admin
@@ -448,7 +515,17 @@ async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
     return { ok: true, actie: 'wachten', id: r.id, status: r.status, opgeruimd };
   }
 
-  // 3. De oudste rij die aan de beurt is.
+  // 3. Blokkade van Meta: rustig wachten tot de volgende poging.
+  const { data: geblokkeerd } = await admin
+    .from('ig_trials')
+    .select('id')
+    .eq('status', 'gepland')
+    .like('fout', 'GEBLOKKEERD%')
+    .gt('claim_op', iso(Date.now() - BLOKKADE_PAUZE))
+    .limit(1);
+  if (geblokkeerd?.length) return { ok: true, actie: 'gepauzeerd', opgeruimd };
+
+  // 4. De oudste rij die aan de beurt is.
   const { data: aanDeBeurt } = await admin
     .from('ig_trials')
     .select('*')
@@ -457,6 +534,19 @@ async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
     .order('gepland_op', { ascending: true })
     .limit(1);
   if (!aanDeBeurt?.length) return { ok: true, actie: 'niets_te_doen', opgeruimd };
+  const wasGeblokkeerd = String(aanDeBeurt[0].fout ?? '').startsWith('GEBLOKKEERD');
+  const telaat = leeftijd(aanDeBeurt[0].gepland_op);
+
+  // Een gemiste post niet direct achter een andere aan.
+  if (telaat > 15 * MIN) {
+    const { data: net } = await admin
+      .from('ig_trials')
+      .select('id')
+      .eq('status', 'gepubliceerd')
+      .gt('gepost_op', iso(Date.now() - INHAAL_RUIMTE))
+      .limit(1);
+    if (net?.length) return { ok: true, actie: 'inhalen_met_tussenruimte', opgeruimd };
+  }
 
   const { data: rij } = await admin
     .from('ig_trials')
@@ -481,9 +571,20 @@ async function wachtrij(admin: SupabaseClient): Promise<Uitkomst> {
   try {
     await maakContainer(admin, rij);
   } catch (e) {
+    if (isBlokkade(e)) {
+      // claim_op blijft staan: dat is het moment van deze poging (zie de pauze hierboven).
+      const fout = fouttekst(e);
+      await admin.from('ig_trials').update({ status: 'gepland', fout: `GEBLOKKEERD: ${fout}`.slice(0, 500) }).eq('id', rij.id);
+      if (!wasGeblokkeerd) {
+        await meld(admin, `🔒 Instagram is geblokkeerd, de wachtrij staat op pauze. Er gaat niets verloren.\n${blokkadeHulp(fout)}\nDaarna gaat de wachtrij binnen een half uur vanzelf verder.\n(${fout})`);
+      }
+      return { ok: false, actie: 'geblokkeerd', id: rij.id, fout, opgeruimd };
+    }
     // Onzeker of er een container is ontstaan (time-out?): niet opnieuw proberen.
     return { actie: 'container', opgeruimd, ...(await naarControleren(admin, rij, `container maken gaf een fout: ${fouttekst(e)}`)) };
   }
+  if (wasGeblokkeerd && telaat > INHAAL_MAX) return { actie: 'opgeschoven', opgeruimd, ...(await schuifOp(admin, rij, telaat)) };
+  if (wasGeblokkeerd) await meld(admin, '🔓 Instagram werkt weer. Gemiste posts volgen nu met minstens 45 minuten ertussen.');
   return { actie: 'gepost_of_bezig', opgeruimd, ...(await voltooi(admin, rij, CRON_BUDGET_MS)) };
 }
 
@@ -540,6 +641,9 @@ Deno.serve(async (req: Request) => {
     // ---- de planner (pg_cron) -----------------------------------------------------------------
     if (body?.action === 'wachtrij') {
       return antwoord(200, await wachtrij(admin));
+    }
+    if (body?.action === 'ochtendtest') {
+      return antwoord(200, await ochtendtest(admin));
     }
 
     // ---- wachtrij beheren ---------------------------------------------------------------------

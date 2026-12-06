@@ -23,6 +23,8 @@ export type StemScène = {
   tekst: Deel[];
   /** alleen voor de openingsscène: eigen tekstopmaak */
   plaat?: boolean;
+  /** alleen voor de openingsscène: groot getal/tegenstelling bovenin vanaf frame 0 (vervangt de kleine teller) */
+  groot?: { klein?: string; tekst: string; grootte?: number };
   klank?: Klank[];
 };
 
@@ -40,9 +42,9 @@ export const stemDuren = (t: Zin[]): number[] =>
     return i === t.length - 1 ? STEM_VOOR + v + 8 + 90 : STEM_VOOR + v + STEM_NA;
   });
 
-export const stemTotaal = (t: Zin[], naam: string) => {
+export const stemTotaal = (t: Zin[], naam: string, max = MAX_SHORT_FRAMES) => {
   const totaal = stemDuren(t).reduce((a, b) => a + b, 0);
-  if (totaal > MAX_SHORT_FRAMES) throw new Error(`${naam} is ${totaal} frames, max ${MAX_SHORT_FRAMES} (58 s)`);
+  if (totaal > max) throw new Error(`${naam} is ${totaal} frames, max ${max} (${Math.round(max / 30)} s)`);
   return totaal;
 };
 
@@ -56,6 +58,14 @@ const HudTeller = ({ teller, start, y = 0 }: { teller?: TellerDef; start: number
     </div>
   );
 };
+
+/** Groot getal of tegenstelling bovenin (goud, zoals het omslag), vanaf frame 0. Binnen de 3:4-veilige zone (y 240-1680). */
+const GrootGetal = ({ klein, tekst, grootte = 150 }: { klein?: string; tekst: string; grootte?: number }) => (
+  <div style={{ position: 'absolute', top: 250, left: 0, right: 0, textAlign: 'center', padding: '0 50px' }}>
+    {klein && <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 56, letterSpacing: 8, color: '#FFF4E0', textShadow: '0 4px 18px rgba(0,0,0,0.75), 0 2px 3px rgba(0,0,0,0.8)' }}>{klein}</div>}
+    <div style={{ fontFamily: SERIF, fontWeight: 800, fontSize: grootte, lineHeight: 0.95, marginTop: 6, whiteSpace: 'pre-line', background: 'linear-gradient(180deg, #FFE7A0 0%, #F2C25A 45%, #C9821E 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', WebkitTextStroke: '3px #4A2A0C', filter: 'drop-shadow(0 8px 14px rgba(0,0,0,0.65))' }}>{tekst}</div>
+  </div>
+);
 
 /** Hooktekst als plaat: rechtop, hoofdletters, gouden balk links. */
 const Plaat = ({ delen, top }: { delen: Deel[]; top: number }) => {
@@ -74,7 +84,7 @@ const Plaat = ({ delen, top }: { delen: Deel[]; top: number }) => {
   );
 };
 
-export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop = 1330, plaatTop = 1010, plaatTellerY = 1120, bedVol = BED_VOL, bedOnder = BED_ONDER }: {
+export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop = 1330, plaatTop = 1010, plaatTellerY = 1120, bedVol = BED_VOL, bedOnder = BED_ONDER, max }: {
   scenes: StemScène[];
   timing: Zin[];
   wav: string;
@@ -86,9 +96,11 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
   plaatTellerY?: number;
   bedVol?: number;
   bedOnder?: number;
+  /** uitzondering op de 58 s-grens voor één testcompositie (eigen muziekbed ingebakken) */
+  max?: number;
 }) => {
   const duren = stemDuren(timing);
-  const totaal = stemTotaal(timing, naam);
+  const totaal = stemTotaal(timing, naam, max);
   const starts = duren.map((_, i) => duren.slice(0, i).reduce((a, b) => a + b, 0));
   const spreekt = timing.map((z, i) => [starts[i] + STEM_VOOR, starts[i] + STEM_VOOR + Math.ceil((z.eind - z.begin) * 30)] as const);
   const ctaVan = totaal - 90 + 6;
@@ -111,11 +123,11 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
             {eerste && s.plaat ? (
               <>
                 <Plaat delen={s.tekst} top={plaatTop} />
-                <HudTeller teller={s.teller} start={-12} y={plaatTellerY} />
+                {s.groot ? <GrootGetal {...s.groot} /> : <HudTeller teller={s.teller} start={-12} y={plaatTellerY} />}
               </>
             ) : (
               <>
-                <HudTeller teller={s.teller} start={eerste ? -12 : 3} />
+                {eerste && s.groot ? <GrootGetal {...s.groot} /> : <HudTeller teller={s.teller} start={eerste ? -12 : 3} />}
                 <Onderschrift start={eerste ? -15 : 9} delen={s.tekst} top={tekstTop} />
               </>
             )}
