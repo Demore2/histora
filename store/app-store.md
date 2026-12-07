@@ -77,7 +77,7 @@ Read a chapter a day to build your streak. Earn Ducats by reading and spend them
 
 BUILT FOR READING
 
-No ads. Nothing sold to anyone.
+Free to read, with ads. Histora Pro removes them.
 Start reading straight away, no account needed. Save your progress with Apple or email whenever you like, so it follows you to a new phone.
 One reminder a day, at a time you pick, and you can switch it off.
 
@@ -139,7 +139,7 @@ Verwachte uitkomst: 12+ / 13+. Prima — Play staat op 13+.
 Voor **deze** iOS-build: geen Firebase (uit), geen AdMob, geen RevenueCat. Wat er wél naar Supabase
 gaat, volgens `docs/README.md` (Data Safety):
 
-**Tracking: No.** Er wordt niets met andermans data gekoppeld en geen IDFA gebruikt.
+**Achterhaald sinds 1.5.2 (AdMob op iOS): de labels in App Store Connect noemen nu tracking en advertentiedata.** Oud: **Tracking: No.** Er wordt niets met andermans data gekoppeld en geen IDFA gebruikt.
 
 | Apple-categorie → type | Linked to user | Purpose | Waar vandaan |
 |---|---|---|---|

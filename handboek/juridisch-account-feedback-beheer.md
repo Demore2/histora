@@ -173,6 +173,9 @@ lokaal: `npx http-server docs -p 5510`.
   account zonder verkooprapport bestaat nog niet voor Apple's rapportage (vendor 95095000 klopt).
   ⚠️ Apple stopt in 2027 met Sales & Trends-rapporten → vóór die tijd `haalAppStore` omzetten naar de
   Analytics Reports API (geeft dan ook installaties/verwijderingen).
+- **Ronde 14 (2026-12-07)**: Lezers en Downloads tonen een verdeelbalk (iOS/Android/gasten) in plaats van een lijntje;
+  `-14.sql` voegt `gasten.gelezen` toe (gasten met minstens één uitgelezen hoofdstuk, want robots en eigen tests
+  hebben als gast geen e-mail om op te filteren). Meest bekeken schermen is weg, Top 10 streaks staat daar nu.
 - **Drie tabbladen.** *Tickets*; de *Ideeënhub* (`public.beheer_notities`: idee/doel/taak — alleen
   voor de beheerders; sinds `-4.sql` hetzelfde bord als de tickets, met status
   open/in_behandeling/wacht/afgerond, prioriteit hoog/medium/lang en een eigenaar; de oude kolom

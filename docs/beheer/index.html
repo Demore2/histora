@@ -646,6 +646,12 @@
   .label-fase.hand { background: var(--accent-zacht); color: var(--accent); border-color: transparent; }
   .label-fase.fout-label { background: rgba(216, 58, 82, .12); color: var(--slecht); border-color: transparent; }
   .bron .wat small { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  /* Verdeelbalk in een tegel: wie komt waarvandaan, met het aantal in de balk en het percentage eronder. */
+  .verdeelbalk { display: flex; gap: 2px; height: 24px; margin-top: 8px; border-radius: 8px; overflow: hidden; background: var(--hover); }
+  .verdeelbalk span { display: grid; place-items: center; min-width: 22px; color: #fff; font-size: 12px; font-weight: 800; }
+  .verdeelbalk-uitleg { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .verdeelbalk-uitleg i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 5px; }
+  .verdeelbalk-uitleg b { color: var(--text); }
   .ov-raster { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   .tabel-schuif { overflow-x: auto; }
   .ov-kolom { display: grid; gap: 16px; align-content: start; min-width: 0; }
@@ -833,8 +839,11 @@
           <div class="canvas-houder"><canvas id="ov-grafiek-app" role="img" aria-label="Actieve gebruikers, downloads en advertentie-inkomsten per dag"></canvas></div>
         </section>
         <section class="grafiek">
-          <div class="grafiek-kop"><h2>Meest bekeken schermen</h2></div>
-          <div id="ov-schermen"></div>
+          <div class="grafiek-kop">
+            <h2>Top 10 streaks</h2>
+            <button class="knop stil klein" type="button" data-actie="streaks-downloaden">CSV</button>
+          </div>
+          <div id="streaks-lijst"></div>
           <div class="grafiek-kop" style="margin-top:6px"><h2>Landen</h2></div>
           <div id="ov-landen"></div>
         </section>
@@ -888,13 +897,6 @@
               <canvas id="ov-grafiek-kosten" role="img" aria-label="Kosten per categorie"></canvas>
               <div class="donut-midden"><strong id="ov-kosten-midden">—</strong><span>per maand</span></div>
             </div>
-          </section>
-          <section class="grafiek">
-            <div class="grafiek-kop">
-              <h2>Top 10 streaks</h2>
-              <button class="knop stil klein" type="button" data-actie="streaks-downloaden">CSV</button>
-            </div>
-            <div id="streaks-lijst"></div>
           </section>
           <section class="grafiek">
             <div class="grafiek-kop"><h2>Bronnen</h2></div>
@@ -2439,7 +2441,7 @@
     { icoon: '🗄️', naam: 'Supabase', wat: 'lezers, actief, abonnementen' },
     { icoon: '✍️', naam: 'Kosten', wat: 'met de hand, hieronder' },
     { icoon: '🧾', naam: 'RevenueCat', wat: 'MRR, omzet, proefperiodes', sleutel: 'revenuecat' },
-    { icoon: '📊', naam: 'Google Analytics', wat: 'actieve gebruikers, schermen, landen', sleutel: 'analytics' },
+    { icoon: '📊', naam: 'Google Analytics', wat: 'actieve gebruikers, sessies, landen', sleutel: 'analytics' },
     { icoon: '💰', naam: 'AdMob', wat: 'advertentie-inkomsten', sleutel: 'admob' },
     { icoon: '▶️', naam: 'Google Play', wat: 'Android: downloads en verwijderingen', sleutel: 'play' },
     { icoon: '🍎', naam: 'App Store', wat: 'iOS: downloads', sleutel: 'appstore' },
@@ -2585,13 +2587,49 @@
     return svg;
   }
 
-  function kpi({ icoon, label, waarde, sub, delta, reeks, kleurNaam = '--serie-1', fase }) {
+  /** Delen met `n` 0 vallen weg; het percentage is van alle delen samen. */
+  function verdeelbalk(delen) {
+    const metWaarde = delen.filter((d) => d.n > 0);
+    const som = metWaarde.reduce((x, d) => x + d.n, 0);
+    if (!som) return null;
+    return el('div', {},
+      el('div', { class: 'verdeelbalk', 'aria-hidden': 'true' }, metWaarde.map((d) =>
+        el('span', { style: `flex:${d.n} 1 0;background:var(${d.kleur})`, tekst: getalFmt.format(d.n), title: d.label }))),
+      el('div', { class: 'verdeelbalk-uitleg' }, metWaarde.map((d) => el('span', {},
+        el('i', { style: `background:var(${d.kleur})` }), `${d.label} ${getalFmt.format(d.n)} · `,
+        el('b', { tekst: pctFmt.format(d.n / som) })))));
+  }
+
+  /** De balk en de subregel van de tegel Lezers. Een lezer op beide platformen krijgt een eigen deel. */
+  function lezersVerdeling() {
+    const { lezers, gasten } = staat.perPlatform;
+    const beide = toontIos() && toontAndroid();
+    const perGast = (prefix, totaal) => (beide ? totaal : gasten[prefix + (toontIos() ? 'ios' : 'android')]) || 0;
+    const alleGasten = perGast('', gasten.totaal);
+    // `gelezen` komt uit migratie 14; zonder die migratie staan alle gasten in de balk.
+    const metGelezen = gasten.gelezen != null;
+    const inBalk = metGelezen ? perGast('gelezen_', gasten.gelezen) : alleGasten;
+    return {
+      balk: [
+        { label: '🍎 iOS', n: toontIos() ? lezers.ios - (beide ? lezers.beide : 0) : 0, kleur: '--serie-2' },
+        { label: '🤖 Android', n: toontAndroid() ? lezers.android - (beide ? lezers.beide : 0) : 0, kleur: '--serie-3' },
+        { label: 'Op beide', n: beide ? lezers.beide : 0, kleur: '--serie-4' },
+        { label: metGelezen ? 'Gasten die lezen' : 'Gasten', n: inBalk, kleur: '--serie-1' },
+      ],
+      sub: metGelezen
+        ? `met account · ${getalFmt.format(inBalk)} van ${getalFmt.format(alleGasten)} gasten las minstens 1 hoofdstuk`
+        : 'met account · bij de gasten zitten ook testrobots en eigen tests',
+    };
+  }
+
+  function kpi({ icoon, label, waarde, sub, delta, reeks, kleurNaam = '--serie-1', fase, balk }) {
     return el('div', { class: 'tegel kpi' + (fase ? ' gepland' : '') },
       el('div', { class: 'kpi-kop' },
         el('span', { class: 'icoon', tekst: icoon }),
         el('span', { class: 'label', tekst: label })),
       el('span', { class: 'waarde', tekst: waarde }),
       delta ? el('span', { class: 'delta ' + delta.richting, tekst: delta.tekst }) : null,
+      balk ? verdeelbalk(balk) : null,
       sub ? el('span', { class: 'sub', tekst: sub }) : null,
       fase ? el('span', {}, el('span', { class: 'label-fase', tekst: fase })) : null,
       reeks ? spark(reeks, kleurNaam) : null,
@@ -2639,13 +2677,10 @@
 
       $('#ov-lezers').replaceChildren(
         kpi({ icoon: '👥', label: 'Lezers', waarde: getalFmt.format(totaal),
-          sub: staat.perPlatform
-            ? `🍎 iOS ${getalFmt.format(staat.perPlatform.lezers.ios)} · 🤖 Android ${getalFmt.format(staat.perPlatform.lezers.android)}`
-              + (staat.perPlatform.lezers.beide ? ` (${staat.perPlatform.lezers.beide} op beide)` : '')
-              + (staat.perPlatform.lezers.zonder_spoor ? ` · ${staat.perPlatform.lezers.zonder_spoor} zonder spoor, als Android geteld` : '')
-              + ` · plus ${getalFmt.format(staat.perPlatform.gasten.totaal)} gast(en) (iOS ${getalFmt.format(staat.perPlatform.gasten.ios)}, Android ${getalFmt.format(staat.perPlatform.gasten.android)})`
-            : t.gasten != null ? `accounts · plus ${getalFmt.format(t.gasten)} gast(en)` : 'accounts in totaal',
-          reeks: punten.map((x) => x.totaal) }),
+          ...(staat.perPlatform
+            ? lezersVerdeling()
+            : { sub: t.gasten != null ? `accounts · plus ${getalFmt.format(t.gasten)} gast(en)` : 'accounts in totaal',
+                reeks: punten.map((x) => x.totaal) }) }),
         kpi({ icoon: '✨', label: 'Nieuw', waarde: getalFmt.format(nieuw), sub: p.label, delta: nieuwDelta,
           reeks: punten.map((x) => x.nieuw), kleurNaam: '--serie-2' }),
         kpi({ icoon: '📖', label: actiefWeek ? 'Actief deze week' : 'Actief deze maand',
@@ -2810,17 +2845,20 @@
     for (const r of as?.reeks || []) perDag.set(r.datum, (perDag.get(r.datum) || 0) + r.installaties + (r.herdownloads || 0));
     const reeks = [...perDag.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([datum, installaties]) => ({ datum, installaties }));
     const delen = [];
-    if (pl) delen.push(`Android ${getalFmt.format(pl.totaal.installaties)} (${getalFmt.format(pl.totaal.verwijderingen)} verwijderd)`);
+    if (pl) delen.push(`${getalFmt.format(pl.totaal.verwijderingen)}× verwijderd op Android`);
     else if (toontAndroid()) delen.push('Android: ' + (externReden('play') || 'niet gekoppeld'));
     if (as?.wacht_op_rapport) delen.push('iOS: eerste Apple-rapport komt binnen ~1 dag');
-    else if (as) delen.push(`iOS ${getalFmt.format(as.totaal.installaties + as.totaal.herdownloads)}`
-      + ((PERIODE_DAGEN[staat.periode] || 30) > as.dagen_gemeten ? ` (laatste ${as.dagen_gemeten} dagen)` : ''));
+    else if (as) { if ((PERIODE_DAGEN[staat.periode] || 30) > as.dagen_gemeten) delen.push(`iOS: laatste ${as.dagen_gemeten} dagen`); }
     else if (toontIos()) delen.push('iOS: ' + (externReden('appstore') || 'niet gekoppeld'));
     const laatste = [pl?.laatste_dag, as?.laatste_dag].filter(Boolean).sort()[0];
     return {
       totaal: (pl?.totaal.installaties || 0) + (as ? as.totaal.installaties + as.totaal.herdownloads : 0),
       reeks,
-      sub: delen.join(' · ') + (laatste ? ` · t/m ${kortDatum(laatste)}` : ''),
+      balk: [
+        { label: '🍎 iOS', n: as ? as.totaal.installaties + as.totaal.herdownloads : 0, kleur: '--serie-2' },
+        { label: '🤖 Android', n: pl?.totaal.installaties || 0, kleur: '--serie-3' },
+      ],
+      sub: [...delen, laatste ? `t/m ${kortDatum(laatste)}` : null].filter(Boolean).join(' · '),
       play: pl,
     };
   }
@@ -2838,15 +2876,14 @@
 
     $('#ov-app').replaceChildren(
       dl
-        ? kpi({ icoon: '⬇️', label: 'Downloads', waarde: getalFmt.format(dl.totaal), sub: dl.sub,
-            reeks: dl.reeks.map((x) => x.installaties), kleurNaam: '--serie-2' })
+        ? kpi({ icoon: '⬇️', label: 'Downloads', waarde: getalFmt.format(dl.totaal), sub: dl.sub, balk: dl.balk })
         : kpi({ icoon: '⬇️', label: 'Downloads', waarde: 'Nog niet gekoppeld',
             sub: alleenIos() ? externReden('appstore') : externReden('play'),
             fase: alleenIos() ? 'App Store' : 'Google Play' }),
       pl
-        ? kpi({ icoon: '📱', label: 'Actieve installaties', waarde: getalFmt.format(pl.actieve_installaties),
-            sub: toontIos() ? 'Android-toestellen · Apple geeft dit getal niet via zijn API' : 'toestellen waar Histora nu op staat' })
-        : kpi({ icoon: '📱', label: 'Actieve installaties', waarde: '—',
+        ? kpi({ icoon: '📱', label: 'Nu geïnstalleerd', waarde: getalFmt.format(pl.actieve_installaties),
+            sub: 'Android-toestellen waar de app nog op staat' + (toontIos() ? ' · Apple geeft dit getal niet' : '') })
+        : kpi({ icoon: '📱', label: 'Nu geïnstalleerd', waarde: '—',
             sub: alleenIos() ? 'Apple geeft dit getal niet via zijn API (zie App Store Connect → Analytics)' : 'uit Google Play' }),
       ga
         ? kpi({ icoon: '📊', label: 'Actieve gebruikers', waarde: getalFmt.format(ga.totaal.actief),
@@ -2898,10 +2935,10 @@
     const rangLijst = (items, leeg) => items?.length
       ? el('table', { class: 'lijst' }, el('tbody', {}, items.map((x) => el('tr', {},
           el('td', { tekst: x.naam }),
-          el('td', { class: 'getal', tekst: getalFmt.format(x.n) })))))
+          el('td', { class: 'getal', tekst: getalFmt.format(x.n) }),
+          el('td', { class: 'getal zacht', tekst: pctFmt.format(x.n / items.reduce((som, y) => som + y.n, 0)) })))))
       : el('p', { class: 'leeg-melding', tekst: leeg });
     const gaLeeg = ga ? 'Nog geen gegevens in deze periode.' : 'Komt uit Google Analytics.';
-    $('#ov-schermen').replaceChildren(rangLijst(ga?.schermen, gaLeeg));
     $('#ov-landen').replaceChildren(rangLijst(ga?.landen, gaLeeg));
   }
 
