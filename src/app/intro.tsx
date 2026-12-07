@@ -135,6 +135,7 @@ export default function IntroScreen() {
   }, [stap, index]);
 
   function naarAccount(route: '/signup' | '/login' | '/account-bewaren') {
+    if (gast) void zetGastNaam(naam);
     rondIntroAf(startVerhaal.id);
     if (route === '/login') meetIntroStap(INTRO_AFLOOP.inloggen.stap, INTRO_AFLOOP.inloggen.nummer);
     router.replace(route === '/account-bewaren' ? { pathname: route, params: { bron: 'intro' } } : route);
@@ -375,8 +376,9 @@ export default function IntroScreen() {
           tekst: t((s) => s.intro.later),
           onPress: () => {
             meetIntroStap(INTRO_AFLOOP.later.stap, INTRO_AFLOOP.later.nummer);
-            rondIntroAf(startVerhaal.id);
+            // Eerst de naam (staat meteen lokaal), anders stuurt de auth-poort naar `/kies-naam`.
             void zetGastNaam(naam);
+            rondIntroAf(startVerhaal.id);
             router.replace('/intro-pro');
           },
         };

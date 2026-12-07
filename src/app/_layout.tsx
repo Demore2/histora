@@ -240,9 +240,11 @@ function AuthPoort() {
     } else if (gast && !introGezien && segments[0] !== 'intro') {
       // App gesloten midden in de intro: daar verder, niet op een Home zonder naam of eerste verhaal.
       router.replace('/intro');
-    } else if (user && afrondenOpen && !opAuthScherm && segments[0] !== 'intro-pro' && segments[0] !== 'account-bewaren') {
+    } else if (user && afrondenOpen && !opAuthScherm && segments[0] !== 'intro-pro' && segments[0] !== 'account-bewaren' && (segments[0] as string) !== 'kies-naam') {
       // De intro is af maar het Pro-aanbod kwam nooit in beeld (app gesloten tussen account en
       // aanbod). Zonder dit blijft `afrondenOpen` voorgoed staan, en wachten de advertenties erop.
+      // Niet vanaf `/kies-naam`: zonder naam stuurt de regel hierboven meteen terug, en die lus liet de
+      // app crashen (2026-12-07). Dat scherm gaat na het opslaan zelf naar het aanbod.
       router.replace('/intro-pro');
     }
   }, [user, profiel, isLoading, navigatieKlaar, onboardingKlaar, introGezien, afrondenOpen, segments]);

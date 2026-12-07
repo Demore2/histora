@@ -220,7 +220,10 @@ export async function startAlsGast(): Promise<boolean> {
  */
 export async function zetGastNaam(naam: string): Promise<void> {
   const schoon = naam.trim();
-  if (!schoon || !isGast(useAuthStore.getState().user)) return;
+  const { user, profiel } = useAuthStore.getState();
+  if (!user || !schoon || !isGast(user)) return;
+  // Meteen lokaal, vóór het netwerk: de auth-poort kijkt direct of er een naam is.
+  useAuthStore.getState().setUser({ ...user, user_metadata: { ...user.user_metadata, username: schoon } }, profiel);
   const { data, error } = await supabase.auth.updateUser({ data: { username: schoon } });
   if (error) {
     console.warn('[auth] gastnaam zetten mislukt:', error.message);
