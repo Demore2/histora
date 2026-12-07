@@ -106,6 +106,27 @@ export const valVanConstantinopel: Verhaal = {
       ],
     },
   ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 4,
+      titel: { en: 'Vlad: The Hostage Who Fought the Sultan', nl: 'Vlad: de gijzelaar die tegen de sultan vocht' },
+      persoon: {
+        naam: 'Vlad the Impaler',
+        afbeelding: CHARACTER_IMAGES['vlad-the-impaler'],
+        verhaalId: 'vlad-the-impaler',
+        kaart: {
+          rol: { en: 'Prince of Wallachia, about 1431-1477', nl: 'Vorst van Walachije, ca. 1431-1477' },
+          tekst: { en: 'Vlad III of Wallachia spent part of his youth as a hostage at the Ottoman court, and later fought the sultan who took Constantinople. He was feared for impaling his enemies. His reputation inspired the name of Bram Stoker\'s Dracula.', nl: 'Vlad III van Walachije bracht een deel van zijn jeugd door als gijzelaar aan het Ottomaanse hof en vocht later tegen de sultan die Constantinopel innam. Hij werd gevreesd omdat hij zijn vijanden liet spietsen. Zijn reputatie inspireerde de naam van Bram Stokers Dracula.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Vlad was not at the siege of Constantinople in 1453. His link to those events is different. As a boy he was sent, with his younger brother Radu, to the court of Sultan Murad II as a hostage, to guarantee that their father, Vlad Dracul, ruler of Wallachia, stayed loyal. They were there from 1442 until about 1448, and learned Ottoman customs and Turkish. Radu grew close to Murad\'s son Mehmed, the future conqueror of Constantinople, while Vlad came to hate his captors.', nl: 'Vlad was in 1453 niet bij het beleg van Constantinopel. Zijn band met die gebeurtenissen is anders. Als jongen werd hij samen met zijn jongere broer Radu als gijzelaar naar het hof van sultan Murad II gestuurd, als garantie dat hun vader, Vlad Dracul, heerser van Walachije, trouw bleef. Ze waren daar van 1442 tot ongeveer 1448 en leerden Ottomaanse gebruiken en Turks. Radu raakte bevriend met Murads zoon Mehmed, de latere veroveraar van Constantinopel, terwijl Vlad zijn bewakers ging haten.' } },
+        { type: 'tekst', inhoud: { en: 'When Vlad ruled Wallachia, from 1456 to 1462 and briefly again in 1476, he stopped paying tribute to the Ottomans. In 1462 he raided Ottoman lands south of the Danube, and Mehmed II marched north with a large army. Vlad attacked the Ottoman camp at night, in an attempt to kill the sultan, and failed. Mehmed withdrew, and replaced Vlad with his own friend Radu.', nl: 'Toen Vlad over Walachije regeerde, van 1456 tot 1462 en kort opnieuw in 1476, hield hij op met het betalen van schatting aan de Ottomanen. In 1462 viel hij Ottomaans gebied ten zuiden van de Donau aan, en Mehmed II trok met een groot leger naar het noorden. Vlad viel \'s nachts het Ottomaanse kamp aan, in een poging de sultan te doden, en faalde. Mehmed trok zich terug en verving Vlad door zijn eigen vriend Radu.' } },
+        { type: 'tekst', inhoud: { en: 'Reports say that Vlad impaled many thousands of people, and that Mehmed turned back when he saw a "forest of the impaled". These accounts come largely from his enemies, and the numbers are probably exaggerated. He was killed in battle around the end of 1476.', nl: 'Berichten zeggen dat Vlad vele duizenden mensen liet spietsen en dat Mehmed omkeerde toen hij een "woud van gespietsten" zag. Deze verhalen komen grotendeels van zijn vijanden, en de aantallen zijn waarschijnlijk overdreven. Hij sneuvelde in een gevecht rond het einde van 1476.' } },
+      ],
+    },
+  ],
 };
 
 export const zwarteDood: Verhaal = {

@@ -1,4 +1,4 @@
-// Zet de quizvragen van de events (Franse Revolutie + Oudheid) in story_quizzes. Voegt toe en
+// Zet de quizvragen van de events (Franse Revolutie + Oudheid + Middeleeuwen) in story_quizzes. Voegt toe en
 // verplaatst vier oude Rome-vragen (zie OUD_ROME); niets wordt verwijderd;
 // opnieuw draaien verdubbelt niets. story_catalog pas bij livegang (npm run sync:verhaalcatalogus):
 // anders raadt de push events aan die nog niet in de live app staan.
@@ -8,6 +8,7 @@ import { maakSupabase } from '../interactief-hulp.mjs';
 const SETS = {
   'french-revolution': 'french-revolution', 'rome-rise-hoofdstuk-5-8': 'rome-rise', 'the-pyramids': 'the-pyramids',
   'rise-of-greece': 'rise-of-greece', 'kalinga-war': 'kalinga-war', 'great-wall-of-china': 'great-wall-of-china',
+  'charlemagnes-empire': 'charlemagnes-empire', 'battle-of-hastings': 'battle-of-hastings', 'the-crusades': 'the-crusades', 'the-mongol-empire': 'the-mongol-empire', 'malis-golden-age': 'malis-golden-age', 'hundred-years-war': 'hundred-years-war', 'the-printing-press': 'the-printing-press',
 };
 const rijen = Object.entries(SETS).flatMap(([bestand, story_id]) =>
   JSON.parse(fs.readFileSync(new URL(`./quizvragen/${bestand}.json`, import.meta.url), 'utf8')).nieuw.map((q) => ({

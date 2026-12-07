@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "In what year was Temüjin proclaimed Genghis Khan?",
+      "options": [
+        "1162",
+        "1206",
+        "1227",
+        "1260"
+      ],
+      "explanation": "At a great assembly in 1206 the chiefs of the steppe proclaimed him ruler of all the Mongols.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk jaar werd Temüjin uitgeroepen tot Genghis Khan?",
+          "options": [
+            "1162",
+            "1206",
+            "1227",
+            "1260"
+          ],
+          "explanation": "Op een grote vergadering in 1206 riepen de stamhoofden van de steppe hem uit tot heerser van alle Mongolen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How did Genghis Khan organise his army?",
+      "options": [
+        "By clan only",
+        "In units of ten, a hundred, a thousand and ten thousand",
+        "Mostly with foot soldiers",
+        "With paid foreign knights"
+      ],
+      "explanation": "The decimal system mixed men from different tribes and promoted commanders by merit.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe organiseerde Genghis Khan zijn leger?",
+          "options": [
+            "Alleen per clan",
+            "In eenheden van tien, honderd, duizend en tienduizend",
+            "Vooral met voetsoldaten",
+            "Met betaalde buitenlandse ridders"
+          ],
+          "explanation": "Het decimale stelsel mengde mannen uit verschillende stammen en bevorderde bevelhebbers op verdienste."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What started the Mongol war against the Khwarazmian empire?",
+      "options": [
+        "A marriage dispute",
+        "A seized trade caravan and a murdered envoy",
+        "A religious council",
+        "A lost chess game"
+      ],
+      "explanation": "The governor of Otrar seized a Mongol caravan in 1218, and the shah refused to give justice.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat begon de Mongoolse oorlog tegen het Khwarazmische rijk?",
+          "options": [
+            "Een huwelijksruzie",
+            "Een in beslag genomen handelskaravaan en een vermoorde gezant",
+            "Een kerkelijk concilie",
+            "Een verloren schaakspel"
+          ],
+          "explanation": "De gouverneur van Otrar nam in 1218 een Mongoolse karavaan in beslag, en de sjah weigerde gerechtigheid."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which army stopped the Mongols at Ain Jalut in 1260?",
+      "options": [
+        "The Mamluks of Egypt",
+        "The Byzantines",
+        "The Crusaders",
+        "The Song dynasty"
+      ],
+      "explanation": "The Mamluk army won the first major defeat of the Mongols in open battle.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk leger hield de Mongolen in 1260 bij Ain Jalut tegen?",
+          "options": [
+            "De Mammelukken van Egypte",
+            "De Byzantijnen",
+            "De kruisvaarders",
+            "De Song-dynastie"
+          ],
+          "explanation": "Het mammelukse leger bracht de Mongolen hun eerste grote nederlaag in open veldslag toe."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What was the \"Pax Mongolica\"?",
+      "options": [
+        "A peace treaty with Japan",
+        "A period of safer trade across Asia",
+        "A Mongol law code",
+        "A famous battle"
+      ],
+      "explanation": "The Mongols protected the roads, which made travel and trade between China, Persia and Europe safer.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de \"Pax Mongolica\"?",
+          "options": [
+            "Een vredesverdrag met Japan",
+            "Een periode van veiliger handel door Azië",
+            "Een Mongools wetboek",
+            "Een beroemde slag"
+          ],
+          "explanation": "De Mongolen beschermden de wegen, waardoor reizen en handel tussen China, Perzië en Europa veiliger werden."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Where did Pope Urban II call for the First Crusade?",
+      "options": [
+        "Rome",
+        "Clermont",
+        "Jerusalem",
+        "Constantinople"
+      ],
+      "explanation": "He spoke at the end of a church council at Clermont in France in November 1095.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar riep paus Urbanus II op tot de Eerste Kruistocht?",
+          "options": [
+            "Rome",
+            "Clermont",
+            "Jeruzalem",
+            "Constantinopel"
+          ],
+          "explanation": "Hij sprak aan het einde van een kerkelijk concilie in Clermont in Frankrijk in november 1095."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "In which year did the crusaders storm Jerusalem?",
+      "options": [
+        "1071",
+        "1099",
+        "1187",
+        "1204"
+      ],
+      "explanation": "On 15 July 1099 the crusaders broke into the city, and many of its Muslim and Jewish inhabitants were killed.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk jaar bestormden de kruisvaarders Jeruzalem?",
+          "options": [
+            "1071",
+            "1099",
+            "1187",
+            "1204"
+          ],
+          "explanation": "Op 15 juli 1099 braken de kruisvaarders de stad binnen, en veel van haar islamitische en joodse inwoners werden gedood."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What happened at Hattin in 1187?",
+      "options": [
+        "Saladin destroyed a crusader army",
+        "Richard won a great battle",
+        "Jerusalem was founded",
+        "The Mongols arrived"
+      ],
+      "explanation": "The crusader army, thirsty and surrounded, was wiped out. Jerusalem surrendered to Saladin three months later.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1187 bij Hattin?",
+          "options": [
+            "Saladin vernietigde een kruisvaardersleger",
+            "Richard won een grote slag",
+            "Jeruzalem werd gesticht",
+            "De Mongolen kwamen aan"
+          ],
+          "explanation": "Het kruisvaardersleger, dorstig en omsingeld, werd weggevaagd. Drie maanden later gaf Jeruzalem zich over aan Saladin."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Did Richard the Lionheart take Jerusalem?",
+      "options": [
+        "Yes, in 1191",
+        "Yes, in 1192",
+        "No, he agreed a truce",
+        "No, he never went east"
+      ],
+      "explanation": "He turned back twice and in 1192 agreed a truce with Saladin that left the city in Muslim hands.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Nam Richard Leeuwenhart Jeruzalem in?",
+          "options": [
+            "Ja, in 1191",
+            "Ja, in 1192",
+            "Nee, hij sloot een wapenstilstand",
+            "Nee, hij ging nooit naar het Oosten"
+          ],
+          "explanation": "Hij keerde twee keer terug en sloot in 1192 een wapenstilstand met Saladin die de stad in islamitische handen liet."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which Christian city did the Fourth Crusade attack in 1204?",
+      "options": [
+        "Constantinople",
+        "Rome",
+        "Antioch",
+        "Paris"
+      ],
+      "explanation": "The crusaders took and plundered Constantinople, which deepened the split between Eastern and Western Christians.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke christelijke stad viel de Vierde Kruistocht in 1204 aan?",
+          "options": [
+            "Constantinopel",
+            "Rome",
+            "Antiochië",
+            "Parijs"
+          ],
+          "explanation": "De kruisvaarders namen Constantinopel in en plunderden het, wat de breuk tussen oosterse en westerse christenen verdiepte."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who ruled the Franks together with Charlemagne until 771?",
+      "options": [
+        "Pepin the Short",
+        "Carloman",
+        "Louis the Pious",
+        "Widukind"
+      ],
+      "explanation": "His brother Carloman shared the kingdom after Pepin's death in 768. When Carloman died in 771, Charles became sole king.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie regeerde tot 771 samen met Karel de Grote over de Franken?",
+          "options": [
+            "Pepijn de Korte",
+            "Karloman",
+            "Lodewijk de Vrome",
+            "Widukind"
+          ],
+          "explanation": "Zijn broer Karloman deelde het koninkrijk na Pepijns dood in 768. Toen Karloman in 771 stierf, werd Karel enige koning."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who ambushed the rear of Charlemagne's army at Roncesvalles in 778?",
+      "options": [
+        "Basques",
+        "Saxons",
+        "Lombards",
+        "Byzantines"
+      ],
+      "explanation": "The attackers were Basques. Later legends, such as the Song of Roland, turned them into Muslim enemies.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie overviel in 778 bij Roncevaux de achterhoede van het leger van Karel de Grote?",
+          "options": [
+            "Basken",
+            "Saksen",
+            "Longobarden",
+            "Byzantijnen"
+          ],
+          "explanation": "De aanvallers waren Basken. Latere legenden, zoals het Roelantslied, maakten er islamitische vijanden van."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where was Charlemagne crowned emperor on Christmas Day 800?",
+      "options": [
+        "Aachen",
+        "Paris",
+        "Rome",
+        "Constantinople"
+      ],
+      "explanation": "Pope Leo III crowned him in St Peter's in Rome, the first emperor in the West for over three centuries.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar werd Karel de Grote op eerste kerstdag 800 tot keizer gekroond?",
+          "options": [
+            "Aken",
+            "Parijs",
+            "Rome",
+            "Constantinopel"
+          ],
+          "explanation": "Paus Leo III kroonde hem in de Sint-Pieter in Rome, de eerste keizer in het Westen in meer dan drie eeuwen."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What was the name of the clear script developed at Charlemagne's court?",
+      "options": [
+        "Runes",
+        "Carolingian minuscule",
+        "Cuneiform",
+        "Gothic capitals"
+      ],
+      "explanation": "The Carolingian minuscule is the ancestor of our small letters.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heet het duidelijke schrift dat aan het hof van Karel de Grote werd ontwikkeld?",
+          "options": [
+            "Runen",
+            "Karolingische minuskel",
+            "Spijkerschrift",
+            "Gotische hoofdletters"
+          ],
+          "explanation": "De Karolingische minuskel is de voorouder van onze kleine letters."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which treaty split Charlemagne's empire into three parts in 843?",
+      "options": [
+        "Treaty of Verdun",
+        "Treaty of Troyes",
+        "Treaty of Paris",
+        "Treaty of Tours"
+      ],
+      "explanation": "The Treaty of Verdun divided the empire among his three grandsons, laying the base for France and Germany.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk verdrag splitste het rijk van Karel de Grote in 843 in drie delen?",
+          "options": [
+            "Verdrag van Verdun",
+            "Verdrag van Troyes",
+            "Verdrag van Parijs",
+            "Verdrag van Tours"
+          ],
+          "explanation": "Het Verdrag van Verdun verdeelde het rijk onder zijn drie kleinzoons en legde de basis voor Frankrijk en Duitsland."
+        }
+      }
+    }
+  ]
+}

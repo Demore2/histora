@@ -45,7 +45,7 @@ const STIJL =
  */
 const STIJL_C =
   'Luxury illustrated history book plate, fine ink linework with rich gouache colour, elegant composition, warm paper tones, highly detailed. No text, no lettering, no watermark.';
-const STIJL_C_PREFIXEN = ['french-revolution', 'robespierre', 'rome-rise-9', 'rome-rise-10', 'rome-rise-11', 'rome-rise-12', 'the-pyramids', 'rise-of-greece', 'kalinga-war', 'great-wall-of-china'];
+const STIJL_C_PREFIXEN = ['french-revolution', 'robespierre', 'rome-rise-9', 'rome-rise-10', 'rome-rise-11', 'rome-rise-12', 'the-pyramids', 'rise-of-greece', 'kalinga-war', 'great-wall-of-china', 'charlemagnes-empire', 'battle-of-hastings', 'the-crusades', 'the-mongol-empire', 'malis-golden-age', 'hundred-years-war', 'the-printing-press'];
 const stijlVoor = (id) => (STIJL_C_PREFIXEN.some((p) => id === p || id.startsWith(`${p}-`)) ? STIJL_C : STIJL);
 
 /**
@@ -534,6 +534,76 @@ const scenePrompts = {
     'Han dynasty frontier around 100 BC: a rammed-earth wall and beacon tower in the Gobi desert near Dunhuang, soldiers in red-brown tunics with lamellar armour and halberds on guard, a camel caravan of Silk Road merchants in long robes passing through a gate, sand and blue sky.',
   'great-wall-of-china-5':
     'The Great Wall of China in the Ming dynasty around 1600: a grey brick and stone wall with crenellated battlements and square watchtowers climbing over steep green mountain ridges in autumn, Ming soldiers in red coats and iron helmets with banners on top, a signal fire smoke, misty sunrise.',
+
+  // Middeleeuwen als events (2026-12-07), stijl C
+  'charlemagnes-empire-1':
+    'Two young Frankish kings in fur-trimmed cloaks and simple crowns standing before a timber royal hall in the 8th century, nobles with long moustaches and round shields gathered around them, rolling green countryside, Carolingian era 768 AD.',
+  'charlemagnes-empire-2':
+    'Frankish cavalry in mail shirts and simple conical helmets with round shields riding in a long column through a narrow wooded Pyrenean mountain pass in autumn, banners flying, rocky slopes, no castles, 8th century.',
+  'charlemagnes-empire-3':
+    'A king in a long tunic kneeling before an altar in a vast Roman basilica while a pope in a gold cope places a crown on his head, candlelit mosaics, a crowd of Frankish nobles and Roman clergy watching, Christmas morning, 800 AD.',
+  'charlemagnes-empire-4':
+    'A bright scriptorium in a Carolingian palace, monks in brown robes copying manuscripts with quill pens at sloped desks, a tall scholar presenting a book to a bearded king in a simple tunic, arched stone windows, 800 AD.',
+  'charlemagnes-empire-5':
+    'A solemn funeral procession of clergy with crosses and lanterns carrying a body into a round stone palace chapel with a dome and bronze doors in winter snow, mourning nobles, Aachen, January 814.',
+  'battle-of-hastings-1':
+    'An old pale king lying on a canopied bed in a timber and stone royal hall at Westminster, a tall nobleman in a red cloak kneeling at his side, bishops and nobles standing in the shadows, candles, January 1066, Anglo-Saxon England.',
+  'battle-of-hastings-2':
+    'A fleet of Viking longships with striped sails and dragon prows landing on an English riverbank under a grey sky, warriors with round shields wading ashore, a green plain and a distant town, September 1066.',
+  'battle-of-hastings-3':
+    'A Norman invasion camp on a flat English shingle beach, men raising a simple wooden palisade fort with a small wooden tower on an earth mound, 11th century Norman soldiers in knee-length mail hauberks, conical nasal helmets and kite-shaped shields, no plate armour, wooden clinker-built ships with a single square sail drawn up on the shore, a papal banner on a lance, grey autumn morning, 1066.',
+  'battle-of-hastings-4':
+    'The Battle of Hastings in 1066: on a grassy ridge a dense wall of English housecarls with large round and kite shields and long two-handed axes, Norman horsemen in knee-length mail hauberks and conical nasal helmets with kite shields charging uphill, a dragon banner of Wessex, arrows in the air, dust, 11th century armour only, no plate armour, no gore.',
+  'battle-of-hastings-5':
+    'A simple early Norman motte-and-bailey castle: a small steep earth mound topped by a square wooden tower and a wooden palisade, English labourers digging a ditch and carrying timber under the watch of Norman soldiers in mail hauberks, a thatched wattle-and-daub village below, misty morning, 1067, no stone walls.',
+  'the-crusades-1':
+    'A pope in red and gold robes speaking from a raised wooden platform in an open field before a huge crowd of knights, peasants and clergy, many raising their hands, banners and tents, a cathedral town behind, late November 1095.',
+  'the-crusades-2':
+    'Crusader soldiers in mail with cross-marked surcoats and a wooden siege tower rolled against the stone walls of Jerusalem, a golden domed shrine visible inside the walls, defenders on the ramparts, dust and summer sun, July 1099.',
+  'the-crusades-3':
+    'A dry rocky hilltop with twin peaks in the Galilee under a blazing sun, exhausted crusader knights in mail resting on the slope, a vast Muslim army of horse archers in turbans surrounding them on the plain, smoke from burning scrub, 1187.',
+  'the-crusades-4':
+    'A medieval siege of the coastal city of Acre, crusader tents and siege engines in front of high sea walls, ships in the harbour, a tall bearded king in a red surcoat with golden lions directing his men, sun-bleached beach, 1191.',
+  'the-crusades-5':
+    'The fall of Acre in 1291: Mamluk soldiers with banners and wooden siege engines assaulting the walls of a crusader harbour fortress, small single-masted medieval galleys and round cog ships with one square sail leaving the port, smoke rising from the towers, golden sunset over the Mediterranean.',
+  'the-mongol-empire-1':
+    'A young boy in a sheepskin coat with a small bow standing before a round white felt yurt (ger) with a domed roof, a smoke hole and a painted wooden door, on a vast windswept grassland, a mother and small children beside a cooking fire, herds of horses, distant mountains, 12th century Mongolia.',
+  'the-mongol-empire-2':
+    'Mongol horse archers in lamellar armour and fur-trimmed caps riding at full gallop across a green steppe, drawing composite bows, spare horses running alongside, standards with yak-tail tufts, dust and big sky.',
+  'the-mongol-empire-3':
+    'A great walled Central Asian city with blue-tiled domes and minarets besieged by Mongol cavalry, catapults hurling stones, smoke over the walls, a Mongol commander on a hill watching, 1220.',
+  'the-mongol-empire-4':
+    'A Mongol army of horse archers in fur-trimmed caps and lamellar armour crossing a frozen river in a snowy Russian landscape, shaggy steppe ponies, a burning wooden stockade town with log walls and small wooden churches in the distance, 13th century, winter 1237.',
+  'the-mongol-empire-5':
+    'A busy caravan route through a Central Asian oasis town, camels laden with silk bales and spices, merchants in various robes, a Mongol officer inspecting a travel tablet, mud-brick towers and a bazaar, warm afternoon light, 13th century.',
+  'malis-golden-age-1':
+    'A West African warrior king with a bow and quiver standing on a rocky ridge above the Niger River floodplain at dawn, warriors in cotton tunics with spears and shields gathered behind him, savanna trees and red earth, 13th century.',
+  'malis-golden-age-2':
+    'A long camel caravan crossing golden Saharan dunes toward a distant oasis, camels loaded with large slabs of rock salt, drivers in indigo-blue robes and turbans walking beside them, hot haze, 14th century.',
+  'malis-golden-age-3':
+    'A magnificent West African ruler in white and gold robes on a horse at the head of a huge procession crossing the desert, hundreds of attendants carrying gold staves, camels loaded with chests, red banners, distant pyramids of Giza, 1324.',
+  'malis-golden-age-4':
+    'The mud-brick Great Mosque of Timbuktu with wooden beams projecting from its tall earthen walls, scholars in white robes and turbans reading manuscripts in the courtyard, traders and camels in the sandy street, warm golden light, 14th century.',
+  'malis-golden-age-5':
+    'A traveller in a turban on a camel arriving at a royal court in a West African capital, a seated king under a large canopy with gold-ornamented guards holding spears, thatched and mud-brick buildings, ceremonial drums, 1352.',
+  'hundred-years-war-1':
+    'A medieval English king in a crown and a blue-and-gold surcoat with lilies and lions standing before French nobles in a stone hall, a map table and a sealed charter between them, banners of England and France, candlelight, 1337.',
+  'hundred-years-war-2':
+    'English longbowmen in a line on a rainy field loosing a dense cloud of arrows at charging French knights in plate and mail with bright heraldic surcoats, Genoese crossbowmen falling back in disarray, muddy ground, banners, 1346.',
+  'hundred-years-war-3':
+    'A muddy field between two woods under a grey autumn sky, exhausted English archers with wooden stakes and longbows in front of a small army, a heavy mass of French knights in plate armour struggling through the churned mud, banners, 1415.',
+  'hundred-years-war-4':
+    'A young woman in plain white plate armour on horseback with a white standard, riding at the head of French soldiers past the walls of a besieged city on the Loire, townspeople cheering from the gates, English wooden forts in the background, spring 1429.',
+  'hundred-years-war-5':
+    'French artillery of the 1450s: short bronze bombards and cannon mounted on heavy wooden beds behind earthen ramparts and wooden stakes, firing at a fortified camp, gunners in padded jackets and sallet helmets, gun smoke, banners with fleurs-de-lis, a river, summer afternoon, Castillon 1453, no spoked-wheel field guns.',
+  'the-printing-press-1':
+    'A medieval monastery scriptorium, a monk in a brown habit copying a large manuscript with a quill at a sloped desk by a window, shelves of chained books, inkwells and parchment, soft light, 15th century.',
+  'the-printing-press-2':
+    'Inside the cramped 15th century workshop of a goldsmith turned printer in Mainz, a craftsman in a leather apron at a wooden bench carefully holding a small hand type mould and tiny cast metal letters, small wooden type cases with compartments, a simple wooden screw press with a long lever in the background, warm firelight, no modern machinery.',
+  'the-printing-press-3':
+    'A drawn illustration of a heavy 15th century printed Bible lying open on a wooden lectern in a workshop, two dense columns of black gothic blackletter text with a hand-painted red and blue initial letter and a gilded border, a printer in a leather apron admiring a freshly printed sheet beside it, sheets hung to dry on lines, flat illustrated book plate look, not a photograph.',
+  'the-printing-press-4':
+    'A busy late 15th century print shop: in the centre a big wooden screw press with a long lever bar and a pressman pulling the lever, compositors picking type from wooden cases, apprentices hanging printed sheets to dry, stacks of paper, arched windows, warm light, 1490.',
 };
 
 function loadTokenFromEnvFile() {

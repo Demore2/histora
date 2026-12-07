@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who was crowned king of England on 6 January 1066?",
+      "options": [
+        "William of Normandy",
+        "Harald Hardrada",
+        "Harold Godwinson",
+        "Edgar the Ætheling"
+      ],
+      "explanation": "The Witan chose Harold Godwinson, earl of Wessex, and he was crowned the day after Edward the Confessor died.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie werd op 6 januari 1066 tot koning van Engeland gekroond?",
+          "options": [
+            "Willem van Normandië",
+            "Harald Hardrada",
+            "Harold Godwinson",
+            "Edgar de Ætheling"
+          ],
+          "explanation": "De Witan koos Harold Godwinson, graaf van Wessex, en hij werd gekroond de dag nadat Eduard de Belijder stierf."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which battle did Harold win just before William landed?",
+      "options": [
+        "Fulford",
+        "Stamford Bridge",
+        "Pevensey",
+        "Val-ès-Dunes"
+      ],
+      "explanation": "On 25 September Harold beat the Norwegians at Stamford Bridge. William landed at Pevensey three days later.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke slag won Harold vlak voordat Willem landde?",
+          "options": [
+            "Fulford",
+            "Stamford Bridge",
+            "Pevensey",
+            "Val-ès-Dunes"
+          ],
+          "explanation": "Op 25 september versloeg Harold de Noren bij Stamford Bridge. Drie dagen later landde Willem bij Pevensey."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "How did the English soldiers fight at Hastings?",
+      "options": [
+        "On horseback",
+        "From ships",
+        "In a shield wall on foot",
+        "With cannons"
+      ],
+      "explanation": "The English stood on a ridge in a tight shield wall, while the Normans attacked with archers, infantry and cavalry.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe vochten de Engelse soldaten bij Hastings?",
+          "options": [
+            "Te paard",
+            "Vanaf schepen",
+            "In een schildmuur te voet",
+            "Met kanonnen"
+          ],
+          "explanation": "De Engelsen stonden op een heuvelrug in een dichte schildmuur, terwijl de Normandiërs aanvielen met boogschutters, voetvolk en ruiters."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What do we really know about the arrow in Harold's eye?",
+      "options": [
+        "It is a legend, not proven",
+        "It is proven by his skeleton",
+        "William shot it",
+        "It is in every early account"
+      ],
+      "explanation": "The earliest accounts do not mention an arrow, and one says four knights killed Harold. We do not know how he died.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat weten we echt over de pijl in Harolds oog?",
+          "options": [
+            "Het is een legende, niet bewezen",
+            "Het is bewezen door zijn skelet",
+            "Willem schoot hem af",
+            "Het staat in elk vroeg verslag"
+          ],
+          "explanation": "De vroegste verslagen noemen geen pijl, en een ervan zegt dat vier ridders Harold doodden. We weten niet hoe hij stierf."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What was Domesday Book?",
+      "options": [
+        "A law code",
+        "A survey of land and wealth in England",
+        "A Norman prayer book",
+        "A war diary"
+      ],
+      "explanation": "In 1086 royal officials recorded who held which land in England and what it was worth.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was het Domesday Book?",
+          "options": [
+            "Een wetboek",
+            "Een overzicht van land en rijkdom in Engeland",
+            "Een Normandisch gebedenboek",
+            "Een oorlogsdagboek"
+          ],
+          "explanation": "In 1086 legden koninklijke ambtenaren vast wie welk land in Engeland had en wat het waard was."
+        }
+      }
+    }
+  ]
+}

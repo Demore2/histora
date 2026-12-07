@@ -81,6 +81,13 @@ import greatWallOfChinaNl from './nl/great-wall-of-china';
 import kalingaWarNl from './nl/kalinga-war';
 import riseOfGreeceNl from './nl/rise-of-greece';
 import thePyramidsNl from './nl/the-pyramids';
+import charlemagnesEmpireNl from './nl/charlemagnes-empire';
+import battleOfHastingsNl from './nl/battle-of-hastings';
+import theCrusadesNl from './nl/the-crusades';
+import theMongolEmpireNl from './nl/the-mongol-empire';
+import malisGoldenAgeNl from './nl/malis-golden-age';
+import hundredYearsWarNl from './nl/hundred-years-war';
+import thePrintingPressNl from './nl/the-printing-press';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -170,6 +177,13 @@ const NL: Record<string, Vertaaltabel> = {
   'kalinga-war': kalingaWarNl,
   'rise-of-greece': riseOfGreeceNl,
   'the-pyramids': thePyramidsNl,
+  'charlemagnes-empire': charlemagnesEmpireNl,
+  'battle-of-hastings': battleOfHastingsNl,
+  'the-crusades': theCrusadesNl,
+  'the-mongol-empire': theMongolEmpireNl,
+  'malis-golden-age': malisGoldenAgeNl,
+  'hundred-years-war': hundredYearsWarNl,
+  'the-printing-press': thePrintingPressNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

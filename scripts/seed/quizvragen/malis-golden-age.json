@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who founded the Mali Empire?",
+      "options": [
+        "Mansa Musa",
+        "Sundiata Keita",
+        "Sunni Ali",
+        "Sumanguru"
+      ],
+      "explanation": "Sundiata Keita defeated Sumanguru at Kirina around 1235 and became the first great mansa.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie stichtte het Maliërijk?",
+          "options": [
+            "Mansa Musa",
+            "Sundiata Keita",
+            "Sunni Ali",
+            "Sumanguru"
+          ],
+          "explanation": "Sundiata Keita versloeg Sumanguru rond 1235 bij Kirina en werd de eerste grote mansa."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did the caravans carry north across the Sahara?",
+      "options": [
+        "Gold",
+        "Salt",
+        "Paper",
+        "Spices only"
+      ],
+      "explanation": "Gold went north from West Africa, and salt from desert mines such as Taghaza went south.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat brachten de karavanen naar het noorden door de Sahara?",
+          "options": [
+            "Goud",
+            "Zout",
+            "Papier",
+            "Alleen specerijen"
+          ],
+          "explanation": "Goud ging vanuit West-Afrika naar het noorden, en zout uit woestijnmijnen als Taghaza ging naar het zuiden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where was Mansa Musa travelling in 1324?",
+      "options": [
+        "Mecca",
+        "Lisbon",
+        "Constantinople",
+        "Baghdad"
+      ],
+      "explanation": "He went on the hajj, the pilgrimage to Mecca, and stayed in Cairo on the way.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar reisde Mansa Musa in 1324 naartoe?",
+          "options": [
+            "Mekka",
+            "Lissabon",
+            "Constantinopel",
+            "Bagdad"
+          ],
+          "explanation": "Hij maakte de hadj, de bedevaart naar Mekka, en verbleef onderweg in Caïro."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What is true about the Timbuktu manuscripts?",
+      "options": [
+        "None survive",
+        "Hundreds of thousands survive",
+        "They are all in Paris",
+        "They are all written in Latin"
+      ],
+      "explanation": "Hundreds of thousands of manuscripts survive in Mali, and most were saved from the 2013 occupation.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat klopt er over de manuscripten van Timboektoe?",
+          "options": [
+            "Er is er geen bewaard",
+            "Honderdduizenden zijn bewaard",
+            "Ze zijn allemaal in Parijs",
+            "Ze zijn allemaal in het Latijn geschreven"
+          ],
+          "explanation": "Honderdduizenden manuscripten zijn in Mali bewaard gebleven, en de meeste werden tijdens de bezetting van 2013 gered."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which empire took Timbuktu in 1468?",
+      "options": [
+        "Songhai",
+        "Ghana",
+        "Ottoman",
+        "Portugal"
+      ],
+      "explanation": "Sunni Ali of Songhai took Timbuktu and built a bigger empire along the Niger.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk rijk nam Timboektoe in 1468 in?",
+          "options": [
+            "Songhai",
+            "Ghana",
+            "Ottomaans",
+            "Portugal"
+          ],
+          "explanation": "Sunni Ali van Songhai nam Timboektoe in en bouwde een groter rijk langs de Niger."
+        }
+      }
+    }
+  ]
+}

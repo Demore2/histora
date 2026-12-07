@@ -1,0 +1,100 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Where was movable metal type printing first used for books?",
+      "options": [
+        "Only in Europe",
+        "Korea, long before Gutenberg",
+        "Egypt",
+        "India"
+      ],
+      "explanation": "The Korean Jikji of 1377 is the oldest surviving book printed with movable metal type.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar werd drukken met losse metalen letters het eerst voor boeken gebruikt?",
+          "options": [
+            "Alleen in Europa",
+            "Korea, lang vóór Gutenberg",
+            "Egypte",
+            "India"
+          ],
+          "explanation": "De Koreaanse Jikji van 1377 is het oudste bewaarde boek gedrukt met losse metalen letters."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was Gutenberg's trade before printing?",
+      "options": [
+        "Goldsmith",
+        "Monk",
+        "Soldier",
+        "Farmer"
+      ],
+      "explanation": "As a goldsmith he knew how to work metal precisely, which helped him make type.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was Gutenbergs beroep vóór het drukken?",
+          "options": [
+            "Goudsmid",
+            "Monnik",
+            "Soldaat",
+            "Boer"
+          ],
+          "explanation": "Als goudsmid wist hij hoe hij metaal nauwkeurig kon bewerken, wat hem hielp letters te maken."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Who sued Gutenberg in 1455 and took over his workshop?",
+      "options": [
+        "Johann Fust",
+        "William Caxton",
+        "Aldus Manutius",
+        "Martin Luther"
+      ],
+      "explanation": "Fust had lent Gutenberg money and won the lawsuit. He ran the print shop with Peter Schöffer.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie klaagde Gutenberg in 1455 aan en nam zijn werkplaats over?",
+          "options": [
+            "Johann Fust",
+            "William Caxton",
+            "Aldus Manutius",
+            "Maarten Luther"
+          ],
+          "explanation": "Fust had Gutenberg geld geleend en won de rechtszaak. Hij dreef de drukkerij met Peter Schöffer."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How many towns had printing presses by about 1500?",
+      "options": [
+        "About 5",
+        "About 25",
+        "About 250",
+        "About 25,000"
+      ],
+      "explanation": "Within fifty years, printing spread to about 250 towns across Europe.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoeveel steden hadden rond 1500 drukpersen?",
+          "options": [
+            "Ongeveer 5",
+            "Ongeveer 25",
+            "Ongeveer 250",
+            "Ongeveer 25.000"
+          ],
+          "explanation": "Binnen vijftig jaar verspreidde het drukken zich naar ongeveer 250 steden in heel Europa."
+        }
+      }
+    }
+  ]
+}

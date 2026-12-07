@@ -136,7 +136,7 @@ personen naar een geschiedenisboek. Staat in `vroegmoderne-tijd/gebeurtenissen.t
   `GroteEventsRaster`, `OntmoetPersonen` (ontgrendeld persoonsverhaal of gelezen zijhoofdstuk). `ReisKaart` en
   `EventsSectie` zijn orphaned op Home (de chronologische reis van Rome af staat er dus niet meer).
 - **Tijdperkpagina**: `bepaalRoute(..., true)` neemt events mee als halte. Een tijdperk in `EVENTS_ALLEEN_TIJDPERKEN`
-  (`queries.ts`, nu alleen `oudheid`) toont **uitsluitend events** (op `beginJaar`), ook op de `TijdperkTegel`, zodat aantal en
+  (`queries.ts`, nu `oudheid` en `middeleeuwen`) toont **uitsluitend events** (op `beginJaar`), ook op de `TijdperkTegel`, zodat aantal en
   percentage kloppen; tijdperk 2 t/m 5 volgen: zet hun id in die lijst. Personen uit zo'n tijdperk blijven bestaan en openen via
   link, doorgaan-kaart, persoonskaart en zijhoofdstuk. `isPersoonInEventsTijdperk` houdt ze uit `NieuwVerhaalKaart` (Explore).
   Wat nog op de volledige tijdlijn leunt en dus onveranderd is: `bepaalInstapVerhaal` (intro kiest nog een persoon uit het
@@ -178,3 +178,11 @@ Cleopatra) → The Rise of Rome (`rome-rise`, uitgebreid van 4 naar 8, Hannibal 
   voor gratis lezers weer als geopend verhaal van de dag; `completedChapters.length` (4) telt in sommige tellers mee als 4/8.
 
 - Zijhoofdstukken: 150-200 woorden Engels, nl inline (`{ en, nl }`) in het blok zelf; geen zin "full story has its own place in Histora" (de knop zegt dat al). De twee seed-SQL-bestanden (oudheid-events, french-revolution) zijn NIET te draaien: quiz via `scripts/seed/quizvragen-events.mjs`, catalogus via `npm run sync:verhaalcatalogus`.
+
+### Middeleeuwen als events (blok C, 2026-12-07, lokaal, nog niet live)
+
+`middeleeuwen` staat nu in `EVENTS_ALLEEN_TIJDPERKEN` (`queries.ts`): alleen events, op `beginJaar`. Volgorde: Charlemagne's Empire (`charlemagnes-empire`, 5 hfst + 1 zijhoofdstuk, Charlemagne) -> Battle of Hastings (`battle-of-hastings`, 5 + 1, William) -> The Crusades (`the-crusades`, 5 + 2, Saladin + Richard) -> The Mongol Empire (`the-mongol-empire`, 5 + 2, Genghis + Marco Polo) -> Mali's Golden Age (`malis-golden-age`, 5 + 1, Mansa Musa) -> Black Death (bestond, 4 hfst, geen zijhoofdstuk) -> The Hundred Years' War (`hundred-years-war`, 5 + 1, Joan) -> The Printing Press (`the-printing-press`, 4 + 1, Gutenberg) -> Fall of Constantinople (bestond, 4 hfst + zijhoofdstuk Vlad na hoofdstuk 4). Geen bestaand hoofdstuknummer is veranderd; Vlad is een zijhoofdstuk (id 101), dus lezers die het event uit hebben merken niets. Alle 10 persoonsverhalen en hun id's blijven bestaan.
+- De zeven nieuwe events staan in `middeleeuwen/gebeurtenissen-nieuw.ts` (niet in `gebeurtenissen.ts`); nl in `vertalingen/nl/<id>.ts` (hash-sleutels, zijhoofdstukken inline `{ en, nl }`); quiz in `scripts/seed/quizvragen/<id>.json` (1 vraag per hoofdstuk) en toegevoegd aan `SETS` in `quizvragen-events.mjs` (nog niet gedraaid; op de nieuwe id's staan geen oude vragen in de database, black-death en fall-of-constantinople houden hun 4 vragen).
+- **Volgorde-truc**: `hundred-years-war` heeft `beginJaar: 1346` (Crécy), niet 1337, zodat hij na Black Death (1346, id sorteert eerst) komt, zoals de eigenaar wilde. `periodeLabel` zegt wel 1337 - 1453.
+- Beelden: stijl C (prefixen in `STIJL_C_PREFIXEN`), 34 scènes + 7 omslagen (kopie van een hoofdstukbeeld), 1024 px WebP q72, ca. 3,8 MB. Het model tekent middeleeuwse scènes steeds te laat (plaatharnas, stenen kastelen, drie-mast-schepen, 19e-eeuwse kanonnen): zet in de prompt de eeuw-eigen uitrusting en wat er NIET in mag ("no plate armour", "no stone walls", "single-masted").
+- Bevestigde twijfelgevallen als legende of omstreden in de tekst gezet: pijl in Harolds oog, Marco Polo's reis, Mansa Musa's goudprijs en gevolg, doden bij Merv, het graf van Genghis, Charlemagnes geboortejaar, Vlads aantal gespietsten.

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did Edward III claim the French crown?",
+      "options": [
+        "Through his mother Isabella",
+        "Through a marriage treaty",
+        "The pope gave it to him",
+        "He won it in a duel"
+      ],
+      "explanation": "Isabella was the sister of Charles IV, who died in 1328 without a son.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom claimde Eduard III de Franse kroon?",
+          "options": [
+            "Via zijn moeder Isabella",
+            "Via een huwelijksverdrag",
+            "De paus gaf het hem",
+            "Hij won het in een duel"
+          ],
+          "explanation": "Isabella was de zus van Karel IV, die in 1328 zonder zoon stierf."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which weapon won the English victories at Crécy and Agincourt?",
+      "options": [
+        "The longbow",
+        "The cannon",
+        "The catapult",
+        "The lance"
+      ],
+      "explanation": "Welsh and English archers shot down the French knights in huge numbers.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk wapen won de Engelse overwinningen bij Crécy en Azincourt?",
+          "options": [
+            "De langboog",
+            "Het kanon",
+            "De katapult",
+            "De lans"
+          ],
+          "explanation": "Welshe en Engelse boogschutters schoten de Franse ridders massaal neer."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Which treaty made Henry V the heir of Charles VI?",
+      "options": [
+        "Treaty of Troyes",
+        "Treaty of Brétigny",
+        "Treaty of Arras",
+        "Treaty of Verdun"
+      ],
+      "explanation": "The Treaty of Troyes of 1420 set aside the French dauphin in favour of Henry.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk verdrag maakte Hendrik V tot erfgenaam van Karel VI?",
+          "options": [
+            "Verdrag van Troyes",
+            "Verdrag van Brétigny",
+            "Verdrag van Atrecht",
+            "Verdrag van Verdun"
+          ],
+          "explanation": "Het Verdrag van Troyes van 1420 zette de Franse dauphin opzij ten gunste van Hendrik."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What happened at Orléans in May 1429?",
+      "options": [
+        "The English siege was lifted",
+        "Joan was burned",
+        "Paris fell",
+        "Henry V died"
+      ],
+      "explanation": "Joan arrived on 29 April and the siege was lifted on 8 May, turning the war.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in mei 1429 bij Orléans?",
+          "options": [
+            "Het Engelse beleg werd opgeheven",
+            "Jeanne werd verbrand",
+            "Parijs viel",
+            "Hendrik V stierf"
+          ],
+          "explanation": "Jeanne kwam op 29 april aan en het beleg werd op 8 mei opgeheven, wat de oorlog keerde."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What decided the last battle at Castillon in 1453?",
+      "options": [
+        "Heavy French artillery",
+        "A naval attack",
+        "A cavalry charge",
+        "Poison"
+      ],
+      "explanation": "About 300 French cannon shattered the English attack, and Talbot was killed.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat besliste de laatste slag bij Castillon in 1453?",
+          "options": [
+            "Zware Franse artillerie",
+            "Een zeeaanval",
+            "Een cavalerieaanval",
+            "Vergif"
+          ],
+          "explanation": "Ongeveer 300 Franse kanonnen verbrijzelden de Engelse aanval, en Talbot sneuvelde."
+        }
+      }
+    }
+  ]
+}
