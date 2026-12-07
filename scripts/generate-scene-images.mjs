@@ -39,6 +39,16 @@ const STIJL =
   'Cinematic historical oil painting, museum quality, dramatic natural light, rich earthy palette, painterly brushwork, historically accurate detail, no text, no lettering, no watermark.';
 
 /**
+ * Stijl C (2026-12-07, goedgekeurd door de eigenaar, test: store/stijltest-bastille/C_boek.png):
+ * geïllustreerd geschiedenisboek. Alleen de ids in `STIJL_C` krijgen hem; de rest houdt `STIJL`,
+ * zodat een rerun de bestaande serie nooit in een andere stijl bijvult.
+ */
+const STIJL_C =
+  'Luxury illustrated history book plate, fine ink linework with rich gouache colour, elegant composition, warm paper tones, highly detailed. No text, no lettering, no watermark.';
+const STIJL_C_PREFIXEN = ['french-revolution', 'robespierre', 'rome-rise-9', 'rome-rise-10', 'rome-rise-11', 'rome-rise-12', 'the-pyramids', 'rise-of-greece', 'kalinga-war', 'great-wall-of-china'];
+const stijlVoor = (id) => (STIJL_C_PREFIXEN.some((p) => id === p || id.startsWith(`${p}-`)) ? STIJL_C : STIJL);
+
+/**
  * Prompts per `<verhaal-id>-<hoofdstuk-id>` — alle 19 verhalen, 152 beelden. De Oudheid was de
  * proef (B2, Fase 5); de overige 15 verhalen zijn er in B2b (Fase 6.5) bij gekomen.
  *
@@ -442,6 +452,88 @@ const scenePrompts = {
     'An immense queue of Black South African voters of every age winding across open veld toward a rural polling station, folding tables and ballot boxes, patient and joyful, April 1994.',
   'nelson-mandela-8':
     'A bronze statue of an elderly Black South African statesman with a raised fist standing on a hilltop above the rolling Eastern Cape hills at sunset, long grass and a wide burning sky.',
+
+  // --- Franse Revolutie (2026-12-07, pilot "boek"): stijl C (zie STIJL_C), alleen deze ids. ---
+  // Geen bloed of gore bij de executie en de Terreur: de prompts tonen de menigte, niet het dode.
+  'french-revolution-1':
+    'Hungry Parisian women and children queueing outside a bakery in a narrow street of 1780s Paris, empty baskets, a pale baker shaking his head in the doorway, while a gilded carriage with powdered nobles passes at the end of the street, early morning light.',
+  'french-revolution-2':
+    'The Bastille fortress in Paris on 14 July 1789, a massive grey medieval stone fortress with eight round towers joined by high straight walls and a moat with a drawbridge, no spires and no domes, a crowd of Parisians in everyday clothes and soldiers in blue coats attacking with muskets and one cannon, clouds of gunpowder smoke.',
+  'french-revolution-3':
+    'A great crowd of Parisian market women in aprons and bonnets marching in the rain along a muddy road toward the long palace of Versailles, carrying pikes, kitchen tools and a cannon, national guardsmen following behind, grey October sky, 1789.',
+  'french-revolution-4':
+    'A heavy dark travelling carriage speeding along a country road at night in June 1791, lantern light on the horses, a village innkeeper in a nightcap staring at the carriage window while villagers hurry out with torches, tense and quiet.',
+  'french-revolution-5':
+    'Place de la Revolution in Paris on a cold foggy morning of 21 January 1793, wide view across the square: a tall wooden scaffold with a guillotine in the centre, dense rows of soldiers in blue coats and bicorne hats with bayonets around it, a large crowd of Parisians in 1793 clothing with tricorne hats, bicornes and red Phrygian caps, on the far north side two identical grand stone palace buildings with tall rows of columns (the Hotel de la Marine) flanking a street, in the middle of the square an empty stone pedestal where an equestrian statue once stood, cold winter mist over everything, solemn and restrained, nothing graphic, no obelisk, no Eiffel Tower, no London, no modern buildings.',
+  'french-revolution-6':
+    'A wooden cart rolling slowly through a silent Paris street lined with citizens in red liberty caps and tricolour cockades, the passengers sitting with bowed heads, tricolour flags on the buildings, heavy overcast sky, ominous mood, nothing graphic.',
+  'french-revolution-7':
+    'The hall of the National Convention in Paris in July 1794, deputies in dark coats on their feet shouting and pointing at a slim man in a powdered wig and pale green coat standing at the speaker tribune, candlelight, a dramatic confrontation.',
+  'french-revolution-8':
+    'A young general in a dark blue uniform with gold embroidery and a bicorne hat standing in a doorway of a palace hall at Saint-Cloud in November 1799, grenadiers with fixed bayonets behind him, startled deputies in long red robes drawing back.',
+  'robespierre':
+    'Full figure portrait of Maximilien Robespierre, a slender man in his thirties with powdered hair, a pale sea-green coat, white cravat and spectacles pushed up on his forehead, holding a sheaf of papers, standing in the middle of a plain Paris interior of 1793, figure centred.',
+  // --- De Oudheid als events (2026-12-07, blok B): stijl C, periode, plaats en kleding in elke prompt. ---
+  'rome-rise-9':
+    'Hannibal\'s Carthaginian army with grey war elephants crossing a snowy Alpine pass in autumn 218 BC, North African and Iberian soldiers in bronze helmets, wool tunics, cloaks and round shields, exhausted men and horses on a narrow mountain track, steep snow-covered mountains, cold clear light.',
+  'rome-rise-10':
+    'A Roman gladiator school at Capua in 73 BC, gladiators in plain tunics armed with kitchen knives and cooking spits breaking out through a wooden gate of a stone courtyard, guards in Roman tunics falling back, terracotta roofs and Italian hills behind, tense escape, nothing graphic.',
+  'rome-rise-11':
+    'Julius Caesar on horseback in a red military cloak and bronze cuirass at the edge of the small Rubicon river in northern Italy, January 49 BC, a column of Roman legionaries in red tunics, iron helmets and large rectangular shields halting behind him on a muddy bank, cold dawn mist, legion standards with eagles.',
+  'rome-rise-12':
+    'Augustus as a man of about thirty-five in a white toga with a laurel wreath standing on a marble platform in the Roman Forum in 27 BC, senators in white togas with purple stripes applauding around him, marble temples with columns behind, golden afternoon light.',
+  'the-pyramids-1':
+    'The Step Pyramid of Djoser at Saqqara in Egypt around 2650 BC, brand new with polished white limestone and six huge stepped tiers, surrounded by a limestone enclosure wall with fluted columns, workers in white linen kilts with shaved heads carrying stone blocks on wooden sledges, desert sand and blue sky.',
+  'the-pyramids-2':
+    'The Great Pyramid of Khufu at Giza in Egypt around 2560 BC, newly finished with smooth bright white limestone casing and a gleaming capstone, two smaller pyramids beside it, green Nile valley fields in the distance, small figures in white linen kilts, hot clear sky.',
+  'the-pyramids-3':
+    'Egyptian pyramid builders at Giza around 2560 BC: shaven-headed workers in white linen kilts dragging a huge limestone block on a wooden sledge up a mud-brick ramp, a man pouring water on the sand ahead of the sledge, overseers, baskets of bread and beer jars, the half-built pyramid behind them.',
+  'the-pyramids-4':
+    'The Great Sphinx and the Giza pyramids at dawn in Egypt around 2500 BC, the Sphinx freshly carved with a painted red face and royal headdress, priests in white linen kilts and leopard-skin capes carrying offerings along a stone causeway toward a pyramid, warm golden light.',
+  'the-pyramids-5':
+    'A dry dusty Egyptian valley around 2200 BC, a worn Old Kingdom pyramid with cracked casing in the distance, thin villagers in simple linen kilts with empty grain baskets and a few cattle, a cracked dry riverbed, a scribe watching, vultures overhead, faded sad colours.',
+  'the-pyramids-6':
+    'Howard Carter in November 1922 holding a candle to a small hole in a sealed doorway at the bottom of a freshly cleared stone stairway in the Valley of the Kings in Egypt, gold gleaming inside, Carter in a tweed suit and Egyptian workers in white galabiyas behind him, rocky desert cliffs, golden light.',
+  'the-pyramids-7':
+    'Alexandria in Egypt around 250 BC under the Ptolemies: the tall white Pharos lighthouse on its harbour island, Greek-style marble colonnades, ships with square sails, Greek and Egyptian merchants in tunics and linen robes on a busy quay, blue Mediterranean.',
+  'the-pyramids-8':
+    'Cleopatra VII in 31 BC, a young woman in a white linen Greek-style gown with a small gold diadem (a tiny cobra ornament on the brow, no real snakes anywhere), standing at the stern of a golden royal barge on the Nile at dusk, attendants in Egyptian linen, ancient Greek and Egyptian temples with columns and the tall white Pharos lighthouse behind (no minarets, no domes, no medieval or modern buildings), regal and calm.',
+  'rise-of-greece-1':
+    'The Battle of Marathon in 490 BC: Greek hoplites in bronze helmets with crests, bronze breastplates, round shields and long spears charging at a run across a coastal plain toward a Persian army in patterned trousers, tunics and soft caps with wicker shields, ships on the beach behind, dust, clear morning, nothing graphic.',
+  'rise-of-greece-2':
+    'The narrow pass of Thermopylae in 480 BC between a steep mountain and the sea: Spartan hoplites in red cloaks, bronze crested helmets and round bronze shields standing shoulder to shoulder in a tight line facing a vast Persian army, spears raised, nothing graphic.',
+  'rise-of-greece-3':
+    'The naval battle of Salamis in 480 BC: Greek triremes with three rows of oars and bronze rams driving into crowded Persian ships in a narrow strait between rocky islands, King Xerxes seated on a golden throne on a distant hillside watching, clear morning sky, nothing graphic.',
+  'rise-of-greece-4':
+    'Athens in its golden age around 440 BC: the Parthenon freshly built on the Acropolis with painted marble sculptures, citizens in white himations and chitons in the agora below, Pericles in a crested helmet speaking to them, olive trees, blue sky.',
+  'rise-of-greece-5':
+    'Athens during the plague of 430 BC: quiet empty streets below the Acropolis, citizens in chitons and himations carrying a covered stretcher, in the distance a Spartan camp with red cloaks and bronze helmets beyond the city walls, smoke from burned fields, solemn grey light, nothing graphic.',
+  'rise-of-greece-6':
+    'The trial of Socrates in Athens in 399 BC: an elderly bald man with a snub nose and thick beard in a plain himation speaking calmly to hundreds of Athenian jurors seated on wooden benches in an open-air court, a water clock beside him, a young Plato and friends watching, marble colonnades.',
+  'rise-of-greece-7':
+    'Philip II of Macedon around 338 BC, a bearded king with one eye in a bronze Macedonian helmet and red cloak on a horse, behind him a dense Macedonian phalanx with very long sarissa spears like a forest of pikes, a young Alexander beside him, dry hills of Chaeronea in Boeotia.',
+  'rise-of-greece-8':
+    'Alexander the Great at Persepolis in 330 BC: a young clean-shaven Macedonian king with wavy hair in a bronze cuirass and purple cloak standing before the grand stairway and tall stone columns of the Persian palace with a winged-bull gate, Macedonian soldiers in bronze helmets and tunics around him, torches and smoke rising, gold dusk light.',
+  'kalinga-war-1':
+    'The Mauryan court at Pataliputra around 300 BC: Chandragupta Maurya seated on a throne in a wooden palace hall with carved pillars, a thin scholar in a white dhoti beside him, courtiers in dhotis and turbans with jewellery, Indian war elephants waiting outside, warm colours.',
+  'kalinga-war-2':
+    'The coast of Kalinga in eastern India around 270 BC: a prosperous port with wooden sailing ships loaded with goods, merchants in white dhotis and turbans, sailors, palm trees, a stone-walled town at a river mouth, green hills and the Bay of Bengal.',
+  'kalinga-war-3':
+    'The Kalinga war around 261 BC: a Mauryan army of war elephants, foot soldiers with bows and spears in dhotis and turbans, charging a defending Kalinga army on a river plain below low hills, dust, red banners, restrained, nothing graphic.',
+  'kalinga-war-4':
+    'Emperor Ashoka around 255 BC, a middle-aged man in a white dhoti with a simple turban and gold ornaments, standing beside a freshly carved stone pillar with inscribed writing and a lion capital, a Buddhist monk in saffron robes beside him, villagers reading, trees and a well at a roadside, peaceful morning light.',
+  'kalinga-war-5':
+    'An overgrown ancient Indian stone pillar with weathered inscriptions in a forest in the year 1837, a British scholar in a frock coat with a notebook and Indian assistants in white copying the characters, soft green light, ruins in the background.',
+  'great-wall-of-china-1':
+    'China in 221 BC, the Qin First Emperor Ying Zheng in a black robe and a flat-topped crown with hanging jade bead strings, seated before a map of seven kingdoms spread on a table, generals in black armour kneeling, bronze weapons and bamboo scrolls, dark red and black palette, bare plain stone walls, no banners, no hanging scrolls, no signs, no writing, no calligraphy, no characters anywhere.',
+  'great-wall-of-china-2':
+    'Qin dynasty builders around 215 BC building a defensive wall of rammed earth across steep northern hills: workers in rough hemp tunics pounding earth between wooden boards with wooden rammers, soldiers in dark armour supervising, carts, an earthen watchtower, dry brown mountains and the steppe beyond.',
+  'great-wall-of-china-3':
+    'A long line of conscripts in rough brown hemp tunics and straw hats hauling stones up a mountain slope on ropes in northern China around 210 BC under the eyes of Qin soldiers in black lamellar armour, a woman at the foot of the hill holding a bundle of clothes, grey cold sky, nothing graphic.',
+  'great-wall-of-china-4':
+    'Han dynasty frontier around 100 BC: a rammed-earth wall and beacon tower in the Gobi desert near Dunhuang, soldiers in red-brown tunics with lamellar armour and halberds on guard, a camel caravan of Silk Road merchants in long robes passing through a gate, sand and blue sky.',
+  'great-wall-of-china-5':
+    'The Great Wall of China in the Ming dynasty around 1600: a grey brick and stone wall with crenellated battlements and square watchtowers climbing over steep green mountain ridges in autumn, Ming soldiers in red coats and iron helmets with banners on top, a signal fire smoke, misty sunrise.',
 };
 
 function loadTokenFromEnvFile() {
@@ -481,7 +573,12 @@ async function downloadTo(url, destination) {
   return bytes.length;
 }
 
-const assetPath = (sceneId) => path.join(scenesDir, `${sceneId}.webp`);
+// Een portret (id zonder hoofdstuknummer, nu alleen `robespierre`) hoort in characters/, niet scenes/.
+const PORTRET_IDS = new Set(['robespierre']);
+const assetPath = (sceneId) =>
+  PORTRET_IDS.has(sceneId)
+    ? path.join(projectRoot, 'assets/images/characters', `${sceneId}.webp`)
+    : path.join(scenesDir, `${sceneId}.webp`);
 
 function parseArgs(argv) {
   const onlyIndex = argv.indexOf('--only');
@@ -553,7 +650,7 @@ async function main() {
       const output = await withRetry(() =>
         replicate.run('black-forest-labs/flux-1.1-pro', {
           input: {
-            prompt: `${scenePrompts[sceneId]} ${STIJL}`,
+            prompt: `${scenePrompts[sceneId]} ${stijlVoor(sceneId)}`,
             aspect_ratio: '16:9',
             output_format: 'webp',
             output_quality: 90,

@@ -1,0 +1,101 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 5,
+      "question": "How did Hannibal reach Italy in 218 BC?",
+      "options": [
+        "By sailing across the sea",
+        "By marching over the Alps with elephants",
+        "By crossing the Sahara",
+        "By going through Greece"
+      ],
+      "explanation": "Hannibal marched from Spain through France and over the Alps. The crossing cost him many men and most of his war elephants.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe kwam Hannibal in 218 v.Chr. in Italië?",
+          "options": [
+            "Door over zee te varen",
+            "Door met olifanten over de Alpen te trekken",
+            "Door de Sahara over te steken",
+            "Door via Griekenland te gaan"
+          ],
+          "explanation": "Hannibal trok vanuit Spanje door Frankrijk en over de Alpen. De tocht kostte hem veel manschappen en de meeste oorlogsolifanten."
+        }
+      }
+    },
+    {
+      "chapter_index": 6,
+      "question": "Which mountain did Spartacus and his rebels use as a base?",
+      "options": [
+        "Mount Olympus",
+        "Mount Etna",
+        "Mount Vesuvius",
+        "Mont Blanc"
+      ],
+      "explanation": "The rebels camped on the slopes of Vesuvius. The same volcano erupted in 79 AD and buried Pompeii.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke berg gebruikten Spartacus en zijn rebellen als basis?",
+          "options": [
+            "De Olympus",
+            "De Etna",
+            "De Vesuvius",
+            "De Mont Blanc"
+          ],
+          "explanation": "De rebellen kampeerden op de hellingen van de Vesuvius. Diezelfde vulkaan barstte in 79 n.Chr. uit en begroef Pompeii."
+        }
+      }
+    },
+    {
+      "chapter_index": 7,
+      "question": "Which small river did Caesar cross in 49 BC, starting a civil war?",
+      "options": [
+        "The Rubicon",
+        "The Tiber",
+        "The Rhine",
+        "The Po"
+      ],
+      "explanation": "Roman law forbade a general to lead an army across the Rubicon into Italy. By crossing it, Caesar chose war with the Senate.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke kleine rivier stak Caesar in 49 v.Chr. over, waarmee hij een burgeroorlog begon?",
+          "options": [
+            "De Rubicon",
+            "De Tiber",
+            "De Rijn",
+            "De Po"
+          ],
+          "explanation": "De Romeinse wet verbood een generaal om met een leger de Rubicon over te steken naar Italië. Door dat toch te doen koos Caesar voor oorlog met de senaat."
+        }
+      }
+    },
+    {
+      "chapter_index": 8,
+      "question": "What new name did the Senate give Octavian in 27 BC?",
+      "options": [
+        "Pontifex",
+        "Dictator",
+        "Consul",
+        "Augustus"
+      ],
+      "explanation": "The Senate called him Augustus, \"the revered one\". He avoided the word king and called himself only princeps, \"first citizen\".",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke nieuwe naam gaf de senaat in 27 v.Chr. aan Octavianus?",
+          "options": [
+            "Pontifex",
+            "Dictator",
+            "Consul",
+            "Augustus"
+          ],
+          "explanation": "De senaat noemde hem Augustus, \"de verhevene\". Hij vermeed het woord koning en noemde zichzelf alleen princeps, \"eerste burger\"."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

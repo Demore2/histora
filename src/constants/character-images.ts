@@ -95,6 +95,12 @@ const IMAGES = {
   'barack-obama': require('../../assets/images/characters/barack-obama.webp'),
   // Events, 2026-11-05
   'storming-of-the-bastille': require('../../assets/images/characters/storming-of-the-bastille.webp'),
+  'french-revolution': require('../../assets/images/characters/french-revolution.webp'),
+  'the-pyramids': require('../../assets/images/characters/the-pyramids.webp'),
+  'rise-of-greece': require('../../assets/images/characters/rise-of-greece.webp'),
+  'kalinga-war': require('../../assets/images/characters/kalinga-war.webp'),
+  'great-wall-of-china': require('../../assets/images/characters/great-wall-of-china.webp'),
+  robespierre: require('../../assets/images/characters/robespierre.webp'),
   'california-gold-rush': require('../../assets/images/characters/california-gold-rush.webp'),
   'titanic': require('../../assets/images/characters/titanic.webp'),
   'first-world-war': require('../../assets/images/characters/first-world-war.webp'),

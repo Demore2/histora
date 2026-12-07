@@ -15,4 +15,13 @@ config.resolver = {
   sourceExts: [...resolver.sourceExts, 'svg'],
 };
 
+// Web-voorbeeld (2026-12-07): de native AdMob-SDK laat de webbundel falen ("Importing native-only module").
+// `lib/advertenties.ts` roept hem op web toch nooit aan (Platform-controle), dus hier een lege module.
+// Raakt Android en iOS niet.
+const standaardResolve = config.resolver.resolveRequest;
+config.resolver.resolveRequest = (context, moduleName, platform) => {
+  if (platform === 'web' && moduleName === 'react-native-google-mobile-ads') return { type: 'empty' };
+  return (standaardResolve ?? context.resolveRequest)(context, moduleName, platform);
+};
+
 module.exports = config;

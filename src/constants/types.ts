@@ -68,6 +68,36 @@ export type Chapter = {
   blokken: Blok[];
 };
 
+/**
+ * Het kleine kaartje dat opent als je op een ontmoet persoon tikt (Home, "People you have met"):
+ * een regel over wie het was, 2 tot 4 korte zinnen over waarvan hij bekend is en waarom dat telt, en
+ * eventueel een citaat dat naar een echte bron te herleiden is. Zonder `kaart` valt de app terug op
+ * `ondertitel` + `teaser` van het persoonsverhaal.
+ */
+export type Persoonskaart = {
+  rol: VertaaldVeld;
+  tekst: VertaaldVeld;
+  citaat?: { tekst: VertaaldVeld; bron: VertaaldVeld };
+};
+
+/**
+ * Een kort zijhoofdstuk over een persoon, los van de hoofdlijn van een event (pilot "French Revolution",
+ * 2026-12-07). Het staat **niet** in `Verhaal.chapters`: het telt niet mee voor "chapter n of 8", het
+ * hoeft niet gelezen om verder te mogen, en het komt niet in `story-progress-store` (dat heeft
+ * `completedChapters` als getallenlijst die op de server synchroniseert en overal als aantal gelezen
+ * wordt). Gelezen-status staat lokaal in `zijhoofdstuk-store`. `id` is >= 100, zodat het nooit botst met
+ * een hoofdstuk-id; hij gaat als `chapterId` mee in de reader-route.
+ */
+export type Zijhoofdstuk = {
+  id: number;
+  /** Het zijhoofdstuk staat in de lijst direct na dit hoofdstuk en opent zodra dat hoofdstuk gelezen is. */
+  na: number;
+  titel: VertaaldVeld;
+  /** De persoon: naam (onvertaald), rond portret, en waar bestaand het id van zijn volledige verhaal. */
+  persoon: { naam: string; afbeelding?: ImageSourcePropType; verhaalId?: string; kaart?: Persoonskaart };
+  blokken: Blok[];
+};
+
 export type Verhaal = {
   id: string;
   titel: VertaaldVeld;
@@ -107,6 +137,8 @@ export type Verhaal = {
   themas: string[];
   leestijdMinuten: number;
   chapters: Chapter[];
+  /** Korte zijhoofdstukken over personen (alleen events met het boek-overzicht). */
+  zijhoofdstukken?: Zijhoofdstuk[];
   /** Character name for unlock system (REFACTOR-PLAN.md R8b). */
   personage: {
     naam: string;

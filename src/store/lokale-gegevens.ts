@@ -15,6 +15,7 @@ import { wisAbonnementCache } from '@/store/subscription-store';
 import { useTriviaStore } from '@/store/trivia-store';
 import { useVoortgangStore } from '@/store/voortgang-store';
 import { useWinkelStore } from '@/store/winkel-store';
+import { useZijhoofdstukStore } from '@/store/zijhoofdstuk-store';
 
 /** Wie er op dit toestel het laatst ingelogd was (1.4.4). Overleeft uitloggen, met opzet. */
 const LAATSTE_GEBRUIKER_SLEUTEL = 'laatste-gebruiker-id';
@@ -147,6 +148,8 @@ export function wisLokaleGebruikersgegevens({
   });
 
   useStoryProgressStore.setState({ progress: {}, heeftOnverzondenWijzigingen: false });
+  // Gelezen zijhoofdstukken (pilot "boek"): alleen lokaal, hoort bij de lezer.
+  useZijhoofdstukStore.getState().reset();
 
   // De mijlpalen zijn afgeleid en verdwijnen dus vanzelf met de voortgang hierboven. Wat hier weg
   // moet is het lijstje "hier heb je de melding al voor gehad": blijft dat staan, dan haalt de

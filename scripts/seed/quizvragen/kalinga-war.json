@@ -1,0 +1,125 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who founded the Maurya Empire around 321 BC?",
+      "options": [
+        "Ashoka",
+        "Chandragupta",
+        "Bindusara",
+        "Seleucus"
+      ],
+      "explanation": "Chandragupta overthrew the Nanda dynasty and founded the Maurya Empire. Ashoka was his grandson.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie stichtte rond 321 v.Chr. het Mauryarijk?",
+          "options": [
+            "Ashoka",
+            "Chandragupta",
+            "Bindusara",
+            "Seleucus"
+          ],
+          "explanation": "Chandragupta wierp de Nanda-dynastie omver en stichtte het Mauryarijk. Ashoka was zijn kleinzoon."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "In which part of India was Kalinga?",
+      "options": [
+        "The north-west",
+        "The Himalayas",
+        "The south tip",
+        "The east coast"
+      ],
+      "explanation": "Kalinga lay on the east coast, in what is now Odisha. It controlled sea trade and the coastal road to the south.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk deel van India lag Kalinga?",
+          "options": [
+            "Het noordwesten",
+            "De Himalaya",
+            "De zuidpunt",
+            "De oostkust"
+          ],
+          "explanation": "Kalinga lag aan de oostkust, in wat nu Odisha is. Het beheerste de zeehandel en de kustweg naar het zuiden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where do the numbers of the dead and deported in Kalinga come from?",
+      "options": [
+        "Ashoka's own Thirteenth Rock Edict",
+        "Greek historians",
+        "A Roman letter",
+        "Chinese travellers"
+      ],
+      "explanation": "Ashoka himself says in the edict that 100,000 were killed and 150,000 deported, and that he felt deep remorse.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar komen de getallen van de doden en weggevoerden in Kalinga vandaan?",
+          "options": [
+            "Ashoka's eigen Dertiende Rotsedict",
+            "Griekse geschiedschrijvers",
+            "Een Romeinse brief",
+            "Chinese reizigers"
+          ],
+          "explanation": "Ashoka zegt zelf in het edict dat 100.000 mensen werden gedood en 150.000 weggevoerd, en dat hij diepe wroeging voelde."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Where did Ashoka have his messages carved?",
+      "options": [
+        "On gold tablets",
+        "On paper scrolls",
+        "On rocks and stone pillars",
+        "On clay tiles"
+      ],
+      "explanation": "He had edicts carved on rocks and tall polished stone pillars across the empire, in languages ordinary people could understand.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar liet Ashoka zijn boodschappen in beitelen?",
+          "options": [
+            "In gouden tabletten",
+            "In papieren rollen",
+            "In rotsen en stenen pilaren",
+            "In kleitegels"
+          ],
+          "explanation": "Hij liet edicten beitelen in rotsen en hoge gepolijste stenen pilaren door het hele rijk, in talen die gewone mensen begrepen."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Who deciphered the Brahmi script of the Ashoka edicts in 1837?",
+      "options": [
+        "Howard Carter",
+        "James Prinsep",
+        "Champollion",
+        "Mortimer Wheeler"
+      ],
+      "explanation": "James Prinsep worked out the script, and the edicts could finally be read again after many centuries.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie ontcijferde in 1837 het Brahmi-schrift van Ashoka's edicten?",
+          "options": [
+            "Howard Carter",
+            "James Prinsep",
+            "Champollion",
+            "Mortimer Wheeler"
+          ],
+          "explanation": "James Prinsep ontdekte hoe het schrift werkte, en de edicten konden na vele eeuwen eindelijk weer worden gelezen."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

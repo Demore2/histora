@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { Image } from 'expo-image';
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { Modal, Platform, Pressable, StyleSheet, View } from 'react-native';
@@ -42,6 +43,7 @@ import { useVertaling } from '@/hooks/use-vertaling';
 import { useCharacterUnlockStore } from '@/store/character-unlock-store';
 import { usePrestatieStore } from '@/store/prestatie-store';
 import { useVoortgangStore } from '@/store/voortgang-store';
+import { useZijhoofdstukStore } from '@/store/zijhoofdstuk-store';
 import { dukatenSleutel, useWinkelStore } from '@/store/winkel-store';
 
 /**
@@ -59,7 +61,7 @@ function secondenSinds(start: number | null): number | undefined {
 const IOS_SLUITTIJD_MS = 800;
 
 export default function ReaderScreen() {
-  const { id, chapterId: chapterIdParam } = useLocalSearchParams<{ id: string; chapterId: string }>();
+  const { id, chapterId: chapterIdParam, door } = useLocalSearchParams<{ id: string; chapterId: string; door?: string }>();
   const router = useRouter();
   const theme = useTheme();
   const insets = useSafeAreaInsets();
@@ -114,8 +116,18 @@ export default function ReaderScreen() {
 
   const verhaal = getVerhaal(id);
   const chapterId = chapterIdParam ? parseInt(chapterIdParam, 10) : 1;
-  const chapter = verhaal?.chapters.find((ch) => ch.id === chapterId);
+  // Een kort zijhoofdstuk over een persoon (pilot "boek"): id >= 100, buiten `chapters`, geen quiz,
+  // niet verplicht en niet in de voortgangsstore (zie `Zijhoofdstuk` in types.ts).
+  const zij = verhaal?.zijhoofdstukken?.find((z) => z.id === chapterId);
+  const zijGelezen = useZijhoofdstukStore((state) => (verhaal ? `${verhaal.id}#${chapterId}` in state.gelezen : false));
+  const chapter = verhaal?.chapters.find((ch) => ch.id === chapterId) ?? zij;
   const progress = useStoryProgress(verhaal?.id ?? '', verhaal?.chapters.length ?? 0);
+  const alleZijGelezen = useZijhoofdstukStore((state) => state.gelezen);
+  // Een nog ongelezen zijhoofdstuk dat na dit (gelezen) hoofdstuk hoort: de lezer krijgt een keuze, geen slot.
+  const zijKeuze =
+    !zij && verhaal && progress.isChapterCompleted(chapterId)
+      ? verhaal.zijhoofdstukken?.find((z) => z.na === chapterId && !(`${verhaal.id}#${z.id}` in alleZijGelezen))
+      : undefined;
 
   // De quiz, peiling en het keuzepunt van dit hoofdstuk (Supabase). Opgehaald zodra het hoofdstuk
   // opengaat, zodat ze er al zijn als de lezer onderaan op "Mark Complete" tikt. Hier en niet in
@@ -126,7 +138,7 @@ export default function ReaderScreen() {
   // de verbinding terugkomt, anders blijft een offline geopend hoofdstuk op "mislukt" staan.
   const { geblokkeerd: offlineGeblokkeerd, opnieuwProberen, herstelTeller } = useOnlinePoort();
   const { interactie, status: interactieStatus } = useHoofdstukInteractie(
-    verhaal?.id ?? '',
+    zij ? '' : (verhaal?.id ?? ''),
     chapterId,
     herstelTeller
   );
@@ -298,6 +310,35 @@ export default function ReaderScreen() {
     biedHerinneringAan();
   }
 
+  /** Zijhoofdstuk uit: lokaal onthouden (de persoon is nu "ontmoet") en terug naar het overzicht. */
+  function handleZijKlaar() {
+    if (!verhaal || !zij) return;
+    haptics.succes();
+    useZijhoofdstukStore.getState().markeerGelezen(verhaal.id, zij.id);
+    gaDoorNaZij();
+  }
+
+  /**
+   * Na het zijhoofdstuk: kwam de lezer uit de keuze (`door=1`), dan door naar het volgende hoofdstuk, of
+   * bij een zijhoofdstuk na het laatste hoofdstuk terug naar dat hoofdstuk (daar staat "Finish event").
+   * Kwam hij uit het overzicht, dan terug naar het overzicht.
+   */
+  function gaDoorNaZij() {
+    if (!verhaal || !zij || door !== '1') {
+      handleTerugNaarOverzicht();
+      return;
+    }
+    const volgend = verhaal.chapters.find((c) => c.id === zij.na + 1);
+    router.replace({
+      pathname: '/verhaal/[id]/reader',
+      params: { id: verhaal.id, chapterId: String(volgend ? volgend.id : zij.na) },
+    });
+  }
+
+  function handleLeesZij(zijId: number) {
+    router.replace({ pathname: '/verhaal/[id]/reader', params: { id: verhaal!.id, chapterId: String(zijId), door: '1' } });
+  }
+
   function handleNextChapter() {
     if (!isLastChapter && nextChapterUnlocked) {
       // `replace`, geen `push`: anders staan er na acht hoofdstukken acht readers op de stack en
@@ -442,9 +483,20 @@ export default function ReaderScreen() {
         <Animated.View
           style={styles.scrollHeader}
           entering={FadeInDown.duration(Motion.duration.normaal)}>
-          <ThemedText type="small" themeColor="textSecondary">
-            {t((s) => s.hoofdstuk.teller)(chapterId, verhaal.chapters.length)}
-          </ThemedText>
+          {zij ? (
+            <View style={styles.zijKop}>
+              <View style={[styles.zijRond, { backgroundColor: verhaal.portretKleur, borderColor: tijdperk?.kleur ?? theme.accent }]}>
+                {zij.persoon.afbeelding ? <Image source={zij.persoon.afbeelding} style={styles.zijBeeld} contentFit="cover" /> : null}
+              </View>
+              <ThemedText type="smallBold" style={{ color: tijdperk?.kleur ?? theme.accent }}>
+                {t((s) => s.boek.zijLabel)}
+              </ThemedText>
+            </View>
+          ) : (
+            <ThemedText type="small" themeColor="textSecondary">
+              {t((s) => s.hoofdstuk.teller)(chapterId, verhaal.chapters.length)}
+            </ThemedText>
+          )}
           <ThemedText type="display">{v(chapter.titel)}</ThemedText>
         </Animated.View>
 
@@ -467,6 +519,17 @@ export default function ReaderScreen() {
           ))}
         </View>
 
+        {zij?.persoon.verhaalId ? (
+          <AnimatedPressable
+            onPress={() => router.push({ pathname: '/verhaal/[id]', params: { id: zij.persoon.verhaalId as string } })}
+            style={[styles.zijLink, { backgroundColor: theme.backgroundElement }]}>
+            <ThemedText type="smallBold" style={{ flex: 1 }}>
+              {t((s) => s.boek.zijVolledig)(zij.persoon.naam)}
+            </ThemedText>
+            <Ionicons name="arrow-forward" size={16} color={theme.text} />
+          </AnimatedPressable>
+        ) : null}
+
         {/* Hier stonden de quiz, de peiling en het keuzepunt als optionele kaarten
             (`InteractieveSectie`). Sinds 2026-10-22 komen ze in een paneel ná "Mark Complete";
             zie `handleMarkeerVoltooid` en `HoofdstukVragen`. */}
@@ -483,7 +546,56 @@ export default function ReaderScreen() {
         ]}>
         {/* `haptisch={false}` waar de knop zelf al een zwaardere haptic afvuurt (voltooien) of de
             modal dat doet (ontgrendelen) — anders voel je twee tikjes achter elkaar. */}
-        {!progress.isChapterCompleted(chapterId) ? (
+        {zijKeuze ? (
+          <View style={styles.keuze}>
+            <View style={styles.zijKop}>
+              <View style={[styles.zijRond, { backgroundColor: verhaal.portretKleur, borderColor: tijdperk?.kleur ?? theme.accent }]}>
+                {zijKeuze.persoon.afbeelding ? <Image source={zijKeuze.persoon.afbeelding} style={styles.zijBeeld} contentFit="cover" /> : null}
+              </View>
+              <View style={{ flex: 1 }}>
+                <ThemedText type="caption" style={{ color: tijdperk?.kleur ?? theme.accent }}>
+                  {t((s) => s.boek.zijLabel)}
+                </ThemedText>
+                <ThemedText type="smallBold">{v(zijKeuze.titel)}</ThemedText>
+              </View>
+            </View>
+            <AnimatedPressable
+              onPress={() => handleLeesZij(zijKeuze.id)}
+              style={[styles.footerKnop, { backgroundColor: tijdperk?.kleur ?? theme.accent }]}>
+              <ThemedText type="smallBold" style={{ color: theme.background }}>
+                {t((s) => s.boek.zijLezen)}
+              </ThemedText>
+              <Ionicons name="book" size={16} color={theme.background} />
+            </AnimatedPressable>
+            {!isLastChapter ? (
+              <AnimatedPressable
+                onPress={handleNextChapter}
+                style={[styles.footerKnop, { backgroundColor: theme.backgroundElement }]}>
+                <ThemedText type="smallBold" numberOfLines={1} style={{ flexShrink: 1 }}>
+                  {t((s) => s.boek.zijDoorgaan)(chapterId + 1, v(verhaal.chapters.find((c) => c.id === chapterId + 1)?.titel ?? { en: '' }))}
+                </ThemedText>
+                <Ionicons name="arrow-forward" size={16} color={theme.text} />
+              </AnimatedPressable>
+            ) : shouldShowUnlockButton ? (
+              <AnimatedPressable
+                onPress={event ? handleRondEventAf : handleUnlockCharacter}
+                haptisch={false}
+                style={[styles.footerKnop, { backgroundColor: theme.backgroundElement }]}>
+                <ThemedText type="smallBold">{t((s) => s.boek.zijDoorgaanKlaar)}</ThemedText>
+              </AnimatedPressable>
+            ) : null}
+          </View>
+        ) : zij ? (
+          <AnimatedPressable
+            onPress={zijGelezen ? gaDoorNaZij : handleZijKlaar}
+            haptisch={false}
+            style={[styles.footerKnop, { backgroundColor: tijdperk?.kleur ?? theme.accent, flex: 1 }]}>
+            <ThemedText type="smallBold" style={{ color: theme.background }}>
+              {zijGelezen ? t((s) => s.boek.zijTerug) : t((s) => s.hoofdstuk.markeerVoltooid)}
+            </ThemedText>
+            <Ionicons name="checkmark-circle" size={16} color={theme.background} />
+          </AnimatedPressable>
+        ) : !progress.isChapterCompleted(chapterId) ? (
           <AnimatedPressable
             onPress={handleMarkeerVoltooid}
             haptisch={false}
@@ -613,11 +725,16 @@ const styles = StyleSheet.create({
   blokken: {
     gap: Spacing.four,
   },
+  keuze: { flex: 1, gap: Spacing.two },
   footer: {
     flexDirection: 'row',
     gap: Spacing.two,
     padding: Spacing.three,
   },
+  zijKop: { flexDirection: 'row', alignItems: 'center', gap: Spacing.two },
+  zijRond: { width: 40, height: 40, borderRadius: 20, overflow: 'hidden', borderWidth: 2 },
+  zijBeeld: { width: '100%', height: '100%' },
+  zijLink: { flexDirection: 'row', alignItems: 'center', gap: Spacing.two, padding: Spacing.three, borderRadius: Radii.card, marginTop: Spacing.three },
   footerKnop: {
     flexDirection: 'row',
     alignItems: 'center',

@@ -1,0 +1,125 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What title did Ying Zheng take after uniting China in 221 BC?",
+      "options": [
+        "First Emperor",
+        "Grand Khan",
+        "Son of Heaven only",
+        "High King"
+      ],
+      "explanation": "He called himself Shi Huangdi, \"the First Emperor\", instead of king. He also standardised writing, coins and measures.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke titel nam Ying Zheng aan na de eenmaking van China in 221 v.Chr.?",
+          "options": [
+            "Eerste Keizer",
+            "Grote Khan",
+            "Alleen Zoon des Hemels",
+            "Hoge Koning"
+          ],
+          "explanation": "Hij noemde zichzelf Shi Huangdi, \"de Eerste Keizer\", in plaats van koning. Ook standaardiseerde hij schrift, munten en maten."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was most of the early wall made of?",
+      "options": [
+        "Marble",
+        "Brick",
+        "Rammed earth",
+        "Iron"
+      ],
+      "explanation": "The early walls were mostly layers of soil pounded hard between wooden boards. Stone was used where it was close at hand.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarvan was het grootste deel van de vroege muur gemaakt?",
+          "options": [
+            "Marmer",
+            "Baksteen",
+            "Gestampte aarde",
+            "IJzer"
+          ],
+          "explanation": "De vroege muren bestonden vooral uit lagen grond die tussen houten planken hard werden aangestampt. Steen werd gebruikt waar het dichtbij was."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What is the story of Lady Meng Jiang?",
+      "options": [
+        "A famous general",
+        "A queen of the Han dynasty",
+        "An engineer who designed the wall",
+        "A folk tale about a woman mourning her husband who built the wall"
+      ],
+      "explanation": "The tale is a legend, written down long after the wall was built, and shows how people remembered the wall as a symbol of suffering.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is het verhaal van vrouwe Meng Jiang?",
+          "options": [
+            "Een beroemde generaal",
+            "Een koningin van de Han-dynastie",
+            "Een ingenieur die de muur ontwierp",
+            "Een volksverhaal over een vrouw die rouwt om haar man die aan de muur bouwde"
+          ],
+          "explanation": "Het verhaal is een legende, lang na de bouw van de muur opgeschreven, en laat zien hoe mensen de muur herinnerden als symbool van lijden."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which famous trade route did the Han walls and forts help to protect?",
+      "options": [
+        "The Spice Route",
+        "The Silk Road",
+        "The Amber Road",
+        "The Royal Road"
+      ],
+      "explanation": "The walls and beacon towers extended west to Dunhuang and guarded the trade route that carried silk, paper and ideas between East and West.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke beroemde handelsroute hielpen de Han-muren en -forten te beschermen?",
+          "options": [
+            "De Specerijenroute",
+            "De Zijderoute",
+            "De Barnsteenroute",
+            "De Koninklijke Weg"
+          ],
+          "explanation": "De muren en seintorens liepen westwaarts tot Dunhuang en bewaakten de handelsroute die zijde, papier en ideeën tussen Oost en West vervoerde."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "How did the Manchus get past the Great Wall in 1644?",
+      "options": [
+        "They tunnelled under it",
+        "They climbed it at night",
+        "A Ming general let them through the gate at Shanhai Pass",
+        "They sailed around it"
+      ],
+      "explanation": "The wall was not broken: the gate was opened from inside by a Ming general who wanted help against rebels.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe kwamen de Manchu's in 1644 langs de Chinese Muur?",
+          "options": [
+            "Ze groeven er onderdoor",
+            "Ze beklommen hem 's nachts",
+            "Een Ming-generaal liet hen door de poort bij de Shanhai-pas",
+            "Ze voeren eromheen"
+          ],
+          "explanation": "De muur werd niet doorbroken: de poort werd van binnenuit geopend door een Ming-generaal die hulp zocht tegen rebellen."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

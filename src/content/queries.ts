@@ -117,6 +117,30 @@ export function getReisTijdlijn(): Verhaal[] {
   return getTijdlijn().filter((verhaal) => !isEvent(verhaal));
 }
 
+/**
+ * Tijdperken die alleen events als halte tonen (boek-pilot, 2026-12-07): op de tijdperkpagina en de
+ * `TijdperkTegel` staan geen personen meer, alleen events op `beginJaar`. Personen blijven bereikbaar
+ * als zijhoofdstuk in een event, via een link, de doorgaan-kaart en de persoonskaart. Tijdperk 2 t/m 5
+ * volgen later: zet hier hun id bij.
+ */
+export const EVENTS_ALLEEN_TIJDPERKEN: readonly string[] = ['oudheid'];
+
+/** Is dit een persoonsverhaal uit een tijdperk dat nu alleen events toont? */
+export function isPersoonInEventsTijdperk(verhaal: Verhaal): boolean {
+  return !isEvent(verhaal) && EVENTS_ALLEEN_TIJDPERKEN.includes(verhaal.tijdperkId);
+}
+
+/**
+ * Events die niet op Home staan (niet bij "Great events", niet als event van de week, niet als
+ * startvoorstel). Ze blijven te vinden in Explore, en wie er halverwege in zit houdt de doorgaan-kaart.
+ */
+const NIET_OP_HOME: readonly string[] = ['storming-of-the-bastille'];
+
+/** De events voor Home: alle events behalve `NIET_OP_HOME`. */
+export function getHomeEvents(): Verhaal[] {
+  return getEvents().filter((e) => !NIET_OP_HOME.includes(e.id));
+}
+
 /** Alle events, het nieuwste eerst (`toegevoegdOp`), bij gelijke datum op de tijdlijn. */
 export function getEvents(): Verhaal[] {
   const tijdlijn = getTijdlijn();
@@ -246,6 +270,48 @@ export function bepaalOppakken(
   return eerste ? { verhaal: eerste.verhaal, afgerond: eerste.stand?.completedChapters.length ?? 0 } : null;
 }
 
+/**
+ * "Continue your journey" op Home (pilot "boek", 2026-12-07): het half gelezen verhaal dat het laatst is
+ * gelezen — events tellen mee, anders dan bij `bepaalOppakken` — en anders het pilot-event (het eerste
+ * event met zijhoofdstukken), dan het eerste ander event dat je nog niet uit hebt. `null` als alles uit
+ * is. `begonnen` zegt of er al een hoofdstuk van gelezen is.
+ */
+export function bepaalDoorgaan(
+  progress: Record<string, { completedChapters: number[]; laatstGelezenOp?: number }>,
+  uitgelezenIds: Set<string>
+): { verhaal: Verhaal; afgerond: number; begonnen: boolean } | null {
+  const afgerond = (verhaal: Verhaal) => progress[verhaal.id]?.completedChapters.length ?? 0;
+  const isUit = (verhaal: Verhaal) => uitgelezenIds.has(verhaal.id) || afgerond(verhaal) >= verhaal.chapters.length;
+  const tijdlijn = getTijdlijn();
+  const bezig = tijdlijn
+    .map((verhaal, plek) => ({ verhaal, plek }))
+    .filter(({ verhaal }) => !isUit(verhaal) && afgerond(verhaal) > 0)
+    .sort(
+      (a, b) =>
+        (progress[b.verhaal.id]?.laatstGelezenOp ?? 0) - (progress[a.verhaal.id]?.laatstGelezenOp ?? 0) || a.plek - b.plek
+    )[0];
+  if (bezig) return { verhaal: bezig.verhaal, afgerond: afgerond(bezig.verhaal), begonnen: true };
+  const events = getHomeEvents();
+  const begin = [...events.filter((e) => e.zijhoofdstukken), ...events].find((e) => !isUit(e));
+  return begin ? { verhaal: begin, afgerond: 0, begonnen: false } : null;
+}
+
+/** Welke week van het jaar het is (voor "Event of the week"): dagen sinds 1 januari gedeeld door 7. */
+function weekNummer(vandaag: string): number {
+  const [jaar, maand, dag] = vandaag.split('-').map(Number);
+  const dagen = Math.floor((Date.UTC(jaar, maand - 1, dag) - Date.UTC(jaar, 0, 1)) / 86400000);
+  return jaar * 60 + Math.floor(dagen / 7);
+}
+
+/**
+ * "Event of the week": roteert per kalenderweek door de events die je nog niet uit hebt en die niet al op
+ * de doorgaan-kaart staan. `null` als er niets overblijft.
+ */
+export function bepaalEventVanDeWeek(vandaag: string, uitgelezenIds: Set<string>, niet: string | null): Verhaal | null {
+  const kandidaten = getHomeEvents().filter((e) => e.id !== niet && !uitgelezenIds.has(e.id));
+  return kandidaten.length === 0 ? null : kandidaten[weekNummer(vandaag) % kandidaten.length];
+}
+
 /** Eén halte op de routekaart van een tijdperk. */
 export type Halte = {
   verhaal: Verhaal;
@@ -263,9 +329,13 @@ export type Halte = {
 export function bepaalRoute(
   tijdperkId: string,
   progress: Record<string, { completedChapters: number[] }>,
-  uitgelezenIds: Set<string>
+  uitgelezenIds: Set<string>,
+  /** De tijdperkpagina (pilot "boek") toont events als haltes; `TijdperkTegel` rekent zonder, zoals altijd. */
+  metEvents = false
 ): { haltes: Halte[]; volgende: number | null; uit: number } {
-  const haltes: Halte[] = getReisTijdlijn()
+  // Een tijdperk in `EVENTS_ALLEEN_TIJDPERKEN` toont altijd alleen events, ook voor de tegel.
+  const alleenEvents = EVENTS_ALLEEN_TIJDPERKEN.includes(tijdperkId);
+  const haltes: Halte[] = (alleenEvents ? getTijdlijn().filter(isEvent) : metEvents ? getTijdlijn() : getReisTijdlijn())
     .filter((verhaal) => verhaal.tijdperkId === tijdperkId)
     .map((verhaal) => {
       const afgerond = progress[verhaal.id]?.completedChapters.length ?? 0;

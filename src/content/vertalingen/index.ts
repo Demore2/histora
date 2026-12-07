@@ -76,6 +76,11 @@ import firstWorldWarNl from './nl/first-world-war';
 import titanicNl from './nl/titanic';
 import californiaGoldRushNl from './nl/california-gold-rush';
 import stormingOfTheBastilleNl from './nl/storming-of-the-bastille';
+import franseRevolutieNl from './nl/french-revolution';
+import greatWallOfChinaNl from './nl/great-wall-of-china';
+import kalingaWarNl from './nl/kalinga-war';
+import riseOfGreeceNl from './nl/rise-of-greece';
+import thePyramidsNl from './nl/the-pyramids';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -160,6 +165,11 @@ const NL: Record<string, Vertaaltabel> = {
   'titanic': titanicNl,
   'california-gold-rush': californiaGoldRushNl,
   'storming-of-the-bastille': stormingOfTheBastilleNl,
+  'french-revolution': franseRevolutieNl,
+  'great-wall-of-china': greatWallOfChinaNl,
+  'kalinga-war': kalingaWarNl,
+  'rise-of-greece': riseOfGreeceNl,
+  'the-pyramids': thePyramidsNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

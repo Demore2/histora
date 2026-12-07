@@ -1,0 +1,357 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Which group paid almost all of the taxes in France before the Revolution?",
+      "options": [
+        "The nobility",
+        "The clergy",
+        "The royal family",
+        "The Third Estate"
+      ],
+      "explanation": "The clergy and the nobility paid little or no tax. The Third Estate, everyone else, carried almost the whole burden.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke groep betaalde in Frankrijk vóór de Revolutie bijna alle belastingen?",
+          "options": [
+            "De adel",
+            "De geestelijkheid",
+            "De koninklijke familie",
+            "De derde stand"
+          ],
+          "explanation": "Geestelijkheid en adel betaalden weinig of geen belasting. De derde stand, alle anderen, droeg bijna de hele last."
+        },
+        "fr": {
+          "question": "Quel groupe payait presque tous les impôts en France avant la Révolution ?",
+          "options": [
+            "La noblesse",
+            "Le clergé",
+            "La famille royale",
+            "Le tiers état"
+          ],
+          "explanation": "Le clergé et la noblesse payaient peu ou pas d'impôts. Le tiers état, c'est-à-dire tous les autres, portait presque tout le poids."
+        },
+        "de": {
+          "question": "Welche Gruppe zahlte vor der Revolution fast alle Steuern in Frankreich?",
+          "options": [
+            "Der Adel",
+            "Der Klerus",
+            "Die königliche Familie",
+            "Der Dritte Stand"
+          ],
+          "explanation": "Klerus und Adel zahlten kaum oder keine Steuern. Der Dritte Stand, also alle anderen, trug fast die ganze Last."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How many prisoners were inside the Bastille when the crowd stormed it on 14 July 1789?",
+      "options": [
+        "Just one",
+        "Seventy",
+        "Seven",
+        "Seven hundred"
+      ],
+      "explanation": "There were only seven: four forgers, two men thought to be insane and one nobleman. The Bastille mattered as a symbol of royal power.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoeveel gevangenen zaten er in de Bastille toen de menigte haar op 14 juli 1789 bestormde?",
+          "options": [
+            "Slechts één",
+            "Zeventig",
+            "Zeven",
+            "Zevenhonderd"
+          ],
+          "explanation": "Het waren er maar zeven: vier valsemunters, twee mannen die als krankzinnig golden en een edelman. De Bastille was vooral een symbool van koninklijke macht."
+        },
+        "fr": {
+          "question": "Combien de prisonniers se trouvaient dans la Bastille quand la foule la prit d’assaut le 14 juillet 1789 ?",
+          "options": [
+            "Un seul",
+            "Soixante-dix",
+            "Sept",
+            "Sept cents"
+          ],
+          "explanation": "Il n’y en avait que sept : quatre faussaires, deux hommes jugés fous et un noble. La Bastille comptait surtout comme symbole du pouvoir royal."
+        },
+        "de": {
+          "question": "Wie viele Gefangene saßen in der Bastille, als die Menge sie am 14. Juli 1789 stürmte?",
+          "options": [
+            "Nur einer",
+            "Siebzig",
+            "Sieben",
+            "Siebenhundert"
+          ],
+          "explanation": "Es waren nur sieben: vier Fälscher, zwei Männer, die als geisteskrank galten, und ein Adliger. Die Bastille war vor allem ein Symbol königlicher Macht."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Who marched from Paris to Versailles in October 1789 to demand bread?",
+      "options": [
+        "Thousands of market women",
+        "The royal army",
+        "Paris university students",
+        "Foreign soldiers"
+      ],
+      "explanation": "The women of the Paris markets set off in the rain, and the National Guard followed. The next day the royal family was brought to Paris.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie trok in oktober 1789 van Parijs naar Versailles om brood te eisen?",
+          "options": [
+            "Duizenden marktvrouwen",
+            "Het koninklijke leger",
+            "Parijse studenten",
+            "Buitenlandse soldaten"
+          ],
+          "explanation": "De vrouwen van de Parijse markten vertrokken in de regen en de nationale garde volgde. De dag erna werd de koninklijke familie naar Parijs gebracht."
+        },
+        "fr": {
+          "question": "Qui marcha de Paris à Versailles en octobre 1789 pour réclamer du pain ?",
+          "options": [
+            "Des milliers de femmes des marchés",
+            "L’armée royale",
+            "Des étudiants parisiens",
+            "Des soldats étrangers"
+          ],
+          "explanation": "Les femmes des marchés de Paris partirent sous la pluie, suivies par la garde nationale. Le lendemain, la famille royale fut ramenée à Paris."
+        },
+        "de": {
+          "question": "Wer marschierte im Oktober 1789 von Paris nach Versailles, um Brot zu fordern?",
+          "options": [
+            "Tausende Marktfrauen",
+            "Die königliche Armee",
+            "Pariser Studenten",
+            "Ausländische Soldaten"
+          ],
+          "explanation": "Die Frauen der Pariser Märkte zogen im Regen los, die Nationalgarde folgte. Am nächsten Tag wurde die königliche Familie nach Paris gebracht."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "In which town was the royal family stopped when it tried to flee in June 1791?",
+      "options": [
+        "Calais",
+        "Varennes",
+        "Lyon",
+        "Bordeaux"
+      ],
+      "explanation": "The family was stopped at Varennes and brought back to Paris. After the flight, many people no longer trusted the king.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk stadje werd de koninklijke familie tegengehouden toen ze in juni 1791 probeerde te vluchten?",
+          "options": [
+            "Calais",
+            "Varennes",
+            "Lyon",
+            "Bordeaux"
+          ],
+          "explanation": "De familie werd bij Varennes tegengehouden en naar Parijs teruggebracht. Na de vlucht vertrouwden veel mensen de koning niet meer."
+        },
+        "fr": {
+          "question": "Dans quelle ville la famille royale fut-elle arrêtée lors de sa fuite en juin 1791 ?",
+          "options": [
+            "Calais",
+            "Varennes",
+            "Lyon",
+            "Bordeaux"
+          ],
+          "explanation": "La famille fut arrêtée à Varennes et ramenée à Paris. Après cette fuite, beaucoup ne faisaient plus confiance au roi."
+        },
+        "de": {
+          "question": "In welcher Stadt wurde die königliche Familie bei ihrer Flucht im Juni 1791 aufgehalten?",
+          "options": [
+            "Calais",
+            "Varennes",
+            "Lyon",
+            "Bordeaux"
+          ],
+          "explanation": "Die Familie wurde in Varennes gestoppt und nach Paris zurückgebracht. Nach der Flucht vertrauten viele dem König nicht mehr."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the new National Convention declare in September 1792, before the king was put on trial?",
+      "options": [
+        "War on Britain",
+        "A national holiday",
+        "A republic",
+        "A constitutional monarchy"
+      ],
+      "explanation": "The Convention declared France a republic. The king, now called citizen Louis Capet, was tried a few months later.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat verklaarde de nieuwe Nationale Conventie in september 1792, vóór het proces tegen de koning?",
+          "options": [
+            "De oorlog aan Groot-Brittannië",
+            "Een nationale feestdag",
+            "Een republiek",
+            "Een constitutionele monarchie"
+          ],
+          "explanation": "De Conventie riep Frankrijk uit tot republiek. De koning, nu burger Louis Capet genoemd, werd enkele maanden later berecht."
+        },
+        "fr": {
+          "question": "Que proclama la nouvelle Convention nationale en septembre 1792, avant le procès du roi ?",
+          "options": [
+            "La guerre contre la Grande-Bretagne",
+            "Une fête nationale",
+            "La République",
+            "Une monarchie constitutionnelle"
+          ],
+          "explanation": "La Convention proclama la République. Le roi, désormais appelé citoyen Louis Capet, fut jugé quelques mois plus tard."
+        },
+        "de": {
+          "question": "Was erklärte der neue Nationalkonvent im September 1792, vor dem Prozess gegen den König?",
+          "options": [
+            "Den Krieg gegen Großbritannien",
+            "Einen Nationalfeiertag",
+            "Die Republik",
+            "Eine konstitutionelle Monarchie"
+          ],
+          "explanation": "Der Konvent erklärte Frankreich zur Republik. Der König, nun Bürger Louis Capet genannt, wurde einige Monate später vor Gericht gestellt."
+        }
+      }
+    },
+    {
+      "chapter_index": 6,
+      "question": "Roughly how many people were officially sentenced to death and executed during the Terror?",
+      "options": [
+        "About 170",
+        "About 1,700",
+        "About 170,000",
+        "About 17,000"
+      ],
+      "explanation": "Around 17,000 people were officially executed. Many more died in overcrowded prisons or in the fighting in the Vendée.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel mensen werden tijdens de Terreur officieel ter dood veroordeeld en terechtgesteld?",
+          "options": [
+            "Ongeveer 170",
+            "Ongeveer 1.700",
+            "Ongeveer 170.000",
+            "Ongeveer 17.000"
+          ],
+          "explanation": "Ongeveer 17.000 mensen werden officieel terechtgesteld. Veel meer mensen stierven in overvolle gevangenissen of in de gevechten in de Vendée."
+        },
+        "fr": {
+          "question": "Environ combien de personnes furent officiellement condamnées à mort et exécutées pendant la Terreur ?",
+          "options": [
+            "Environ 170",
+            "Environ 1 700",
+            "Environ 170 000",
+            "Environ 17 000"
+          ],
+          "explanation": "Environ 17 000 personnes furent officiellement exécutées. Beaucoup d’autres moururent dans des prisons surpeuplées ou lors des combats en Vendée."
+        },
+        "de": {
+          "question": "Wie viele Menschen wurden während der Terrorherrschaft ungefähr offiziell zum Tode verurteilt und hingerichtet?",
+          "options": [
+            "Etwa 170",
+            "Etwa 1.700",
+            "Etwa 170.000",
+            "Etwa 17.000"
+          ],
+          "explanation": "Rund 17.000 Menschen wurden offiziell hingerichtet. Viele weitere starben in überfüllten Gefängnissen oder in den Kämpfen in der Vendée."
+        }
+      }
+    },
+    {
+      "chapter_index": 7,
+      "question": "What is the day Robespierre fell, 27 July 1794, called in the revolutionary calendar?",
+      "options": [
+        "9 Thermidor",
+        "18 Brumaire",
+        "14 Messidor",
+        "10 Prairial"
+      ],
+      "explanation": "It was 9 Thermidor. The next day Robespierre was guillotined, and the Terror ended.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heet de dag waarop Robespierre viel, 27 juli 1794, in de revolutionaire kalender?",
+          "options": [
+            "9 Thermidor",
+            "18 Brumaire",
+            "14 Messidor",
+            "10 Prairial"
+          ],
+          "explanation": "Het was 9 Thermidor. De dag erna werd Robespierre geguillotineerd en eindigde de Terreur."
+        },
+        "fr": {
+          "question": "Comment appelle-t-on, dans le calendrier révolutionnaire, le jour de la chute de Robespierre, le 27 juillet 1794 ?",
+          "options": [
+            "Le 9 thermidor",
+            "Le 18 brumaire",
+            "Le 14 messidor",
+            "Le 10 prairial"
+          ],
+          "explanation": "C’était le 9 thermidor. Le lendemain, Robespierre fut guillotiné et la Terreur prit fin."
+        },
+        "de": {
+          "question": "Wie heißt der Tag von Robespierres Sturz, der 27. Juli 1794, im Revolutionskalender?",
+          "options": [
+            "9. Thermidor",
+            "18. Brumaire",
+            "14. Messidor",
+            "10. Prairial"
+          ],
+          "explanation": "Es war der 9. Thermidor. Am nächsten Tag wurde Robespierre guillotiniert, und die Terrorherrschaft endete."
+        }
+      }
+    },
+    {
+      "chapter_index": 8,
+      "question": "What title did Napoleon take after the coup of 18 Brumaire in 1799?",
+      "options": [
+        "Emperor",
+        "First Consul",
+        "King of France",
+        "Director"
+      ],
+      "explanation": "He became First Consul. He only crowned himself Emperor in 1804.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke titel nam Napoleon aan na de staatsgreep van 18 Brumaire in 1799?",
+          "options": [
+            "Keizer",
+            "Eerste Consul",
+            "Koning van Frankrijk",
+            "Directeur"
+          ],
+          "explanation": "Hij werd Eerste Consul. Pas in 1804 kroonde hij zichzelf tot keizer."
+        },
+        "fr": {
+          "question": "Quel titre Napoléon prit-il après le coup d’État du 18 brumaire en 1799 ?",
+          "options": [
+            "Empereur",
+            "Premier consul",
+            "Roi de France",
+            "Directeur"
+          ],
+          "explanation": "Il devint Premier consul. Il ne se couronna empereur qu’en 1804."
+        },
+        "de": {
+          "question": "Welchen Titel nahm Napoleon nach dem Staatsstreich des 18. Brumaire 1799 an?",
+          "options": [
+            "Kaiser",
+            "Erster Konsul",
+            "König von Frankreich",
+            "Direktor"
+          ],
+          "explanation": "Er wurde Erster Konsul. Erst 1804 krönte er sich zum Kaiser."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

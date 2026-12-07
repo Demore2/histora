@@ -1,0 +1,197 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who designed the Step Pyramid of King Djoser?",
+      "options": [
+        "Khufu",
+        "Howard Carter",
+        "Imhotep",
+        "Herodotus"
+      ],
+      "explanation": "Imhotep, Djoser's chief official, stacked six mastabas of stone on top of each other. Later Egyptians worshipped him as a god of medicine.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie ontwierp de Trappenpiramide van koning Djoser?",
+          "options": [
+            "Choefoe",
+            "Howard Carter",
+            "Imhotep",
+            "Herodotus"
+          ],
+          "explanation": "Imhotep, Djosers hoogste ambtenaar, stapelde zes mastaba's van steen op elkaar. Latere Egyptenaren aanbaden hem als god van de geneeskunde."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How long after the Great Pyramid was built was Cleopatra born?",
+      "options": [
+        "About 250 years",
+        "About 800 years",
+        "About 1,500 years",
+        "About 2,500 years"
+      ],
+      "explanation": "The Great Pyramid was built about 4,500 years ago, more than 2,500 years before Cleopatra was born. Cleopatra lived closer to us than to its builders.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoeveel tijd zat er ongeveer tussen de bouw van de Grote Piramide en de geboorte van Cleopatra?",
+          "options": [
+            "Ongeveer 250 jaar",
+            "Ongeveer 800 jaar",
+            "Ongeveer 1500 jaar",
+            "Ongeveer 2500 jaar"
+          ],
+          "explanation": "De Grote Piramide werd zo'n 4500 jaar geleden gebouwd, ruim 2500 jaar vóór Cleopatra's geboorte. Cleopatra leefde dichter bij ons dan bij de bouwers."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did archaeologists find about the pyramid builders at Giza?",
+      "options": [
+        "They were all slaves in chains",
+        "They were fed and housed in a workers' town",
+        "They were foreign prisoners",
+        "They worked only at night"
+      ],
+      "explanation": "The workers' town had bakeries and breweries, and the builders were buried in proper tombs. Experts think they were skilled workers and seasonal farmers, not slaves.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat ontdekten archeologen over de piramidebouwers bij Gizeh?",
+          "options": [
+            "Het waren allemaal slaven in kettingen",
+            "Ze werden gevoed en gehuisvest in een arbeidersstad",
+            "Het waren buitenlandse gevangenen",
+            "Ze werkten alleen 's nachts"
+          ],
+          "explanation": "De arbeidersstad had bakkerijen en brouwerijen, en de bouwers werden in echte graven begraven. Deskundigen denken dat het vakmensen en seizoensboeren waren, geen slaven."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What are the Pyramid Texts?",
+      "options": [
+        "The oldest known religious writings, carved inside pyramids",
+        "Letters from pyramid builders to their families",
+        "Maps of the Giza plateau",
+        "The accounts of Herodotus"
+      ],
+      "explanation": "Around 2350 BC King Unas had spells carved on the walls of his burial chamber. They describe the dead king rising to the sky.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zijn de Piramideteksten?",
+          "options": [
+            "De oudste bekende religieuze geschriften, uitgehouwen in piramides",
+            "Brieven van piramidebouwers aan hun families",
+            "Kaarten van het plateau van Gizeh",
+            "De verslagen van Herodotus"
+          ],
+          "explanation": "Rond 2350 v.Chr. liet koning Oenas toverspreuken op de wanden van zijn grafkamer beitelen. Ze beschrijven hoe de overleden koning naar de hemel stijgt."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What helped bring down the Old Kingdom around 2200 BC?",
+      "options": [
+        "A Roman invasion",
+        "A great flood of the Nile",
+        "A war with Greece",
+        "Years of weak Nile floods and hunger"
+      ],
+      "explanation": "Low Nile floods meant failed harvests, and the central government lost its grip. Egypt split into rival regions for more than a century.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat hielp het Oude Rijk rond 2200 v.Chr. ten val te brengen?",
+          "options": [
+            "Een Romeinse invasie",
+            "Een enorme overstroming van de Nijl",
+            "Een oorlog met Griekenland",
+            "Jaren van te lage Nijloverstromingen en honger"
+          ],
+          "explanation": "Te lage overstromingen van de Nijl betekenden mislukte oogsten, en de centrale regering verloor haar greep. Egypte viel ruim een eeuw uiteen in rivaliserende gebieden."
+        }
+      }
+    },
+    {
+      "chapter_index": 6,
+      "question": "In which year did Howard Carter find the tomb of Tutankhamun?",
+      "options": [
+        "1799",
+        "1922",
+        "1066",
+        "1969"
+      ],
+      "explanation": "Carter found the first step on 4 November 1922 and looked into the sealed tomb a few weeks later. The \"curse of the pharaohs\" is a myth.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk jaar vond Howard Carter het graf van Toetanchamon?",
+          "options": [
+            "1799",
+            "1922",
+            "1066",
+            "1969"
+          ],
+          "explanation": "Carter vond de eerste trede op 4 november 1922 en keek een paar weken later in het verzegelde graf. De \"vloek van de farao's\" is een mythe."
+        }
+      }
+    },
+    {
+      "chapter_index": 7,
+      "question": "Which city did Alexander the Great found in Egypt?",
+      "options": [
+        "Thebes",
+        "Memphis",
+        "Alexandria",
+        "Cairo"
+      ],
+      "explanation": "Alexandria became the greatest city of the Mediterranean, with a huge library and a famous lighthouse.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke stad stichtte Alexander de Grote in Egypte?",
+          "options": [
+            "Thebe",
+            "Memphis",
+            "Alexandrië",
+            "Caïro"
+          ],
+          "explanation": "Alexandrië werd de grootste stad van het Middellandse Zeegebied, met een enorme bibliotheek en een beroemde vuurtoren."
+        }
+      }
+    },
+    {
+      "chapter_index": 8,
+      "question": "What happened to Egypt after Cleopatra died in 30 BC?",
+      "options": [
+        "It became a Roman province",
+        "It was taken by Persia",
+        "It became a Greek republic",
+        "It was ruled by her son for 50 years"
+      ],
+      "explanation": "Octavian took Alexandria and made Egypt a province of Rome. About 3,000 years of rule by pharaohs ended.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er met Egypte nadat Cleopatra in 30 v.Chr. stierf?",
+          "options": [
+            "Het werd een Romeinse provincie",
+            "Het werd ingenomen door Perzië",
+            "Het werd een Griekse republiek",
+            "Het werd 50 jaar geregeerd door haar zoon"
+          ],
+          "explanation": "Octavianus nam Alexandrië in en maakte Egypte een provincie van Rome. Zo'n 3000 jaar farao's kwam ten einde."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

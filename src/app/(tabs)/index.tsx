@@ -4,13 +4,12 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { AdBanner } from '@/components/ad-banner';
 import { CollectieKaart } from '@/components/collectie-kaart';
-import { EventsSectie } from '@/components/events-sectie';
 import { FeedbackTip } from '@/components/feedback-tip';
 import { HorizontaleRij } from '@/components/horizontale-rij';
 import { KopActies } from '@/components/kop-acties';
 import { LegeStaat } from '@/components/lege-staat';
 import { OppakKaart } from '@/components/oppak-kaart';
-import { ReisKaart } from '@/components/reis-kaart';
+import { DoorgaanKaart, GroteEventsRaster, OntmoetPersonen, WeekEventKaart } from '@/components/home-boek';
 import { SectieKop } from '@/components/sectie-kop';
 import { StreakKaart } from '@/components/streak-kaart';
 import { ThemedText } from '@/components/themed-text';
@@ -18,9 +17,11 @@ import { ThemedView } from '@/components/themed-view';
 import { TriviaKaart } from '@/components/trivia-kaart';
 import { CardDimensions, Spacing } from '@/constants/theme';
 import { collecties } from '@/content/collecties';
-import { bepaalOppakken, bepaalReis } from '@/content/queries';
+import { bepaalDoorgaan, bepaalEventVanDeWeek, bepaalOppakken } from '@/content/queries';
 import { verhalen as allVerhalen } from '@/content/verhalen';
+import { useVandaag } from '@/hooks/use-vandaag';
 import { useVertaling } from '@/hooks/use-vertaling';
+import { useVoortgangKlaar } from '@/hooks/use-voortgang-klaar';
 import { useStoryProgressStore } from '@/store/story-progress-store';
 import { useVoortgangStore } from '@/store/voortgang-store';
 
@@ -33,11 +34,15 @@ export default function OntdekScreen() {
   const completedStories = useVoortgangStore((state) => state.completedStories);
 
   const voortgang = useStoryProgressStore((state) => state.progress);
-  // De reiskaart is chronologisch; een verhaal dat je daarbuiten bent begonnen krijgt eronder een
-  // eigen tegel (1.4.4). Die vervangt de rij "Continue reading".
-  const reis = bepaalReis(voortgang, completedStories);
-  const reisVerhaalId = reis.soort === 'klaar' ? null : reis.verhaal.id;
-  const oppakken = bepaalOppakken(voortgang, completedStories, reisVerhaalId);
+  // Boek-Home (pilot "French Revolution", 2026-12-07): de grote kaart is het verhaal of event waar je
+  // het laatst mee bezig was, of anders het event om mee te beginnen (`bepaalDoorgaan`). De oppak-tegel
+  // (1.4.4) blijft voor een half gelezen persoonsverhaal dat niet op de grote kaart staat.
+  const klaar = useVoortgangKlaar();
+  const vandaag = useVandaag();
+  const doorgaan = klaar ? bepaalDoorgaan(voortgang, completedStories) : null;
+  const doorgaanId = doorgaan?.verhaal.id ?? null;
+  const oppakken = klaar ? bepaalOppakken(voortgang, completedStories, doorgaanId) : null;
+  const weekEvent = klaar ? bepaalEventVanDeWeek(vandaag, completedStories, doorgaanId) : null;
 
   if (allVerhalen.length === 0) {
     return (
@@ -80,19 +85,20 @@ export default function OntdekScreen() {
               Progress, dat tabblad is opgeheven. Vervangt ook het vlammetje dat hier in de kop stond. */}
           <StreakKaart />
 
-          {/*
-            De reiskaart (1.4.2) vervangt de redactionele hero en "Recommended for you": één kaart met
-            één actie — beginnen bij Rome, verder waar je was, of de volgende halte op de tijdlijn.
-          */}
-          <ReisKaart />
-
-          {/* De enige ingang naar de trivia tegen Phoxy (1.4.5); direct onder de reis (wens van de eigenaar). */}
-          <TriviaKaart />
+          {/* (1) De grote kaart "Continue your journey". Sinds de pilot staat hier niet meer `ReisKaart`
+              (de chronologische reis van Rome af); die en `EventsSectie` zijn orphaned. */}
+          {doorgaan ? <DoorgaanKaart verhaal={doorgaan.verhaal} afgerond={doorgaan.afgerond} begonnen={doorgaan.begonnen} /> : null}
 
           {oppakken ? <OppakKaart verhaal={oppakken.verhaal} afgerond={oppakken.afgerond} /> : null}
 
-          {/* Losse events (2026-10-28): één uitgelicht, de rest als rij. Ze staan niet op de reis. */}
-          <EventsSectie />
+          {/* (2) Event of the week */}
+          {weekEvent ? <WeekEventKaart verhaal={weekEvent} /> : null}
+
+          {/* (3) De enige ingang naar de trivia tegen Phoxy (1.4.5). */}
+          <TriviaKaart />
+
+          {/* (4) Great events */}
+          <GroteEventsRaster />
 
           {/* De kaart "New story" staat sinds 1.4.5 op Explore, en nog maar één (wens van de eigenaar). */}
 
@@ -100,6 +106,9 @@ export default function OntdekScreen() {
               Rendert niets voor Pro of zolang er geen echte advertentie
               geladen is, dan sluit de `gap` gewoon aan. */}
           <AdBanner />
+
+          {/* (5) People you have met */}
+          <OntmoetPersonen />
 
           {SHOW_STORYLINES && (
             <View style={styles.sectie}>

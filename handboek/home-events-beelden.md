@@ -118,3 +118,63 @@ a build error rather than a blank card), then point the story's `afbeelding` at 
 not exist in Node's ESM scope and a `.webp` isn't importable there, so the shim stubs `require` to
 return the path. `validate-content.mjs` and `recalculate-read-times.mjs` already import it; any new
 content-loading script must too.
+
+### Pilot "boek": events voorop (2026-12-07, lokaal gebouwd, nog niet live)
+
+Eén event, `french-revolution` (8 hoofdstukken + 3 zijhoofdstukken), als proef voor de overstap van
+personen naar een geschiedenisboek. Staat in `vroegmoderne-tijd/gebeurtenissen.ts`; nl in
+`vertalingen/nl/french-revolution.ts`; quiz in `scripts/seed/quizvragen/french-revolution.json`; SQL in
+`supabase/french-revolution-seed.sql` (door de eigenaar te draaien, niet uitgevoerd).
+
+- **`Verhaal.zijhoofdstukken?`** (`Zijhoofdstuk`, id >= 100, `na` = na welk hoofdstuk): staan NIET in
+  `chapters` en niet in `story-progress-store` (daar telt `completedChapters.length` op ~10 plekken als
+  "gelezen"). Gelezen-status: lokale `zijhoofdstuk-store` (nog geen server-sync; in `wisLokaleGebruikersgegevens`).
+  Reader: `chapterId >= 100` = zijhoofdstuk (geen quiz, "Mark Complete" zet alleen de lokale vlag, link naar het volledige persoonsverhaal).
+- **Eventpagina**: `chapters.tsx` toont `GebeurtenisOverzicht` zodra `zijhoofdstukken` bestaat (poorten/vensters blijven daar).
+- **Home** (`home-boek.tsx`): `DoorgaanKaart` (`bepaalDoorgaan`: laatst gelezen half verhaal, events tellen mee, anders
+  het pilot-event), `OppakKaart` blijft, `WeekEventKaart` (`bepaalEventVanDeWeek`, roteert per week), `TriviaKaart`,
+  `GroteEventsRaster`, `OntmoetPersonen` (ontgrendeld persoonsverhaal of gelezen zijhoofdstuk). `ReisKaart` en
+  `EventsSectie` zijn orphaned op Home (de chronologische reis van Rome af staat er dus niet meer).
+- **Tijdperkpagina**: `bepaalRoute(..., true)` neemt events mee als halte. Een tijdperk in `EVENTS_ALLEEN_TIJDPERKEN`
+  (`queries.ts`, nu alleen `oudheid`) toont **uitsluitend events** (op `beginJaar`), ook op de `TijdperkTegel`, zodat aantal en
+  percentage kloppen; tijdperk 2 t/m 5 volgen: zet hun id in die lijst. Personen uit zo'n tijdperk blijven bestaan en openen via
+  link, doorgaan-kaart, persoonskaart en zijhoofdstuk. `isPersoonInEventsTijdperk` houdt ze uit `NieuwVerhaalKaart` (Explore).
+  Wat nog op de volledige tijdlijn leunt en dus onveranderd is: `bepaalInstapVerhaal` (intro kiest nog een persoon uit het
+  gekozen tijdperk), `getVolgendVerhaal` (nergens meer aangeroepen), de mijlpalen (`prestaties.ts`: tellen hoofdstukken, uitgelezen verhalen en personages,
+  niet de tijdlijn; een gelezen zijhoofdstuk telt in geen van de drie), de gratis leeslimiet (per verhaal-id).
+- **Bastille niet op Home**: `NIET_OP_HOME` + `getHomeEvents()` (`queries.ts`) voor Great events, event van de week en het
+  startvoorstel; blijft in Explore, en wie erin bezig is houdt de doorgaan-kaart (`bepaalDoorgaan` kijkt daar naar de hele tijdlijn).
+- **Persoonskaart**: tikken op iemand in "People you have met" opent `persoon-kaart.tsx` (de enige `Modal` op Home; sluit eerst,
+  navigeert pas daarna, op iOS na 800 ms). Inhoud: `Zijhoofdstuk.persoon.kaart` (`Persoonskaart` in types.ts: `rol`, `tekst` 2-4
+  zinnen, optioneel `citaat`, inline `{ en, nl }`); zonder kaart `ondertitel` + `teaser` van het persoonsverhaal. Een citaat
+  alleen met een herleidbare bron (geen "let them eat cake"; Marie Antoinette en Napoleon hebben daarom er geen).
+- **Zijhoofdstuk-keuze** (reader): staat er na het gelezen hoofdstuk een nog ongelezen zijhoofdstuk (`na === chapterId`), dan
+  toont de footer een keuze (zijhoofdstuk lezen of doorgaan met titel; na het laatste hoofdstuk: "Skip and finish the event").
+  Lezen = `router.replace` naar de reader met `door=1`; "Mark Complete" van het zijhoofdstuk gaat dan door naar hoofdstuk
+  `na + 1`, of terug naar het laatste hoofdstuk (daar staat "Finish event"). Zonder `door=1` (vanuit de eventpagina) blijft het terug naar het overzicht.
+  Geen modal: dus geen conflict met quiz, ontgrendel- of mijlpaalvensters.
+- **Beelden stijl C** ("Luxury illustrated history book plate ..."): alleen ids met prefix `french-revolution`/`robespierre`
+  in `generate-scene-images.mjs` (`STIJL_C_PREFIXEN`); resize na generatie naar 1024 px WebP q72 (Python PIL, `python -c`
+  zonder `-I`). 9 beelden = $0,36. Omslag = `store/stijltest-bastille/C_boek.png` verkleind.
+- **Web-voorbeeld**: `metro.config.js` geeft op web een lege module voor `react-native-google-mobile-ads` (de webbundel
+  faalde anders op die native import; Android/iOS onaangetast).
+
+### Oudheid als events (blok B, 2026-12-07, lokaal, nog niet live)
+
+`oudheid` toont alleen events (zie hierboven), in volgorde van `beginJaar`: The Pyramids (`the-pyramids`, 8 hfst, Tutankhamun +
+Cleopatra) → The Rise of Rome (`rome-rise`, uitgebreid van 4 naar 8, Hannibal + Spartacus + Caesar) → The Rise of Greece
+(`rise-of-greece`, 8, Socrates + Alexander) → The Kalinga War (`kalinga-war`, 5, Ashoka) → The Great Wall of China
+(`great-wall-of-china`, 5, Qin Shi Huang) → Pompeii (1 zijhoofdstuk, Nero). Alle 10 Oudheid-personen zijn zo bereikbaar.
+- Bron en bouw: dataformaat `[en, nl]`-paren; de bouwscripts staan niet in de repo (scratchpad). De TS komt in
+  `oudheid/gebeurtenissen.ts`, nl in `vertalingen/nl/<id>.ts` (hash-sleutels), quiz in `scripts/seed/quizvragen/<id>.json`
+  (rome 5-8: `rome-rise-hoofdstuk-5-8.json`; het oude `rome-rise.json` is ongemoeid), SQL in `supabase/oudheid-events-seed.sql`
+  (door de eigenaar te draaien, niet uitgevoerd). Alleen en + nl; fr/de vallen terug op Engels.
+- Beelden: stijl C, scène-id's `rome-rise-9..12` (5-8 bestonden al van het oude verhaal), `the-pyramids-1..8`,
+  `rise-of-greece-1..8`, `kalinga-war-1..5`, `great-wall-of-china-1..5`; omslag = kopie van een hoofdstukbeeld
+  (`characters/<id>.webp`). De bestaande rome-rise-1..4 zijn nog olieverf (andere stijl dan 5-8).
+- **rome-rise 4 -> 8 hoofdstukken**: wie 4/4 uit had, houdt `completedStories` (dus "uitgelezen" op Home/Explore/routes), geen
+  tweede Dukaten- of ontgrendeling (events hebben geen personage). Hoofdstuk 5-8 staan open (4 is gelezen). Bijwerking: de
+  leeslimiet-poort (`controleerLeesToegang`) beschouwt het verhaal niet meer als uitgelezen (4 < 8 hoofdstukken) en telt het
+  voor gratis lezers weer als geopend verhaal van de dag; `completedChapters.length` (4) telt in sommige tellers mee als 4/8.
+
+- Zijhoofdstukken: 150-200 woorden Engels, nl inline (`{ en, nl }`) in het blok zelf; geen zin "full story has its own place in Histora" (de knop zegt dat al). De twee seed-SQL-bestanden (oudheid-events, french-revolution) zijn NIET te draaien: quiz via `scripts/seed/quizvragen-events.mjs`, catalogus via `npm run sync:verhaalcatalogus`.

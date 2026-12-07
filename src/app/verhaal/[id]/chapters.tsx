@@ -11,6 +11,7 @@ import Animated, {
 } from 'react-native-reanimated';
 
 import { AnimatedPressable } from '@/components/animated-pressable';
+import { GebeurtenisOverzicht } from '@/components/gebeurtenis-overzicht';
 import { LegeStaat } from '@/components/lege-staat';
 import { OfflineModal } from '@/components/offline-modal';
 import { RoutePad, type RouteHalte } from '@/components/route-pad';
@@ -210,6 +211,27 @@ export default function ChaptersScreen() {
   function handleLimietSluiten() {
     setLimietBereikt(false);
     handleHome();
+  }
+
+  // Events met zijhoofdstukken (pilot "boek", 2026-12-07) krijgen de eventpagina in plaats van de
+  // routekaart; de poorten en vensters hierboven en hieronder zijn dezelfde.
+  if (verhaal.zijhoofdstukken) {
+    return (
+      <ThemedView style={styles.container}>
+        <Stack.Screen options={{ headerShown: false }} />
+        <GebeurtenisOverzicht
+          verhaal={verhaal}
+          onTerug={handleHome}
+          onHoofdstuk={handleChapterPress}
+          onZij={(zijId) => {
+            if (limietBereikt || offlineGeblokkeerd) return;
+            router.push({ pathname: '/verhaal/[id]/reader', params: { id: verhaal.id, chapterId: String(zijId) } });
+          }}
+        />
+        <StoryLimitModal visible={limietBereikt} onClose={handleLimietSluiten} />
+        <OfflineModal visible={offlineGeblokkeerd && !limietBereikt} onOpnieuw={opnieuwProberen} onTerug={handleHome} />
+      </ThemedView>
+    );
   }
 
   return (

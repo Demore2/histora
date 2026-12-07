@@ -1,0 +1,197 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What famous race is said to come from the Greek victory at Marathon?",
+      "options": [
+        "The relay",
+        "The sprint",
+        "The marathon",
+        "The steeplechase"
+      ],
+      "explanation": "Legend says a runner carried news of the victory to Athens. The story is later than the battle, and the race distance of 42.195 km was only set in 1908.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke beroemde wedstrijd komt volgens de overlevering van de Griekse overwinning bij Marathon?",
+          "options": [
+            "De estafette",
+            "De sprint",
+            "De marathon",
+            "De steeplechase"
+          ],
+          "explanation": "Volgens de legende bracht een loper het nieuws van de overwinning naar Athene. Het verhaal is jonger dan de slag, en de afstand van 42,195 km werd pas in 1908 vastgelegd."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How did the Persians get around the Greeks at Thermopylae?",
+      "options": [
+        "By a mountain path shown by a local man",
+        "By sailing behind them",
+        "By tunnelling under the pass",
+        "By a night attack through the sea"
+      ],
+      "explanation": "A man named Ephialtes showed Xerxes a mountain path. Leonidas then sent most Greeks away and stayed behind with his Spartans.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe kwamen de Perzen bij Thermopylae om de Grieken heen?",
+          "options": [
+            "Via een bergpad dat een plaatselijke man aanwees",
+            "Door erachter te gaan varen",
+            "Door onder de pas door te tunnelen",
+            "Door een nachtelijke aanval door de zee"
+          ],
+          "explanation": "Een man genaamd Ephialtes wees Xerxes een bergpad. Leonidas stuurde toen de meeste Grieken weg en bleef met zijn Spartanen achter."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where did Themistocles lure the Persian fleet into a trap in 480 BC?",
+      "options": [
+        "Marathon",
+        "Plataea",
+        "Thermopylae",
+        "The strait of Salamis"
+      ],
+      "explanation": "The narrow strait stopped the Persians from using their numbers. The Greek triremes rammed and boarded the ships that got stuck.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar lokte Themistocles de Perzische vloot in 480 v.Chr. in een val?",
+          "options": [
+            "Marathon",
+            "Plataeae",
+            "Thermopylae",
+            "De zeestraat van Salamis"
+          ],
+          "explanation": "De smalle zeestraat belette de Perzen hun aantal te benutten. De Griekse trireemen rammden en enterden de schepen die vastzaten."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which temple did Athens build on the Acropolis in the age of Pericles?",
+      "options": [
+        "The Pantheon",
+        "The Parthenon",
+        "The Colosseum",
+        "The Temple of Karnak"
+      ],
+      "explanation": "The Parthenon, a marble temple to Athena, was built between 447 and 432 BC. It was once covered in bright paint.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke tempel bouwde Athene in het tijdperk van Pericles op de Akropolis?",
+          "options": [
+            "Het Pantheon",
+            "De Parthenon",
+            "Het Colosseum",
+            "De tempel van Karnak"
+          ],
+          "explanation": "De Parthenon, een marmeren tempel voor Athena, werd tussen 447 en 432 v.Chr. gebouwd. Ze was ooit bedekt met heldere verf."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which great historian caught the plague in Athens and wrote about the Peloponnesian War?",
+      "options": [
+        "Herodotus",
+        "Plutarch",
+        "Thucydides",
+        "Xenophon"
+      ],
+      "explanation": "Thucydides caught the plague, survived it and described it. He wrote his history of the war as it happened.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke grote geschiedschrijver kreeg de pest in Athene en schreef over de Peloponnesische Oorlog?",
+          "options": [
+            "Herodotus",
+            "Plutarchus",
+            "Thucydides",
+            "Xenophon"
+          ],
+          "explanation": "Thucydides kreeg de plaag, overleefde haar en beschreef haar. Hij schreef zijn geschiedenis van de oorlog terwijl die gaande was."
+        }
+      }
+    },
+    {
+      "chapter_index": 6,
+      "question": "How did Socrates die?",
+      "options": [
+        "By drinking hemlock",
+        "In battle",
+        "By a Spartan arrow",
+        "In exile abroad"
+      ],
+      "explanation": "An Athenian jury sentenced him to death. He refused to escape and drank poison hemlock in 399 BC.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe stierf Socrates?",
+          "options": [
+            "Door gifkervel te drinken",
+            "In de strijd",
+            "Door een Spartaanse pijl",
+            "In ballingschap in het buitenland"
+          ],
+          "explanation": "Een Atheense jury veroordeelde hem ter dood. Hij weigerde te ontsnappen en dronk in 399 v.Chr. de gifbeker met gifkervel."
+        }
+      }
+    },
+    {
+      "chapter_index": 7,
+      "question": "What was the long spear of Philip's Macedonian infantry called?",
+      "options": [
+        "Gladius",
+        "Hoplon",
+        "Pilum",
+        "Sarissa"
+      ],
+      "explanation": "The sarissa was a pike five or six metres long. Held in a tight phalanx, it was very hard to attack head on.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heette de lange speer van Filips' Macedonische infanterie?",
+          "options": [
+            "Gladius",
+            "Hoplon",
+            "Pilum",
+            "Sarissa"
+          ],
+          "explanation": "De sarissa was een piek van vijf à zes meter lang. In een dichte falanx was ze zeer moeilijk frontaal aan te vallen."
+        }
+      }
+    },
+    {
+      "chapter_index": 8,
+      "question": "How old was Alexander the Great when he died in Babylon?",
+      "options": [
+        "21",
+        "32",
+        "45",
+        "60"
+      ],
+      "explanation": "He died in 323 BC aged 32, after conquering the Persian Empire and reaching India.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe oud was Alexander de Grote toen hij in Babylon stierf?",
+          "options": [
+            "21",
+            "32",
+            "45",
+            "60"
+          ],
+          "explanation": "Hij stierf in 323 v.Chr. op 32-jarige leeftijd, na de verovering van het Perzische Rijk en de tocht tot in India."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

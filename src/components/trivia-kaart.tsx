@@ -29,9 +29,9 @@ export function TriviaKaart() {
       style={[styles.kaart, { backgroundColor: theme.backgroundElement }]}>
       <Image source={PHOXY} style={styles.vos} contentFit="contain" accessible={false} />
       <View style={styles.tekst}>
-        <ThemedText type="subtitle">{t((s) => s.explore.titel)}</ThemedText>
+        <ThemedText type="subtitle">{t((s) => s.boek.triviaTitel)}</ThemedText>
         <ThemedText type="small" themeColor="textSecondary">
-          {t((s) => s.explore.kaartTekst)}
+          {t((s) => s.boek.triviaTekst)}
         </ThemedText>
       </View>
       <Ionicons name="chevron-forward" size={22} color={theme.textSecondary} />

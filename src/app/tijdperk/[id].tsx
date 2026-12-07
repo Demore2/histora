@@ -25,6 +25,9 @@ import { useVoortgangStore } from '@/store/voortgang-store';
  * beneden zigzagt, in tijdlijnvolgorde (`bepaalRoute`). Was een raster van kaarten. Het pad zelf
  * is `RoutePad`, gedeeld met het hoofdstukkenoverzicht.
  *
+ * Sinds de pilot "boek" (2026-12-07) staan ook de events van het tijdperk als halte op de route, op
+ * `beginJaar` tussen de personen (`bepaalRoute(..., true)`), met de regel "Start wherever you like".
+ *
  * **Elke halte is vrij aan te klikken** (wens van de eigenaar): de route is een volgorde, geen
  * slot. Personages blijven vrijgespeeld worden door uit te lezen.
  */
@@ -52,7 +55,7 @@ export default function TijdperkScreen() {
     );
   }
 
-  const { haltes, volgende, uit } = bepaalRoute(tijdperk.id, voortgang, uitgelezen);
+  const { haltes, volgende, uit } = bepaalRoute(tijdperk.id, voortgang, uitgelezen, true);
   const kop = ERA_KOP[tijdperk.id as TijdperkId];
   const openVerhaal = (verhaalId: string) => router.push({ pathname: '/verhaal/[id]', params: { id: verhaalId } });
 
@@ -102,6 +105,10 @@ export default function TijdperkScreen() {
                 <Ionicons name="arrow-forward" size={18} color="#FFFFFF" />
               </AnimatedPressable>
             )}
+
+            <ThemedText themeColor="textSecondary" style={styles.tip}>
+              {t((s) => s.boek.routeTip)}
+            </ThemedText>
 
             <RoutePad
               haltes={haltes.map(({ verhaal, stand, afgerond }) => ({
@@ -167,6 +174,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.five,
     paddingVertical: Spacing.three,
     borderRadius: Radii.button,
+  },
+  tip: {
+    textAlign: 'center',
+    paddingHorizontal: Spacing.four,
   },
   advertentie: {
     paddingHorizontal: Spacing.four,
