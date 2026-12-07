@@ -37,6 +37,8 @@ const SOORTEN: { waarde: FeedbackSoort; icoon: IoniconNaam }[] = [
 type FeedbackModalProps = {
   visible: boolean;
   onClose: () => void;
+  /** Welke soort vooraf gekozen staat; de tip na het eerste verhaal begint op een idee. */
+  beginSoort?: FeedbackSoort;
 };
 
 /**
@@ -57,7 +59,7 @@ type FeedbackModalProps = {
  * filteren zijn zonder de berichten te lezen. Appversie en platform gaan mee omdat een bugmelding
  * zonder die twee zelden bruikbaar is.
  */
-export function FeedbackModal({ visible, onClose }: FeedbackModalProps) {
+export function FeedbackModal({ visible, onClose, beginSoort = 'bug' }: FeedbackModalProps) {
   const theme = useTheme();
   const { t } = useVertaling();
   const { height: vensterHoogte } = useWindowDimensions();
@@ -73,7 +75,7 @@ export function FeedbackModal({ visible, onClose }: FeedbackModalProps) {
   const maxInvoerHoogte = Math.max(96, Math.min(200, Math.round(vensterHoogte * 0.25)));
   const user = useAuthStore((state) => state.user);
 
-  const [soort, setSoort] = useState<FeedbackSoort>('bug');
+  const [soort, setSoort] = useState<FeedbackSoort>(beginSoort);
   const [bericht, setBericht] = useState('');
   const [bezig, setBezig] = useState(false);
 

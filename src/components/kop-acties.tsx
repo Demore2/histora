@@ -8,6 +8,7 @@ import { ThemedText } from '@/components/themed-text';
 import { Radii, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import { useVertaling } from '@/hooks/use-vertaling';
+import { useOnboardingStore } from '@/store/onboarding-store';
 import { useWinkelStore } from '@/store/winkel-store';
 
 type KopActiesProps = {
@@ -31,6 +32,7 @@ export function KopActies({ toonWinkel = true }: KopActiesProps) {
   const { t } = useVertaling();
   const router = useRouter();
   const saldo = useWinkelStore((s) => s.saldo);
+  const sluitFeedbackTip = useOnboardingStore((s) => s.sluitFeedbackTip);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   return (
@@ -48,7 +50,10 @@ export function KopActies({ toonWinkel = true }: KopActiesProps) {
         </Pressable>
       ) : null}
       <Pressable
-        onPress={() => setFeedbackOpen(true)}
+        onPress={() => {
+          sluitFeedbackTip();
+          setFeedbackOpen(true);
+        }}
         hitSlop={12}
         accessibilityRole="button"
         accessibilityLabel={t((s) => s.profiel.feedbackOpenen)}

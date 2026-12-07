@@ -5,6 +5,7 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { AdBanner } from '@/components/ad-banner';
 import { CollectieKaart } from '@/components/collectie-kaart';
 import { EventsSectie } from '@/components/events-sectie';
+import { FeedbackTip } from '@/components/feedback-tip';
 import { HorizontaleRij } from '@/components/horizontale-rij';
 import { KopActies } from '@/components/kop-acties';
 import { LegeStaat } from '@/components/lege-staat';
@@ -72,6 +73,8 @@ export default function OntdekScreen() {
               <KopActies />
             </View>
           </View>
+
+          {completedStories.size > 0 ? <FeedbackTip /> : null}
 
           {/* De streak bovenaan (1.4.5, wens van de eigenaar): de vos, het getal en de week. Stond op
               Progress, dat tabblad is opgeheven. Vervangt ook het vlammetje dat hier in de kop stond. */}

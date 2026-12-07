@@ -10,6 +10,7 @@ import { Radii, Spacing, withAlpha } from '@/constants/theme';
 import type { IoniconNaam } from '@/constants/types';
 import { useTheme } from '@/hooks/use-theme';
 import { useVertaling } from '@/hooks/use-vertaling';
+import { useAanbodStore } from '@/store/aanbod-store';
 
 type StoryLimitModalProps = {
   visible: boolean;
@@ -33,10 +34,11 @@ export function StoryLimitModal({ visible, onClose }: StoryLimitModalProps) {
   const theme = useTheme();
   const { t } = useVertaling();
   const [paywallOpen, setPaywallOpen] = useState(false);
+  const proef = useAanbodStore((s) => s.proefDagen);
 
   const voordelen: { icoon: IoniconNaam; tekst: string }[] = [
     { icoon: 'infinite-outline', tekst: t((s) => s.limiet.voordeelOnbeperkt) },
-    ...(IS_APPLE ? [] : [{ icoon: 'eye-off-outline' as IoniconNaam, tekst: t((s) => s.pro.voordeelGeenAds) }]),
+    { icoon: 'eye-off-outline', tekst: t((s) => s.pro.voordeelGeenAds) },
     { icoon: 'people-outline', tekst: t((s) => s.limiet.voordeelAlles) },
   ];
 
@@ -81,7 +83,7 @@ export function StoryLimitModal({ visible, onClose }: StoryLimitModalProps) {
               accessibilityRole="button"
               style={[styles.hoofdKnop, { backgroundColor: theme.accent }]}>
               <ThemedText type="bodyBold" style={{ color: theme.background }}>
-                {t((s) => s.limiet.upgrade)}
+                {proef !== null ? t((s) => s.limiet.probeer)(proef) : t((s) => s.limiet.upgrade)}
               </ThemedText>
             </AnimatedPressable>
 

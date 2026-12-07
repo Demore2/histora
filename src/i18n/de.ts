@@ -399,6 +399,7 @@ const de: DeepPartial<Vertalingen> = {
     voordeelGeenAds: 'Keine Werbung zwischen den Kapiteln',
     voordeelAlles: 'Jede Epoche, jede Figur',
     upgrade: 'Histora Pro ansehen',
+    probeer: (dagen: number): string => `${dagen} Tage kostenlos testen`,
     morgen: 'Bis morgen',
   },
   offline: {
@@ -469,7 +470,8 @@ const de: DeepPartial<Vertalingen> = {
     soortBug: 'Fehler melden',
     soortIdee: 'Idee',
     plaatshouderBug: 'Was ist passiert, und was hast du stattdessen erwartet?',
-    plaatshouderIdee: 'Was soll Histora können?',
+    plaatshouderIdee: 'Eine Person, ein Ereignis, deine Sprache: Was wünschst du dir?',
+    tip: 'Hast du eine Idee? Eine Person, ein Ereignis, deine Sprache, ein Fehler: Sag es uns hier.',
     versturen: 'Feedback senden',
     verzenden: 'Wird gesendet…',
     sluiten: 'Schließen',

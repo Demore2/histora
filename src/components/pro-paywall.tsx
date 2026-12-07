@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { ActivityIndicator, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AnimatedPressable } from '@/components/animated-pressable';
@@ -14,7 +14,7 @@ import type { IoniconNaam } from '@/constants/types';
 import { useTheme } from '@/hooks/use-theme';
 import { useVertaling } from '@/hooks/use-vertaling';
 import { logStoryEvent } from '@/hooks/useAnalytics';
-import { aankopen, premiumTot, type Pakket } from '@/lib/aankopen';
+import { aankopen, premiumTot, proefDagen, type Pakket } from '@/lib/aankopen';
 import { useSubscriptionStore } from '@/store/subscription-store';
 // `useSubscriptionStore` is hier bewust wég. Het venster las er `setTrial` en `loading` uit; de
 // eerste is het gat dat hierboven beschreven staat, de tweede diende alleen om de knop tijdens
@@ -71,26 +71,6 @@ type ProPaywallProps = {
  *
  * Zie `pro-access-banner.tsx` voor de vlag die het hele aanbod aan- en uitzet.
  */
-/** Hoeveel dagen een gratis proefperiode duurt, uit de Google-prijsfase. `null` = geen proef. */
-function proefDagen(pakket: Pakket | undefined, appleGerechtigd: Set<string>): number | null {
-  if (!pakket) return null;
-  // iOS: `defaultOption` bestaat alleen op Google. Daar is de proef een introductieprijs van 0, en
-  // alleen tonen als deze Apple ID er nog recht op heeft (anders belooft de knop iets wat Apple niet geeft).
-  if (Platform.OS === 'ios') {
-    const intro = pakket.product.introPrice;
-    if (!intro || intro.price !== 0 || !appleGerechtigd.has(pakket.product.identifier)) return null;
-    const n = intro.periodNumberOfUnits * Math.max(intro.cycles, 1);
-    const perEenheid =
-      intro.periodUnit === 'WEEK' ? 7 : intro.periodUnit === 'MONTH' ? 30 : intro.periodUnit === 'YEAR' ? 365 : 1;
-    return n * perEenheid;
-  }
-  const fase = pakket.product.defaultOption?.freePhase;
-  if (!fase) return null;
-  const { unit, value } = fase.billingPeriod;
-  const perEenheid = unit === 'WEEK' ? 7 : unit === 'MONTH' ? 30 : unit === 'YEAR' ? 365 : 1;
-  return value * perEenheid;
-}
-
 /**
  * De winkelkant van het venster: pakketten van Google, kopen, herstellen.
  *
@@ -100,12 +80,21 @@ function proefDagen(pakket: Pakket | undefined, appleGerechtigd: Set<string>): n
  */
 /**
  * Op iOS loopt alles via de App Store en Apple ID, op Android via Google Play. De teksten die de
- * winkel noemen hebben daarom een `…Apple`-variant. Er staan op iOS ook geen advertenties, dus
- * "nooit advertenties" is daar geen voordeel van Pro en valt weg (App Review 2.3.1/3.1.2).
+ * winkel noemen hebben daarom een `…Apple`-variant.
  */
 export const IS_APPLE = Platform.OS === 'ios';
 
-export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: () => void }) {
+type ProWinkelProps = {
+  bron: PaywallBron;
+  onGekocht: () => void;
+  /**
+   * Zet de koopknop met de prijsregel los van de rest, voor een scherm met een vaste voet
+   * (`intro-pro.tsx`). Zonder dit staat alles onder elkaar. `knop` is `null` zolang er geen plannen zijn.
+   */
+  indeling?: (plannen: ReactNode, knop: ReactNode) => ReactNode;
+};
+
+export function ProWinkel({ bron, onGekocht, indeling }: ProWinkelProps) {
   const theme = useTheme();
   const { t, taal } = useVertaling();
   const pasWinkelstandToe = useSubscriptionStore((s) => s.pasWinkelstandToe);
@@ -133,7 +122,7 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
   }, []);
 
   if (pakketten === null) {
-    return (
+    const laden = (
       <View style={styles.laden}>
         <ActivityIndicator color={theme.accent} />
         <ThemedText type="caption" themeColor="textSecondary">
@@ -141,14 +130,16 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
         </ThemedText>
       </View>
     );
+    return indeling ? indeling(laden, null) : laden;
   }
 
   if (pakketten.length === 0) {
-    return (
+    const leeg = (
       <ThemedText type="small" themeColor="textSecondary" style={styles.gecentreerd}>
         {t((s) => s.pro.geenPlannen)}
       </ThemedText>
     );
+    return indeling ? indeling(leeg, null) : leeg;
   }
 
   const maand = pakketten.find((p) => p.packageType === 'MONTHLY');
@@ -233,7 +224,25 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
     }
   }
 
-  return (
+  const koopKnop = (
+    <AnimatedPressable
+      onPress={koop}
+      disabled={bezig}
+      haptisch={false}
+      accessibilityRole="button"
+      accessibilityState={{ disabled: bezig, busy: bezig }}
+      style={[styles.hoofdKnop, { backgroundColor: bezig ? theme.inactive : theme.accent }]}>
+      <ThemedText type="bodyBold" style={{ color: bezig ? theme.text : theme.background }}>
+        {bezig
+          ? t((s) => s.pro.bezig)
+          : dagen !== null
+            ? t((s) => s.pro.startTrial)
+            : t((s) => s.pro.abonneer)}
+      </ThemedText>
+    </AnimatedPressable>
+  );
+
+  const plannen = (
     <>
       <View style={styles.planSelectie}>
         {pakketten.map((pakket) => {
@@ -282,7 +291,7 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
         })}
       </View>
 
-      {dagen !== null && keuze ? (
+      {!indeling && dagen !== null && keuze ? (
         <View style={[styles.trialBox, { backgroundColor: withAlpha(theme.accent, 0.1) }]}>
           <Ionicons name="gift-outline" size={20} color={theme.accent} />
           <View style={{ flex: 1 }}>
@@ -296,21 +305,7 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
         </View>
       ) : null}
 
-      <AnimatedPressable
-        onPress={koop}
-        disabled={bezig}
-        haptisch={false}
-        accessibilityRole="button"
-        accessibilityState={{ disabled: bezig, busy: bezig }}
-        style={[styles.hoofdKnop, { backgroundColor: bezig ? theme.inactive : theme.accent }]}>
-        <ThemedText type="bodyBold" style={{ color: bezig ? theme.text : theme.background }}>
-          {bezig
-            ? t((s) => s.pro.bezig)
-            : dagen !== null
-              ? t((s) => s.pro.startTrial)
-              : t((s) => s.pro.abonneer)}
-        </ThemedText>
-      </AnimatedPressable>
+      {indeling ? null : koopKnop}
 
       <ThemedText type="caption" themeColor="textSecondary" style={styles.gecentreerd}>
         {t((s) => (IS_APPLE ? s.pro.verlengUitlegApple : s.pro.verlengUitleg))}
@@ -339,6 +334,19 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
       </Pressable>
     </>
   );
+
+  if (!indeling) return plannen;
+  return indeling(
+    plannen,
+    <>
+      {koopKnop}
+      <ThemedText type="caption" themeColor="textSecondary" style={styles.gecentreerd}>
+        {dagen !== null
+          ? t((s) => (IS_APPLE ? s.pro.proefUitlegApple : s.pro.proefUitleg))(dagen, prijsLabel(keuze))
+          : prijsLabel(keuze)}
+      </ThemedText>
+    </>,
+  );
 }
 
 export function ProPaywall({ visible, onClose, bron }: ProPaywallProps) {
@@ -354,7 +362,7 @@ export function ProPaywall({ visible, onClose, bron }: ProPaywallProps) {
   // zag, moet hier hetzelfde teruglezen in plaats van vijf andere beloften.
   const voordelen: { icoon: IoniconNaam; tekst: string }[] = [
     { icoon: 'infinite-outline', tekst: t((s) => s.pro.voordeelOnbeperkt) },
-    ...(IS_APPLE ? [] : [{ icoon: 'eye-off-outline' as IoniconNaam, tekst: t((s) => s.pro.voordeelGeenAds) }]),
+    { icoon: 'eye-off-outline', tekst: t((s) => s.pro.voordeelGeenAds) },
     { icoon: 'heart-outline', tekst: t((s) => s.pro.voordeelSupport) },
   ];
 

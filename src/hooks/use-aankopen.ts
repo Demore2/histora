@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-import { aankopen, premiumTot, type KlantInfo } from '@/lib/aankopen';
+import { aankopen, premiumTot, proefDagen, type KlantInfo } from '@/lib/aankopen';
 import { useAanbodStore } from '@/store/aanbod-store';
 import { useAuthStore } from '@/store/auth-store';
 import { isAbonnementActief, useSubscriptionStore } from '@/store/subscription-store';
@@ -54,7 +54,12 @@ export function useAankopen(): void {
       if (info) verwerk(info);
       // Pas na het koppelen: `haalPakkettenOp` geeft daarvoor altijd een lege lijst.
       const pakketten = await aankopen.haalPakkettenOp();
-      if (!afgebroken) useAanbodStore.getState().zetTeKoop(pakketten.length > 0);
+      if (afgebroken) return;
+      useAanbodStore.getState().zetTeKoop(pakketten.length > 0);
+      // Het jaarplan, want dat staat in de paywall standaard aan.
+      const jaar = pakketten.find((p) => p.packageType === 'ANNUAL') ?? pakketten[0];
+      const gerechtigd = await aankopen.proefGerechtigd(pakketten);
+      if (!afgebroken) useAanbodStore.getState().zetProefDagen(proefDagen(jaar, gerechtigd));
     });
     const stop = aankopen.luister(verwerk);
 

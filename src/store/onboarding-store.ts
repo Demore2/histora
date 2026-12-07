@@ -31,6 +31,9 @@ type OnboardingState = {
    */
   installatieId: string | null;
   geefInstallatieId: () => string;
+  /** De tip bij het spreekwolkje (`feedback-tip.tsx`) is weggetikt, of de knop is al gebruikt. */
+  feedbackTipGezien: boolean;
+  sluitFeedbackTip: () => void;
 
   kiesDoel: (doel: OnboardingDoel) => void;
   wisselTijdperk: (id: TijdperkId) => void;
@@ -62,6 +65,8 @@ export const useOnboardingStore = create<OnboardingState>()(
       naam: '',
       startVerhaalId: null,
       installatieId: null,
+      feedbackTipGezien: false,
+      sluitFeedbackTip: () => set({ feedbackTipGezien: true }),
 
       kiesDoel: (doel) => set({ doel }),
       wisselTijdperk: (id) =>

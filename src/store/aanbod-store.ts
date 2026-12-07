@@ -21,11 +21,16 @@ import { create } from 'zustand';
 type AanbodState = {
   teKoop: boolean;
   zetTeKoop: (teKoop: boolean) => void;
+  /** Proefdagen van het jaarplan waar deze lezer nog recht op heeft; `null` = geen proef of onbekend. */
+  proefDagen: number | null;
+  zetProefDagen: (dagen: number | null) => void;
 };
 
 export const useAanbodStore = create<AanbodState>((set) => ({
   teKoop: false,
   zetTeKoop: (teKoop) => set({ teKoop }),
+  proefDagen: null,
+  zetProefDagen: (proefDagen) => set({ proefDagen }),
 }));
 
 /** Voor een beslissing op één moment (de leeslimiet), buiten React. */

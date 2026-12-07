@@ -112,6 +112,26 @@ async function vraagServerSync(): Promise<boolean> {
   }
 }
 
+/** Hoeveel dagen een gratis proefperiode duurt, uit de Google-prijsfase. `null` = geen proef. */
+export function proefDagen(pakket: Pakket | undefined, appleGerechtigd: Set<string>): number | null {
+  if (!pakket) return null;
+  // iOS: `defaultOption` bestaat alleen op Google. Daar is de proef een introductieprijs van 0, en
+  // alleen tonen als deze Apple ID er nog recht op heeft (anders belooft de knop iets wat Apple niet geeft).
+  if (Platform.OS === 'ios') {
+    const intro = pakket.product.introPrice;
+    if (!intro || intro.price !== 0 || !appleGerechtigd.has(pakket.product.identifier)) return null;
+    const n = intro.periodNumberOfUnits * Math.max(intro.cycles, 1);
+    const perEenheid =
+      intro.periodUnit === 'WEEK' ? 7 : intro.periodUnit === 'MONTH' ? 30 : intro.periodUnit === 'YEAR' ? 365 : 1;
+    return n * perEenheid;
+  }
+  const fase = pakket.product.defaultOption?.freePhase;
+  if (!fase) return null;
+  const { unit, value } = fase.billingPeriod;
+  const perEenheid = unit === 'WEEK' ? 7 : unit === 'MONTH' ? 30 : unit === 'YEAR' ? 365 : 1;
+  return value * perEenheid;
+}
+
 export const aankopen = {
   /** Staat Billing op dit platform, in deze build en met een sleutel tot onze beschikking? */
   get beschikbaar(): boolean {
