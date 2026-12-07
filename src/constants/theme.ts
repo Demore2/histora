@@ -24,7 +24,7 @@ export const Colors = {
     // zijn bewust uit hetzelfde warme palet gekozen als de tijdperkkleuren, niet uit een
     // standaard materialpalet.
     statStreak: '#C2703C',
-    statHoofdstuk: '#3B6E7D',
+    statHoofdstuk: '#8B4A52', // was teal (#3B6E7D); warm kastanje past bij Phoxy-oranje
     statVerhaal: '#A8842E',
     statPersonage: '#5C7A5E',
   },
@@ -40,7 +40,7 @@ export const Colors = {
     waarschuwing: '#D9AE5F',
     succes: '#7FB98B',
     statStreak: '#D9905E',
-    statHoofdstuk: '#6FA8B8',
+    statHoofdstuk: '#D08A92', // was teal (#6FA8B8)
     statVerhaal: '#D9AE5F',
     statPersonage: '#7FB98B',
   },

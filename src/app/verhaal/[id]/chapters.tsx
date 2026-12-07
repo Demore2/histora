@@ -24,16 +24,12 @@ import { MAX_LEESBREEDTE, Radii, Spacing, withAlpha } from '@/constants/theme';
 import { getTijdperk } from '@/constants/tijdperken';
 import { berekenLeestijdMinuten } from '@/content/leestijd';
 import { getVerhaal } from '@/content/verhalen';
-import { haalVerhalenVandaagOp, logVerhaalGeopend } from '@/lib/leeslimiet';
+import { controleerLeesToegang } from '@/lib/lees-toegang';
 import { useOnlinePoort } from '@/hooks/use-online-poort';
 import { useTheme } from '@/hooks/use-theme';
 import { useStoryProgress } from '@/hooks/use-story-progress';
 import { logStoryEvent } from '@/hooks/useAnalytics';
 import { useVertaling } from '@/hooks/use-vertaling';
-import { useAbonnementStore, verhalenVanVandaag } from '@/store/abonnement-store';
-import { wachtOpSessie } from '@/store/auth-store';
-import { useStoryProgressStore } from '@/store/story-progress-store';
-import { wachtOpHydratie } from '@/store/sync-hulp';
 
 const ROMEINSE_CIJFERS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
 
@@ -94,76 +90,25 @@ export default function ChaptersScreen() {
     if (!verhaalId) return;
     let afgebroken = false;
 
-    // Eerst wachten tot beide stores uit AsyncStorage gelezen zijn. Zonder die garantie kijken we
-    // vlak na een koude start naar lege beginwaarden: een uitgelezen verhaal lijkt dan ongelezen,
-    // en de teller van vandaag lijkt op nul te staan.
-    Promise.all([
-      wachtOpHydratie(useStoryProgressStore),
-      wachtOpHydratie(useAbonnementStore),
-    ]).then(async () => {
-      if (afgebroken) return;
+    // Alleen kijken, niet tellen: het openen van dit overzicht kost geen gratis verhaal. De telling
+    // gebeurt in de reader bij het eerste hoofdstuk dat echt opengaat (`lib/lees-toegang.ts`).
+    const meting = { story_id: verhaalId, era: tijdperkId, chapter_count: aantalHoofdstukken };
 
-      // Een verhaal dat je al helemaal uit hebt kost geen plek: de limiet doseert nieuwe inhoud,
-      // hij zet je eigen boekenkast niet op slot. Zonder deze regel kun je met de teller vol geen
-      // hoofdstuk teruglezen dat je gisteren al las.
-      const gelezen = useStoryProgressStore.getState().getChapterProgress(verhaalId);
-      const isUitgelezen =
-        aantalHoofdstukken > 0 && gelezen.completedChapters.length >= aantalHoofdstukken;
-      // Dit effect is ook de plek waar het openen geteld wordt (Firebase). Niet in
-      // `verhaal/[id].tsx`: dat is een omleiding die een deeplink rechtstreeks naar dit scherm
-      // overslaat, en dan zou de bovenkant van de trechter systematisch te laag uitvallen.
-      const meting = { story_id: verhaalId, era: tijdperkId, chapter_count: aantalHoofdstukken };
-
-      if (isUitgelezen) {
-        setLimietBereikt(false);
-        logStoryEvent(ANALYTICS_EVENTS.STORY_READ, { ...meting, is_reread: true });
+    void controleerLeesToegang(verhaalId, aantalHoofdstukken, false, () => afgebroken).then((uitkomst) => {
+      if (uitkomst === 'afgebroken') return;
+      if (uitkomst === 'limiet') {
+        setLimietBereikt(true);
+        // Het directe signaal voor het gratis/Pro-model: hoe vaak loopt een lezer tegen de muur,
+        // en bij welk verhaal? Dat is niet af te leiden uit `story_read`, want die blijft hier
+        // juist uit.
+        logStoryEvent(ANALYTICS_EVENTS.LIMIT_REACHED, {
+          ...meting,
+          daily_limit: DAGELIJKSE_VERHAAL_LIMIET,
+        });
         return;
       }
-
-      // Wat de server voor vandaag kent erbij leggen, vóór de poort. De teller staat in
-      // AsyncStorage en hoort dus bij dit toestel, terwijl de limiet bij het account hoort —
-      // zonder deze ronde krijgt een tweede telefoon zijn eigen dagvoorraad.
-      //
-      // De opvraging heeft een eigen tijdslimiet en `null` betekent "de server weet het even
-      // niet". Dan telt de lokale stand, want een leeslimiet die dichtklapt zodra het netwerk
-      // wegvalt is erger dan een limiet die een keer te ruim uitpakt.
-      // `wachtOpSessie()` en niet `getState().user?.id`: bij een koude start of een deeplink
-      // rechtstreeks in een verhaal herstelt `AuthPoort` de sessie nog terwijl dit effect al
-      // loopt. Dan leest een directe uitlezing `null`, wordt er niets naar `user_daily_reads`
-      // geschreven en blijft de serverronde uit — precies de koude start die daardoor een gratis
-      // extra verhaal zou opleveren.
-      const userId = await wachtOpSessie();
-      if (afgebroken) return;
-      if (userId) {
-        const server = await haalVerhalenVandaagOp(userId);
-        if (afgebroken) return;
-        if (server) {
-          useAbonnementStore
-            .getState()
-            .voegServerVerhalenSamen(server.dagSleutel, server.verhaalIds);
-        }
-      }
-
-      const abonnement = useAbonnementStore.getState();
-      if (abonnement.magVerhaalOpenen(verhaalId)) {
-        const wasAlGeteld = verhalenVanVandaag(abonnement).includes(verhaalId);
-        abonnement.registreerVerhaalGeopend(verhaalId);
-        // Alleen de eerste keer vandaag een rij schrijven. `registreerVerhaalGeopend` is idempotent
-        // binnen de dag, maar de tabel is een append-only logboek zonder unique constraint: elke
-        // terugkeer uit de reader (`router.back()`) zou anders een rij bijschrijven.
-        if (userId && !wasAlGeteld) logVerhaalGeopend(userId, verhaalId);
-        setLimietBereikt(false);
-        logStoryEvent(ANALYTICS_EVENTS.STORY_READ, { ...meting, is_reread: false });
-        return;
-      }
-      setLimietBereikt(true);
-      // Het directe signaal voor het gratis/Pro-model: hoe vaak loopt een lezer tegen de muur,
-      // en bij welk verhaal? Dat is niet af te leiden uit `story_read`, want die blijft hier
-      // juist uit.
-      logStoryEvent(ANALYTICS_EVENTS.LIMIT_REACHED, {
-        ...meting,
-        daily_limit: DAGELIJKSE_VERHAAL_LIMIET,
-      });
+      setLimietBereikt(false);
+      logStoryEvent(ANALYTICS_EVENTS.STORY_READ, { ...meting, is_reread: uitkomst === 'uitgelezen' });
     });
 
     return () => {

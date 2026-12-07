@@ -40,6 +40,10 @@ export function StoryLimitModal({ visible, onClose }: StoryLimitModalProps) {
     { icoon: 'people-outline', tekst: t((s) => s.limiet.voordeelAlles) },
   ];
 
+  const paywall = (
+    <ProPaywall visible={paywallOpen} onClose={() => setPaywallOpen(false)} bron="limit" />
+  );
+
   return (
     <>
       <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
@@ -88,11 +92,14 @@ export function StoryLimitModal({ visible, onClose }: StoryLimitModalProps) {
             </Pressable>
           </View>
         </View>
+        {/* iOS juist wél erin: een `Modal` naast een open `Modal` wordt daar geweigerd, en dan doet
+            de Pro-knop niets. */}
+        {IS_APPLE ? paywall : null}
       </Modal>
 
       {/* Naast de Modal en niet erin: twee geneste `Modal`s zijn op Android net zo vaak één
           onzichtbaar venster als twee zichtbare. */}
-      <ProPaywall visible={paywallOpen} onClose={() => setPaywallOpen(false)} bron="limit" />
+      {IS_APPLE ? null : paywall}
     </>
   );
 }

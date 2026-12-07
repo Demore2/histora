@@ -18,7 +18,7 @@ export default function RegioScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const theme = useTheme();
-  const { v } = useVertaling();
+  const { v, periode } = useVertaling();
   const gelezenIds = useVoortgangStore((state) => state.gelezenIds);
 
   const regio = getRegio(id);
@@ -63,7 +63,7 @@ export default function RegioScreen() {
             <View style={styles.rijTekst}>
               <ThemedText type="smallBold">{v(item.titel)}</ThemedText>
               <ThemedText type="small" themeColor="textSecondary">
-                {item.periodeLabel}
+                {periode(item.periodeLabel)}
               </ThemedText>
             </View>
             {gelezenIds.has(item.id) && (

@@ -4,7 +4,7 @@ import { Modal, Pressable, StyleSheet, View } from 'react-native';
 
 import { AnimatedPressable } from '@/components/animated-pressable';
 import { useProAanbodZichtbaar } from '@/components/pro-access-banner';
-import { ProPaywall } from '@/components/pro-paywall';
+import { IS_APPLE, ProPaywall } from '@/components/pro-paywall';
 import { ThemedText } from '@/components/themed-text';
 import { Radii, Spacing, withAlpha } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
@@ -32,6 +32,10 @@ export function OfflineModal({ visible, onOpnieuw, onTerug }: OfflineModalProps)
   const { t } = useVertaling();
   const proTeKoop = useProAanbodZichtbaar();
   const [paywallOpen, setPaywallOpen] = useState(false);
+
+  const paywall = (
+    <ProPaywall visible={paywallOpen} onClose={() => setPaywallOpen(false)} bron="offline" />
+  );
 
   return (
     <>
@@ -76,10 +80,13 @@ export function OfflineModal({ visible, onOpnieuw, onTerug }: OfflineModalProps)
             </Pressable>
           </View>
         </View>
+        {/* iOS juist wél erin: een `Modal` naast een open `Modal` wordt daar geweigerd, en dan doet
+            de Pro-knop niets. */}
+        {IS_APPLE ? paywall : null}
       </Modal>
 
       {/* Naast de Modal en niet erin, zie `StoryLimitModal`. */}
-      <ProPaywall visible={paywallOpen} onClose={() => setPaywallOpen(false)} bron="offline" />
+      {IS_APPLE ? null : paywall}
     </>
   );
 }

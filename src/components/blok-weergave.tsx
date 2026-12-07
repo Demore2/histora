@@ -165,12 +165,17 @@ export function BlokWeergave({
   return null;
 }
 
+const TEKST_RUIMTE = Spacing.one;
+
 const styles = StyleSheet.create({
   tekstBlok: {
     gap: Spacing.one,
   },
   tekst: {
     lineHeight: 26,
+    // iOS: een laatste regel die bijna de hele breedte vult werd rechts afgeknipt ("bij zic" in plaats
+    // van "bij zich."). De tekst wordt iets breder getekend dan gemeten; deze rand vangt dat op.
+    paddingRight: TEKST_RUIMTE,
   },
   afbeeldingBlok: {
     gap: Spacing.two,
@@ -204,6 +209,7 @@ const styles = StyleSheet.create({
     fontFamily: Fonts.serif,
     fontStyle: 'italic',
     lineHeight: 32,
+    paddingRight: TEKST_RUIMTE,
   },
   kopBlok: {
     gap: Spacing.two,
@@ -230,6 +236,7 @@ const styles = StyleSheet.create({
   },
   weetjeTekst: {
     lineHeight: 22,
+    paddingRight: TEKST_RUIMTE,
   },
   sleutelmomentBlok: {
     flexDirection: 'row',
@@ -251,5 +258,6 @@ const styles = StyleSheet.create({
   sleutelmomentTekst: {
     flex: 1,
     lineHeight: 22,
+    paddingRight: TEKST_RUIMTE,
   },
 });

@@ -20,7 +20,7 @@ export default function ContinentScreen() {
   const continent = continenten.find((item) => item.id === continentId);
   const router = useRouter();
   const theme = useTheme();
-  const { v } = useVertaling();
+  const { v, periode } = useVertaling();
   const sheetRef = useRef<ComponentRef<typeof BottomSheet>>(null);
   const [geselecteerd, setGeselecteerd] = useState<GeselecteerdeRegio | null>(null);
 
@@ -67,7 +67,7 @@ export default function ContinentScreen() {
                       <View style={styles.verhaalRijTekst}>
                         <ThemedText type="smallBold">{v(item.titel)}</ThemedText>
                         <ThemedText type="small" themeColor="textSecondary">
-                          {item.periodeLabel}
+                          {periode(item.periodeLabel)}
                         </ThemedText>
                       </View>
                     </ThemedView>

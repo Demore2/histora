@@ -35,7 +35,7 @@ type CharacterCardProps = {
  */
 export function CharacterCard({ verhaal, isUnlocked, onPress }: CharacterCardProps) {
   const theme = useTheme();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
 
   const tijdperk = getTijdperk(verhaal.tijdperkId);
   const tijdperkKleur = tijdperk?.kleur ?? theme.accent;
@@ -73,7 +73,7 @@ export function CharacterCard({ verhaal, isUnlocked, onPress }: CharacterCardPro
             heeft, zodat de kaart zonder tekst al te plaatsen is. */}
         <View style={[styles.tijdperkBalk, { backgroundColor: withAlpha(tijdperkKleur, 0.92) }]}>
           <ThemedText type="caption" style={styles.tijdperkTekst} numberOfLines={1}>
-            {tijdperk ? v(tijdperk.titel) : verhaal.periodeLabel}
+            {tijdperk ? v(tijdperk.titel) : periode(verhaal.periodeLabel)}
           </ThemedText>
         </View>
 

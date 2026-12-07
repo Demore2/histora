@@ -33,7 +33,7 @@ export default function TijdperkScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const theme = useTheme();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
   const voortgang = useStoryProgressStore((state) => state.progress);
   const uitgelezen = useVoortgangStore((state) => state.completedStories);
   const vandaag = useVandaag();
@@ -114,7 +114,7 @@ export default function TijdperkScreen() {
                 onder:
                   stand === 'bezig'
                     ? t((s) => s.reis.halteBezig)(afgerond + 1, verhaal.chapters.length)
-                    : verhaal.periodeLabel,
+                    : periode(verhaal.periodeLabel),
                 nieuwLabel: isNieuw(verhaal, vandaag) ? t((s) => s.ontdek.nieuwLabel) : undefined,
                 onPress: () => openVerhaal(verhaal.id),
               }))}

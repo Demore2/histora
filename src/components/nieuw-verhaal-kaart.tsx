@@ -20,7 +20,7 @@ import { useVertaling } from '@/hooks/use-vertaling';
 export function NieuwVerhaalKaart({ verhaal }: { verhaal: Verhaal }) {
   const router = useRouter();
   const theme = useTheme();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
   const tijdperk = getTijdperk(verhaal.tijdperkId);
   const kleur = tijdperk?.kleur ?? theme.accent;
 
@@ -40,7 +40,7 @@ export function NieuwVerhaalKaart({ verhaal }: { verhaal: Verhaal }) {
           {v(verhaal.titel)}
         </ThemedText>
         <ThemedText type="caption" themeColor="textSecondary" numberOfLines={1}>
-          {tijdperk ? `${v(tijdperk.titel)} · ${verhaal.periodeLabel}` : verhaal.periodeLabel}
+          {tijdperk ? `${v(tijdperk.titel)} · ${periode(verhaal.periodeLabel)}` : periode(verhaal.periodeLabel)}
         </ThemedText>
       </View>
     </AnimatedPressable>
@@ -66,6 +66,8 @@ const styles = StyleSheet.create({
   vul: {
     width: '100%',
     height: '100%',
+    // iOS knipt het kind op de buitenrand af (niet binnen de rand): zonder eigen radius zie je vierkante hoeken.
+    borderRadius: 32,
   },
   tekst: {
     flex: 1,

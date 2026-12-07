@@ -82,7 +82,8 @@ const styles = StyleSheet.create({
   rij: { flexDirection: 'row', justifyContent: 'space-between' },
   vak: { alignItems: 'center' },
   kop2: { width: 46, height: 46, borderRadius: 23, overflow: 'hidden', borderWidth: 2 },
-  beeld: { width: '100%', height: '100%' },
+  // iOS knipt het kind op de buitenrand af (niet binnen de rand): eigen radius tegen vierkante hoeken.
+  beeld: { width: '100%', height: '100%', borderRadius: 23 },
   teller: {
     position: 'absolute',
     bottom: -6,

@@ -117,6 +117,8 @@ const styles = StyleSheet.create({
   avatarAfbeelding: {
     width: '100%',
     height: '100%',
+    // iOS knipt het kind op de buitenrand af (niet binnen de rand): zonder eigen radius zie je vierkante hoeken.
+    borderRadius: AVATAR_FORMAAT / 2,
   },
   cameraKnop: {
     position: 'absolute',

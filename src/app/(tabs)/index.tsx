@@ -1,5 +1,5 @@
 import { useRouter } from 'expo-router';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AdBanner } from '@/components/ad-banner';
@@ -42,7 +42,7 @@ export default function OntdekScreen() {
     return (
       <ThemedView style={styles.container}>
         <SafeAreaView edges={['top']} style={styles.safeArea}>
-          <ScrollView contentContainerStyle={[styles.scrollContent, { paddingBottom: insets.bottom + 80 }]} showsVerticalScrollIndicator={false}>
+          <ScrollView contentContainerStyle={[styles.scrollContent, { paddingBottom: ONDERRUIMTE(insets.bottom) }]} showsVerticalScrollIndicator={false}>
             <View style={styles.headerRow}>
               <ThemedText type="display" numberOfLines={1} adjustsFontSizeToFit style={styles.kopTitel}>{t((s) => s.tabs.ontdek)}</ThemedText>
               <View style={styles.kopRechts}>
@@ -64,7 +64,7 @@ export default function OntdekScreen() {
   return (
     <ThemedView style={styles.container}>
       <SafeAreaView edges={['top']} style={styles.safeArea}>
-        <ScrollView contentContainerStyle={[styles.scrollContent, { paddingBottom: insets.bottom + 80 }]} showsVerticalScrollIndicator={false}>
+        <ScrollView contentContainerStyle={[styles.scrollContent, { paddingBottom: ONDERRUIMTE(insets.bottom) }]} showsVerticalScrollIndicator={false}>
           <View style={styles.headerRow}>
             <ThemedText type="display" numberOfLines={1} adjustsFontSizeToFit style={styles.kopTitel}>{t((s) => s.tabs.ontdek)}</ThemedText>
             <View style={styles.kopRechts}>
@@ -122,6 +122,10 @@ export default function OntdekScreen() {
     </ThemedView>
   );
 }
+
+// iOS: de tabbalk ligt in de flow en houdt de veilige zone al vrij, dus 80 extra liet onderaan Home een
+// groot leeg vlak. Android blijft zoals het was.
+const ONDERRUIMTE = (inset: number) => (Platform.OS === 'ios' ? Spacing.four : inset + 80);
 
 const styles = StyleSheet.create({
   container: {

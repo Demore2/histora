@@ -83,7 +83,7 @@ export function EventsSectie() {
 function UitgelichtEvent({ stand }: { stand: EventStand }) {
   const theme = useTheme();
   const router = useRouter();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
   const vandaag = useVandaag();
   const { verhaal, afgerond } = stand;
   const totaal = verhaal.chapters.length;
@@ -121,7 +121,7 @@ function UitgelichtEvent({ stand }: { stand: EventStand }) {
           <ThemedText type="caption" style={styles.zacht}>
             {afgerond > 0
               ? t((s) => s.reis.hoofdstukVan)(afgerond + 1, totaal)
-              : `${verhaal.periodeLabel} · ${t((s) => s.verhaal.minLeestijd)(verhaal.leestijdMinuten)}`}
+              : `${periode(verhaal.periodeLabel)} · ${t((s) => s.verhaal.minLeestijd)(verhaal.leestijdMinuten)}`}
           </ThemedText>
         </View>
       </View>
@@ -131,7 +131,7 @@ function UitgelichtEvent({ stand }: { stand: EventStand }) {
 
 function EventTegel({ stand }: { stand: EventStand }) {
   const router = useRouter();
-  const { v } = useVertaling();
+  const { v, periode } = useVertaling();
   const { verhaal, uit } = stand;
   const beeld = verhaal.chapters[0]?.afbeelding ?? verhaal.afbeelding;
 
@@ -148,7 +148,7 @@ function EventTegel({ stand }: { stand: EventStand }) {
       ) : null}
       <View style={styles.tegelTekst}>
         <ThemedText type="caption" style={styles.zacht}>
-          {verhaal.periodeLabel}
+          {periode(verhaal.periodeLabel)}
         </ThemedText>
         <ThemedText type="smallBold" style={styles.wit} numberOfLines={2}>
           {v(verhaal.titel)}

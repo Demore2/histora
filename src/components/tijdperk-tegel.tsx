@@ -28,9 +28,18 @@ export function TijdperkTegel({ tijdperk }: { tijdperk: Tijdperk }) {
   const voortgang = useStoryProgressStore((state) => state.progress);
   const uitgelezen = useVoortgangStore((state) => state.completedStories);
 
-  const { haltes, uit } = bepaalRoute(tijdperk.id, voortgang, uitgelezen);
+  const { haltes } = bepaalRoute(tijdperk.id, voortgang, uitgelezen);
   const beeld = haltes[0]?.verhaal.chapters[0]?.afbeelding;
   const vandaag = useVandaag();
+  // Hoofdstukken tellen mee, niet alleen uitgelezen verhalen: wie 3 hoofdstukken las zag anders 0%.
+  const deel = haltes.length
+    ? haltes.reduce(
+        (som, halte) =>
+          som + (halte.stand === 'uit' ? 1 : halte.afgerond / Math.max(1, halte.verhaal.chapters.length)),
+        0
+      ) / haltes.length
+    : 0;
+  const procent = deel > 0 ? Math.max(1, Math.round(deel * 100)) : 0;
   const heeftNieuw = haltes.some((halte) => isNieuw(halte.verhaal, vandaag));
 
   return (
@@ -49,12 +58,12 @@ export function TijdperkTegel({ tijdperk }: { tijdperk: Tijdperk }) {
         </ThemedText>
         <View style={styles.stand}>
           <View style={styles.balk}>
-            <View style={[styles.vulling, { width: `${haltes.length ? (uit / haltes.length) * 100 : 0}%` }]} />
+            <View style={[styles.vulling, { width: `${procent}%` }]} />
           </View>
           <ThemedText type="caption" style={styles.wit}>
             {/* Een percentage in plaats van "4/12" (1.4.5, wens van de eigenaar): tijdperken van 12 en
                 van 3 verhalen zijn zo naast elkaar te vergelijken. */}
-            {t((s) => s.reis.tijdperkProcent)(haltes.length ? Math.round((uit / haltes.length) * 100) : 0)}
+            {t((s) => s.reis.tijdperkProcent)(procent)}
           </ThemedText>
         </View>
       </View>

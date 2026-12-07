@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Modal, Pressable, StyleSheet, View } from 'react-native';
+import { Modal, Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, {
   FadeInDown,
   useAnimatedScrollHandler,
@@ -16,11 +16,12 @@ import { CharacterUnlockModal } from '@/components/character-unlock-modal';
 import { HoofdstukVragen } from '@/components/hoofdstuk-vragen';
 import { LegeStaat } from '@/components/lege-staat';
 import { OfflineModal } from '@/components/offline-modal';
+import { StoryLimitModal } from '@/components/story-limit-modal';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { ANALYTICS_EVENTS } from '@/constants/analytics';
 import { haptics } from '@/constants/haptics';
-import { AD_ONDERBREKING_ENABLED } from '@/constants/monetisatie';
+import { AD_ONDERBREKING_ENABLED, DAGELIJKSE_VERHAAL_LIMIET } from '@/constants/monetisatie';
 import { Motion, staggerVertraging } from '@/constants/motion';
 import { MAX_LEESBREEDTE, Radii, Spacing } from '@/constants/theme';
 import { getTijdperk } from '@/constants/tijdperken';
@@ -32,6 +33,7 @@ import { useOnlinePoort } from '@/hooks/use-online-poort';
 import { biedHerinneringAan } from '@/hooks/use-dagelijkse-herinnering';
 import { toonInterstitial } from '@/lib/advertenties';
 import { vraagOmBeoordeling } from '@/lib/beoordeling';
+import { controleerLeesToegang } from '@/lib/lees-toegang';
 import { heeftVragen } from '@/lib/interactief';
 import { useTheme } from '@/hooks/use-theme';
 import { useStoryProgress } from '@/hooks/use-story-progress';
@@ -53,6 +55,9 @@ function secondenSinds(start: number | null): number | undefined {
   return start === null ? undefined : Math.round((Date.now() - start) / 1000);
 }
 
+/** Ruim genoeg voor de sluitanimatie van een `Modal` op iOS. */
+const IOS_SLUITTIJD_MS = 800;
+
 export default function ReaderScreen() {
   const { id, chapterId: chapterIdParam } = useLocalSearchParams<{ id: string; chapterId: string }>();
   const router = useRouter();
@@ -66,6 +71,8 @@ export default function ReaderScreen() {
   const [showUnlockModal, setShowUnlockModal] = useState(false);
   const [showAdModal, setShowAdModal] = useState(false);
   const [toonVragen, setToonVragen] = useState(false);
+  const [vragenSluiten, setVragenSluiten] = useState(false);
+  const [limietBereikt, setLimietBereikt] = useState(false);
 
   /**
    * Wanneer dit hoofdstuk in beeld kwam, voor `time_spent_seconds` bij het afvinken.
@@ -128,6 +135,31 @@ export default function ReaderScreen() {
     hoofdstukGestartOp.current = Date.now();
   }, [chapterId, id]);
 
+  // De dagelijkse leeslimiet wordt hier geteld, bij het eerste hoofdstuk dat echt opengaat, en niet
+  // meer in het hoofdstukoverzicht. Elke ingang (verder lezen, deeplink, volgend hoofdstuk) komt hier
+  // uit. Afhankelijk van het verhaal en niet van het hoofdstuk: "Next Chapter" blijft dezelfde
+  // reader en telt dus niet opnieuw (de telling is bovendien idempotent per dag).
+  const leesVerhaalId = verhaal?.id;
+  const leesTijdperkId = verhaal?.tijdperkId;
+  const leesAantal = verhaal?.chapters.length ?? 0;
+  useEffect(() => {
+    if (!leesVerhaalId) return;
+    let afgebroken = false;
+    void controleerLeesToegang(leesVerhaalId, leesAantal, true, () => afgebroken).then((uitkomst) => {
+      if (uitkomst !== 'limiet') return;
+      setLimietBereikt(true);
+      logStoryEvent(ANALYTICS_EVENTS.LIMIT_REACHED, {
+        story_id: leesVerhaalId,
+        era: leesTijdperkId,
+        chapter_count: leesAantal,
+        daily_limit: DAGELIJKSE_VERHAAL_LIMIET,
+      });
+    });
+    return () => {
+      afgebroken = true;
+    };
+  }, [leesVerhaalId, leesTijdperkId, leesAantal]);
+
   /**
    * Meldt aan `prestatie-store` dat er een zwaardere onderbreking op het scherm staat.
    *
@@ -141,9 +173,9 @@ export default function ReaderScreen() {
    * een venster openstond, dan zou een blijvende `true` het deelvenster voorgoed onderdrukken.
    */
   useEffect(() => {
-    usePrestatieStore.getState().zetOnderbreking(showUnlockModal || showAdModal);
+    usePrestatieStore.getState().zetOnderbreking(showUnlockModal || showAdModal || vragenSluiten);
     return () => usePrestatieStore.getState().zetOnderbreking(false);
-  }, [showUnlockModal, showAdModal]);
+  }, [showUnlockModal, showAdModal, vragenSluiten]);
 
   const allChaptersRead = progress.completedChapters.length === verhaal?.chapters.length;
   const characterUnlocked = verhaal ? characterStore.isCharacterUnlocked(verhaal.id) : false;
@@ -218,6 +250,14 @@ export default function ReaderScreen() {
   }
 
   function handleVragenKlaar() {
+    // iOS: het vragenvenster is nog even bezig met sluiten. Komt er precies dan een tweede `Modal`
+    // (mijlpaal, offline), dan kan UIKit die weigeren of een laag laten staan die alle tikken opvangt.
+    // Mogelijke oorzaak van het vastlopen op een iPhone (2026-12-06); VERMOEDEN, niet bewezen.
+    if (Platform.OS === 'ios') {
+      usePrestatieStore.getState().zetOnderbreking(true);
+      setVragenSluiten(true);
+      setTimeout(() => setVragenSluiten(false), IOS_SLUITTIJD_MS);
+    }
     setToonVragen(false);
     handleCompleteChapter();
   }
@@ -280,6 +320,17 @@ export default function ReaderScreen() {
     router.replace({ pathname: '/verhaal/[id]/chapters', params: { id: verhaal!.id } });
   }
 
+  /** "Tot morgen": de limiet is bereikt, dus het verhaal verlaten (niet terug naar het overzicht, dat dezelfde melding zou tonen). */
+  function handleLimietSluiten() {
+    setLimietBereikt(false);
+    if (router.canDismiss()) {
+      router.dismissAll();
+      router.navigate('/');
+      return;
+    }
+    router.replace('/');
+  }
+
   function handleUnlockCharacter() {
     if (verhaal) {
       voortgangStore.markStoryCompleted(verhaal.id);
@@ -322,7 +373,11 @@ export default function ReaderScreen() {
     // zodat de mijlpaal er niet als deelvenster onder klaarligt.
     if (toontOnderbreking) {
       setShowAdModal(true);
-      void toonInterstitial().finally(() => {
+      // iOS: eerst het personagevenster laten sluiten, anders wordt de advertentie gepresenteerd vanaf
+      // een venster dat verdwijnt. Android wacht niet.
+      const wacht = Platform.OS === 'ios' ? IOS_SLUITTIJD_MS : 0;
+      const venstersDicht = wacht ? new Promise<void>((klaar) => setTimeout(klaar, wacht)) : Promise.resolve();
+      void venstersDicht.then(toonInterstitial).finally(() => {
         setShowAdModal(false);
         verlaatVerhaal();
       });
@@ -493,8 +548,10 @@ export default function ReaderScreen() {
       {/* Niet over een ander venster heen: twee `Modal`s tegelijk is op Android vaak één onzichtbare.
           Wie midden in de vragen of de viering de verbinding verliest, maakt die gewoon af — de
           vragen staan dan al op het scherm, en de stemmen draaien zelf terug als ze niet aankomen. */}
+      <StoryLimitModal visible={limietBereikt} onClose={handleLimietSluiten} />
+
       <OfflineModal
-        visible={offlineGeblokkeerd && !toonVragen && !showUnlockModal && !showAdModal}
+        visible={offlineGeblokkeerd && !toonVragen && !vragenSluiten && !showUnlockModal && !showAdModal && !limietBereikt}
         onOpnieuw={opnieuwProberen}
         onTerug={handleTerugNaarOverzicht}
       />

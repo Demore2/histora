@@ -56,7 +56,7 @@ function sceneVoor(verhaal: Verhaal, hoofdstukIndex: number) {
 export function ReisKaart() {
   const theme = useTheme();
   const router = useRouter();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
 
   const gehydrateerd = useSyncExternalStore(abonneerOpHydratie, isGehydrateerd, opDeServer);
   const voortgang = useStoryProgressStore((state) => state.progress);
@@ -125,7 +125,7 @@ export function ReisKaart() {
             ? t((s) => s.reis.beginTekst)(v(verhaal.titel))
             : stand.soort === 'verder'
               ? t((s) => s.reis.hoofdstukVan)(stand.afgerond + 1, totaalHoofdstukken)
-              : `${tijdperk ? v(tijdperk.titel) : ''} · ${verhaal.periodeLabel}`}
+              : `${tijdperk ? v(tijdperk.titel) : ''} · ${periode(verhaal.periodeLabel)}`}
         </ThemedText>
 
         {stand.soort === 'verder' ? (

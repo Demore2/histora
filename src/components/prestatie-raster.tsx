@@ -116,7 +116,7 @@ function PrestatieTegel({ prestatie, behaald }: { prestatie: PrestatieItem; beha
         size={22}
         color={behaald ? theme.accent : theme.inactive}
       />
-      <ThemedText type="small" numberOfLines={2} style={styles.naam}>
+      <ThemedText type="small" numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.8} style={styles.naam}>
         {naam}
       </ThemedText>
       <ThemedText type="small" numberOfLines={1} style={{ color: theme.textSecondary }}>

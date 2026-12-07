@@ -17,7 +17,7 @@ export default function CollectieScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const theme = useTheme();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
   const gelezenIds = useVoortgangStore((state) => state.gelezenIds);
 
   const collectie = getCollectie(id);
@@ -61,7 +61,7 @@ export default function CollectieScreen() {
             <View style={styles.rijTekst}>
               <ThemedText type="smallBold">{v(item.titel)}</ThemedText>
               <ThemedText type="small" themeColor="textSecondary">
-                {item.periodeLabel}
+                {periode(item.periodeLabel)}
               </ThemedText>
             </View>
             {gelezenIds.has(item.id) && (

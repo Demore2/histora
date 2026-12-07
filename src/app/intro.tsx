@@ -96,7 +96,7 @@ const NIVEAUS: { id: OnboardingNiveau; icoon: keyof typeof Ionicons.glyphMap }[]
  */
 export default function IntroScreen() {
   const theme = useTheme();
-  const { t, v } = useVertaling();
+  const { t, v, periode } = useVertaling();
   const [stap, setStap] = useState<Stap>('welkom');
   const [googleFout, setGoogleFout] = useState<string | null>(null);
 
@@ -304,7 +304,7 @@ export default function IntroScreen() {
                 {v(startVerhaal.titel)}
               </ThemedText>
               <ThemedText type="small" style={styles.witZacht}>
-                {startVerhaal.periodeLabel}
+                {periode(startVerhaal.periodeLabel)}
               </ThemedText>
             </View>
           </View>

@@ -229,6 +229,8 @@ const styles = StyleSheet.create({
   portretAfbeelding: {
     width: '100%',
     height: '100%',
+    // iOS knipt het kind op de buitenrand af (niet binnen de rand): eigen radius tegen vierkante hoeken.
+    borderRadius: PORTRET_FORMAAT / 2,
   },
   vinkje: {
     position: 'absolute',

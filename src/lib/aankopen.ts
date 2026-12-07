@@ -194,6 +194,26 @@ export const aankopen = {
     }
   },
 
+  /**
+   * Alleen iOS: welke producten (`product.identifier`) hebben een introductieprijs/proef waar deze
+   * Apple ID nog recht op heeft. Alles behalve een zekere "eligible" (ook onbekend, fout, Android)
+   * telt als nee: liever geen proef tonen dan er een beloven die Apple niet geeft. Raakt het
+   * kopen niet; dit is alleen informatie voor de paywall.
+   */
+  async proefGerechtigd(pakketten: Pakket[]): Promise<Set<string>> {
+    const geladen = laad();
+    if (!geladen || Platform.OS !== 'ios') return new Set();
+    try {
+      const ids = pakketten.map((p) => p.product.identifier);
+      const uit = await geladen.default.checkTrialOrIntroductoryPriceEligibility(ids);
+      const ja = geladen.INTRO_ELIGIBILITY_STATUS.INTRO_ELIGIBILITY_STATUS_ELIGIBLE;
+      return new Set(ids.filter((id) => uit[id]?.status === ja));
+    } catch (fout) {
+      console.warn('[aankopen] proef-recht ophalen mislukt:', fout);
+      return new Set();
+    }
+  },
+
   async koop(pakket: Pakket): Promise<AankoopUitkomst> {
     const geladen = laad();
     if (!geladen) return { soort: 'mislukt', melding: 'niet_beschikbaar' };

@@ -71,6 +71,8 @@ const styles = StyleSheet.create({
   vul: {
     width: '100%',
     height: '100%',
+    // iOS knipt het kind op de buitenrand af (niet binnen de rand): zonder eigen radius zie je vierkante hoeken.
+    borderRadius: 32,
   },
   tekst: {
     flex: 1,

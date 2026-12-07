@@ -72,8 +72,19 @@ type ProPaywallProps = {
  * Zie `pro-access-banner.tsx` voor de vlag die het hele aanbod aan- en uitzet.
  */
 /** Hoeveel dagen een gratis proefperiode duurt, uit de Google-prijsfase. `null` = geen proef. */
-function proefDagen(pakket: Pakket | undefined): number | null {
-  const fase = pakket?.product.defaultOption?.freePhase;
+function proefDagen(pakket: Pakket | undefined, appleGerechtigd: Set<string>): number | null {
+  if (!pakket) return null;
+  // iOS: `defaultOption` bestaat alleen op Google. Daar is de proef een introductieprijs van 0, en
+  // alleen tonen als deze Apple ID er nog recht op heeft (anders belooft de knop iets wat Apple niet geeft).
+  if (Platform.OS === 'ios') {
+    const intro = pakket.product.introPrice;
+    if (!intro || intro.price !== 0 || !appleGerechtigd.has(pakket.product.identifier)) return null;
+    const n = intro.periodNumberOfUnits * Math.max(intro.cycles, 1);
+    const perEenheid =
+      intro.periodUnit === 'WEEK' ? 7 : intro.periodUnit === 'MONTH' ? 30 : intro.periodUnit === 'YEAR' ? 365 : 1;
+    return n * perEenheid;
+  }
+  const fase = pakket.product.defaultOption?.freePhase;
   if (!fase) return null;
   const { unit, value } = fase.billingPeriod;
   const perEenheid = unit === 'WEEK' ? 7 : unit === 'MONTH' ? 30 : unit === 'YEAR' ? 365 : 1;
@@ -101,6 +112,7 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
   const [pakketten, setPakketten] = useState<Pakket[] | null>(null);
   const [gekozen, setGekozen] = useState<string | null>(null);
   const [bezig, setBezig] = useState(false);
+  const [appleProef, setAppleProef] = useState<Set<string>>(new Set());
 
   useEffect(() => {
     let afgebroken = false;
@@ -110,6 +122,10 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
       // Het jaar staat standaard aan: dat is het plan dat de meeste lezers het minst kost.
       const jaar = lijst.find((p) => p.packageType === 'ANNUAL') ?? lijst[0];
       setGekozen(jaar?.identifier ?? null);
+      // Alleen iOS doet hier iets; op Android is dit meteen een lege set.
+      void aankopen.proefGerechtigd(lijst).then((ids) => {
+        if (!afgebroken) setAppleProef(ids);
+      });
     });
     return () => {
       afgebroken = true;
@@ -159,7 +175,7 @@ export function ProWinkel({ bron, onGekocht }: { bron: PaywallBron; onGekocht: (
   };
 
   const keuze = pakketten.find((p) => p.identifier === gekozen) ?? pakketten[0];
-  const dagen = proefDagen(keuze);
+  const dagen = proefDagen(keuze, appleProef);
   const prijsLabel = (p: Pakket) =>
     p.packageType === 'ANNUAL'
       ? t((s) => s.pro.prijsPerJaar)(p.product.priceString)

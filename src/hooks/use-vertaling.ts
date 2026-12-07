@@ -17,5 +17,21 @@ export function useVertaling() {
     return veld[taal] ?? veld.en;
   }
 
-  return { t, v, taal, setTaal };
+  /**
+   * `periodeLabel` van een verhaal is een Engelse tekst ("753 BC - 509 BC", "1955 - Present"). Hier
+   * naar de taal van de lezer, zodat Nederlands geen "BC" toont.
+   */
+  function periode(label: string): string {
+    if (taal === 'en') return label;
+    const eind = { nl: 'v.Chr.', fr: 'av. J.-C.', de: 'v. Chr.' }[taal] ?? 'BC';
+    const heden = { nl: 'heden', fr: "aujourd'hui", de: 'heute' }[taal] ?? 'Present';
+    return label
+      .replace(/AD (\d+)/g, '$1')
+      .replace(/(\d+) AD/g, '$1')
+      .replace(/(\d+) BC/g, `$1 ${eind}`)
+      .replace(/Present/g, heden)
+      .replace(/^c\. /, taal === 'nl' ? 'ca. ' : 'c. ');
+  }
+
+  return { t, v, taal, setTaal, periode };
 }
