@@ -25,8 +25,8 @@ export function FeedbackTip() {
     <>
       {gezien ? null : (
         <View style={styles.houder}>
-          <View style={[styles.pijl, { borderBottomColor: theme.accent }]} />
-          <View style={[styles.ballon, { backgroundColor: theme.accent }]}>
+          <View style={[styles.pijl, { borderBottomColor: theme.backgroundElement }]} />
+          <View style={[styles.ballon, { backgroundColor: theme.backgroundElement }]}>
             <Pressable
               onPress={() => {
                 sluit();
@@ -34,7 +34,7 @@ export function FeedbackTip() {
               }}
               accessibilityRole="button"
               style={styles.tekst}>
-              <ThemedText type="small" style={{ color: theme.background }}>
+              <ThemedText type="small">
                 {t((s) => s.feedback.tip)}
               </ThemedText>
             </Pressable>
@@ -43,7 +43,7 @@ export function FeedbackTip() {
               hitSlop={12}
               accessibilityRole="button"
               accessibilityLabel={t((s) => s.feedback.sluiten)}>
-              <Ionicons name="close" size={18} color={theme.background} />
+              <Ionicons name="close" size={18} color={theme.textSecondary} />
             </Pressable>
           </View>
         </View>
