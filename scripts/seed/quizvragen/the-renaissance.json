@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did the word \"Renaissance\" originally mean?",
+      "options": [
+        "Rebirth",
+        "Revolution",
+        "Discovery",
+        "Reform"
+      ],
+      "explanation": "It comes from French and Italian words for \"rebirth\", the idea that art and learning were born again.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat betekende het woord \"Renaissance\" oorspronkelijk?",
+          "options": [
+            "Wedergeboorte",
+            "Revolutie",
+            "Ontdekking",
+            "Hervorming"
+          ],
+          "explanation": "Het komt van Franse en Italiaanse woorden voor \"wedergeboorte\", het idee dat kunst en kennis opnieuw werden geboren."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who designed the dome of Florence cathedral?",
+      "options": [
+        "Michelangelo",
+        "Filippo Brunelleschi",
+        "Raphael",
+        "Cosimo de' Medici"
+      ],
+      "explanation": "Brunelleschi built the dome as two brick shells that carried their own weight, without a wooden frame underneath.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie ontwierp de koepel van de kathedraal van Florence?",
+          "options": [
+            "Michelangelo",
+            "Filippo Brunelleschi",
+            "Rafaël",
+            "Cosimo de' Medici"
+          ],
+          "explanation": "Brunelleschi bouwde de koepel als twee bakstenen schalen die hun eigen gewicht droegen, zonder houten frame eronder."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did humanists such as Petrarch study?",
+      "options": [
+        "Ancient Greek and Latin writings",
+        "Ship building",
+        "Gunpowder",
+        "Chinese medicine"
+      ],
+      "explanation": "Humanists hunted for and studied the writings of ancient Greece and Rome.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bestudeerden humanisten zoals Petrarca?",
+          "options": [
+            "Oude Griekse en Latijnse geschriften",
+            "Scheepsbouw",
+            "Buskruit",
+            "Chinese geneeskunde"
+          ],
+          "explanation": "Humanisten zochten en bestudeerden de geschriften van het oude Griekenland en Rome."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which pope asked Michelangelo to paint the Sistine Chapel ceiling?",
+      "options": [
+        "Pope Leo III",
+        "Pope Julius II",
+        "Pope Urban II",
+        "Pope Gregory I"
+      ],
+      "explanation": "Julius II commissioned the ceiling in 1508, and Michelangelo spent about four years on it.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke paus vroeg Michelangelo het plafond van de Sixtijnse Kapel te schilderen?",
+          "options": [
+            "Paus Leo III",
+            "Paus Julius II",
+            "Paus Urbanus II",
+            "Paus Gregorius I"
+          ],
+          "explanation": "Julius II gaf in 1508 opdracht voor het plafond, en Michelangelo deed er ongeveer vier jaar over."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened to Rome in May 1527?",
+      "options": [
+        "It was flooded by the Tiber",
+        "It was sacked by imperial troops",
+        "It was captured by the Ottomans",
+        "It was struck by plague"
+      ],
+      "explanation": "Unpaid soldiers of Emperor Charles V plundered Rome for days, a shock to the Renaissance world.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in mei 1527 met Rome?",
+          "options": [
+            "Het werd overstroomd door de Tiber",
+            "Het werd geplunderd door keizerlijke troepen",
+            "Het werd veroverd door de Ottomanen",
+            "Het werd getroffen door de pest"
+          ],
+          "explanation": "Onbetaalde soldaten van keizer Karel V plunderden Rome dagenlang, een schok voor de Renaissancewereld."
+        }
+      }
+    }
+  ]
+}

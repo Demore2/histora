@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was an indulgence?",
+      "options": [
+        "A tax on bread",
+        "A document that reduced the punishment for sins",
+        "A type of church service",
+        "A book of prayers"
+      ],
+      "explanation": "Indulgences reduced the punishment for sins, and the sale of them angered Luther.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was een aflaat?",
+          "options": [
+            "Een belasting op brood",
+            "Een document dat de straf voor zonden verminderde",
+            "Een soort kerkdienst",
+            "Een gebedenboek"
+          ],
+          "explanation": "Aflaten verminderden de straf voor zonden, en de verkoop ervan maakte Luther boos."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What is certain about Luther's theses in 1517?",
+      "options": [
+        "He nailed them to a door",
+        "He sent them in a letter to Archbishop Albert of Mainz",
+        "He read them to the emperor",
+        "He wrote them in Greek"
+      ],
+      "explanation": "The door story comes from later and is doubted. The letter to Albert of Mainz is certain.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is zeker over Luthers stellingen in 1517?",
+          "options": [
+            "Hij spijkerde ze aan een deur",
+            "Hij stuurde ze in een brief aan aartsbisschop Albrecht van Mainz",
+            "Hij las ze voor aan de keizer",
+            "Hij schreef ze in het Grieks"
+          ],
+          "explanation": "Het verhaal over de deur komt van later en wordt betwijfeld. De brief aan Albrecht van Mainz is zeker."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did Luther do at the Diet of Worms in 1521?",
+      "options": [
+        "He refused to take back his writings",
+        "He agreed to every demand",
+        "He fled the city",
+        "He was crowned emperor"
+      ],
+      "explanation": "Luther refused, and the emperor declared him an outlaw.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed Luther op de rijksdag van Worms in 1521?",
+          "options": [
+            "Hij weigerde zijn geschriften in te trekken",
+            "Hij stemde met alles in",
+            "Hij vluchtte uit de stad",
+            "Hij werd tot keizer gekroond"
+          ],
+          "explanation": "Luther weigerde, en de keizer verklaarde hem vogelvrij."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Where does the name \"Protestants\" come from?",
+      "options": [
+        "A protest against the Diet of Speyer's order in 1529",
+        "A town called Protest",
+        "A Latin word for monks",
+        "The name of a pope"
+      ],
+      "explanation": "Princes who supported reform \"protested\" against an order to stop the changes.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar komt de naam \"protestanten\" vandaan?",
+          "options": [
+            "Een protest tegen het bevel van de rijksdag van Spiers in 1529",
+            "Een stad genaamd Protest",
+            "Een Latijns woord voor monniken",
+            "De naam van een paus"
+          ],
+          "explanation": "Vorsten die de hervorming steunden \"protesteerden\" tegen een bevel om de veranderingen te stoppen."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the Peace of Augsburg of 1555 decide?",
+      "options": [
+        "Everyone must be Catholic",
+        "Each prince chose Catholicism or Lutheranism for his land",
+        "The pope lost all his lands",
+        "All wars in Europe ended"
+      ],
+      "explanation": "The formula \"cuius regio, eius religio\" gave princes the right to choose the religion of their land.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bepaalde de Godsdienstvrede van Augsburg van 1555?",
+          "options": [
+            "Iedereen moest katholiek zijn",
+            "Elke vorst koos katholicisme of lutheranisme voor zijn land",
+            "De paus verloor al zijn land",
+            "Alle oorlogen in Europa eindigden"
+          ],
+          "explanation": "De formule \"cuius regio, eius religio\" gaf vorsten het recht het geloof van hun land te kiezen."
+        }
+      }
+    }
+  ]
+}

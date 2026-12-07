@@ -88,6 +88,16 @@ import theMongolEmpireNl from './nl/the-mongol-empire';
 import malisGoldenAgeNl from './nl/malis-golden-age';
 import hundredYearsWarNl from './nl/hundred-years-war';
 import thePrintingPressNl from './nl/the-printing-press';
+import theRenaissanceNl from './nl/the-renaissance';
+import columbusAmericasNl from './nl/columbus-americas';
+import theReformationNl from './nl/the-reformation';
+import fallOfTheAztecEmpireNl from './nl/fall-of-the-aztec-empire';
+import ottomanGoldenAgeNl from './nl/ottoman-golden-age';
+import englandBreaksWithRomeNl from './nl/england-breaks-with-rome';
+import scientificRevolutionNl from './nl/scientific-revolution';
+import spanishArmadaNl from './nl/spanish-armada';
+import versaillesSunKingNl from './nl/versailles-sun-king';
+import riseOfRussiaNl from './nl/rise-of-russia';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -184,6 +194,16 @@ const NL: Record<string, Vertaaltabel> = {
   'malis-golden-age': malisGoldenAgeNl,
   'hundred-years-war': hundredYearsWarNl,
   'the-printing-press': thePrintingPressNl,
+  'the-renaissance': theRenaissanceNl,
+  'columbus-americas': columbusAmericasNl,
+  'the-reformation': theReformationNl,
+  'fall-of-the-aztec-empire': fallOfTheAztecEmpireNl,
+  'ottoman-golden-age': ottomanGoldenAgeNl,
+  'england-breaks-with-rome': englandBreaksWithRomeNl,
+  'scientific-revolution': scientificRevolutionNl,
+  'spanish-armada': spanishArmadaNl,
+  'versailles-sun-king': versaillesSunKingNl,
+  'rise-of-russia': riseOfRussiaNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

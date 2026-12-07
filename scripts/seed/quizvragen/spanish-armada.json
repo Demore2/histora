@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who ordered the Armada to sail against England?",
+      "options": [
+        "Philip II of Spain",
+        "Charles V",
+        "Louis XIV",
+        "Suleiman"
+      ],
+      "explanation": "Philip II planned the \"Enterprise of England\" to invade and bring England back to Catholicism.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie gaf de Armada opdracht tegen Engeland te varen?",
+          "options": [
+            "Filips II van Spanje",
+            "Karel V",
+            "Lodewijk XIV",
+            "Süleyman"
+          ],
+          "explanation": "Filips II plande de \"Onderneming tegen Engeland\" om het land binnen te vallen en weer katholiek te maken."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was the Armada supposed to do in Flanders?",
+      "options": [
+        "Trade for cloth",
+        "Meet the Duke of Parma's army and carry it across the Channel",
+        "Attack Paris",
+        "Repair its ships"
+      ],
+      "explanation": "The plan relied on Parma's soldiers crossing in barges under the fleet's protection.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat moest de Armada in Vlaanderen doen?",
+          "options": [
+            "Handelen in laken",
+            "Het leger van de hertog van Parma ontmoeten en het over het Kanaal brengen",
+            "Parijs aanvallen",
+            "Zijn schepen repareren"
+          ],
+          "explanation": "Het plan hing af van Parma's soldaten die in aken onder bescherming van de vloot overstaken."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "How did the English break the Spanish formation off Calais?",
+      "options": [
+        "With fire ships",
+        "With a peace treaty",
+        "By sailing around Scotland",
+        "By blocking the harbour"
+      ],
+      "explanation": "Eight burning ships drifted into the anchored fleet, and many captains cut their cables and fled.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe braken de Engelsen de Spaanse formatie bij Calais?",
+          "options": [
+            "Met brandschepen",
+            "Met een vredesverdrag",
+            "Door om Schotland te varen",
+            "Door de haven te blokkeren"
+          ],
+          "explanation": "Acht brandende schepen dreven de voor anker liggende vloot in, en veel kapiteins sneden hun kabels door en vluchtten."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What happened to many Armada ships on the way home?",
+      "options": [
+        "They were wrecked in storms off Scotland and Ireland",
+        "They were captured by Dutch ships",
+        "They stayed in France",
+        "They sailed to America"
+      ],
+      "explanation": "Autumn gales drove damaged ships onto rocky coasts, and thousands of men died.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er met veel schepen van de Armada op de terugweg?",
+          "options": [
+            "Ze vergingen in stormen bij Schotland en Ierland",
+            "Ze werden door Nederlandse schepen buitgemaakt",
+            "Ze bleven in Frankrijk",
+            "Ze zeilden naar Amerika"
+          ],
+          "explanation": "Herfststormen dreven beschadigde schepen op rotsachtige kusten, en duizenden mannen stierven."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "How is the \"Protestant wind\" best described?",
+      "options": [
+        "A later name for the weather that helped England, but not the whole story",
+        "A Spanish battle plan",
+        "The name of an English ship",
+        "A law passed by Parliament"
+      ],
+      "explanation": "Storms mattered, but so did English guns, fire ships and Spanish planning errors.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe kan de \"protestantse wind\" het best worden omschreven?",
+          "options": [
+            "Een latere naam voor het weer dat Engeland hielp, maar niet het hele verhaal",
+            "Een Spaans gevechtsplan",
+            "De naam van een Engels schip",
+            "Een wet van het Parlement"
+          ],
+          "explanation": "Stormen speelden een rol, maar ook Engelse kanonnen, brandschepen en Spaanse planningsfouten."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did Henry VIII want to end his marriage to Catherine of Aragon?",
+      "options": [
+        "He needed a male heir",
+        "She had left England",
+        "She had converted to Protestantism",
+        "She had plotted against him"
+      ],
+      "explanation": "Henry had only a daughter by Catherine and feared a succession crisis.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom wilde Hendrik VIII zijn huwelijk met Catharina van Aragón beëindigen?",
+          "options": [
+            "Hij had een mannelijke erfgenaam nodig",
+            "Ze was uit Engeland vertrokken",
+            "Ze was protestants geworden",
+            "Ze had tegen hem gesmeed"
+          ],
+          "explanation": "Hendrik had bij Catharina alleen een dochter en vreesde een opvolgingscrisis."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did Pope Clement VII not grant the annulment quickly?",
+      "options": [
+        "He was under the control of Catherine's nephew, Emperor Charles V",
+        "He did not know about it",
+        "He supported Anne Boleyn",
+        "He had died"
+      ],
+      "explanation": "After the sack of Rome in 1527 the pope was in the emperor's power and did not dare to offend him.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom gaf paus Clemens VII de nietigverklaring niet snel?",
+          "options": [
+            "Hij stond onder invloed van Catharina's neef, keizer Karel V",
+            "Hij wist er niets van",
+            "Hij steunde Anne Boleyn",
+            "Hij was overleden"
+          ],
+          "explanation": "Na de plundering van Rome in 1527 stond de paus in de macht van de keizer en durfde hem niet te beledigen."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did the Act of Supremacy of 1534 do?",
+      "options": [
+        "It made the king head of the Church of England",
+        "It made Anne Boleyn queen",
+        "It closed the monasteries",
+        "It banned the Bible in English"
+      ],
+      "explanation": "The act declared Henry \"Supreme Head of the Church of England\", cutting the link with the pope.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed de Suprematieakte van 1534?",
+          "options": [
+            "Het maakte de koning hoofd van de Kerk van Engeland",
+            "Het maakte Anne Boleyn koningin",
+            "Het sloot de kloosters",
+            "Het verbood de bijbel in het Engels"
+          ],
+          "explanation": "De wet verklaarde Hendrik tot \"Hoogste Hoofd van de Kerk van Engeland\", waarmee de band met de paus werd verbroken."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which famous scholar and former Lord Chancellor was executed in 1535?",
+      "options": [
+        "Thomas Cromwell",
+        "Thomas Wolsey",
+        "Thomas More",
+        "Thomas Cranmer"
+      ],
+      "explanation": "More refused the oath of supremacy and was beheaded.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke beroemde geleerde en voormalige lordkanselier werd in 1535 geëxecuteerd?",
+          "options": [
+            "Thomas Cromwell",
+            "Thomas Wolsey",
+            "Thomas More",
+            "Thomas Cranmer"
+          ],
+          "explanation": "More weigerde de suprematie-eed en werd onthoofd."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Roughly how many monasteries and religious houses were closed between 1536 and 1540?",
+      "options": [
+        "About 8",
+        "About 80",
+        "About 800",
+        "About 8,000"
+      ],
+      "explanation": "Around 800 religious houses were dissolved and their lands went to the crown.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoeveel kloosters en religieuze huizen werden ongeveer gesloten tussen 1536 en 1540?",
+          "options": [
+            "Ongeveer 8",
+            "Ongeveer 80",
+            "Ongeveer 800",
+            "Ongeveer 8.000"
+          ],
+          "explanation": "Ongeveer 800 religieuze huizen werden opgeheven en hun land ging naar de kroon."
+        }
+      }
+    }
+  ]
+}

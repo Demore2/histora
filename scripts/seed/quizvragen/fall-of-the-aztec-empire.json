@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the name of the Aztec capital?",
+      "options": [
+        "Cusco",
+        "Tenochtitlan",
+        "Teotihuacan",
+        "Chichen Itza"
+      ],
+      "explanation": "Tenochtitlan stood on an island in Lake Texcoco, where Mexico City stands today.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heette de Azteekse hoofdstad?",
+          "options": [
+            "Cusco",
+            "Tenochtitlan",
+            "Teotihuacan",
+            "Chichén Itzá"
+          ],
+          "explanation": "Tenochtitlan lag op een eiland in het Texcoco-meer, waar nu Mexico-Stad ligt."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who was Malintzin, also called La Malinche?",
+      "options": [
+        "An Aztec priestess",
+        "Cortés's interpreter and advisor",
+        "A Spanish queen",
+        "Moctezuma's daughter"
+      ],
+      "explanation": "She spoke Nahuatl and Maya and became the key interpreter of the Spaniards.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie was Malintzin, ook La Malinche genoemd?",
+          "options": [
+            "Een Azteekse priesteres",
+            "De tolk en adviseur van Cortés",
+            "Een Spaanse koningin",
+            "Moctezuma's dochter"
+          ],
+          "explanation": "Ze sprak Nahuatl en Maya en werd de belangrijkste tolk van de Spanjaarden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Who ruled the Aztecs when Cortés arrived in Tenochtitlan?",
+      "options": [
+        "Cuauhtémoc",
+        "Atahualpa",
+        "Moctezuma II",
+        "Pachacuti"
+      ],
+      "explanation": "Moctezuma II received Cortés on 8 November 1519. Cuauhtémoc only became ruler after Moctezuma and Cuitláhuac had died.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie regeerde over de Azteken toen Cortés in Tenochtitlan aankwam?",
+          "options": [
+            "Cuauhtémoc",
+            "Atahualpa",
+            "Moctezuma II",
+            "Pachacuti"
+          ],
+          "explanation": "Moctezuma II ontving Cortés op 8 november 1519. Cuauhtémoc werd pas heerser nadat Moctezuma en Cuitláhuac waren overleden."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What disease swept through Tenochtitlan in late 1520?",
+      "options": [
+        "Smallpox",
+        "Plague",
+        "Cholera",
+        "Scurvy"
+      ],
+      "explanation": "Smallpox came with the Spaniards, and the Aztecs had no immunity.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke ziekte trok eind 1520 door Tenochtitlan?",
+          "options": [
+            "Pokken",
+            "Pest",
+            "Cholera",
+            "Scheurbuik"
+          ],
+          "explanation": "Pokken kwamen met de Spanjaarden mee, en de Azteken hadden geen afweer."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Who helped Cortés the most against the Aztecs?",
+      "options": [
+        "The Inca",
+        "Indigenous peoples such as the Tlaxcalans",
+        "The Portuguese",
+        "The Vikings"
+      ],
+      "explanation": "Thousands of warriors from peoples who resented Aztec tribute fought on the Spanish side.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie hielp Cortés het meest tegen de Azteken?",
+          "options": [
+            "De Inca's",
+            "Inheemse volken zoals de Tlaxcalanen",
+            "De Portugezen",
+            "De Vikingen"
+          ],
+          "explanation": "Duizenden krijgers van volken die zich ergerden aan Azteeks tribuut vochten aan Spaanse zijde."
+        }
+      }
+    }
+  ]
+}

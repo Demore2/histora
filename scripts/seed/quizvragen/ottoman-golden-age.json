@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Which sultan captured Constantinople in 1453?",
+      "options": [
+        "Mehmed II",
+        "Suleiman",
+        "Selim I",
+        "Osman I"
+      ],
+      "explanation": "Mehmed II conquered the city and made it the Ottoman capital, Istanbul.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke sultan nam in 1453 Constantinopel in?",
+          "options": [
+            "Mehmet II",
+            "Süleyman",
+            "Selim I",
+            "Osman I"
+          ],
+          "explanation": "Mehmet II veroverde de stad en maakte haar tot de Ottomaanse hoofdstad, Istanbul."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which battle in 1526 broke the Hungarian army?",
+      "options": [
+        "Lepanto",
+        "Mohács",
+        "Chaldiran",
+        "Preveza"
+      ],
+      "explanation": "At Mohacs the Ottoman guns and janissaries won in about two hours, and King Louis II died.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke slag brak in 1526 het Hongaarse leger?",
+          "options": [
+            "Lepanto",
+            "Mohács",
+            "Chaldiran",
+            "Preveza"
+          ],
+          "explanation": "Bij Mohács wonnen de Ottomaanse kanonnen en janitsaren in ongeveer twee uur, en koning Lodewijk II kwam om."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was Suleiman's Turkish nickname?",
+      "options": [
+        "The Conqueror",
+        "The Grim",
+        "Kanuni, the Lawgiver",
+        "The Great"
+      ],
+      "explanation": "He and his scholars organised the laws of the empire, which earned him the name Kanuni.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was Süleymans Turkse bijnaam?",
+          "options": [
+            "De Veroveraar",
+            "De Norse",
+            "Kanuni, de Wetgever",
+            "De Grote"
+          ],
+          "explanation": "Hij en zijn geleerden ordenden de wetten van het rijk, wat hem de naam Kanuni opleverde."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Who was the architect of the Suleymaniye Mosque?",
+      "options": [
+        "Brunelleschi",
+        "Mimar Sinan",
+        "Hayreddin Barbarossa",
+        "Michelangelo"
+      ],
+      "explanation": "Sinan served as chief architect for nearly fifty years and designed hundreds of buildings.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie was de architect van de Süleymaniye-moskee?",
+          "options": [
+            "Brunelleschi",
+            "Mimar Sinan",
+            "Hayreddin Barbarossa",
+            "Michelangelo"
+          ],
+          "explanation": "Sinan was bijna vijftig jaar hoofdarchitect en ontwierp honderden gebouwen."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Where did Suleiman die in 1566?",
+      "options": [
+        "In Istanbul palace",
+        "During a siege in Hungary",
+        "At sea near Preveza",
+        "In Baghdad"
+      ],
+      "explanation": "He died near the fortress of Szigetvar, on his thirteenth campaign.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar overleed Süleyman in 1566?",
+          "options": [
+            "In het paleis van Istanbul",
+            "Tijdens een beleg in Hongarije",
+            "Op zee bij Preveza",
+            "In Bagdad"
+          ],
+          "explanation": "Hij overleed bij het fort Szigetvár, tijdens zijn dertiende veldtocht."
+        }
+      }
+    }
+  ]
+}

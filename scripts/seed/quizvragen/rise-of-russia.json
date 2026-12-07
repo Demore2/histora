@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who ruled Russia as co-tsars from 1682?",
+      "options": [
+        "Peter and Ivan",
+        "Alexander and Nicholas",
+        "Ivan and Boris",
+        "Feodor and Michael"
+      ],
+      "explanation": "Ten-year-old Peter and his half-brother Ivan ruled together, with their sister Sophia as regent.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie regeerden vanaf 1682 als medetsaren over Rusland?",
+          "options": [
+            "Peter en Ivan",
+            "Alexander en Nicolaas",
+            "Ivan en Boris",
+            "Feodor en Michael"
+          ],
+          "explanation": "De tienjarige Peter en zijn halfbroer Ivan regeerden samen, met hun zus Sophia als regentes."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Peter do in the Dutch Republic in 1697?",
+      "options": [
+        "He worked as a shipwright to learn shipbuilding",
+        "He signed a peace treaty",
+        "He bought a palace",
+        "He joined the army"
+      ],
+      "explanation": "Peter worked in the shipyards of Zaandam and Amsterdam to learn how modern ships were built.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed Peter in 1697 in de Nederlandse Republiek?",
+          "options": [
+            "Hij werkte als scheepstimmerman om scheepsbouw te leren",
+            "Hij tekende een vredesverdrag",
+            "Hij kocht een paleis",
+            "Hij ging in het leger"
+          ],
+          "explanation": "Peter werkte op de werven van Zaandam en Amsterdam om te leren hoe moderne schepen werden gebouwd."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Which city did Peter found in 1703?",
+      "options": [
+        "Moscow",
+        "Saint Petersburg",
+        "Kyiv",
+        "Odessa"
+      ],
+      "explanation": "Saint Petersburg was built on marshland on the Neva river, as Peter's \"window on Europe\".",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke stad stichtte Peter in 1703?",
+          "options": [
+            "Moskou",
+            "Sint-Petersburg",
+            "Kiev",
+            "Odessa"
+          ],
+          "explanation": "Sint-Petersburg werd gebouwd op moerasland aan de Neva, als Peters \"venster op Europa\"."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How did Catherine the Great become empress?",
+      "options": [
+        "By a coup against her husband Peter III in 1762",
+        "By winning an election",
+        "By conquering Poland",
+        "By being Peter the Great's daughter"
+      ],
+      "explanation": "With the guards regiments and the Orlov brothers she took the throne, and Peter III died soon afterwards.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe werd Catharina de Grote keizerin?",
+          "options": [
+            "Door een staatsgreep tegen haar man Peter III in 1762",
+            "Door een verkiezing te winnen",
+            "Door Polen te veroveren",
+            "Doordat ze de dochter van Peter de Grote was"
+          ],
+          "explanation": "Met de garderegimenten en de gebroeders Orlov nam ze de troon, en Peter III overleed kort daarna."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened to Poland in 1772-1795?",
+      "options": [
+        "It was divided among Russia, Prussia and Austria",
+        "It conquered Russia",
+        "It became a republic",
+        "It moved its capital to Saint Petersburg"
+      ],
+      "explanation": "The three partitions ended Poland as an independent state for over a century.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1772-1795 met Polen?",
+          "options": [
+            "Het werd verdeeld tussen Rusland, Pruisen en Oostenrijk",
+            "Het veroverde Rusland",
+            "Het werd een republiek",
+            "Het verplaatste zijn hoofdstad naar Sint-Petersburg"
+          ],
+          "explanation": "De drie delingen maakten een einde aan Polen als onafhankelijke staat voor meer dan een eeuw."
+        }
+      }
+    }
+  ]
+}

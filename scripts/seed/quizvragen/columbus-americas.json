@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the main argument at the Spanish court about Columbus's plan?",
+      "options": [
+        "Whether the Earth was round",
+        "How far away Asia was",
+        "Whether the ocean had a bottom",
+        "What flag to use"
+      ],
+      "explanation": "Educated people knew the Earth was round. The dispute was about size, and Columbus underestimated the distance to Asia.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar ging de belangrijkste discussie aan het Spaanse hof over zijn plan om?",
+          "options": [
+            "Of de aarde rond was",
+            "Hoe ver Azië was",
+            "Of de oceaan een bodem had",
+            "Welke vlag te gebruiken"
+          ],
+          "explanation": "Geleerden wisten dat de aarde rond was. De discussie ging over de grootte, en Columbus onderschatte de afstand tot Azië."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which ship of Columbus's first voyage was lost off Hispaniola?",
+      "options": [
+        "The Pinta",
+        "The Santa Maria",
+        "The Nina",
+        "The Victoria"
+      ],
+      "explanation": "The Santa Maria ran aground on Christmas Eve 1492, and its timbers were used for the fort La Navidad.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk schip van de eerste reis van Columbus ging verloren bij Hispaniola?",
+          "options": [
+            "De Pinta",
+            "De Santa María",
+            "De Niña",
+            "De Victoria"
+          ],
+          "explanation": "De Santa María liep op kerstavond 1492 aan de grond, en het hout werd gebruikt voor het fort La Navidad."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Which people did Columbus meet on the Bahamas and Hispaniola?",
+      "options": [
+        "The Aztecs",
+        "The Inca",
+        "The Taíno",
+        "The Vikings"
+      ],
+      "explanation": "The Taíno lived on the islands of the Caribbean and farmed cassava and maize.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk volk ontmoette Columbus op de Bahama's en Hispaniola?",
+          "options": [
+            "De Azteken",
+            "De Inca's",
+            "De Taíno",
+            "De Vikingen"
+          ],
+          "explanation": "De Taíno leefden op de eilanden van het Caribisch gebied en verbouwden cassave en maïs."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What happened to Columbus in 1500?",
+      "options": [
+        "He was crowned governor of Spain",
+        "He was arrested and sent to Spain in chains",
+        "He discovered Japan",
+        "He became a monk"
+      ],
+      "explanation": "The crown sent Francisco de Bobadilla, who arrested Columbus and his brothers after complaints about their rule.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1500 met Columbus?",
+          "options": [
+            "Hij werd gekroond tot gouverneur van Spanje",
+            "Hij werd gearresteerd en in boeien naar Spanje gestuurd",
+            "Hij ontdekte Japan",
+            "Hij werd monnik"
+          ],
+          "explanation": "De kroon stuurde Francisco de Bobadilla, die Columbus en zijn broers arresteerde na klachten over hun bestuur."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What is the Columbian Exchange?",
+      "options": [
+        "A trade fair in Seville",
+        "The spread of plants, animals and diseases between the two sides of the Atlantic",
+        "A peace treaty with the Taíno",
+        "A type of Spanish coin"
+      ],
+      "explanation": "Potatoes and maize went east, horses and wheat went west, and diseases such as smallpox hit the Americas hard.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is de Columbiaanse uitwisseling?",
+          "options": [
+            "Een handelsbeurs in Sevilla",
+            "De verspreiding van planten, dieren en ziekten tussen beide kanten van de Atlantische Oceaan",
+            "Een vredesverdrag met de Taíno",
+            "Een soort Spaanse munt"
+          ],
+          "explanation": "Aardappelen en maïs gingen naar het oosten, paarden en tarwe naar het westen, en ziekten als pokken troffen Amerika zwaar."
+        }
+      }
+    }
+  ]
+}

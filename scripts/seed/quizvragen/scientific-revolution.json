@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did Copernicus propose in 1543?",
+      "options": [
+        "That the Earth moves around the Sun",
+        "That the Moon is made of cheese",
+        "That the Sun moves around the Earth",
+        "That the stars are lamps"
+      ],
+      "explanation": "Copernicus placed the Sun at the centre, with the Earth as one of the planets.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat stelde Copernicus in 1543 voor?",
+          "options": [
+            "Dat de aarde om de zon draait",
+            "Dat de maan van kaas is",
+            "Dat de zon om de aarde draait",
+            "Dat de sterren lampen zijn"
+          ],
+          "explanation": "Copernicus plaatste de zon in het midden, met de aarde als een van de planeten."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What shape did Kepler find for the orbits of planets?",
+      "options": [
+        "Perfect circles",
+        "Squares",
+        "Ellipses",
+        "Spirals"
+      ],
+      "explanation": "Kepler used Tycho Brahe's records of Mars to show that planets move in ellipses.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke vorm vond Kepler voor de banen van de planeten?",
+          "options": [
+            "Perfecte cirkels",
+            "Vierkanten",
+            "Ellipsen",
+            "Spiralen"
+          ],
+          "explanation": "Kepler gebruikte Tycho Brahe's gegevens over Mars om te laten zien dat planeten in ellipsen bewegen."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did Galileo see near Jupiter with his telescope?",
+      "options": [
+        "Four moons",
+        "A ring",
+        "A second sun",
+        "Nothing"
+      ],
+      "explanation": "He saw four moons orbiting Jupiter, now called the Galilean moons.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zag Galilei met zijn telescoop bij Jupiter?",
+          "options": [
+            "Vier manen",
+            "Een ring",
+            "Een tweede zon",
+            "Niets"
+          ],
+          "explanation": "Hij zag vier manen om Jupiter draaien, nu de Galileïsche manen genoemd."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What happened to Galileo in 1633?",
+      "options": [
+        "He was crowned by the pope",
+        "He was forced by the Inquisition to renounce his teaching",
+        "He moved to the Netherlands",
+        "He was burned at the stake"
+      ],
+      "explanation": "He had to renounce his belief that the Earth moves and spent the rest of his life under house arrest.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1633 met Galilei?",
+          "options": [
+            "Hij werd gekroond door de paus",
+            "Hij werd door de Inquisitie gedwongen zijn leer af te zweren",
+            "Hij verhuisde naar Nederland",
+            "Hij werd op de brandstapel verbrand"
+          ],
+          "explanation": "Hij moest zijn geloof dat de aarde beweegt afzweren en bracht de rest van zijn leven door onder huisarrest."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did Newton explain with the law of gravitation?",
+      "options": [
+        "Why the sea is salty",
+        "How falling objects and planets are governed by the same force",
+        "How telescopes work",
+        "Why the Earth is round"
+      ],
+      "explanation": "The same force makes an apple fall and keeps the Moon and planets in orbit.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat verklaarde Newton met de wet van de zwaartekracht?",
+          "options": [
+            "Waarom de zee zout is",
+            "Hoe vallende voorwerpen en planeten door dezelfde kracht worden bepaald",
+            "Hoe telescopen werken",
+            "Waarom de aarde rond is"
+          ],
+          "explanation": "Dezelfde kracht laat een appel vallen en houdt de maan en planeten in hun baan."
+        }
+      }
+    }
+  ]
+}

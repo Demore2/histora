@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the Fronde?",
+      "options": [
+        "A series of civil wars against the crown",
+        "A type of palace garden",
+        "A French army corps",
+        "A court dance"
+      ],
+      "explanation": "The Fronde (1648-1653) shook the regency and left Louis with a lasting distrust of Paris and the nobles.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Fronde?",
+          "options": [
+            "Een reeks burgeroorlogen tegen de kroon",
+            "Een soort paleistuin",
+            "Een Frans legerkorps",
+            "Een hofdans"
+          ],
+          "explanation": "De Fronde (1648-1653) schudde de regentschap door elkaar en liet Lodewijk met een blijvend wantrouwen jegens Parijs en de edelen achter."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What happened in 1661?",
+      "options": [
+        "Louis XIV was born",
+        "Mazarin died and Louis began to rule by himself",
+        "The Bastille fell",
+        "Versailles was finished"
+      ],
+      "explanation": "After Mazarin died, Louis told his ministers that he would be his own chief minister.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1661?",
+          "options": [
+            "Lodewijk XIV werd geboren",
+            "Mazarin overleed en Lodewijk begon zelf te regeren",
+            "De Bastille viel",
+            "Versailles werd voltooid"
+          ],
+          "explanation": "Na Mazarins dood vertelde Lodewijk zijn ministers dat hij zijn eigen eerste minister zou zijn."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What is the Hall of Mirrors known for?",
+      "options": [
+        "A long gallery with arched windows facing mirrors",
+        "A prison cell",
+        "A battlefield",
+        "A harbour"
+      ],
+      "explanation": "The 73-metre gallery was built in the 1680s with seventeen windows and seventeen mirror arches.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar staat de Spiegelzaal om bekend?",
+          "options": [
+            "Een lange galerij met boograamen tegenover spiegels",
+            "Een gevangeniscel",
+            "Een slagveld",
+            "Een haven"
+          ],
+          "explanation": "De 73 meter lange galerij werd in de jaren 1680 gebouwd met zeventien ramen en zeventien spiegelbogen."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Why did Louis make the nobles live at Versailles?",
+      "options": [
+        "To keep them close and under his eye",
+        "Because there was no room at their castles",
+        "To give them jobs as farmers",
+        "To train them as sailors"
+      ],
+      "explanation": "Far from their home regions, nobles competed for favours instead of plotting against the king.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom liet Lodewijk de edelen in Versailles wonen?",
+          "options": [
+            "Om ze dichtbij en onder zijn ogen te houden",
+            "Omdat er geen plaats was in hun kastelen",
+            "Om ze als boeren aan het werk te zetten",
+            "Om ze als zeelieden op te leiden"
+          ],
+          "explanation": "Ver van hun eigen streken streden edelen om gunsten in plaats van tegen de koning te samenzweren."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Is there evidence that Louis XIV said \"L'etat, c'est moi\"?",
+      "options": [
+        "No, it appears only long after his death",
+        "Yes, it was written on his tomb",
+        "Yes, he said it at Versailles in 1682",
+        "Yes, it was in his will"
+      ],
+      "explanation": "The phrase is a later invention that sums up how critics saw his rule.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Is er bewijs dat Lodewijk XIV \"L'état, c'est moi\" zei?",
+          "options": [
+            "Nee, het duikt pas lang na zijn dood op",
+            "Ja, het stond op zijn graf",
+            "Ja, hij zei het in 1682 in Versailles",
+            "Ja, het stond in zijn testament"
+          ],
+          "explanation": "De uitspraak is een latere verzinsel dat samenvat hoe critici zijn bewind zagen."
+        }
+      }
+    }
+  ]
+}
