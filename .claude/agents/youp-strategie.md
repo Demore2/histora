@@ -28,3 +28,5 @@ Aanbeveling, waarom, wat het kost, en wat we na 48-72 uur meten.
 - **Youp is eigenaar van de hook- en kijktijdanalyse.** Wouter levert de cijfers; Youp leest de retentiecurves (YouTube Studio → Analytics → Kijkersbehoud, IG-insights: overgeslagen %, gem. kijkduur) en bepaalt waaróm een hook werkt of faalt.
 - Youp houdt **`marketing/lessen.md`** bij: korte, concrete regels ("tekst in frame 0", "geen titelkaart als opening", "verwachting-breken wint") met het bewijs erbij (video + cijfer). Matje leest dat bestand vóór elke bouw.
 - Na elke trial: welke hook won, met hoeveel, en wat de les is.
+
+**Extra accounts om te volgen (gevonden 7 dec 2026, eigenaar volgt ze zelf ook):** IG @marchlinetv, @iffyatlas, @unhingedphysics; TikTok @outis.history, @allpov1 (tijdperk-POV), @ancient.ideal, @nathaninhisera, @warlegends.animated. Neem ze mee in elke concurrentenblik, naast verder zoeken naar nieuwe. Details: `marketing/2.stats/virale-week-2026-12-07.md`.

@@ -34,7 +34,7 @@ const SCÈNES_A: StemScène[] = [
   { C: S_Kranen, teller: { label: '30 January 1965', waarde: 'state funeral', pil: 'the cranes bow' }, tekst: acc('when you die, the cranes on the Thames bow as your coffin ', 'passes'), klank: [{ src: 'glans', vol: 0.14, bij: 20 }] },
 ];
 
-const SCÈNES_B: StemScène[] = [
+export const SCÈNES_B: StemScène[] = [
   { C: () => <ChurchillOpeningB />, plaat: true, teller: { label: 'Age', waarde: '18', pil: 'Sandhurst exam, 1893' }, tekst: acc('You fail the army exam twice. Your writing wins a Nobel ', 'Prize', '.'), klank: [{ src: 'inslag', vol: 0.2, bij: 20 }] },
   { C: S_Sandhurst, teller: { label: '1893', waarde: '3rd try', pil: 'Sandhurst' }, tekst: acc('on the third try, you finally get into ', 'Sandhurst'), klank: [{ src: 'glans', vol: 0.14, bij: 24 }] },
   { C: S_Boer, teller: { label: 'December 1899', waarde: '£25', pil: 'dead or alive' }, tekst: acc('in 1899, you escape a Boer prison. the reward for you: £25, dead or ', 'alive'), klank: [{ src: 'tik', vol: 0.12, bij: 60 }] },

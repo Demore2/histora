@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "zin": "You wake up, and there are enemy warships sailing down a mountain.",
+  "begin": 0.0,
+  "eind": 3.86
+ },
+ {
+  "i": 1,
+  "zin": "You're guarding Constantinople, and a giant iron chain blocks your harbor.",
+  "begin": 4.418,
+  "eind": 8.438
+ },
+ {
+  "i": 2,
+  "zin": "No ship can get past it. So the Sultan went around it. On land!",
+  "begin": 8.965,
+  "eind": 13.245
+ }
+]

@@ -1,5 +1,13 @@
 {
   "permissions": {
+    "allow": [
+      "ClaudeInChromeDomain(appetize.io)",
+      "ClaudeInChromeDomain(appstoreconnect.apple.com)",
+      "ClaudeInChromeDomain(play.google.com)",
+      "ClaudeInChromeDomain(support.google.com)",
+      "ClaudeInChromeDomain(localhost:8081)",
+      "mcp__claude-in-chrome__browser_batch"
+    ],
     "fileOperations": {
       "canRead": true,
       "canWrite": true,

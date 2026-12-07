@@ -31,3 +31,8 @@ winston churchill, what if you were winston churchill, churchill 1945 election, 
 ## Taken na livegang (za 5 dec 17:00)
 - [ ] Vastgezette reactie op de YT Short plaatsen en vastzetten, bv.: Who should be next? Reply with a name and we'll build the one with the most votes.
 - [ ] Map verplaatsen naar `1.videos/2.gepost/` zodra de eigenaar bevestigt dat IG/TikTok/YT live zijn.
+
+## Muziekproef B (7 dec 2026)
+- trials/hook-B-muziek.mp4: geen stem, Amour plastique ingebakken. IG-trial live 7 dec 13:05 via de engine: https://www.instagram.com/reel/DgpYzbPBnoZ/
+- Doel: wordt ingebakken muziek gedempt bij een trial? En muziek vs. stem (hook-B-stem, 7 dec 19:00), beide na 24 uur vergelijken.
+- Daarna (besluit eigenaar 7 dec): alle IG-Churchills van 7 dec zonder stem, Amour plastique ingebakken: C 15:00, A 17:00 (hoofdreel), D 22:00. B 19:00 is vervangen door Lincoln C met muziek. De vergelijking stem/muziek vervalt daarmee.

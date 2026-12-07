@@ -58,7 +58,7 @@ const SCÈNES_B: StemScène[] = [
   { C: S_Rang, teller: { label: 'Historians', waarde: 'top ranks', pil: 'greatest presidents' }, tekst: acc('historians still rank you among the ', 'greatest'), klank: [{ src: 'glans', vol: 0.16, bij: 30 }] },
 ];
 
-const SCÈNES_C: StemScène[] = [
+export const SCÈNES_C: StemScène[] = [
   { C: () => <LincolnOpeningC />, plaat: true, groot: { klein: 'GETTYSBURG 1863', tekst: '2 MIN\nvs 2 HOURS', grootte: 128 }, teller: { label: 'Gettysburg', waarde: '2 min', pil: 'vs 2 hours' }, tekst: acc('You speak for two minutes. The man before you spoke for two ', 'hours', '.'), klank: [{ src: 'inslag', vol: 0.18, bij: 14 }] },
   { C: S_Everett, teller: { label: '19 November 1863', waarde: 'Everett', pil: 'about 2 hours' }, tekst: acc('Edward Everett speaks for about two ', 'hours'), klank: [{ src: 'tik', vol: 0.1, bij: 40 }] },
   { C: S_Spreekt, teller: { label: 'Gettysburg Address', waarde: '~270', pil: 'words' }, tekst: acc('then you rise and read about two hundred seventy ', 'words'), klank: [{ src: 'munt', vol: 0.14, bij: 24 }] },

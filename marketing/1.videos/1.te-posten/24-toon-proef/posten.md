@@ -1,0 +1,46 @@
+# Ships Over the Hill (eerste short in de toon-stijl)
+
+Video: `ships-over-the-hill.mp4`. Cover: `omslag.png`. Zelfde bestand voor YouTube en Instagram. Muziek en stem zitten erin: geen nummer toevoegen.
+App-verhaal: The Fall of Constantinople, hoofdstuk 3 "Ships Over the Hill" (slot: hoofdstuk 4).
+
+## YouTube Short
+**Titel:** How 70 Warships Sailed Over a Hill
+
+**Beschrijving:**
+In April 1453, a giant iron chain kept the Ottoman fleet out of Constantinople's harbor. So Sultan Mehmed II had some seventy ships dragged over a hill on greased logs. Five weeks later, the city fell.
+
+Read the full story in the Histora app: The Fall of Constantinople, chapter 3.
+
+Genius or madness?
+
+#history #constantinople #shorts
+
+**Tags:** fall of constantinople, mehmed ii, ottoman empire, byzantine empire, 1453, golden horn chain, history shorts, animated history
+
+**Vastgezette reactie:** Genius or madness: would you have dragged 70 ships over a hill? 👇
+
+## Instagram
+**Caption:**
+Fall of Constantinople, 1453: how 70 warships sailed over a hill.
+
+A giant iron chain blocked the harbor. So the Sultan went around it. On land.
+
+Comment HISTORY and I'll send you the app with the full story 📖
+
+#fallofconstantinople #mehmed #ottomanempire #byzantineempire #historyanimation
+
+**Vastgezette reactie:** Mehmed: genius or madman? And who would you rather be that morning, the Sultan or the guard? 👇
+
+## Slagingskans
+Viral = meer dan 10K views op één platform. **YouTube 20%, Instagram 15%.** Normaal verwacht: 500 tot 3.000 op YouTube.
+- Voor: bizar beeld in frame 1, één vraag in plaats van een heel leven, stem vanaf seconde 0, formaat dat bij Squire Explains en Ricks Clips werkt.
+- Tegen: ons kanaal is klein en gewend aan What-ifs, de stem is rustiger dan bij de voorbeelden, en 's nachts posten geeft een trage start.
+- Meten na 48 uur: % doorgekeken tegenover weggeswipet, gemiddelde kijkduur, en het aantal HISTORY-reacties.
+
+## Feiten
+Alles komt uit het app-verhaal. "Two weeks": beleg vanaf begin april, schepen over land op 22 april. "Five weeks": 22 april tot 29 mei. De slapende wachter is verzonnen.
+
+## Live (7 december 2026)
+- Instagram (trial, 23:38): https://www.instagram.com/reel/DgqhJ9nxG-L/
+- YouTube Short: https://youtube.com/shorts/UrXaMPd1bn8 (openbaar, 6 vertalingen)
+- Les: de stem vraagt niet om een HISTORY-reactie, dat staat alleen aan het eind in beeld en in de IG-caption.

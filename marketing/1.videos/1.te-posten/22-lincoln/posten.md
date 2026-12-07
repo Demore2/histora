@@ -62,3 +62,6 @@ Let op: ig-trial.mjs weigert video's > 58 s. Voor C is een kopie `marketing/ig-t
 ### Na livegang (zo 6 dec 17:00)
 - [ ] Vastgezette reactie op YT Short en IG (reactie-A-stem.txt).
 - [ ] Map verplaatsen naar `1.videos/2.gepost/` zodra de eigenaar bevestigt dat alles live is.
+
+## Muziekversie C (7 dec 2026)
+- trials/hook-C-muziek.mp4 (53 s, geen stem, Amour plastique, nieuwe opening): IG-trial gepland 7 dec 19:00. Vergelijk met de stemversie van 85 s (6 dec: 1.386 views, 25 s gem. na ~15 uur).

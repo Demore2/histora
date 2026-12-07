@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame
 import { ZonderOver } from '../lang/basis';
 import { Afsluiter, MAX_SHORT_FRAMES } from './Afsluiter';
 import { Onderschrift, SERIF, Teller, Watermerk, type Deel } from './Hud';
+import { VariantLaag, VariantProvider, type Variant } from './Variant';
 
 /**
  * Gedeelde montage voor de stemversies van de What-ifs (3 dec 2026, model: WatAlsHenryStem). Eén Chatterbox-bestand (ref-dylan,
@@ -84,7 +85,7 @@ const Plaat = ({ delen, top }: { delen: Deel[]; top: number }) => {
   );
 };
 
-export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop = 1330, plaatTop = 1010, plaatTellerY = 1120, bedVol = BED_VOL, bedOnder = BED_ONDER, max }: {
+export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop = 1330, plaatTop = 1010, plaatTellerY = 1120, bedVol = BED_VOL, bedOnder = BED_ONDER, max, zonderStem = false, bedVanaf = 0, variant }: {
   scenes: StemScène[];
   timing: Zin[];
   wav: string;
@@ -98,6 +99,10 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
   bedOnder?: number;
   /** uitzondering op de 58 s-grens voor één testcompositie (eigen muziekbed ingebakken) */
   max?: number;
+  /** muziekversie: geen stem, geen gesproken CTA, bed op vaste sterkte vanaf `bedVanaf` s */
+  zonderStem?: boolean;
+  bedVanaf?: number;
+  variant?: Variant;
 }) => {
   const duren = stemDuren(timing);
   const totaal = stemTotaal(timing, naam, max);
@@ -112,13 +117,14 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
     return v * interpolate(fr, [0, 12, totaal - 40, totaal], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   };
   return (
+    <VariantProvider variant={variant}>
     <AbsoluteFill style={{ background: '#000' }}>
       {scenes.map((s, i) => {
         const eerste = i === 0;
         return (
           <Sequence key={i} from={starts[i]} durationInFrames={duren[i]}>
             <ZonderOver.Provider value>
-              <s.C />
+              <VariantLaag><s.C /></VariantLaag>
             </ZonderOver.Provider>
             {eerste && s.plaat ? (
               <>
@@ -143,7 +149,7 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
           </Sequence>
         );
       })}
-      {timing.map((z, i) => {
+      {!zonderStem && timing.map((z, i) => {
         const lengte = Math.ceil((z.eind - z.begin) * 30) + 4;
         return (
           <Sequence key={`s${i}`} from={starts[i] + STEM_VOOR} durationInFrames={lengte}>
@@ -151,10 +157,10 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
           </Sequence>
         );
       })}
-      <Audio src={staticFile(bed)} volume={niveau} />
-      <Sequence from={ctaVan} durationInFrames={CTA_FR + 4}>
+      <Audio src={staticFile(bed)} startFrom={Math.round(bedVanaf * 30)} volume={zonderStem ? (fr) => bedVol * interpolate(fr, [0, 6, totaal - 30, totaal], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : niveau} />
+      {!zonderStem && <Sequence from={ctaVan} durationInFrames={CTA_FR + 4}>
         <Audio src={staticFile('lokaal/henry-cta.wav')} volume={1} />
-      </Sequence>
+      </Sequence>}
       <Sequence from={totaal - 90}>
         <Afsluiter cta={cta} />
         <Audio src={sfx('afsluiter')} volume={0.22} />
@@ -166,5 +172,6 @@ export const StemMotor = ({ scenes, timing, wav, bed, naam, cta = 'dm', tekstTop
         </Sequence>
       ))}
     </AbsoluteFill>
+    </VariantProvider>
   );
 };

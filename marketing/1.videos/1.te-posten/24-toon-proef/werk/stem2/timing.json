@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "zin": "You wake up, and enemy warships are sailing down a hill!",
+  "begin": 0.0,
+  "eind": 3.08
+ },
+ {
+  "i": 1,
+  "zin": "This is Constantinople, and a giant iron chain blocks your harbor.",
+  "begin": 3.638,
+  "eind": 8.138
+ },
+ {
+  "i": 2,
+  "zin": "So the Sultan dragged seventy ships over land.",
+  "begin": 8.665,
+  "eind": 11.505
+ },
+ {
+  "i": 3,
+  "zin": "Read the full story in Histora.",
+  "begin": 12.123,
+  "eind": 14.023
+ }
+]

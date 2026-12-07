@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "zin": "You wake up, and enemy warships are sailing down a hill!",
+  "begin": 0.0,
+  "eind": 3.08
+ },
+ {
+  "i": 1,
+  "zin": "This is Constantinople, and a giant iron chain blocks your harbor.",
+  "begin": 3.638,
+  "eind": 8.138
+ },
+ {
+  "i": 2,
+  "zin": "For two weeks, no enemy ship gets past it. So almost nobody guards this wall. Just you.",
+  "begin": 8.665,
+  "eind": 16.245
+ },
+ {
+  "i": 3,
+  "zin": "Then four ships smash through the Sultan's whole fleet to help you.",
+  "begin": 16.863,
+  "eind": 20.243
+ },
+ {
+  "i": 4,
+  "zin": "He gets so angry, he rides his horse into the sea!",
+  "begin": 20.756,
+  "eind": 24.036
+ },
+ {
+  "i": 5,
+  "zin": "But the Sultan has a crazy plan. If he can't break the chain, he'll go around it.",
+  "begin": 24.632,
+  "eind": 29.112
+ },
+ {
+  "i": 6,
+  "zin": "His men lay a road of greased logs, right over the hill.",
+  "begin": 29.678,
+  "eind": 32.798
+ },
+ {
+  "i": 7,
+  "zin": "And then they drag seventy ships over land!",
+  "begin": 33.308,
+  "eind": 36.208
+ },
+ {
+  "i": 8,
+  "zin": "Oxen pulling, drums beating, sails up. On a hill!",
+  "begin": 36.8,
+  "eind": 41.38
+ },
+ {
+  "i": 9,
+  "zin": "Now the enemy is inside your harbor, and your tiny army has one more wall to defend.",
+  "begin": 41.886,
+  "eind": 47.006
+ },
+ {
+  "i": 10,
+  "zin": "Five weeks later, the city falls, and the last piece of the Roman Empire is gone.",
+  "begin": 47.585,
+  "eind": 52.185
+ },
+ {
+  "i": 11,
+  "zin": "The emperor charged into the fight, and was never seen again.",
+  "begin": 52.697,
+  "eind": 56.697
+ },
+ {
+  "i": 12,
+  "zin": "Read the full story in Histora.",
+  "begin": 57.213,
+  "eind": 59.313
+ }
+]

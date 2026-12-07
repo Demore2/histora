@@ -1,6 +1,8 @@
 import { Composition, Still } from 'remotion';
 import { StoryAankondiging, StoryAndroid, StoryIphone } from './watals/StoriesLive';
 import { CoverApp, CoverLegends, CoverVolgende, CoverVoorbeeld } from './watals/HighlightCovers';
+import { SCHEPEN_DUUR, SchepenProef } from './toon/SchepenProef';
+import { SCHEPEN_VOL_DUUR, SchepenOmslag, SchepenVol } from './toon/SchepenVol';
 import { Cover } from './sjabloon/Cover';
 import { ThirtySeconds } from './sjabloon/ThirtySeconds';
 import { FPS, H, W } from './sjabloon/theme';
@@ -49,6 +51,9 @@ import { QaBaard, QaPaard } from './watals/KwaliteitProef';
 import { BALDWIN_STEM_A_DUUR, BALDWIN_STEM_B_DUUR, WatAlsBaldwinStem } from './watals/WatAlsBaldwinStem';
 import { ATATURK_STEM_A_DUUR, ATATURK_STEM_B_DUUR, WatAlsAtaturkStem } from './watals/WatAlsAtaturkStem';
 import { CHURCHILL_STEM_A_DUUR, CHURCHILL_STEM_B_DUUR, CHURCHILL_STEM_C_DUUR, CHURCHILL_STEM_D_DUUR, WatAlsChurchillStem } from './watals/WatAlsChurchillStem';
+import { CHURCHILL_MUZIEK_DUUR, WatAlsChurchillMuziek } from './watals/WatAlsChurchillMuziek';
+import { LINCOLN_MUZIEK_DUUR, WatAlsLincolnMuziek } from './watals/WatAlsLincolnMuziek';
+import { ALEX_CONTACT_DUUR, ALEX_STRIP_DUUR, AlexanderContact, AlexanderStrip, OmslagAlexander, WatAlsAlexander, alexDuur } from './watals/WatAlsAlexander';
 import { OmslagChurchillStemA, OmslagChurchillStemB, OmslagChurchillStemC, OmslagChurchillStemD } from './watals/OmslagenStem';
 import { LINCOLN_STEM_A_DUUR, LINCOLN_STEM_B_DUUR, LINCOLN_STEM_C_DUUR, LINCOLN_STEM_D_DUUR, LINCOLN_STEM_C85_DUUR, WatAlsLincolnStem } from './watals/WatAlsLincolnStem';
 import { OmslagLincolnStemA, OmslagLincolnStemB, OmslagLincolnStemC, OmslagLincolnStemD } from './watals/OmslagenStem';
@@ -211,6 +216,12 @@ export const Root = () => (
     <Still id="watals-omslag-ataturk-stem-A" component={OmslagAtaturkStemA} width={W} height={H} />
     <Still id="watals-omslag-ataturk-stem-B" component={OmslagAtaturkStemB} width={W} height={H} />
     {(["A", "B", "C", "D"] as const).map((h) => <Composition key={`churchill-stem-${h}`} id={`watals-churchill-stem-${h}`} component={WatAlsChurchillStem} durationInFrames={{ A: CHURCHILL_STEM_A_DUUR, B: CHURCHILL_STEM_B_DUUR, C: CHURCHILL_STEM_C_DUUR, D: CHURCHILL_STEM_D_DUUR }[h]} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    <Composition id="watals-churchill-muziek-B" component={WatAlsChurchillMuziek} durationInFrames={CHURCHILL_MUZIEK_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="watals-lincoln-muziek-C" component={WatAlsLincolnMuziek} durationInFrames={LINCOLN_MUZIEK_DUUR} fps={FPS} width={W} height={H} />
+    {(["A", "B", "C", "D", "E", "F"] as const).map((h) => <Composition key={`alexander-${h}`} id={`watals-alexander-${h}`} component={WatAlsAlexander} durationInFrames={alexDuur(h)} fps={FPS} width={W} height={H} defaultProps={{ hook: h }} />)}
+    {(["A", "B", "C", "D", "E", "F"] as const).map((h) => <Still key={`omslag-alexander-${h}`} id={`watals-omslag-alexander-${h}`} component={OmslagAlexander} width={W} height={H} defaultProps={{ hook: h }} />)}
+    <Composition id="watals-alexander-strip" component={AlexanderStrip} durationInFrames={ALEX_STRIP_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="watals-alexander-contact" component={AlexanderContact} durationInFrames={ALEX_CONTACT_DUUR} fps={FPS} width={W} height={H} />
     <Still id="watals-omslag-churchill-stem-A" component={OmslagChurchillStemA} width={W} height={H} />
     <Still id="watals-omslag-churchill-stem-B" component={OmslagChurchillStemB} width={W} height={H} />
     <Still id="watals-omslag-churchill-stem-C" component={OmslagChurchillStemC} width={W} height={H} />
@@ -228,5 +239,8 @@ export const Root = () => (
     <Still id="qa-baard-kin" component={QaBaard} width={W} height={H} defaultProps={{ kin: 0.4 }} />
     <Still id="qa-baard-zij2" component={QaBaard} width={W} height={H} defaultProps={{ kant: 1.5 }} />
     <Composition id="watals-caesar-stil" component={WatAlsCaesar} durationInFrames={CAESAR_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
+    <Composition id="toon-schepen-proef" component={SchepenProef} durationInFrames={SCHEPEN_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="toon-schepen" component={SchepenVol} durationInFrames={SCHEPEN_VOL_DUUR} fps={FPS} width={W} height={H} />
+    <Still id="toon-schepen-omslag" component={SchepenOmslag} width={W} height={H} />
   </>
 );
