@@ -2,6 +2,9 @@ import { Composition, Still } from 'remotion';
 import { StoryAankondiging, StoryAndroid, StoryIphone } from './watals/StoriesLive';
 import { CoverApp, CoverLegends, CoverVolgende, CoverVoorbeeld } from './watals/HighlightCovers';
 import { SCHEPEN_DUUR, SchepenProef } from './toon/SchepenProef';
+import { ToonBanner } from './toon/Banner';
+import { SCHEPEN_V2_DUUR, SchepenV2 } from './toon/SchepenV2';
+import { Loopgraaf, LOOPGRAAF_DUUR } from './toon/Loopgraaf';
 import { SCHEPEN_VOL_DUUR, SchepenOmslag, SchepenVol } from './toon/SchepenVol';
 import { Cover } from './sjabloon/Cover';
 import { ThirtySeconds } from './sjabloon/ThirtySeconds';
@@ -241,6 +244,9 @@ export const Root = () => (
     <Composition id="watals-caesar-stil" component={WatAlsCaesar} durationInFrames={CAESAR_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: false, muziekVanaf: 14 }} />
     <Composition id="toon-schepen-proef" component={SchepenProef} durationInFrames={SCHEPEN_DUUR} fps={FPS} width={W} height={H} />
     <Composition id="toon-schepen" component={SchepenVol} durationInFrames={SCHEPEN_VOL_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="toon-schepen-v2" component={SchepenV2} durationInFrames={SCHEPEN_V2_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="toon-loopgraaf" component={Loopgraaf} durationInFrames={LOOPGRAAF_DUUR} fps={FPS} width={W} height={H} />
+    <Still id="toon-banner" component={ToonBanner} width={2560} height={1440} />
     <Still id="toon-schepen-omslag" component={SchepenOmslag} width={W} height={H} />
   </>
 );

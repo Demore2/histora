@@ -3,7 +3,7 @@
  * Eigen ontwerp: warme huidkleur, knoopneus, blosjes, wantenhanden. Voeten op y = 0, omhoog is negatief.
  */
 export type Mond = 'gaap' | 'gil' | 'grijns' | 'recht' | 'oh' | 'lach';
-export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot';
+export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster';
 export type Pose = {
   hoed: Hoed;
   tuniek: string;
@@ -30,6 +30,12 @@ export type Pose = {
   zwaard?: boolean;
   trom?: boolean;
   emmer?: boolean;
+  /** voeten: laars (standaard), sok, bleek (koude voeten) of bloot */
+  voet?: 'laars' | 'sok' | 'bleek' | 'bloot';
+  /** voorwerp aan de rechterhand */
+  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien';
+  propN?: number;
+  propKleur?: string;
 };
 
 const INKT = '#2B1A1C';
@@ -123,6 +129,40 @@ const hoed = (c: C, p: Pose) => {
   } else if (p.hoed === 'kap') {
     vlak(c, new Path2D('M-112 -520 C-104 -690 -40 -748 40 -742 C136 -730 196 -620 178 -470 C160 -440 134 -450 130 -486 Q120 -520 110 -520Z'), '#FBF4E6', { dx: -30 });
     vlak(c, new Path2D('M-134 -484 Q0 -536 134 -484 L128 -532 Q0 -584 -128 -532Z'), '#E3A93B', { lijn: 9 });
+  } else if (p.hoed === 'krans') {
+    // Romein met lauwerkrans
+    vlak(c, new Path2D('M-134 -470 C-142 -600 -70 -624 0 -622 C70 -624 142 -600 134 -470 C116 -508 96 -520 70 -512 Q52 -540 24 -514 Q0 -542 -24 -514 Q-52 -540 -72 -512 Q-112 -512 -134 -470Z'), '#8A6244');
+    for (const k of [-1, 1]) for (let i = 0; i < 5; i++) vlak(c, ovaal(k * (134 - i * 25), -520 - i * 17, 13, 31, k * (0.35 + i * 0.16)), i % 2 ? '#7DB84A' : '#5C9A38', { lijn: 7, dx: -5 });
+  } else if (p.hoed === 'steek') {
+    // Napoleon: steek dwars
+    vlak(c, new Path2D('M-134 -470 C-138 -560 -100 -580 0 -580 C100 -580 138 -560 134 -470 Q100 -520 30 -508 Q-20 -490 -50 -512 Q-110 -520 -134 -470Z'), '#4A2E22');
+    vlak(c, new Path2D('M-236 -508 C-196 -560 -150 -690 0 -700 C150 -690 196 -560 236 -508 C150 -540 80 -552 0 -552 C-80 -552 -150 -540 -236 -508Z'), '#2F3550', { dx: -18 });
+    lijn(c, 'M-206 -534 C-160 -600 -120 -672 0 -680 C120 -672 160 -600 206 -534', 8, '#E3A93B');
+    vlak(c, ovaal(0, -628, 30, 30), '#D8342F', { lijn: 8, dx: 0, dy: 0 });
+    c.fillStyle = '#FFFDF6';
+    c.fill(ovaal(0, -628, 18, 18));
+    c.fillStyle = '#2F6FB0';
+    c.fill(ovaal(0, -628, 9, 9));
+  } else if (p.hoed === 'pet') {
+    // Britse soldaat 1915: zachte pet met klep, geen helm
+    vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#8A8450');
+    vlak(c, new Path2D('M-140 -470 Q0 -524 140 -470 L138 -500 Q0 -552 -138 -500Z'), a, { lijn: 8, dx: -16 });
+    vlak(c, new Path2D('M-98 -474 Q0 -456 98 -474 Q0 -498 -98 -474Z'), '#4A3A28', { lijn: 7, dx: -4 });
+    vlak(c, ovaal(0, -520, 17, 15), '#E3A93B', { lijn: 6, dx: -3 });
+    vlak(c, ovaal(0, -632, 9, 7), '#6E6A3E', { lijn: 6, dx: 0 });
+  } else if (p.hoed === 'grijs') {
+    vlak(c, ovaal(0, -648, 52, 44), '#D6D6DC');
+    vlak(c, new Path2D('M-134 -470 C-140 -600 -70 -622 0 -620 C70 -622 140 -600 134 -470 C110 -520 60 -536 0 -532 C-60 -536 -110 -520 -134 -470Z'), '#D6D6DC');
+  } else if (p.hoed === 'zuster') {
+    vlak(c, new Path2D('M-132 -486 C-136 -600 -70 -628 0 -628 C70 -628 136 -600 132 -486 Q0 -530 -132 -486Z'), '#FDFDFD');
+    c.fillStyle = '#D8342F';
+    c.fillRect(-10, -604, 20, 56);
+    c.fillRect(-28, -586, 56, 20);
+  } else if (p.hoed === 'brodie') {
+    // soldaat Eerste Wereldoorlog
+    vlak(c, new Path2D('M-126 -520 C-120 -626 -62 -650 0 -650 C62 -650 120 -626 126 -520Z'), '#8A8A52');
+    vlak(c, new Path2D('M-202 -488 Q-190 -534 -120 -546 Q0 -562 120 -546 Q190 -534 202 -488 Q0 -534 -202 -488Z'), '#7C7C48', { dy: -6 });
+    lijn(c, 'M-78 -586 Q-56 -618 -18 -628', 10, '#B9B97E');
   } else if (p.hoed === 'kroon' || p.hoed === 'bloot') {
     vlak(c, new Path2D('M-134 -470 C-140 -600 -70 -622 0 -620 C70 -622 140 -600 134 -470 C110 -520 60 -536 0 -532 C-60 -536 -110 -520 -134 -470Z'), '#7A5238');
     if (p.hoed === 'kroon') kroon(c, 0, -560);
@@ -177,8 +217,8 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
   for (const k of [-1, 1]) {
     const x = k * 42 + s * k * 34, y = -14 - Math.max(0, s * k) * 40;
     lijn(c, `M${k * 40} -110 L${x} ${y - 12}`, 46);
-    lijn(c, `M${k * 40} -110 L${x} ${y - 12}`, 27, p.hoed === 'helm' ? '#8C5A3C' : '#E9D7B4');
-    vlak(c, ovaal(x + k * 8, y - 4, 37, 20), '#6B3F2B', { lijn: 9, dx: -8 });
+    lijn(c, `M${k * 40} -110 L${x} ${y - 12}`, 27, p.hoed === 'helm' ? '#8C5A3C' : p.hoed === 'pet' ? '#6F6A44' : '#E9D7B4');
+    vlak(c, ovaal(x + k * 8, y - 4, 37, 20), p.voet === 'sok' ? '#E8E0C4' : p.voet === 'bleek' ? '#A9C2E4' : p.voet === 'bloot' ? huid : '#6B3F2B', { lijn: 9, dx: -8 });
   }
   const aL = p.armL ?? [-112, -158], aR = p.armR ?? [112, -158];
   const hoogL = aL[1] < -330, hoogR = aR[1] < -330;
@@ -272,12 +312,170 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
   }
   if (hoogR || p.trom || p.zwaard) arm(c, 1, aR, p.tuniek, huid, p.wijs);
   if (p.trom) for (const [x, y, k] of [[...aL, 1], [...aR, -1]]) lijn(c, `M${x} ${y} l${k * 60} 46`, 13, '#7C4A2A');
+  if (p.prop) voorwerp(c, p, aR[0], aR[1] + 22);
   if (p.emmer) {
     const [x, y] = aR;
     lijn(c, `M${x - 44} ${y + 46} Q${x} ${y - 24} ${x + 44} ${y + 46}`, 8);
     vlak(c, new Path2D(`M${x - 52} ${y + 44} L${x - 38} ${y + 124} L${x + 38} ${y + 124} L${x + 52} ${y + 44}Z`), '#A8622F', { lijn: 8 });
     vlak(c, ovaal(x, y + 44, 52, 15), '#FFE08A', { lijn: 7 });
   }
+};
+
+/** Voorwerp dat aan de hand hangt (x, y = onderrand van de hand). */
+const voorwerp = (c: C, p: Pose, x: number, y: number) => {
+  c.save();
+  c.translate(x, y);
+  const kl = p.propKleur ?? '#E8E0C4';
+  const sok = (dx: number, k: string, hoek: number) => {
+    c.save();
+    c.translate(dx, 0);
+    c.rotate(hoek);
+    vlak(c, new Path2D('M-26 0 L26 0 L28 96 Q76 100 80 142 Q76 182 22 182 Q-34 182 -30 126Z'), k, { lijn: 8, dx: -10 });
+    vlak(c, new Path2D('M-27 0 L27 0 L27 22 L-27 22Z'), '#B8352F', { lijn: 6 });
+    c.restore();
+  };
+  if (p.prop === 'laars') {
+    vlak(c, new Path2D('M-34 0 L34 0 L40 124 Q100 128 104 170 L104 196 L-38 196 Z'), '#6B3F2B', { lijn: 9 });
+    vlak(c, new Path2D('M-38 176 L104 176 L104 198 L-38 198Z'), '#2E2018', { lijn: 7 });
+    lijn(c, 'M-30 40 L32 40', 6, '#B08A60');
+  } else if (p.prop === 'sok') sok(0, kl, 0);
+  else if (p.prop === 'sokken') {
+    const n = p.propN ?? 3;
+    if (n > 0) sok(-70, '#9A9A8C', -0.35);
+    if (n > 1) sok(70, '#8E9A5A', 0.35);
+    if (n > 2) sok(0, '#E8E0C4', 0);
+  } else if (p.prop === 'blik') {
+    vlak(c, new Path2D('M-62 0 L62 0 L62 112 L-62 112Z'), '#C9CED4', { lijn: 9 });
+    vlak(c, new Path2D('M-62 26 L62 26 L62 88 L-62 88Z'), '#2F6FB0', { lijn: 7 });
+    vlak(c, ovaal(0, 56, 36, 18), '#F4FBFF', { lijn: 6 });
+  } else if (p.prop === 'brief') {
+    c.rotate(-0.1);
+    vlak(c, new Path2D('M-80 0 L80 0 L80 190 L-80 190Z'), '#FFF6DE', { lijn: 8 });
+    for (let i = 0; i < 4; i++) lijn(c, `M-56 ${50 + i * 28} L${i === 3 ? 10 : 56} ${50 + i * 28}`, 6, '#8E7F78');
+    vlak(c, new Path2D('M0 150 C-30 124 -20 104 0 120 C20 104 30 124 0 150Z'), '#D8342F', { lijn: 5 });
+  } else if (p.prop === 'pakket') {
+    vlak(c, new Path2D('M-100 0 L100 0 L100 150 L-100 150Z'), '#B88B5A', { lijn: 9 });
+    lijn(c, 'M0 0 L0 150', 9, '#F2E6C8');
+    lijn(c, 'M-100 70 L100 70', 9, '#F2E6C8');
+    vlak(c, ovaal(0, 70, 22, 16), '#F2E6C8', { lijn: 7 });
+  } else if (p.prop === 'breien') {
+    lijn(c, 'M-70 150 L40 -10', 14);
+    lijn(c, 'M-70 150 L40 -10', 7, '#C9A06A');
+    lijn(c, 'M70 150 L-40 -10', 14);
+    lijn(c, 'M70 150 L-40 -10', 7, '#C9A06A');
+    vlak(c, new Path2D('M-60 120 L60 120 L60 190 L-60 190Z'), '#D8584A', { lijn: 8 });
+    for (let i = 0; i < 4; i++) lijn(c, `M${-44 + i * 28} 126 L${-44 + i * 28} 184`, 5, '#A63A30');
+  }
+  c.restore();
+};
+
+/** De vos in toon-stijl: zelfde inktlijn, schaduwkant en ogen als de poppetjes. Doek DOEK_W x DOEK_H, zwaait met links. */
+export const tekenVos = (c: C, fijn = 1, o: { zwaai?: number; ogen?: number; kijk?: [number, number] } = {}) => {
+  const vacht = '#E4682B', room = '#FFF1DC', poot = '#4A2C22', [kx, ky] = o.kijk ?? [0, 0], z = o.zwaai ?? 0, open = o.ogen ?? 1;
+  c.setTransform(fijn, 0, 0, fijn, 0, 0);
+  c.clearRect(0, 0, DOEK_W, DOEK_H);
+  c.lineCap = 'round';
+  c.lineJoin = 'round';
+  c.translate(DOEK_W / 2, DOEK_H - 22);
+  const ledemaat = (d: string, w = 35) => { lijn(c, d, w + 19); lijn(c, d, w, vacht); };
+  // staart met witte punt
+  const staart = new Path2D('M60 -100 C150 -40 250 -70 254 -176 C256 -236 226 -274 206 -318 C168 -270 170 -226 160 -190 C150 -158 110 -150 70 -164Z');
+  vlak(c, staart, vacht);
+  c.save();
+  c.clip(staart);
+  vlak(c, new Path2D('M140 -340 L280 -340 L280 -206 L250 -226 L226 -196 L200 -226 L172 -200 L140 -222Z'), room, { lijn: 8, dx: -10 });
+  c.restore();
+  c.strokeStyle = INKT;
+  c.lineWidth = 10;
+  c.stroke(staart);
+  for (const k of [-1, 1]) {
+    ledemaat(`M${k * 44} -110 L${k * 46} -34`, 40);
+    vlak(c, ovaal(k * 52, -18, 42, 23), poot, { lijn: 9, dx: -8 });
+  }
+  // rechterarm hangt, linkerarm zwaait
+  ledemaat('M70 -280 Q128 -230 116 -172');
+  vlak(c, ovaal(115, -160, 31, 29), poot, { lijn: 9, dx: -8, dy: -4 });
+  const romp = new Path2D('M-64 -342 Q-118 -200 -106 -84 Q0 -54 106 -84 Q118 -200 64 -342Z');
+  vlak(c, romp, vacht);
+  c.save();
+  c.clip(romp);
+  c.fillStyle = room;
+  c.fill(ovaal(-4, -186, 66, 98));
+  c.restore();
+  const hx = -206 + z * 14, hy = -372 - Math.abs(z) * 6;
+  ledemaat(`M-72 -280 Q-168 -258 ${hx} ${hy + 20}`);
+  vlak(c, ovaal(hx, hy, 36, 35), poot, { lijn: 9, dx: -8, dy: -4 });
+  for (const [x, y] of [[-24, -32], [0, -42], [24, -32]]) vlak(c, ovaal(hx + x, hy + y, 14, 16), poot, { lijn: 8, dx: -3, dy: -2 });
+  c.fillStyle = '#8A5A48';
+  c.fill(ovaal(hx, hy + 4, 15, 13));
+  // oren
+  for (const k of [-1, 1]) {
+    const oor = new Path2D(`M${k * 34} -580 C${k * 60} -660 ${k * 100} -712 ${k * 138} -712 C${k * 166} -670 ${k * 166} -590 ${k * 142} -500Z`);
+    vlak(c, oor, vacht, { dx: -14 });
+    c.save();
+    c.clip(oor);
+    c.fillStyle = poot;
+    c.fillRect(-190, -730, 380, 70);
+    c.restore();
+    c.strokeStyle = INKT;
+    c.lineWidth = 10;
+    c.stroke(oor);
+    vlak(c, new Path2D(`M${k * 78} -580 C${k * 92} -624 ${k * 112} -650 ${k * 128} -656 C${k * 140} -620 ${k * 138} -580 ${k * 126} -536Z`), room, { lijn: 7, dx: -6 });
+  }
+  // hoofd met wangen
+  const kop = new Path2D('M0 -606 C96 -606 150 -546 152 -460 L188 -424 L162 -410 L168 -380 L136 -376 C108 -326 60 -308 0 -308 C-60 -308 -108 -326 -136 -376 L-168 -380 L-162 -410 L-188 -424 L-152 -460 C-150 -546 -96 -606 0 -606Z');
+  vlak(c, kop, vacht, { dx: -20, dy: -12 });
+  c.save();
+  c.clip(kop);
+  c.fillStyle = room;
+  c.fill(new Path2D('M-200 -424 C-130 -440 -70 -420 0 -440 C70 -420 130 -440 200 -424 L200 -290 L-200 -290Z'));
+  c.restore();
+  c.strokeStyle = INKT;
+  c.lineWidth = 10;
+  c.stroke(kop);
+  vlak(c, new Path2D('M-30 -596 Q-22 -640 8 -646 Q4 -624 14 -616 Q30 -634 50 -628 Q38 -612 40 -594 Q4 -612 -30 -596Z'), vacht, { lijn: 8, dx: -6 });
+  // ogen, bril
+  for (const k of [-1, 1]) {
+    const e = ovaal(k * 62, -472, 35, 40 * open);
+    c.fillStyle = '#FFFEFA';
+    c.fill(e);
+    c.save();
+    c.clip(e);
+    c.fillStyle = INKT;
+    c.fill(ovaal(k * 62 + kx * 14, -470 + ky * 14, 20, 23));
+    c.fillStyle = '#fff';
+    c.fill(ovaal(k * 62 + kx * 14 - 7, -479 + ky * 14, 7, 8));
+    c.restore();
+    c.strokeStyle = INKT;
+    c.lineWidth = 7;
+    c.stroke(e);
+    c.strokeStyle = poot;
+    c.lineWidth = 13;
+    c.stroke(ovaal(k * 62, -470, 54, 54));
+    lijn(c, `M${k * 116} -474 L${k * 150} -480`, 13, poot);
+    lijn(c, `M${k * 36} -548 Q${k * 62} -562 ${k * 88} -546`, 13, poot);
+  }
+  lijn(c, 'M-10 -478 Q0 -486 10 -478', 13, poot);
+  // snuit
+  const bek = new Path2D('M-46 -390 Q0 -376 46 -390 Q40 -334 0 -332 Q-40 -334 -46 -390Z');
+  c.fillStyle = '#6B1B26';
+  c.fill(bek);
+  c.save();
+  c.clip(bek);
+  c.fillStyle = '#EE7F7B';
+  c.fill(ovaal(0, -332, 30, 22));
+  c.restore();
+  c.strokeStyle = INKT;
+  c.lineWidth = 9;
+  c.stroke(bek);
+  lijn(c, 'M0 -410 L0 -386', 8);
+  vlak(c, ovaal(0, -420, 24, 18), '#3A2320', { lijn: 8, dx: 0, dy: 0 });
+  c.fillStyle = '#B89A92';
+  c.fill(ovaal(-6, -427, 7, 4));
+  // sjaal
+  vlak(c, new Path2D('M30 -300 L90 -300 L96 -172 Q66 -162 36 -172Z'), '#0EA5E9', { lijn: 9, dx: -12 });
+  vlak(c, new Path2D('M-104 -326 Q0 -286 104 -326 Q126 -300 106 -272 Q0 -232 -106 -272 Q-126 -300 -104 -326Z'), '#0EA5E9', { lijn: 9, dx: -18 });
+  lijn(c, 'M-84 -296 Q-40 -276 10 -276', 6, '#0B6FA3');
 };
 
 /** Paard van opzij, kijkt naar rechts; doek 900 x 800, hoeven op y = 780. */

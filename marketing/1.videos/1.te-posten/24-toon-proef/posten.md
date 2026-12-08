@@ -44,3 +44,8 @@ Alles komt uit het app-verhaal. "Two weeks": beleg vanaf begin april, schepen ov
 - Instagram (trial, 23:38): https://www.instagram.com/reel/DgqhJ9nxG-L/
 - YouTube Short: https://youtube.com/shorts/UrXaMPd1bn8 (openbaar, 6 vertalingen)
 - Les: de stem vraagt niet om een HISTORY-reactie, dat staat alleen aan het eind in beeld en in de IG-caption.
+
+## v2 live (8 december 2026)
+- Instagram (trial, 10:35): https://www.instagram.com/reel/DgrsZTCSzI9/
+- YouTube Short (alleen Engels): https://youtube.com/shorts/USK7z6N1uL8
+- v1 is door de eigenaar van YouTube verwijderd.

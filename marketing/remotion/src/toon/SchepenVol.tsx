@@ -1,4 +1,4 @@
-import { type FC } from 'react';
+import { useMemo, type FC } from 'react';
 import { AbsoluteFill, Audio, interpolate, random, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { kroon, tekenOs, tekenPaard, type Pose } from './poppetje';
 import { DIK, KAPITEIN, Ketting, lin, Muur, S1, S2, S3, S4, S5, S6, S7, Stad, TORENS, veer, WACHT, zacht } from './SchepenProef';
@@ -140,11 +140,11 @@ const Kaart = () => {
 };
 
 /** Balken ploppen de heuvel op, vetpotten erbij; één man glijdt uit. */
-const Balken = () => {
+const Balken = ({ glij = 0.45 }: { glij?: number }) => {
   const f = useCurrentFrame(), n = useDuur();
   const klaar = lin(f, 0, n * 0.8, 12, 52);
   const logs = LOGS.map((l, i) => { const t = Math.min(1, Math.max(0, klaar - i)); return { ...l, p: [l.p[0], l.p[1] + (1 - t) * 1.6 + (t === 0 ? -50 : 0), l.p[2]] as V3 }; });
-  const g = Math.max(0, f - n * 0.45), gz = -3.4 + g * 0.085, gx = padX(gz);
+  const g = Math.max(0, f - n * glij), gz = -3.4 + g * 0.085, gx = padX(gz);
   const man = (x: number, z: number, p: Pose, sp = false) => <Pop pose={p} pos={[padX(z) + x, hoogte(padX(z) + x, z) + 0.06, z]} h={1.9} spiegel={sp} fijn={1.2} />;
   const boen = Math.sin(f * 0.5) * 26;
   return (
@@ -304,8 +304,10 @@ const Slot = () => {
 
 const PlanShot = () => <S5 plan />;
 
+export { Balken, Droog, InHaven, Kaart, Keizer, KleinLeger, LegeMuur, Ossen, PaardInZee, PlanShot, Slot, Trommelaar, Val, VierSchepen, Wachten, ZeilOp };
+
 // ---------- montage ----------
-type Zin = { begin: number; eind: number; woorden: { w: string; a: number }[] };
+export type Zin = { begin: number; eind: number; woorden: { w: string; a: number }[] };
 const Z = timing as Zin[];
 const fr = (s: number) => Math.round(s * 30);
 /** begin van een woord in zin i (of van de zin zelf) */
@@ -323,7 +325,7 @@ export const SCHEPEN_VOL_DUUR = fr(Z[12].eind) + 34;
 if (SCHEPEN_VOL_DUUR > 58 * 30) throw new Error(`te lang: ${SCHEPEN_VOL_DUUR / 30} s`);
 
 const ACCENT = /^(warships|hill|constantinople|chain|just|smash|angry|sea|crazy|around|greased|seventy|oxen|drums|sails|inside|tiny|falls|roman|emperor|never|histora)/i;
-const BLOKKEN = Z.flatMap((z) => {
+const maakBlokken = (zinnen: Zin[]) => zinnen.flatMap((z) => {
   const uit: { t: string; a: number; k: boolean }[] = [];
   let open = false;
   for (const { w, a } of z.woorden) {
@@ -334,8 +336,9 @@ const BLOKKEN = Z.flatMap((z) => {
   }
   return uit;
 });
-const Ondertitel = () => {
+export const Ondertitel = ({ zinnen = Z }: { zinnen?: Zin[] }) => {
   const f = useCurrentFrame();
+  const BLOKKEN = useMemo(() => maakBlokken(zinnen), [zinnen]);
   const b = BLOKKEN[Math.max(0, BLOKKEN.findLastIndex((x) => f >= fr(x.a) - 1))];
   const s = b.a === 0 ? 1 : zacht(f - fr(b.a) + 1, 0, 4, 0.8, 1);
   return (

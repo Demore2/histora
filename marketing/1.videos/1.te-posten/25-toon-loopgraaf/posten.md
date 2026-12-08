@@ -1,0 +1,44 @@
+# How to survive a trench (toon-short, WOI)
+
+Eén video voor Instagram én YouTube Shorts: `loopgraaf.mp4` (9:16, max 58 s, stem + muziek zitten erin, geen nummer toevoegen). Geen omslag, geen varianten. Uploadkopieën: `ig-upload.mp4` (Instagram, <= ~36 MB) en `yt-upload.mp4` (YouTube, < 10 MB), zelfde video.
+App-verhaal: How the First World War Began, hoofdstuk 4 "The Trenches". Script, shotlijst en feitencheck: `script.md`.
+
+## Status (8 dec, Wouter)
+- YouTube: gepland, 9 dec 2026 17:00 (Europe/Amsterdam, openbaar), titel nu "Why Soldiers Rubbed Each Other's Feet", alleen Engels, geen vertalingen. https://youtube.com/shorts/4nzqZQyR1_s. Vastgezette reactie pas als live.
+- TikTok: gepland, 9 dec 17:00 (GMT+1 Amsterdam), iedereen, geen omslag/geluid toegevoegd. Nieuwe caption "Why Soldiers Rubbed Each Other's Feet in the trenches of World War 1..." (oude post verwijderd en opnieuw ingepland, 8 dec).
+- Instagram: stond al in de wachtrij (niet aangeraakt).
+
+## Instagram
+**Caption:**
+Why Soldiers Rubbed Each Other's Feet in the trenches of World War 1.
+
+Wet socks, tight boots, nowhere to get warm. The army's fix: three strange rules and one tin of whale oil.
+
+Comment HISTORY and I'll send you the full story.
+
+#worldwar1 #trenchwarfare #history #historyanimation #ww1
+
+**Vastgezette reactie:** Be honest: would you rub your best friend's feet in a freezing trench if it kept you out of hospital? 👇
+
+## YouTube Short
+**Titel:** Why Soldiers Rubbed Each Other's Feet
+
+**Beschrijving:**
+In the winter of 1914-15, thousands of British soldiers went to hospital with trench foot. So the army invented some very strange rules: change your socks, rub your feet with whale oil, and find a friend to rub them for you.
+
+Read the full story in the Histora app: How the First World War Began, chapter 4.
+
+Would you rub your best friend's feet?
+
+#history #ww1 #shorts
+
+**Vastgezette reactie:** Would you rub your best friend's feet in a freezing trench if it kept you out of hospital?
+
+## Slagingskans
+Viral = meer dan 10K views op één platform. **Instagram 20%, YouTube 12%.** Normaal verwacht: 500 tot 3.000.
+- Voor: actie in beeld 1 (laars uit, officier komt aanlopen), een vreemde maar ware situatie, drie regels als duidelijke structuur, droge humor zonder over sterven, warm slot met breiende oma's.
+- Tegen: geen beroemde naam (les 13: bekend + omstreden wint), "voeten" is niet ieders smaak, de uitleg over trench foot duurt 10 s voor de eerste regel, vrij hoog tempo.
+- Meten na 48 uur: % doorgekeken tegenover weggeswipet, gemiddelde kijkduur, aantal HISTORY-reacties.
+
+## Feiten (zie script.md voor de volledige lijst)
+Brits, winter 1914-15; officier controleert dagelijks de voeten, sokken wisselen, walvisolie, voeten wrijven bij een maat (buddy system), drie paar sokken (Spartacus Educational), oma's en schoolkinderen breien sokken voor het front. Soldaten dragen de zachte pet (Brodie-helm pas vanaf eind 1915/1916). "Slowly, it works": meldingen daalden, geen getal genoemd.
