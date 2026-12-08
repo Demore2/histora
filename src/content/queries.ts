@@ -141,16 +141,13 @@ export function getHomeEvents(): Verhaal[] {
   return getEvents().filter((e) => !NIET_OP_HOME.includes(e.id));
 }
 
-/** Alle events, het nieuwste eerst (`toegevoegdOp`), bij gelijke datum op de tijdlijn. */
+/** Alle events op de tijdlijn, het oudste eerst (eigenaar, 2026-12-08: altijd beginnen bij de piramides). */
 export function getEvents(): Verhaal[] {
-  const tijdlijn = getTijdlijn();
-  return tijdlijn
-    .filter(isEvent)
-    .sort((a, b) => b.toegevoegdOp.localeCompare(a.toegevoegdOp) || tijdlijn.indexOf(a) - tijdlijn.indexOf(b));
+  return getTijdlijn().filter(isEvent);
 }
 
 /**
- * De Home-sectie met events: één uitgelicht (het nieuwste dat je nog niet uit hebt; `null` als je
+ * De Home-sectie met events: één uitgelicht (het oudste dat je nog niet uit hebt; `null` als je
  * ze allemaal gelezen hebt) en de rest als rij. Elk event draagt zijn stand, zodat de rij een
  * vinkje kan tonen zonder zelf de voortgang te lezen.
  */
@@ -180,14 +177,14 @@ export type InstapReden =
  *   (eigenaar, 2026-10-28; was vast `rome-rise`, maar dat is nu een event).
  * - Anders het **vroegste** gekozen tijdperk (`Tijdperk.nummer`): stabiel, en de lezer kan het
  *   navertellen ("we beginnen bij het vroegste").
- * - Binnen dat tijdperk het `uitgelicht`-verhaal, anders het eerste op de tijdlijn ervan — allebei
- *   **zonder events** (`getReisTijdlijn`): een instapverhaal hoort op de reis te staan. Wie een
+ * - Binnen dat tijdperk het `uitgelicht`-verhaal, anders het eerste op de tijdlijn ervan. In een
+ *   tijdperk uit `EVENTS_ALLEEN_TIJDPERKEN` is dat een event (2026-12-08), anders een persoon. Wie een
  *   ander instapverhaal wil, zet `uitgelicht` in de content (nu staat er geen enkel op).
  *
  * Het niveau weegt bewust niet mee: één regel die de intro kan uitleggen.
  */
 export function bepaalInstapVerhaal(tijdperkIds: readonly string[]): { verhaal: Verhaal; reden: InstapReden } {
-  const reis = getReisTijdlijn();
+  const reis = getTijdlijn().filter((v) => isEvent(v) === EVENTS_ALLEEN_TIJDPERKEN.includes(v.tijdperkId));
   const standaard = { verhaal: reis[0] ?? getTijdlijn()[0], reden: { soort: 'standaard' } as const };
   const nummer = (id: string) => getTijdperk(id)?.nummer ?? Number.MAX_SAFE_INTEGER;
   const tijdperkId = [...tijdperkIds].sort((a, b) => nummer(a) - nummer(b))[0];
@@ -272,8 +269,8 @@ export function bepaalOppakken(
 
 /**
  * "Continue your journey" op Home (pilot "boek", 2026-12-07): het half gelezen verhaal dat het laatst is
- * gelezen — events tellen mee, anders dan bij `bepaalOppakken` — en anders het pilot-event (het eerste
- * event met zijhoofdstukken), dan het eerste ander event dat je nog niet uit hebt. `null` als alles uit
+ * gelezen — events tellen mee, anders dan bij `bepaalOppakken` — en anders het oudste event op de
+ * tijdlijn dat je nog niet uit hebt. `null` als alles uit
  * is. `begonnen` zegt of er al een hoofdstuk van gelezen is.
  */
 export function bepaalDoorgaan(
@@ -291,8 +288,7 @@ export function bepaalDoorgaan(
         (progress[b.verhaal.id]?.laatstGelezenOp ?? 0) - (progress[a.verhaal.id]?.laatstGelezenOp ?? 0) || a.plek - b.plek
     )[0];
   if (bezig) return { verhaal: bezig.verhaal, afgerond: afgerond(bezig.verhaal), begonnen: true };
-  const events = getHomeEvents();
-  const begin = [...events.filter((e) => e.zijhoofdstukken), ...events].find((e) => !isUit(e));
+  const begin = getHomeEvents().find((e) => !isUit(e));
   return begin ? { verhaal: begin, afgerond: 0, begonnen: false } : null;
 }
 
