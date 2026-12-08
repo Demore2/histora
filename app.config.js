@@ -29,6 +29,7 @@
 const fs = require('fs');
 const path = require('path');
 const { FIREBASE_AAN, SLEUTEL } = require('./firebase-vlag');
+const { updatePatronen } = require('./assets-baseline');
 
 /** De plugin-invoer kan een string zijn of een `[naam, opties]`-paar. */
 function pluginNaam(plugin) {
@@ -120,7 +121,17 @@ function metIosFirebase(config) {
   };
 }
 
-module.exports = ({ config: basis }) => {
+/**
+ * Asset selection (zie `assets-baseline.js`): alleen als `assets-in-build.json` bij déze versie
+ * hoort, sturen updates alleen nieuwe of gewijzigde afbeeldingen mee. Voor 1.5.3 verandert er niets.
+ */
+module.exports = (ctx) => {
+  const config = bouwConfig(ctx);
+  const patronen = updatePatronen(config.version);
+  return patronen ? { ...config, updates: { ...config.updates, assetPatternsToBeBundled: patronen } } : config;
+};
+
+function bouwConfig({ config: basis }) {
   // `extra.iosFirebase` vertelt `lib/analytics.ts` of de native Firebase-module in een iOS-build
   // zit. Zonder die vlag probeerde de app hem op iOS toch te laden, en dat gooit een fout die
   // geen `try` opvangt ("NativeRNFBTurboApp is not registered"): build 1.5.1 (5) crashte daardoor
@@ -142,4 +153,4 @@ module.exports = ({ config: basis }) => {
     android,
     plugins: zonderFirebasePlugins(config),
   };
-};
+}

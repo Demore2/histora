@@ -3,6 +3,7 @@
 // APART na elkaar. `--platform all` exporteert ook web, en web breekt op react-native-google-mobile-ads
 // (alleen native). Gebruik: npm run update:production -- "<bericht>"  (of via :android / :ios één platform)
 import { spawnSync } from 'node:child_process';
+import './ota-check.mjs';
 
 const bericht = process.argv.slice(2).join(' ').trim();
 if (!bericht) {
