@@ -152,6 +152,18 @@ const IMAGES = {
   'covid-19-pandemic': require('../../assets/images/characters/covid-19-pandemic.webp'),
   'end-of-apartheid': require('../../assets/images/characters/end-of-apartheid.webp'),
   'end-of-the-british-empire': require('../../assets/images/characters/end-of-the-british-empire.webp'),
+  'babylon-hammurabi': require('../../assets/images/characters/babylon-hammurabi.webp'),
+  'trojan-war': require('../../assets/images/characters/trojan-war.webp'),
+  'persian-empire': require('../../assets/images/characters/persian-empire.webp'),
+  'fall-of-rome': require('../../assets/images/characters/fall-of-rome.webp'),
+  'dutch-east-india-company': require('../../assets/images/characters/dutch-east-india-company.webp'),
+  'atlantic-slave-trade': require('../../assets/images/characters/atlantic-slave-trade.webp'),
+  'hammurabi': require('../../assets/images/characters/hammurabi.webp'),
+  'heinrich-schliemann': require('../../assets/images/characters/heinrich-schliemann.webp'),
+  'cyrus-the-great': require('../../assets/images/characters/cyrus-the-great.webp'),
+  'attila': require('../../assets/images/characters/attila.webp'),
+  'jan-pieterszoon-coen': require('../../assets/images/characters/jan-pieterszoon-coen.webp'),
+  'olaudah-equiano': require('../../assets/images/characters/olaudah-equiano.webp'),
 };
 
 /** De verhaal-id's waarvoor een portret in de bundel zit. */

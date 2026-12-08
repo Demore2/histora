@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "When did the VOC receive its charter from the States General?",
+      "options": [
+        "20 March 1602",
+        "1 May 1500",
+        "31 December 1799",
+        "4 July 1776"
+      ],
+      "explanation": "The charter gave a monopoly east of the Cape of Good Hope for 21 years.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wanneer kreeg de VOC haar charter van de Staten-Generaal?",
+          "options": [
+            "20 maart 1602",
+            "1 mei 1500",
+            "31 december 1799",
+            "4 juli 1776"
+          ],
+          "explanation": "Het charter gaf een monopolie ten oosten van de Kaap de Goede Hoop voor 21 jaar."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was new about VOC shares?",
+      "options": [
+        "Only kings could buy them",
+        "They were paid in spices only",
+        "They were forbidden to sell",
+        "Anyone could buy them and sell them on to others"
+      ],
+      "explanation": "Because money was locked in for years, shareholders traded the shares among themselves.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was nieuw aan VOC-aandelen?",
+          "options": [
+            "Alleen koningen konden ze kopen",
+            "Ze werden alleen in specerijen uitbetaald",
+            "Ze mochten niet verkocht worden",
+            "Iedereen kon ze kopen en doorverkopen aan anderen"
+          ],
+          "explanation": "Omdat het geld jarenlang vastzat, handelden aandeelhouders onderling in de aandelen."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Why did the VOC conquer the Banda Islands in 1621?",
+      "options": [
+        "To build Batavia",
+        "To get a monopoly on nutmeg and mace",
+        "To find gold",
+        "To reach Japan"
+      ],
+      "explanation": "Nutmeg and mace grew only on Banda at the time, and the Bandanese sold to others too.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom veroverde de VOC de Banda-eilanden in 1621?",
+          "options": [
+            "Om Batavia te bouwen",
+            "Om een monopolie op nootmuskaat en foelie te krijgen",
+            "Om goud te vinden",
+            "Om Japan te bereiken"
+          ],
+          "explanation": "Nootmuskaat en foelie groeiden toen alleen op Banda, en de Bandanezen verkochten ook aan anderen."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What is the claim of \"almost 8 trillion dollars\" for the VOC?",
+      "options": [
+        "A disputed modern conversion",
+        "The official 1602 budget",
+        "The price of Batavia",
+        "A yearly profit"
+      ],
+      "explanation": "The guilder figure rests on thin sources and old money cannot be converted well.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is er met de bewering van \"bijna 8 biljoen dollar\" voor de VOC?",
+          "options": [
+            "Een omstreden moderne omrekening",
+            "Het officiële budget van 1602",
+            "De prijs van Batavia",
+            "Een jaarwinst"
+          ],
+          "explanation": "Het bedrag in guldens rust op magere bronnen en oud geld laat zich slecht omrekenen."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened on 31 December 1799?",
+      "options": [
+        "The VOC was founded",
+        "Batavia was conquered",
+        "The company's charter ran out and it was dissolved",
+        "Indonesia became independent"
+      ],
+      "explanation": "The state took over its possessions, which became the Dutch East Indies.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er op 31 december 1799?",
+          "options": [
+            "De VOC werd opgericht",
+            "Batavia werd veroverd",
+            "Het charter van de compagnie liep af en ze werd ontbonden",
+            "Indonesië werd onafhankelijk"
+          ],
+          "explanation": "De staat nam haar bezittingen over, die Nederlands-Indië werden."
+        }
+      }
+    }
+  ]
+}

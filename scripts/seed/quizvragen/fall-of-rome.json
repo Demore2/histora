@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did the Goths cross the Danube in 376?",
+      "options": [
+        "To conquer Rome",
+        "To visit Constantinople",
+        "They were fleeing from the Huns",
+        "To join the Roman navy"
+      ],
+      "explanation": "They asked Emperor Valens for refuge, and were badly treated by Roman officials.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom staken de Goten in 376 de Donau over?",
+          "options": [
+            "Om Rome te veroveren",
+            "Om Constantinopel te bezoeken",
+            "Ze vluchtten voor de Hunnen",
+            "Om zich bij de Romeinse vloot aan te sluiten"
+          ],
+          "explanation": "Ze vroegen keizer Valens om toevlucht en werden slecht behandeld door Romeinse ambtenaren."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What happened to Emperor Valens at Adrianople in 378?",
+      "options": [
+        "He won a great victory",
+        "He was killed in the battle",
+        "He fled to Rome",
+        "He made peace with the Goths"
+      ],
+      "explanation": "The Roman army was crushed and Valens was never found.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er met keizer Valens bij Adrianopel in 378?",
+          "options": [
+            "Hij won een grote overwinning",
+            "Hij kwam om in de slag",
+            "Hij vluchtte naar Rome",
+            "Hij sloot vrede met de Goten"
+          ],
+          "explanation": "Het Romeinse leger werd verpletterd en Valens werd nooit gevonden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "In 410 the Goths under Alaric...",
+      "options": [
+        "Burned all the churches of Rome",
+        "Became Roman senators",
+        "Entered and plundered Rome for three days",
+        "Gave up the siege"
+      ],
+      "explanation": "The churches of Saint Peter and Saint Paul were spared.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "In 410 hebben de Goten onder Alaric...",
+          "options": [
+            "Alle kerken van Rome verbrand",
+            "Zich senator gemaakt",
+            "Rome binnengetrokken en drie dagen geplunderd",
+            "Het beleg opgegeven"
+          ],
+          "explanation": "De kerken van Sint-Pieter en Sint-Paulus werden gespaard."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which people took Carthage in 439 and plundered Rome in 455?",
+      "options": [
+        "The Huns",
+        "The Franks",
+        "The Persians",
+        "The Vandals"
+      ],
+      "explanation": "The Vandal king Gaiseric ruled from Carthage.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk volk nam Carthago in 439 in en plunderde Rome in 455?",
+          "options": [
+            "De Hunnen",
+            "De Franken",
+            "De Perzen",
+            "De Vandalen"
+          ],
+          "explanation": "De Vandaalse koning Gaiseric regeerde vanuit Carthago."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What do historians say about why Rome fell?",
+      "options": [
+        "They disagree",
+        "It was due to one earthquake",
+        "It fell because of Christians alone",
+        "It was never attacked"
+      ],
+      "explanation": "Some stress invasions, others civil war, economy, plague or slow change.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zeggen historici over waarom Rome viel?",
+          "options": [
+            "Ze zijn het oneens",
+            "Het kwam door één aardbeving",
+            "Het viel alleen door christenen",
+            "Het is nooit aangevallen"
+          ],
+          "explanation": "Sommigen benadrukken invasies, anderen burgeroorlog, economie, pest of langzame verandering."
+        }
+      }
+    }
+  ]
+}

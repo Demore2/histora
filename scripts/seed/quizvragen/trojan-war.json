@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who did the goddess Aphrodite promise to Paris, in the legend?",
+      "options": [
+        "The most beautiful woman in the world",
+        "The throne of Sparta",
+        "A fleet of a thousand ships",
+        "A golden apple tree"
+      ],
+      "explanation": "Paris gave the golden apple to Aphrodite, and she led him to Helen.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie beloofde de godin Aphrodite aan Paris, in de legende?",
+          "options": [
+            "De mooiste vrouw ter wereld",
+            "De troon van Sparta",
+            "Een vloot van duizend schepen",
+            "Een gouden appelboom"
+          ],
+          "explanation": "Paris gaf de gouden appel aan Aphrodite, en zij leidde hem naar Helena."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How does Homer's Iliad end?",
+      "options": [
+        "With the fall of Troy",
+        "With the funeral of Hector",
+        "With the wooden horse",
+        "With the death of Achilles"
+      ],
+      "explanation": "The fall of Troy and the death of Achilles come from other poems.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe eindigt Homerus' Ilias?",
+          "options": [
+            "Met de val van Troje",
+            "Met de begrafenis van Hector",
+            "Met het houten paard",
+            "Met de dood van Achilles"
+          ],
+          "explanation": "De val van Troje en de dood van Achilles komen uit andere gedichten."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where is the story of the wooden horse best known from?",
+      "options": [
+        "The Hittite archives",
+        "The Iliad",
+        "Virgil's Aeneid",
+        "A Greek temple"
+      ],
+      "explanation": "It is not in the Iliad. The Roman poet Virgil gave it its famous form.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar is het verhaal van het houten paard het best uit bekend?",
+          "options": [
+            "De Hettitische archieven",
+            "De Ilias",
+            "Vergilius' Aeneis",
+            "Een Griekse tempel"
+          ],
+          "explanation": "Het staat niet in de Ilias. De Romeinse dichter Vergilius gaf het zijn bekende vorm."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What do Hittite texts mention that may be Troy?",
+      "options": [
+        "A land called Wilusa",
+        "A city called Athens",
+        "A king called Hector",
+        "A sea called Aegean"
+      ],
+      "explanation": "Many scholars link Wilusa with Ilios, but it is a hypothesis.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat noemen Hettitische teksten dat misschien Troje is?",
+          "options": [
+            "Een land genaamd Wilusa",
+            "Een stad genaamd Athene",
+            "Een koning genaamd Hector",
+            "Een zee genaamd Egeïsche"
+          ],
+          "explanation": "Veel geleerden verbinden Wilusa met Ilios, maar het is een hypothese."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What do the digs at Hisarlik show?",
+      "options": [
+        "Proof of Achilles and the horse",
+        "Only an empty hill",
+        "A Greek camp",
+        "A real city that burned around 1180 BC"
+      ],
+      "explanation": "Troy VIIa shows signs of fire and fighting, but nothing proves the legend itself.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat tonen de opgravingen bij Hisarlik?",
+          "options": [
+            "Bewijs van Achilles en het paard",
+            "Alleen een lege heuvel",
+            "Een Grieks kamp",
+            "Een echte stad die rond 1180 v.Chr. afbrandde"
+          ],
+          "explanation": "Troje VIIa toont sporen van vuur en gevechten, maar niets bewijst de legende zelf."
+        }
+      }
+    }
+  ]
+}

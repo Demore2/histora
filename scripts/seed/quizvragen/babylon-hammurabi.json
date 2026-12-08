@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why is Hammurabi's pillar not \"the first law code\"?",
+      "options": [
+        "Older law collections exist, such as that of Ur-Nammu",
+        "It was never written down",
+        "It was written in Greek",
+        "It only covers kings"
+      ],
+      "explanation": "The laws of Ur-Nammu are about three centuries older.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom is Hammurabi's pilaar niet \"het eerste wetboek\"?",
+          "options": [
+            "Er bestaan oudere wetverzamelingen, zoals die van Ur-Nammu",
+            "Het is nooit opgeschreven",
+            "Het is in het Grieks geschreven",
+            "Het gaat alleen over koningen"
+          ],
+          "explanation": "De wetten van Ur-Nammu zijn ongeveer drie eeuwen ouder."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Hammurabi do around 1763 BC?",
+      "options": [
+        "He built the Ishtar Gate",
+        "He defeated Larsa and gained the south",
+        "He died",
+        "He moved to Susa"
+      ],
+      "explanation": "The victory over Larsa gave him the lower Euphrates.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed Hammurabi rond 1763 v.Chr.?",
+          "options": [
+            "Hij bouwde de Ishtarpoort",
+            "Hij versloeg Larsa en kreeg het zuiden",
+            "Hij stierf",
+            "Hij verhuisde naar Susa"
+          ],
+          "explanation": "De overwinning op Larsa gaf hem de lagere Euphraat."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "How did the laws treat an eye for an eye?",
+      "options": [
+        "It applied to everyone equally",
+        "It was banned",
+        "Only between people of equal rank",
+        "Only for slaves"
+      ],
+      "explanation": "If the victim ranked lower, the penalty was usually a fine.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe gingen de wetten om met oog om oog?",
+          "options": [
+            "Het gold voor iedereen gelijk",
+            "Het was verboden",
+            "Alleen tussen mensen van gelijke rang",
+            "Alleen voor slaven"
+          ],
+          "explanation": "Stond het slachtoffer lager in rang, dan was de straf meestal een boete."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What is known about the Hanging Gardens of Babylon?",
+      "options": [
+        "They were found by German archaeologists",
+        "They were built by Hammurabi",
+        "They stood next to the Ishtar Gate",
+        "No Babylonian text mentions them, so their existence is uncertain"
+      ],
+      "explanation": "Only Greek writers describe them, and no gardens were found in the ruins.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is bekend over de Hangende Tuinen van Babylon?",
+          "options": [
+            "Ze zijn gevonden door Duitse archeologen",
+            "Ze zijn gebouwd door Hammurabi",
+            "Ze stonden naast de Ishtarpoort",
+            "Geen Babylonische tekst noemt ze, dus hun bestaan is onzeker"
+          ],
+          "explanation": "Alleen Griekse schrijvers beschrijven ze, en in de ruïnes zijn geen tuinen gevonden."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "How did Babylon fall in 539 BC, according to a Babylonian chronicle?",
+      "options": [
+        "Without fighting in the city",
+        "After a ten-year siege",
+        "In an earthquake",
+        "By Alexander"
+      ],
+      "explanation": "The Greek story of the diverted river is probably a legend.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe viel Babylon in 539 v.Chr., volgens een Babylonische kroniek?",
+          "options": [
+            "Zonder strijd in de stad",
+            "Na een beleg van tien jaar",
+            "Door een aardbeving",
+            "Door Alexander"
+          ],
+          "explanation": "Het Griekse verhaal van de omgeleide rivier is waarschijnlijk een legende."
+        }
+      }
+    }
+  ]
+}

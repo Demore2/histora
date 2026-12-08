@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What crop started the Atlantic slave trade on a large scale?",
+      "options": [
+        "Wheat",
+        "Sugar",
+        "Tea",
+        "Potatoes"
+      ],
+      "explanation": "Sugar cane needed huge amounts of hard labour, first on the Atlantic islands and then in Brazil.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk gewas zette de Atlantische slavenhandel op grote schaal in gang?",
+          "options": [
+            "Tarwe",
+            "Suiker",
+            "Thee",
+            "Aardappels"
+          ],
+          "explanation": "Suikerriet vroeg enorm veel zwaar werk, eerst op de Atlantische eilanden en daarna in Brazilië."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who took part in selling captives on the African coast?",
+      "options": [
+        "Only Europeans",
+        "Only Arab traders",
+        "Europeans together with African rulers and merchants",
+        "Nobody, it was all done in secret"
+      ],
+      "explanation": "African states set the terms in many places, and some, such as Kongo, protested.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie deden mee aan de verkoop van gevangenen aan de Afrikaanse kust?",
+          "options": [
+            "Alleen Europeanen",
+            "Alleen Arabische handelaren",
+            "Europeanen samen met Afrikaanse heersers en kooplieden",
+            "Niemand, alles gebeurde in het geheim"
+          ],
+          "explanation": "Afrikaanse staten bepaalden op veel plaatsen de voorwaarden, en sommige, zoals Kongo, protesteerden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "About how many people were put on ships, according to SlaveVoyages?",
+      "options": [
+        "About 12.5 million",
+        "About 125,000",
+        "About 1.25 million",
+        "About 125 million"
+      ],
+      "explanation": "About 10.7 million arrived alive, so about one in seven did not survive the crossing.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel mensen werden volgens SlaveVoyages aan boord gezet?",
+          "options": [
+            "Ongeveer 12,5 miljoen",
+            "Ongeveer 125.000",
+            "Ongeveer 1,25 miljoen",
+            "Ongeveer 125 miljoen"
+          ],
+          "explanation": "Ongeveer 10,7 miljoen kwam levend aan, dus ongeveer één op de zeven overleefde de overtocht niet."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What did the people of Saint-Domingue achieve in 1804?",
+      "options": [
+        "They conquered Spain",
+        "They became a British colony",
+        "They ended the sugar trade",
+        "They founded independent Haiti after a successful revolt"
+      ],
+      "explanation": "Haiti was the first state founded by formerly enslaved people.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bereikten de mensen van Saint-Domingue in 1804?",
+          "options": [
+            "Ze veroverden Spanje",
+            "Ze werden een Britse kolonie",
+            "Ze beëindigden de suikerhandel",
+            "Ze stichtten het onafhankelijke Haïti na een geslaagde opstand"
+          ],
+          "explanation": "Haïti was de eerste staat gesticht door voormalig tot slaaf gemaakten."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which country was the last in the Americas to abolish slavery?",
+      "options": [
+        "Cuba",
+        "The United States",
+        "Haiti",
+        "Brazil"
+      ],
+      "explanation": "Brazil passed its abolition law on 13 May 1888.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk land schafte als laatste in Amerika de slavernij af?",
+          "options": [
+            "Cuba",
+            "De Verenigde Staten",
+            "Haïti",
+            "Brazilië"
+          ],
+          "explanation": "Brazilië nam zijn afschaffingswet aan op 13 mei 1888."
+        }
+      }
+    }
+  ]
+}

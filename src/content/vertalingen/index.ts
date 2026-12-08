@@ -124,6 +124,12 @@ import financialCrisis2008Nl from './nl/financial-crisis-2008';
 import covid19PandemicNl from './nl/covid-19-pandemic';
 import endOfApartheidNl from './nl/end-of-apartheid';
 import endOfTheBritishEmpireNl from './nl/end-of-the-british-empire';
+import babylonHammurabiNl from './nl/babylon-hammurabi';
+import trojanWarNl from './nl/trojan-war';
+import persianEmpireNl from './nl/persian-empire';
+import fallOfRomeNl from './nl/fall-of-rome';
+import dutchEastIndiaCompanyNl from './nl/dutch-east-india-company';
+import atlanticSlaveTradeNl from './nl/atlantic-slave-trade';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -256,6 +262,12 @@ const NL: Record<string, Vertaaltabel> = {
   'covid-19-pandemic': covid19PandemicNl,
   'end-of-apartheid': endOfApartheidNl,
   'end-of-the-british-empire': endOfTheBritishEmpireNl,
+  'babylon-hammurabi': babylonHammurabiNl,
+  'trojan-war': trojanWarNl,
+  'persian-empire': persianEmpireNl,
+  'fall-of-rome': fallOfRomeNl,
+  'dutch-east-india-company': dutchEastIndiaCompanyNl,
+  'atlantic-slave-trade': atlanticSlaveTradeNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did the Greeks often call the Persians?",
+      "options": [
+        "Egyptians",
+        "Medes",
+        "Lydians",
+        "Phoenicians"
+      ],
+      "explanation": "The Persians kept Median nobles in office, and the Greeks went on using the older name.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe noemden de Grieken de Perzen vaak?",
+          "options": [
+            "Egyptenaren",
+            "Meden",
+            "Lydiërs",
+            "Feniciërs"
+          ],
+          "explanation": "De Perzen hielden Mediese edelen in functie, en de Grieken bleven de oudere naam gebruiken."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What is Croesus best known for?",
+      "options": [
+        "His great wealth",
+        "Building Persepolis",
+        "Conquering Babylon",
+        "Writing laws"
+      ],
+      "explanation": "Lydia was rich in gold and one of the first places to make coins.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar is Croesus het best om bekend?",
+          "options": [
+            "Zijn grote rijkdom",
+            "Het bouwen van Persepolis",
+            "Het veroveren van Babylon",
+            "Het schrijven van wetten"
+          ],
+          "explanation": "Lydië was rijk aan goud en een van de eerste plaatsen die munten sloeg."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "How do historians see the Cyrus Cylinder's claim to be a \"charter of human rights\"?",
+      "options": [
+        "As a proven fact",
+        "As a forgery",
+        "As a Greek invention",
+        "As a modern reading of a royal inscription"
+      ],
+      "explanation": "The text follows an old pattern of royal inscriptions and does not speak of rights.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe zien historici de bewering dat de Cyrus-cilinder een \"handvest van mensenrechten\" is?",
+          "options": [
+            "Als een bewezen feit",
+            "Als een vervalsing",
+            "Als een Griekse uitvinding",
+            "Als een moderne lezing van een koninklijk opschrift"
+          ],
+          "explanation": "De tekst volgt een oud patroon van koninklijke opschriften en spreekt niet over rechten."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Why is the Behistun inscription so useful to scholars?",
+      "options": [
+        "It is the oldest known text",
+        "It was written in Greek",
+        "It shows the same text in three languages, which helped decipher cuneiform",
+        "It lists all Persian kings"
+      ],
+      "explanation": "It did for cuneiform what the Rosetta Stone did for hieroglyphs.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom is het opschrift van Behistun zo nuttig voor geleerden?",
+          "options": [
+            "Het is de oudste bekende tekst",
+            "Het is in het Grieks geschreven",
+            "Het toont dezelfde tekst in drie talen, wat hielp spijkerschrift te ontcijferen",
+            "Het noemt alle Perzische koningen"
+          ],
+          "explanation": "Het deed voor spijkerschrift wat de Steen van Rosetta voor hiërogliefen deed."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What was a satrap?",
+      "options": [
+        "A royal messenger",
+        "A Persian god",
+        "A governor of a Persian province",
+        "A type of coin"
+      ],
+      "explanation": "Darius divided the empire into about twenty provinces, each under a satrap.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was een satraap?",
+          "options": [
+            "Een koninklijke bode",
+            "Een Perzische god",
+            "Een gouverneur van een Perzische provincie",
+            "Een soort munt"
+          ],
+          "explanation": "Darius verdeelde het rijk in ongeveer twintig provincies, elk onder een satraap."
+        }
+      }
+    }
+  ]
+}

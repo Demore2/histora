@@ -3,7 +3,7 @@ import { CHARACTER_IMAGES } from '@/constants/character-images';
 import { SCENE_IMAGES } from '@/constants/scene-images';
 
 /**
- * Vroegmoderne tijd als events (2026-12-07): tien nieuwe events met zijhoofdstukken over de
+ * Vroegmoderne tijd als events (2026-12-07, plus twee events in blok H): twaalf nieuwe events met zijhoofdstukken over de
  * personen. French Revolution en Bastille staan in gebeurtenissen.ts.
  * Gegenereerd uit een bronbestand met [en, nl]-paren (scratchpad); hierna met de hand onderhouden.
  */
@@ -1144,4 +1144,229 @@ export const riseOfRussia: Verhaal = {
   ],
 };
 
-export const vroegmoderneTijdEvents: Verhaal[] = [theRenaissance, columbusAmericas, theReformation, fallOfTheAztecEmpire, ottomanGoldenAge, englandBreaksWithRome, scientificRevolution, spanishArmada, versaillesSunKing, riseOfRussia];
+export const dutchEastIndiaCompany: Verhaal = {
+  id: 'dutch-east-india-company',
+  beginJaar: 1602,
+  toegevoegdOp: '2026-12-08',
+  titel: { en: 'The Dutch East India Company' },
+  ondertitel: { en: 'The trading company often called the biggest and richest in history, and what it cost the people it met' },
+  teaser: { en: 'In 1602 a group of merchants in the Netherlands joined their trading ventures into one company, with a charter from the state and shares that anyone could buy. The company, known by its initials VOC, had its own ships, forts and soldiers, and it lasted for almost two centuries. It is often called the biggest and richest company in history. This event follows its rise, the world\'s first big stock market, the conquest of the Banda Islands, its worldwide reach, including slavery, and its collapse in debt.' },
+  jaar: 1799,
+  periodeLabel: '1602 - 1799',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['dutch-east-india-company'],
+  portretKleur: '#274C77',
+  uitgelicht: false,
+  volgorde: 62,
+  tijdperkId: 'vroegmoderne-tijd',
+  themas: ['handel', 'kolonialisme', 'specerijen', 'slavernij', 'beurs'],
+  leestijdMinuten: 6,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'The Dutch East India Company' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'Pepper and a Charter' },
+      afbeelding: SCENE_IMAGES['dutch-east-india-company-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['dutch-east-india-company-1'], alt: { en: 'In a dim wood-panelled counting room, merchants in black coats and broad hats lean over a long table with a large map of Asia, open ledgers, sacks of peppercorns and a small model ship, lit by a tall window.' }, bijschrift: { en: 'The Netherlands, 1602: merchants plan the biggest trading venture of their age.' } },
+        { type: 'tekst', inhoud: { en: 'In the sixteenth century, spices such as pepper, cloves, nutmeg and mace were among the most valuable goods in Europe. They flavoured and preserved food, were used as medicine and showed that a household was rich. Nutmeg and cloves grew only on a few small islands in what is now Indonesia. For about a century the Portuguese controlled the sea route to them and sold the spices in Lisbon to merchants, many of them Dutch.' } },
+        { type: 'tekst', inhoud: { en: 'That arrangement ended when the Dutch provinces were at war with the king of Spain, who was also king of Portugal from 1580 and closed Lisbon to them. So Dutch merchants decided to sail to Asia themselves. A first expedition under Cornelis de Houtman reached Bantam on Java in 1596 and came back in 1597 with a modest profit, but with fewer than half of its men alive. Still, it showed the way, and soon a dozen small companies were sending fleets to Asia.' } },
+        { type: 'kop', tekst: { en: 'One Company Instead of Many' } },
+        { type: 'tekst', inhoud: { en: 'There was a problem: the companies competed against each other, pushing up the price of spices in Asia and pushing down the price at home. The statesman Johan van Oldenbarnevelt persuaded them to merge. On 20 March 1602 the States General, the government of the Dutch Republic, granted the new company a charter: a monopoly for 21 years on all trade east of the Cape of Good Hope.' } },
+        { type: 'sleutelmoment', jaar: 1602, tekst: { en: 'On 20 March 1602 the States General establish the Dutch East India Company, the VOC.' } },
+        { type: 'tekst', inhoud: { en: 'The charter gave the company the right to build forts, make treaties, hire soldiers and wage war in its area. The company was run by seventeen directors, the "Heren XVII", and was split into six regional chambers, of which Amsterdam was the biggest. It started with some 6.4 million guilders, a huge sum for the time.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Shares and the Amsterdam Exchange' },
+      afbeelding: SCENE_IMAGES['dutch-east-india-company-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['dutch-east-india-company-2'], alt: { en: 'A crowded open courtyard surrounded by arched galleries where merchants in black coats and tall hats gather in small groups to bargain and shake hands, with clerks writing in notebooks under a grey sky.' }, bijschrift: { en: 'Amsterdam, about 1620: merchants trade shares in the open air.' } },
+        { type: 'tekst', inhoud: { en: 'The VOC did something new. Earlier trading voyages were financed for a single trip, and the money and profit were paid back when the ships came home. The VOC asked investors for money for ten years without any repayment, and in return it gave them shares, which anyone could buy, from rich merchants to widows. It is often called the first big public company.' } },
+        { type: 'tekst', inhoud: { en: 'Of course, investors who needed their money back could not get it from the company. So they sold their shares to others. Trading soon grew into a market in the open air in the middle of Amsterdam, and in 1611 a building for it, the Beurs, opened on the Rokin canal. The price of a share rose and fell with news of ships, wars and storms. It is often called the world\'s first stock market, although merchants had traded paper in other cities before.' } },
+        { type: 'kop', tekst: { en: 'Bears, Bulls and Rules' } },
+        { type: 'tekst', inhoud: { en: 'With a market came tricks. In 1609 a rich shareholder, Isaac Le Maire, who had quarrelled with the company, tried to bring the price down by selling shares he did not own, a practice we now call short selling. The States General banned it in 1610, one of the first regulations of its kind. In 1688 the Amsterdam trader Joseph de la Vega described the market\'s moods, the rumours and the swindles in his book "Confusion of Confusions".' } },
+        { type: 'sleutelmoment', jaar: 1611, tekst: { en: 'In 1611 the Amsterdam Beurs opens as a building for the trade in shares.' } },
+        { type: 'tekst', inhoud: { en: 'For its shareholders the company was a good investment for a long time. By a common estimate it paid an average dividend of about 18 per cent a year over its first two centuries. It helped make Amsterdam the financial centre of Europe.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'A Company with an Army' },
+      afbeelding: SCENE_IMAGES['dutch-east-india-company-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['dutch-east-india-company-3'], alt: { en: 'A pentagonal brick fort with low white walls stands on a green hillside above a calm bay, with a smoking volcanic cone beyond, nutmeg trees in the foreground and several Dutch sailing ships at anchor on glassy water.' }, bijschrift: { en: 'The Banda Islands, 1620s: a fort and nutmeg trees under a volcano.' } },
+        { type: 'tekst', inhoud: { en: 'Out in Asia the company acted like a government. It could not wait for orders from Amsterdam, which took a year to arrive, so its governors acted on their own. The first to do so with real force was Jan Pieterszoon Coen, who became governor-general in 1618. In 1619 he drove out the local ruler from the port of Jayakarta on Java, built a fort, and founded Batavia, now Jakarta, as the company\'s headquarters in Asia.' } },
+        { type: 'tekst', inhoud: { en: 'His next goal was a monopoly on nutmeg and mace. At that time they grew only on the Banda Islands, a group of tiny volcanic islands in the east of Indonesia, where perhaps 15,000 people lived. The Bandanese sold their harvest to anyone who paid well, including English and Javanese merchants, and they would not accept an exclusive contract with the Dutch.' } },
+        { type: 'kop', tekst: { en: 'Banda, 1621' } },
+        { type: 'tekst', inhoud: { en: 'In 1621 Coen sailed to Banda with a fleet and about 2,000 men, including Japanese mercenaries. His men took the islands by force. Dozens of local leaders were executed, villages were burned, and people who were not killed fled or starved or were taken away as slaves. How many died is unknown. Estimates put the population at about 15,000 before the attack and perhaps 1,000 left on the islands afterwards, but numbers vary widely. Most survivors fled to other islands.' } },
+        { type: 'sleutelmoment', jaar: 1621, tekst: { en: 'In 1621 the VOC conquers the Banda Islands to control the nutmeg trade.' } },
+        { type: 'tekst', inhoud: { en: 'The company then divided the land among its own men, who ran nutmeg estates worked by enslaved people brought from elsewhere. It now held a monopoly of nutmeg and mace, and made huge profits on them. Today this episode is remembered in Indonesia and in the Netherlands as one of the darkest events of the colonial past.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'The Biggest Company in the World' },
+      afbeelding: SCENE_IMAGES['dutch-east-india-company-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['dutch-east-india-company-4'], alt: { en: 'Several large Dutch sailing ships lie at anchor in a wide bay beneath a flat-topped mountain, with small boats ferrying barrels and crates to a small star-shaped fort and a walled garden at the shoreline in warm afternoon light.' }, bijschrift: { en: 'Table Bay, South Africa, 1650s: a supply station for the ships to Asia.' } },
+        { type: 'tekst', inhoud: { en: 'In its two centuries the VOC sent around 4,800 ships to Asia, and nearly a million Europeans made the voyage, many of them poor sailors and soldiers from all over northern Europe. At its height it had tens of thousands of employees. Cloth from India, tea, coffee and porcelain from China came to be worth more than the spices.' } },
+        { type: 'tekst', inhoud: { en: 'Two places show its reach. In 1652 the company founded a supply station at the Cape of Good Hope, where ships on the long voyage could get fresh food, and which grew into Cape Town. In Japan, where from 1641 the Dutch were the only Europeans allowed to trade, they were confined to a small artificial island in Nagasaki Bay, Deshima. Through it Japanese scholars learned about European medicine and science for more than two centuries.' } },
+        { type: 'kop', tekst: { en: 'Enslaved by the Company' } },
+        { type: 'tekst', inhoud: { en: 'The VOC and its employees also took part in slavery in Asia and at the Cape. People were bought in India, the Indonesian islands, Madagascar and East Africa, and put to work in households, on estates, in ships and in the company\'s own workshops. In Batavia, enslaved people at times made up around half of the population. The true totals are not known.' } },
+        { type: 'sleutelmoment', jaar: 1652, tekst: { en: 'In 1652 the VOC founds a supply station at the Cape of Good Hope.' } },
+        { type: 'tekst', inhoud: { en: 'The VOC is often called the biggest or richest company in history. A number often quoted online, almost 8 trillion dollars in today\'s money, is based on a modern conversion of a share price in the 1630s. Economists and historians dispute it: the original guilder figure rests on thin sources, and there is no good way to turn seventeenth-century money into modern dollars. What can be said safely is that no company of its age came close to its size.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'Debts, Corruption and the End' },
+      afbeelding: SCENE_IMAGES['dutch-east-india-company-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['dutch-east-india-company-5'], alt: { en: 'A clerk in a long dark coat locks the heavy wooden double doors of a tall brick merchants\' hall at dusk with a large iron key, while a canal in front reflects the dim lamplight and a few empty barrels stand against the wall.' }, bijschrift: { en: 'Amsterdam, December 1799: the company\'s charter runs out.' } },
+        { type: 'tekst', inhoud: { en: 'In the eighteenth century the VOC began to decline. Competition grew from the English East India Company and others, and the Dutch Republic itself lost power. The company\'s costs were huge: ships, forts, soldiers and officials had to be paid for, and the wars it fought for monopolies kept eating profits. Many of its poorly paid employees sold goods on their own account and cheated the company.' } },
+        { type: 'tekst', inhoud: { en: 'The directors tried to hide the problems. They went on paying generous dividends, even in years when profits were small, and borrowed money to do it. The Fourth Anglo-Dutch War of 1780 to 1784 was a disaster: the British captured ships and trading posts and cut the sea routes. A joke of the time said that the letters VOC stood for "Vergaan onder corruptie", gone down in corruption, a quip rather than a verdict, but one that captured the mood.' } },
+        { type: 'kop', tekst: { en: 'Bankrupt' } },
+        { type: 'tekst', inhoud: { en: 'By the 1790s the company had debts of well over a hundred million guilders. In 1795 French armies invaded the Netherlands and set up the Batavian Republic, which took over the company\'s debts and soon its possessions. The charter was not renewed when it ran out on 31 December 1799, and the VOC ceased to exist. The state took over its forts and trading posts, which became a colony, the Dutch East Indies.' } },
+        { type: 'sleutelmoment', jaar: 1799, tekst: { en: 'On 31 December 1799 the VOC\'s charter expires and the company is dissolved.' } },
+        { type: 'tekst', inhoud: { en: 'Dutch rule over the islands that make up Indonesia lasted until the 1940s, when Indonesians declared independence in 1945 and won international recognition in 1949. The VOC left both a legacy and a debate: modern shares and stock markets owe a lot to it, but it also stands for monopolies backed by force, the destruction of Banda and a long history of colonial rule.' } },
+      ],
+    },
+  ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 5,
+      titel: { en: 'Jan Pieterszoon Coen: A Hard Man', nl: 'Jan Pieterszoon Coen: een harde man' },
+      persoon: {
+        naam: 'Jan Pieterszoon Coen',
+        afbeelding: CHARACTER_IMAGES['jan-pieterszoon-coen'],
+        kaart: {
+          rol: { en: 'Governor-general of the VOC, 1587-1629', nl: 'Gouverneur-generaal van de VOC, 1587-1629' },
+          tekst: { en: 'Jan Pieterszoon Coen founded Batavia and built up the VOC\'s power in Asia. He was admired for centuries as a founder and is judged more harshly today, because of the violence of his methods.', nl: 'Jan Pieterszoon Coen stichtte Batavia en bouwde de macht van de VOC in Azië op. Eeuwenlang werd hij bewonderd als stichter en vandaag wordt hij strenger beoordeeld, vanwege het geweld van zijn methoden.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Coen was born in 1587 in Hoorn, a port north of Amsterdam, the son of a merchant. As a teenager he was sent to Italy to learn bookkeeping, and from 1607 he was in the East. He was clever, hard-working and cold, and rose quickly. At 31 he became governor-general. He could count better than almost anyone, and he saw an empire as a matter of money.', nl: 'Coen werd in 1587 geboren in Hoorn, een havenstad ten noorden van Amsterdam, als zoon van een koopman. Als tiener werd hij naar Italië gestuurd om boekhouden te leren, en vanaf 1607 was hij in het oosten. Hij was slim, hardwerkend en kil, en klom snel. Op zijn eenendertigste werd hij gouverneur-generaal. Hij kon beter rekenen dan bijna iedereen, en zag een imperium als een kwestie van geld.' } },
+        { type: 'tekst', inhoud: { en: 'His letters show that he saw violence as part of business. In 1614 he wrote to the directors that trade in Asia could only be run and kept up under the protection of the company\'s weapons, and that the weapons had to be paid for from the profits of trade. To him, war and commerce were one thing. He asked the directors for more men and ships, scolded them when they wavered, and complained about colleagues who were too soft.', nl: 'Zijn brieven laten zien dat hij geweld als deel van het zakendoen zag. In 1614 schreef hij de bestuurders dat de handel in Azië alleen onder bescherming van de wapens van de compagnie gedreven en in stand gehouden kon worden, en dat de wapens uit de winsten van de handel betaald moesten worden. Voor hem waren oorlog en handel één ding. Hij vroeg de bestuurders om meer mannen en schepen, berispte hen als ze weifelden en klaagde over collega\'s die te zacht waren.' } },
+        { type: 'tekst', inhoud: { en: 'Coen died in Batavia in September 1629, probably of cholera, during a siege of the city by the sultan of Mataram. In Hoorn, a statue of him was put up in 1893. For more than a century it stood as a monument to a great man, and in recent years it has been a place where people argue about how to remember colonial history, with some wanting it moved and others wanting it explained.', nl: 'Coen stierf in september 1629 in Batavia, waarschijnlijk aan cholera, tijdens een beleg van de stad door de sultan van Mataram. In Hoorn werd in 1893 een standbeeld voor hem opgericht. Ruim een eeuw lang stond het als monument voor een groot man, en de laatste jaren is het een plek waar mensen discussiëren over hoe het koloniale verleden herdacht moet worden, waarbij sommigen het beeld willen verplaatsen en anderen het willen toelichten.' } },
+      ],
+    },
+  ],
+};
+
+export const atlanticSlaveTrade: Verhaal = {
+  id: 'atlantic-slave-trade',
+  beginJaar: 1501,
+  toegevoegdOp: '2026-12-08',
+  titel: { en: 'The Atlantic Slave Trade' },
+  ondertitel: { en: 'How about 12.5 million people were put on ships, and how it was finally brought to an end' },
+  teaser: { en: 'For more than three hundred years, ships from Portugal, Britain, France, Spain, the Netherlands, Denmark and the United States carried people from Africa to work on plantations and in mines in the Americas. By the best available count, about 12.5 million people were put on ships and about 10.7 million arrived alive. This event tells how it began with sugar, who took part, what the crossing was like, how people resisted and how the trade and slavery were abolished.' },
+  jaar: 1888,
+  periodeLabel: '1501 - 1888',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['atlantic-slave-trade'],
+  portretKleur: '#5B4A3A',
+  uitgelicht: false,
+  volgorde: 63,
+  tijdperkId: 'vroegmoderne-tijd',
+  themas: ['slavernij', 'atlantische-slavenhandel', 'suiker', 'afschaffing', 'haiti'],
+  leestijdMinuten: 6,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'The Atlantic Slave Trade' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'Sugar and a Beginning' },
+      afbeelding: SCENE_IMAGES['atlantic-slave-trade-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['atlantic-slave-trade-1'], alt: { en: 'Tall green sugar cane fills fields beside a water mill with a large wooden wheel at the foot of a mountain on a tropical island, with a few workers cutting cane in the far distance in warm morning light.' }, bijschrift: { en: 'The Atlantic islands, 1500s: sugar cane and a mill.' } },
+        { type: 'tekst', inhoud: { en: 'The Atlantic slave trade began with sugar. Sugar cane came from South Asia, and in Europe sugar was at first a luxury, as costly as spices. Growing cane and boiling its juice was exhausting, dangerous work, and landowners looked for people to do it who could be forced to. In the 1400s Portuguese settlers planted cane on the Atlantic islands of Madeira and later São Tomé, and used enslaved labour.' } },
+        { type: 'tekst', inhoud: { en: 'Slavery was not new. It had existed for thousands of years in Africa, Europe, the Middle East and Asia, and Africans were already being bought and sold across the Sahara and the Mediterranean. But in 1441 Portuguese sailors seized people on the coast of West Africa and brought them to Portugal, and a few years later a public sale in the town of Lagos showed that this could be profitable. The Portuguese then built a trade along the African coast.' } },
+        { type: 'kop', tekst: { en: 'To the Americas' } },
+        { type: 'tekst', inhoud: { en: 'After 1492 the Spanish crown conquered the Caribbean, and its settlers enslaved the native people, whose numbers collapsed through disease and brutal labour. Africans were brought across the Atlantic to replace them, from about 1501 by way of Spain and Portugal, and from the 1520s straight from Africa. The great change came in Brazil, where from the 1530s the Portuguese built sugar mills. Brazil became the world\'s biggest sugar producer and the biggest buyer of enslaved people.' } },
+        { type: 'sleutelmoment', jaar: 1501, tekst: { en: 'Around 1501 the first enslaved Africans are brought to the Caribbean.' } },
+        { type: 'tekst', inhoud: { en: 'Sugar was only the start. Over time the trade fed plantations of tobacco, coffee, rice and cotton, and mines of gold and diamonds. The idea grew that Africans could be enslaved for life, and that their children would be too, which came to be justified by racist ideas. This was a new kind of slavery that rested on race, and it shaped the Atlantic world for centuries.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Taken in Africa' },
+      afbeelding: SCENE_IMAGES['atlantic-slave-trade-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['atlantic-slave-trade-2'], alt: { en: 'A whitewashed fort with thick walls and a tower stands on a rocky headland above a surf-washed beach, with palm trees, a few wooden canoes on the sand and a single sailing ship far out at sea under a hazy sky.' }, bijschrift: { en: 'The coast of West Africa: a trading fort above the surf.' } },
+        { type: 'tekst', inhoud: { en: 'Europeans seldom went inland. Disease, above all malaria and yellow fever, killed many of them, and African states were strong enough to decide where and on what terms trade took place. Instead, ships called at forts and trading posts on the coast, such as Elmina, built by the Portuguese in 1482 and taken by the Dutch in 1637, and at river mouths and beaches. The captives were brought to them from the interior.' } },
+        { type: 'tekst', inhoud: { en: 'Most of those who were sold had been taken in wars and raids, or kidnapped, or condemned for debt or crime. Many African rulers and merchants took part and grew rich: kingdoms such as Dahomey, Asante and Oyo built power on selling captives for cloth, iron, cowrie shells, alcohol and above all guns. The guns in turn fed more wars. The largest number of people came from West Central Africa, the region of Congo and Angola.' } },
+        { type: 'kop', tekst: { en: 'Voices Against It' } },
+        { type: 'tekst', inhoud: { en: 'Africans did not accept it silently. In 1526 Afonso I, the Christian king of Kongo, wrote to the king of Portugal that the trade was emptying his country, kidnapping his own subjects and even nobles\' relatives, and asked him to stop it. His letters were ignored. About a century later Queen Njinga of Ndongo and Matamba fought the Portuguese in Angola for many years, in battle and by clever diplomacy, until she died in 1663.' } },
+        { type: 'sleutelmoment', jaar: 1526, tekst: { en: 'In 1526 King Afonso I of Kongo asks Portugal to stop the trade.' } },
+        { type: 'tekst', inhoud: { en: 'The trade left deep scars. Whole regions lost many of their young people, and fear of raiders changed daily life. Historians still debate how much it slowed Africa\'s development. What is beyond dispute is the human cost, which was borne by millions of families on both sides of the ocean.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'The Crossing' },
+      afbeelding: SCENE_IMAGES['atlantic-slave-trade-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['atlantic-slave-trade-3'], alt: { en: 'A single three-masted wooden sailing ship with full sails crosses a vast grey-blue ocean under a huge sky of heavy clouds with a golden break of light on the far horizon, seen from a great distance with no people visible.' }, bijschrift: { en: 'The Atlantic: a slave ship at sea, seen from far away.' } },
+        { type: 'tekst', inhoud: { en: 'The sea voyage from Africa to the Americas is known as the Middle Passage, the middle leg of a triangular route from Europe to Africa to the Americas and back. It could take a month or less from Angola to Brazil and two months or more from West Africa to the Caribbean. The ships were small merchant vessels fitted with extra decks, and the people on board were packed tightly below, with little room, air or light.' } },
+        { type: 'tekst', inhoud: { en: 'Disease spread quickly in those conditions, above all dysentery and fevers, and many died of thirst or sickness. For the whole trade, about one person in seven did not survive the crossing. Many of those who lived had been separated from their families and carried across a sea they had never seen. Revolts broke out on hundreds of voyages, and some succeeded, though most were put down.' } },
+        { type: 'kop', tekst: { en: 'Who Took Part' } },
+        { type: 'tekst', inhoud: { en: 'The best count comes from the SlaveVoyages database, which draws on ship records. It estimates that about 12.5 million people were put on ships between 1501 and the 1860s and about 10.7 million arrived. Portuguese and Brazilian ships carried the most, over five million. They were followed by Britain with more than three million, France with about 1.4 million, Spain with about a million, the Netherlands with about half a million, the United States with a few hundred thousand and Denmark with around a hundred thousand.' } },
+        { type: 'sleutelmoment', jaar: 1700, tekst: { en: 'In the 1700s the trade reaches its peak, with Britain, France and Portugal carrying most of the people.' } },
+        { type: 'tekst', inhoud: { en: 'The 1700s were the busiest time. More than half of all the people carried across the Atlantic were carried in that century. The numbers are estimates, and historians keep improving them as new records are found, but the overall picture has been stable for years: this was the largest forced migration across an ocean in history.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'Plantations, Resistance and Haiti' },
+      afbeelding: SCENE_IMAGES['atlantic-slave-trade-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['atlantic-slave-trade-4'], alt: { en: 'A crowd of men and women in simple white and blue cotton clothes and headscarves gathers in a mountain clearing at dusk around a huge tree, lit by torches, with a plantation house and cane fields far below in the valley and no weapons visible.' }, bijschrift: { en: 'Saint-Domingue, August 1791: people gather in the hills before the uprising.' } },
+        { type: 'tekst', inhoud: { en: 'On the plantations of Brazil and the Caribbean, enslaved people did the hardest work: planting and cutting cane, running the mills and boiling houses, digging in mines. On the sugar islands, deaths outnumbered births, so the planters bought more people to replace them. Enslaved people resisted every day, by working slowly, breaking tools, keeping their languages, music and beliefs alive, and sometimes by running away.' } },
+        { type: 'tekst', inhoud: { en: 'Some who escaped founded free communities, called maroon communities in the Caribbean and quilombos in Brazil. The biggest was Palmares in northeast Brazil, which lasted almost a century until it was destroyed in 1694, and whose leader Zumbi died in 1695. In Jamaica, the Maroons signed treaties with the British in 1739 and 1740 that recognised their freedom.' } },
+        { type: 'kop', tekst: { en: 'The Revolution in Haiti' } },
+        { type: 'tekst', inhoud: { en: 'The most successful rebellion came in Saint-Domingue, the French colony on the western part of the island of Hispaniola, which produced more sugar and coffee than any other colony. About half a million people were enslaved there, and they outnumbered the free population many times over. After the French Revolution began in 1789 the colony was in turmoil, and in August 1791 a huge uprising began in the north.' } },
+        { type: 'sleutelmoment', jaar: 1804, tekst: { en: 'On 1 January 1804 Haiti declares independence, the first state founded by formerly enslaved people.' } },
+        { type: 'tekst', inhoud: { en: 'A formerly enslaved man, Toussaint Louverture, became the main leader, and France abolished slavery in its colonies in 1794. In 1802 Napoleon sent a large army to restore slavery. Toussaint was arrested and died in a French prison in 1803, but his generals, among them Jean-Jacques Dessalines, beat the French army, which was also hit by yellow fever. On 1 January 1804 they declared the country independent, under the old name Haiti. In 1825 France demanded a large payment in return for recognition, which burdened the country for generations.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'Abolition and What Followed' },
+      afbeelding: SCENE_IMAGES['atlantic-slave-trade-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['atlantic-slave-trade-5'], alt: { en: 'In a candlelit Georgian room, men in coats and women in bonnets sit around a long table covered with tall rolls of paper, and a long petition scroll is unrolled across the floorboards while a man in the corner writes.' }, bijschrift: { en: 'London, 1780s-1790s: campaigners gather thousands of signatures.' } },
+        { type: 'tekst', inhoud: { en: 'The movement against the slave trade grew from the resistance of the enslaved themselves, religious groups such as the Quakers and the testimony of people who had lived through it. In Britain, the Society for Effecting the Abolition of the Slave Trade was founded in 1787 by Thomas Clarkson, Granville Sharp and others, and William Wilberforce took up the cause in Parliament.' } },
+        { type: 'tekst', inhoud: { en: 'The campaign used pamphlets, public meetings, a sugar boycott and, in 1792, hundreds of petitions with hundreds of thousands of signatures. In 1807 Parliament made the slave trade illegal for British ships, and the United States banned the import of enslaved people from 1808. Denmark had banned it earlier, with effect from 1803. The Royal Navy then patrolled the African coast and freed well over a hundred thousand people from captured ships.' } },
+        { type: 'kop', tekst: { en: 'The End of Slavery' } },
+        { type: 'tekst', inhoud: { en: 'Ending the trade was one thing and ending slavery another. Britain abolished slavery in its colonies in 1833, but the freed people had to work for their former masters as "apprentices" until 1838, and it was the owners who received 20 million pounds in compensation, not the enslaved. France abolished it for good in 1848. The Netherlands followed on 1 July 1863 in Suriname and the Caribbean, again with payment for owners and, in Suriname, ten years of forced labour under state supervision. In the United States slavery ended with the Civil War in 1865.' } },
+        { type: 'sleutelmoment', jaar: 1888, tekst: { en: 'On 13 May 1888 Brazil abolishes slavery, the last country in the Americas to do so.' } },
+        { type: 'tekst', inhoud: { en: 'Spain ended slavery in Cuba in 1886, and Brazil, which had taken more enslaved Africans than any other country, did so on 13 May 1888. Freed people often got no land, little pay and little protection, and racist ideas that had justified slavery lived on. Today the legacy is still a subject of research and debate, including over reparations.' } },
+      ],
+    },
+  ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 5,
+      titel: { en: 'Olaudah Equiano: A Voice from Inside', nl: 'Olaudah Equiano: een stem van binnenuit' },
+      persoon: {
+        naam: 'Olaudah Equiano',
+        afbeelding: CHARACTER_IMAGES['olaudah-equiano'],
+        kaart: {
+          rol: { en: 'Writer and campaigner against the slave trade, died 1797', nl: 'Schrijver en campagnevoerder tegen de slavenhandel, overleden in 1797' },
+          tekst: { en: 'Olaudah Equiano was a formerly enslaved man who bought his freedom, became a sailor and published a widely read autobiography in 1789. It is one of the most important first-hand accounts of the slave trade, and his birthplace is disputed.', nl: 'Olaudah Equiano was een voormalig tot slaaf gemaakte die zijn vrijheid kocht, zeeman werd en in 1789 een veelgelezen autobiografie publiceerde. Het is een van de belangrijkste ooggetuigenverslagen van de slavenhandel, en zijn geboorteplaats is omstreden.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'In his book "The Interesting Narrative", Equiano says that he was born around 1745 in a village in what is now Nigeria, and that as a boy of about eleven he was kidnapped and sold. He was taken across the Atlantic to the Caribbean and then to Virginia, where a Royal Navy officer, Michael Pascal, bought him and gave him the name Gustavus Vassa. Some historians doubt the African birthplace: a baptism record from 1759 and a later naval record say he was born in South Carolina. The question has not been settled.', nl: 'In zijn boek "The Interesting Narrative" zegt Equiano dat hij rond 1745 werd geboren in een dorp in het huidige Nigeria en dat hij als jongen van een jaar of elf werd ontvoerd en verkocht. Hij werd over de Atlantische Oceaan naar het Caribisch gebied gebracht en daarna naar Virginia, waar een officier van de Royal Navy, Michael Pascal, hem kocht en hem de naam Gustavus Vassa gaf. Sommige historici twijfelen aan de Afrikaanse geboorteplaats: een doopakte uit 1759 en een latere marinelijst zeggen dat hij in South Carolina werd geboren. De kwestie is niet beslecht.' } },
+        { type: 'tekst', inhoud: { en: 'Later he was sold to a Quaker merchant, Robert King, who let him trade on his own account. By 1766 Equiano had saved enough to buy his freedom for 40 pounds. He worked as a sailor and went on an expedition towards the Arctic, and settled in London, where he joined the campaign against the slave trade.', nl: 'Later werd hij verkocht aan een kwaker-koopman, Robert King, die hem voor eigen rekening liet handelen. In 1766 had Equiano genoeg gespaard om zijn vrijheid voor 40 pond te kopen. Hij werkte als zeeman en nam deel aan een expeditie richting de Noordpool, en vestigde zich in Londen, waar hij zich bij de campagne tegen de slavenhandel aansloot.' } },
+        { type: 'tekst', inhoud: { en: 'His autobiography appeared in 1789 and was sold in nine editions in his lifetime, helping to make the case against the trade at the moment Parliament was debating it. He married an Englishwoman, Susannah Cullen, in 1792, and they had two daughters. He died in 1797, ten years before the trade was abolished in the British empire.', nl: 'Zijn autobiografie verscheen in 1789 en werd tijdens zijn leven in negen edities verkocht, en hielp de zaak tegen de handel te bepleiten op het moment dat het parlement erover debatteerde. Hij trouwde in 1792 met een Engelse vrouw, Susannah Cullen, en ze kregen twee dochters. Hij stierf in 1797, tien jaar voordat de handel in het Britse rijk werd afgeschaft.' } },
+      ],
+    },
+  ],
+};
+export const vroegmoderneTijdEvents: Verhaal[] = [theRenaissance, columbusAmericas, theReformation, fallOfTheAztecEmpire, ottomanGoldenAge, englandBreaksWithRome, scientificRevolution, spanishArmada, versaillesSunKing, riseOfRussia, dutchEastIndiaCompany, atlanticSlaveTrade];
