@@ -115,6 +115,15 @@ import indiasIndependenceNl from './nl/indias-independence';
 import chineseRevolutionNl from './nl/chinese-revolution';
 import civilRightsMovementNl from './nl/civil-rights-movement';
 import cubanMissileCrisisNl from './nl/cuban-missile-crisis';
+import fightForThePlanetNl from './nl/fight-for-the-planet';
+import huntForBlackHolesNl from './nl/hunt-for-black-holes';
+import birthOfTheInternetNl from './nl/birth-of-the-internet';
+import computerInYourPocketNl from './nl/computer-in-your-pocket';
+import warInAfghanistanNl from './nl/war-in-afghanistan';
+import financialCrisis2008Nl from './nl/financial-crisis-2008';
+import covid19PandemicNl from './nl/covid-19-pandemic';
+import endOfApartheidNl from './nl/end-of-apartheid';
+import endOfTheBritishEmpireNl from './nl/end-of-the-british-empire';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -238,6 +247,15 @@ const NL: Record<string, Vertaaltabel> = {
   'chinese-revolution': chineseRevolutionNl,
   'civil-rights-movement': civilRightsMovementNl,
   'cuban-missile-crisis': cubanMissileCrisisNl,
+  'fight-for-the-planet': fightForThePlanetNl,
+  'hunt-for-black-holes': huntForBlackHolesNl,
+  'birth-of-the-internet': birthOfTheInternetNl,
+  'computer-in-your-pocket': computerInYourPocketNl,
+  'war-in-afghanistan': warInAfghanistanNl,
+  'financial-crisis-2008': financialCrisis2008Nl,
+  'covid-19-pandemic': covid19PandemicNl,
+  'end-of-apartheid': endOfApartheidNl,
+  'end-of-the-british-empire': endOfTheBritishEmpireNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

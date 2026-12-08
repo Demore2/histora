@@ -143,6 +143,15 @@ const IMAGES = {
   'd-day': require('../../assets/images/characters/d-day.webp'),
   'chernobyl-disaster': require('../../assets/images/characters/chernobyl-disaster.webp'),
   'september-11-attacks': require('../../assets/images/characters/september-11-attacks.webp'),
+  'fight-for-the-planet': require('../../assets/images/characters/fight-for-the-planet.webp'),
+  'hunt-for-black-holes': require('../../assets/images/characters/hunt-for-black-holes.webp'),
+  'birth-of-the-internet': require('../../assets/images/characters/birth-of-the-internet.webp'),
+  'computer-in-your-pocket': require('../../assets/images/characters/computer-in-your-pocket.webp'),
+  'war-in-afghanistan': require('../../assets/images/characters/war-in-afghanistan.webp'),
+  'financial-crisis-2008': require('../../assets/images/characters/financial-crisis-2008.webp'),
+  'covid-19-pandemic': require('../../assets/images/characters/covid-19-pandemic.webp'),
+  'end-of-apartheid': require('../../assets/images/characters/end-of-apartheid.webp'),
+  'end-of-the-british-empire': require('../../assets/images/characters/end-of-the-british-empire.webp'),
 };
 
 /** De verhaal-id's waarvoor een portret in de bundel zit. */

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What is known about the origin of the virus?",
+      "options": [
+        "It was proven to come from a market",
+        "It was proven to come from a laboratory",
+        "It was created in 2020",
+        "The origin has not been settled"
+      ],
+      "explanation": "Scientists have studied a natural jump from animals and a laboratory accident, and no proof has settled the question.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is er bekend over de oorsprong van het virus?",
+          "options": [
+            "Het is bewezen dat het van een markt kwam",
+            "Het is bewezen dat het uit een laboratorium kwam",
+            "Het is in 2020 gemaakt",
+            "De oorsprong is niet vastgesteld"
+          ],
+          "explanation": "Wetenschappers onderzochten een natuurlijke sprong van dieren en een laboratoriumongeluk, en geen bewijs heeft de kwestie beslist."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did \"flatten the curve\" mean?",
+      "options": [
+        "Making patients lie flat",
+        "Slowing the spread so hospitals were not overwhelmed all at once",
+        "Building flat roofs on hospitals",
+        "Stopping all flights for ever"
+      ],
+      "explanation": "Slowing the infections spread the number of patients over a longer period.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat betekende \"flatten the curve\"?",
+          "options": [
+            "Patiënten plat laten liggen",
+            "De verspreiding vertragen zodat ziekenhuizen niet in één keer overbelast raakten",
+            "Platte daken op ziekenhuizen bouwen",
+            "Alle vluchten voorgoed stoppen"
+          ],
+          "explanation": "Door de besmettingen te vertragen werden de patiënten over een langere periode verspreid."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Why were many people alone at the end in hospitals in 2020?",
+      "options": [
+        "Hospitals barred visitors to protect others",
+        "Families did not want to come",
+        "There were no nurses",
+        "Visiting was forbidden by the church"
+      ],
+      "explanation": "Families often said goodbye by phone or video, often through a nurse.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom waren veel mensen in 2020 in ziekenhuizen aan het eind alleen?",
+          "options": [
+            "Ziekenhuizen weerden bezoekers om anderen te beschermen",
+            "Families wilden niet komen",
+            "Er waren geen verpleegkundigen",
+            "Bezoek was door de kerk verboden"
+          ],
+          "explanation": "Families namen vaak afscheid per telefoon of video, vaak via een verpleegkundige."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How was the first vaccine possible so fast?",
+      "options": [
+        "Safety checks were skipped",
+        "The vaccine was borrowed from an old disease",
+        "The code was known in January, years of mRNA research existed, and governments and companies took the financial risk",
+        "It was made by one lab alone"
+      ],
+      "explanation": "Before 2020 the fastest vaccine had taken about four years. This one took less than a year.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe kon het eerste vaccin zo snel klaar zijn?",
+          "options": [
+            "Veiligheidscontroles werden overgeslagen",
+            "Het vaccin was geleend van een oude ziekte",
+            "De code was in januari bekend, er lag jarenlang mRNA-onderzoek en regeringen en bedrijven namen het financiële risico",
+            "Het was door één laboratorium alleen gemaakt"
+          ],
+          "explanation": "Voor 2020 had het snelste vaccin ongeveer vier jaar gekost. Dit duurde minder dan een jaar."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the WHO announce on 5 May 2023?",
+      "options": [
+        "A new pandemic",
+        "That the vaccines would stop",
+        "That COVID-19 was no longer a global health emergency",
+        "That all deaths had been counted"
+      ],
+      "explanation": "The WHO had declared the emergency in January 2020. It said that the virus remained a threat.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat maakte de WHO op 5 mei 2023 bekend?",
+          "options": [
+            "Een nieuwe pandemie",
+            "Dat de vaccins zouden stoppen",
+            "Dat COVID-19 geen wereldwijde gezondheidsnoodtoestand meer was",
+            "Dat alle sterfgevallen waren geteld"
+          ],
+          "explanation": "De WHO had de noodtoestand in januari 2020 uitgeroepen. Ze zei dat het virus een bedreiging bleef."
+        }
+      }
+    }
+  ]
+}

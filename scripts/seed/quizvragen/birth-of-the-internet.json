@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What happened to the first message on ARPANET in 1969?",
+      "options": [
+        "It arrived complete at once",
+        "It was lost in the post",
+        "It was sent by satellite",
+        "The system crashed after two letters, \"LO\""
+      ],
+      "explanation": "The attempt to type LOGIN got as far as LO before a crash; an hour later the whole word got through.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er met het eerste bericht op ARPANET in 1969?",
+          "options": [
+            "Het kwam meteen volledig aan",
+            "Het ging verloren bij de post",
+            "Het werd via een satelliet verstuurd",
+            "Het systeem crashte na twee letters, \"LO\""
+          ],
+          "explanation": "De poging om LOGIN te typen kwam tot LO voor een crash; een uur later kwam het hele woord door."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did Ray Tomlinson pick the @ sign?",
+      "options": [
+        "It was the only key left on his keyboard",
+        "To separate the user name from the computer name, because no name used it",
+        "It was the logo of his company",
+        "His boss told him to"
+      ],
+      "explanation": "The sign was mostly used in accounting, so it could not be confused with part of a name.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom koos Ray Tomlinson het @-teken?",
+          "options": [
+            "Het was de enige toets die over was",
+            "Om de gebruikersnaam van de computernaam te scheiden, omdat geen enkele naam het gebruikte",
+            "Het was het logo van zijn bedrijf",
+            "Zijn baas zei dat hij het moest doen"
+          ],
+          "explanation": "Het teken werd vooral in de boekhouding gebruikt, dus het kon niet met een deel van een naam worden verward."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was special about the Morris worm of 1988?",
+      "options": [
+        "It was the first big worm to spread across the Internet",
+        "It was sent by a government",
+        "It deleted every file it found",
+        "It spread through email attachments"
+      ],
+      "explanation": "It infected perhaps a tenth of the connected machines and led to the first computer emergency response team.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was bijzonder aan de Morris-worm van 1988?",
+          "options": [
+            "Het was de eerste grote worm die zich over het internet verspreidde",
+            "Hij werd verstuurd door een regering",
+            "Hij wiste elk bestand dat hij vond",
+            "Hij verspreidde zich via e-mailbijlagen"
+          ],
+          "explanation": "Hij besmette misschien een tiende van de verbonden machines en leidde tot het eerste computercrisisteam."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What did CERN decide on 30 April 1993?",
+      "options": [
+        "To sell the web to a company",
+        "To patent the web",
+        "To close down the web project",
+        "To make the web software free for everyone to use"
+      ],
+      "explanation": "Because no one had to pay or ask permission, the web could spread very quickly.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat besloot CERN op 30 april 1993?",
+          "options": [
+            "Het web aan een bedrijf te verkopen",
+            "Het web te patenteren",
+            "Het webproject stop te zetten",
+            "De websoftware gratis voor iedereen beschikbaar te maken"
+          ],
+          "explanation": "Omdat niemand hoefde te betalen of toestemming te vragen, kon het web zich razendsnel verspreiden."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened to technology stocks in 2000?",
+      "options": [
+        "They kept rising for twenty years",
+        "The bubble burst after a peak in March and the Nasdaq lost about three quarters of its value",
+        "They were banned",
+        "Nothing, the market stayed flat"
+      ],
+      "explanation": "Many dotcom companies disappeared, but others, such as Google and Amazon, survived.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 2000 met technologieaandelen?",
+          "options": [
+            "Ze bleven twintig jaar stijgen",
+            "De zeepbel barstte na een piek in maart en de Nasdaq verloor ongeveer driekwart van zijn waarde",
+            "Ze werden verboden",
+            "Niets, de markt bleef vlak"
+          ],
+          "explanation": "Veel dotcombedrijven verdwenen, maar andere, zoals Google en Amazon, overleefden."
+        }
+      }
+    }
+  ]
+}

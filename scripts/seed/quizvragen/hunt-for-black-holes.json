@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did Karl Schwarzschild do at the front in 1915?",
+      "options": [
+        "He built the first telescope",
+        "He photographed a black hole",
+        "He found the first exact solution of Einstein's equations",
+        "He discovered Cygnus X-1"
+      ],
+      "explanation": "He wrote to Einstein from the Russian front and died a few months later.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed Karl Schwarzschild in 1915 aan het front?",
+          "options": [
+            "Hij bouwde de eerste telescoop",
+            "Hij fotografeerde een zwart gat",
+            "Hij vond de eerste exacte oplossing van Einsteins vergelijkingen",
+            "Hij ontdekte Cygnus X-1"
+          ],
+          "explanation": "Hij schreef Einstein vanaf het Russische front en overleed enkele maanden later."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Chandrasekhar calculate on the ship to England?",
+      "options": [
+        "The age of the universe",
+        "The mass above which a dying star cannot become a white dwarf",
+        "The speed of light",
+        "The distance to the Moon"
+      ],
+      "explanation": "The limit is about 1.4 times the mass of the Sun, and it still carries his name.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat berekende Chandrasekhar op het schip naar Engeland?",
+          "options": [
+            "De leeftijd van het heelal",
+            "De massa waarboven een stervende ster geen witte dwerg kan worden",
+            "De lichtsnelheid",
+            "De afstand tot de maan"
+          ],
+          "explanation": "De grens ligt bij ongeveer 1,4 keer de massa van de zon en draagt nog steeds zijn naam."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Why was Cygnus X-1 such a strong black hole candidate?",
+      "options": [
+        "It was the biggest star in the sky",
+        "It could be seen with the naked eye",
+        "A visible star was tugged by an invisible partner far too heavy to be an ordinary star",
+        "It sent out radio messages"
+      ],
+      "explanation": "The invisible partner weighs about twenty Suns and gives off X-rays from hot gas falling in.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom was Cygnus X-1 zo'n sterke kandidaat voor een zwart gat?",
+          "options": [
+            "Het was de grootste ster aan de hemel",
+            "Het was met het blote oog te zien",
+            "Een zichtbare ster werd getrokken door een onzichtbare partner die veel te zwaar was voor een gewone ster",
+            "Het zond radioberichten uit"
+          ],
+          "explanation": "De onzichtbare partner weegt zo'n twintig zonnen en geeft röntgenstraling af door hete gas dat erin valt."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What did LIGO detect on 14 September 2015?",
+      "options": [
+        "Gravitational waves from two black holes merging",
+        "A new planet",
+        "The first X-rays from space",
+        "A signal from aliens"
+      ],
+      "explanation": "The signal lasted about a fifth of a second and came from 1.3 billion light-years away.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat registreerde LIGO op 14 september 2015?",
+          "options": [
+            "Zwaartekrachtsgolven van twee samensmeltende zwarte gaten",
+            "Een nieuwe planeet",
+            "De eerste röntgenstraling uit de ruimte",
+            "Een signaal van buitenaardsen"
+          ],
+          "explanation": "Het signaal duurde ongeveer een vijfde van een seconde en kwam van 1,3 miljard lichtjaar ver."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "How was the first picture of a black hole made?",
+      "options": [
+        "By one very big space telescope",
+        "By a spacecraft flying into it",
+        "By a laser on the Moon",
+        "By linking radio telescopes around the world into one virtual telescope"
+      ],
+      "explanation": "The Event Horizon Telescope observed the black hole in galaxy M87 in 2017; the image was shown in 2019.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe werd de eerste foto van een zwart gat gemaakt?",
+          "options": [
+            "Met één enorme ruimtetelescoop",
+            "Door een ruimtevaartuig dat erin vloog",
+            "Met een laser op de maan",
+            "Door radiotelescopen over de hele wereld tot één virtuele telescoop te koppelen"
+          ],
+          "explanation": "De Event Horizon Telescope observeerde het zwarte gat in sterrenstelsel M87 in 2017; het beeld werd in 2019 getoond."
+        }
+      }
+    }
+  ]
+}

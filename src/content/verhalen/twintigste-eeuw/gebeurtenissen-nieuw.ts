@@ -3,7 +3,7 @@ import { CHARACTER_IMAGES } from '@/constants/character-images';
 import { SCENE_IMAGES } from '@/constants/scene-images';
 
 /**
- * Twintigste eeuw als events (blok F, 2026-12-08): acht nieuwe events met zijhoofdstukken over de
+ * Twintigste eeuw als events (blok F, 2026-12-08, plus twee events in blok G): tien nieuwe events met zijhoofdstukken over de
  * personen. De zeven oudere events (en de zijhoofdstukken Stalin en Armstrong) staan in gebeurtenissen.ts.
  * Gegenereerd uit een bronbestand met [en, nl]-paren (scratchpad); hierna met de hand onderhouden.
  */
@@ -919,4 +919,231 @@ export const cubanMissileCrisis: Verhaal = {
   ],
 };
 
-export const twintigsteEeuwEvents: Verhaal[] = [discoveryOfRadioactivity, riseOfNaziGermany, secondWorldWar, atomicBomb, indiasIndependence, chineseRevolution, civilRightsMovement, cubanMissileCrisis];
+export const endOfApartheid: Verhaal = {
+  id: 'end-of-apartheid',
+  beginJaar: 1948,
+  toegevoegdOp: '2026-12-08',
+  titel: { en: 'The End of Apartheid' },
+  ondertitel: { en: 'How South Africa went from laws that separated its people to a queue of millions waiting to vote' },
+  teaser: { en: 'In 1948 the white government of South Africa began to build a system called apartheid, which sorted every person by race and gave most of the rights and the land to a white minority. For more than forty years people resisted it at great cost, and the world slowly turned against it. This event follows the laws, the massacres at Sharpeville and Soweto, the boycotts and, in April 1994, the first free election.' },
+  jaar: 1994,
+  periodeLabel: '1948 - 1994',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['end-of-apartheid'],
+  portretKleur: '#8C6A3F',
+  uitgelicht: false,
+  volgorde: 48,
+  tijdperkId: 'twintigste-eeuw',
+  themas: ['apartheid', 'zuid-afrika', 'mensenrechten', 'verzet', 'verkiezingen'],
+  leestijdMinuten: 6,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'The End of Apartheid' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'Apart' },
+      afbeelding: SCENE_IMAGES['end-of-apartheid-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-apartheid-1'], alt: { en: 'A policeman in a khaki uniform, seen from behind, studies an open booklet on a dusty township street, while a long line of Black South Africans waits with their own booklets.' }, bijschrift: { en: 'South Africa, 1950s: Black South Africans had to carry a pass and show it on demand.' } },
+        { type: 'tekst', inhoud: { en: 'South Africa had been run by and for its white minority long before 1948. Black South Africans, who were most of the population, could not vote in national elections and had little land. But in 1948 the National Party won the election on a promise of "apartheid", an Afrikaans word that means apartness, and set out to make racial segregation total and permanent.' } },
+        { type: 'tekst', inhoud: { en: 'A series of laws followed. The Population Registration Act of 1950 sorted every person into a racial group: white, Black, "coloured" or Indian. Marriage and relationships across the lines were forbidden. The Group Areas Act of 1950 decided who could live where, and whole neighbourhoods were cleared by force. In total, millions of people were moved from their homes over the following decades. Beaches, buses, benches and schools were segregated, and the Bantu Education Act of 1953 gave Black children a separate and far poorer schooling.' } },
+        { type: 'kop', tekst: { en: 'The Pass' } },
+        { type: 'tekst', inhoud: { en: 'The most hated rule was the pass law. Every Black person aged 16 and over had to carry a reference book, the "pass", and show it to the police at any time. Without it, or without permission to be in a white area, they could be arrested, fined or sent to the countryside. Hundreds of thousands of people were arrested every year for pass offences.' } },
+        { type: 'sleutelmoment', jaar: 1948, tekst: { en: 'The National Party wins the election and begins to build apartheid.' } },
+        { type: 'tekst', inhoud: { en: 'Many white South Africans saw apartheid as protection of their way of life. Others spoke out against it, and from the 1950s the African National Congress, the ANC, led campaigns of protest and disobedience. Their message was simple: South Africa belongs to all who live in it.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Sharpeville' },
+      afbeelding: SCENE_IMAGES['end-of-apartheid-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-apartheid-2'], alt: { en: 'A large peaceful crowd of men and women in everyday clothes walks across flat dusty ground towards a low police station with a wire fence, with a line of armoured police cars parked behind it.' }, bijschrift: { en: 'Sharpeville, 21 March 1960: a crowd goes to the police station without its passes.' } },
+        { type: 'tekst', inhoud: { en: 'In March 1960 a new movement, the Pan Africanist Congress, called on Black South Africans to leave their passes at home and go to the police station to be arrested. In Sharpeville, a township south of Johannesburg, thousands of people, who came mostly in peace, gathered in front of the police station on the morning of 21 March.' } },
+        { type: 'tekst', inhoud: { en: 'Around midday, the police opened fire on the crowd. Officially 69 people were killed and about 180 wounded, and many were shot in the back as they ran. The police said that they had been stoned, and shot in fear. Later inquiries found no clear evidence that the crowd had been armed or violent.' } },
+        { type: 'kop', tekst: { en: 'Banned' } },
+        { type: 'tekst', inhoud: { en: 'The news of Sharpeville shocked the world. The United Nations Security Council criticised South Africa, and foreign investors began to pull money out. The government responded with a state of emergency and arrested thousands of people. In April it banned the ANC and the Pan Africanist Congress. Peaceful protest had become illegal.' } },
+        { type: 'sleutelmoment', jaar: 1960, tekst: { en: 'Police fire on a crowd at Sharpeville, and the ANC is banned.' } },
+        { type: 'tekst', inhoud: { en: 'The ANC, which had always chosen non-violence, set up an armed wing in 1961 to carry out sabotage of government buildings. In 1964 its best-known leaders, among them Nelson Mandela, were sentenced to life imprisonment. For over a decade, resistance inside South Africa went quiet.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'Soweto' },
+      afbeelding: SCENE_IMAGES['end-of-apartheid-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-apartheid-3'], alt: { en: 'Hundreds of schoolchildren in uniforms march in lines down a wide dirt road between small tin-roofed houses carrying blank cardboard placards, with a column of smoke rising behind the rooftops.' }, bijschrift: { en: 'Soweto, 16 June 1976: students march against being taught in Afrikaans.' } },
+        { type: 'tekst', inhoud: { en: 'In the 1970s resistance returned, led by the young. A new movement called Black Consciousness, led by Steve Biko, taught Black South Africans pride and self-reliance. At the same time, the government ordered that half of the lessons in Black secondary schools would be taught in Afrikaans, the language that most students saw as that of the oppressor, and which many teachers hardly spoke.' } },
+        { type: 'tekst', inhoud: { en: 'On 16 June 1976 thousands of schoolchildren in Soweto, the large Black township near Johannesburg, marched in protest. The march was peaceful, but police fired tear gas and then live ammunition. A photograph of a student carrying the body of a 12-year-old boy, Hector Pieterson, who had been shot, spread around the world. In the days of unrest that followed, the protests spread to townships across the country.' } },
+        { type: 'kop', tekst: { en: 'A Generation Rises' } },
+        { type: 'tekst', inhoud: { en: 'The official count after the first weeks was about 170 dead, but the real number, over the following year, was certainly higher. Estimates run to several hundred. Thousands of young people left the country to join the ANC in exile. In September 1977 Steve Biko died in police custody, after being beaten.' } },
+        { type: 'sleutelmoment', jaar: 1976, tekst: { en: 'Students in Soweto protest on 16 June, and the uprising spreads across South Africa.' } },
+        { type: 'tekst', inhoud: { en: 'Soweto turned a generation of young South Africans into activists, and it changed foreign opinion for good. After 1976 it was much harder for governments abroad to say that the system could be reformed from within.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'The World Says No' },
+      afbeelding: SCENE_IMAGES['end-of-apartheid-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-apartheid-4'], alt: { en: 'A long peaceful march of protesters in winter coats and woolly hats carries blank placards and candles along a wet London street at dusk in front of a tall stone building.' }, bijschrift: { en: 'London, 1980s: protesters call for sanctions and for the release of Mandela.' } },
+        { type: 'tekst', inhoud: { en: 'Outside South Africa, apartheid was condemned by most governments from the 1960s. In 1977 the United Nations ordered a binding arms embargo. The sports world was also drawn in: South Africa was barred from the Olympic Games for almost thirty years, and from many international competitions. Tours by South African teams were met by demonstrations in several countries.' } },
+        { type: 'tekst', inhoud: { en: 'In the 1980s, the pressure grew into a mass movement. Students, churches and unions in the United States and Europe pressed universities and pension funds to sell their shares in companies that did business with South Africa. Shops stopped selling its products. Musicians refused to play there, and in 1988 a concert at Wembley Stadium in London for Mandela\'s 70th birthday was watched around the world. In 1986 the United States Congress passed sanctions against South Africa, over the veto of President Reagan.' } },
+        { type: 'kop', tekst: { en: 'Cracks in the System' } },
+        { type: 'tekst', inhoud: { en: 'Inside the country, townships rose up in the mid-1980s, and the government responded with states of emergency, mass arrests and the army in the streets. But the economy suffered, as foreign banks refused to roll over loans. Many white business leaders began to say that apartheid had to end, and some secretly talked with the exiled ANC.' } },
+        { type: 'sleutelmoment', jaar: 1986, tekst: { en: 'The United States passes sanctions against South Africa over the president\'s veto.' } },
+        { type: 'tekst', inhoud: { en: 'In 1989 President P. W. Botha, who had ruled hard but who now fell ill, was succeeded by F. W. de Klerk. Many expected more of the same. They were wrong.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'The Queue' },
+      afbeelding: SCENE_IMAGES['end-of-apartheid-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-apartheid-5'], alt: { en: 'A very long queue of men and women in their Sunday best, grandmothers with walking sticks and mothers with babies, snakes across a sunny open grass field towards a simple white tent where ballot boxes stand.' }, bijschrift: { en: 'South Africa, 27 April 1994: millions queue to vote for the first time.' } },
+        { type: 'tekst', inhoud: { en: 'On 2 February 1990 de Klerk told parliament that the ANC and other banned groups would be legal again and that political prisoners would be freed. Nine days later, on 11 February, Nelson Mandela walked out of prison after 27 years, with his wife Winnie by his side, and was seen live by millions on television around the world.' } },
+        { type: 'tekst', inhoud: { en: 'The next four years were dangerous. Government and ANC negotiated a new constitution while violence flared, and some groups tried to wreck the talks. In April 1993 a popular ANC leader, Chris Hani, was assassinated by a white extremist, and the country came close to a civil war. Mandela went on television to ask people to stay calm. The talks continued, and in 1993 Mandela and de Klerk shared the Nobel Peace Prize.' } },
+        { type: 'kop', tekst: { en: '27 April 1994' } },
+        { type: 'tekst', inhoud: { en: 'On 27 April 1994 South Africans of all races voted in the same election for the first time. Queues were hours long, and stretched for kilometres. Old women who had never voted in their lives stood in the sun for the whole day, and white and Black voters stood side by side. The ANC won about 62 per cent of the votes, and on 10 May Nelson Mandela was sworn in as president of a government of national unity.' } },
+        { type: 'sleutelmoment', jaar: 1994, tekst: { en: 'South Africa holds its first free election, and Mandela becomes president.' } },
+        { type: 'tekst', inhoud: { en: 'The end of apartheid did not end its legacy. South Africa today is still one of the most unequal countries in the world, and the effects of the old laws on land, schools and jobs are still felt. But the change itself, through negotiation instead of civil war, is regarded as one of the great political surprises of the 20th century.' } },
+      ],
+    },
+  ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 5,
+      titel: { en: 'Nelson Mandela: Twenty-Seven Years', nl: 'Nelson Mandela: zevenentwintig jaar' },
+      persoon: {
+        naam: 'Nelson Mandela',
+        afbeelding: CHARACTER_IMAGES['nelson-mandela'],
+        verhaalId: 'nelson-mandela',
+        kaart: {
+          rol: { en: 'Anti-apartheid leader and first democratic president of South Africa, 1918-2013', nl: 'Anti-apartheidsleider en eerste democratische president van Zuid-Afrika, 1918-2013' },
+          tekst: { en: 'Nelson Mandela was a lawyer and ANC leader who spent 27 years in prison, 18 of them on Robben Island, and then led South Africa to democracy. He later became known across the world for his call for reconciliation.', nl: 'Nelson Mandela was een advocaat en ANC-leider die 27 jaar in de gevangenis zat, 18 ervan op Robbeneiland, en daarna Zuid-Afrika naar de democratie leidde. Later werd hij wereldwijd bekend om zijn oproep tot verzoening.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Rolihlahla Mandela was born in 1918 in a village in the Eastern Cape and grew up in a royal Thembu family. A teacher at school gave him the name Nelson. He studied law, joined the ANC in 1944 and, with his friend Oliver Tambo, opened one of the first Black law practices in Johannesburg. After the ANC was banned, he went underground and helped found its armed wing. He was arrested in 1962 and, at the Rivonia trial, was sentenced to life in June 1964.', nl: 'Rolihlahla Mandela werd in 1918 geboren in een dorp in de Oost-Kaap en groeide op in een Thembu-koningsfamilie. Een leraar op school gaf hem de naam Nelson. Hij studeerde rechten, sloot zich in 1944 aan bij het ANC en opende met zijn vriend Oliver Tambo een van de eerste advocatenkantoren voor zwarten in Johannesburg. Nadat het ANC was verboden dook hij onder en hielp hij de gewapende tak oprichten. Hij werd in 1962 gearresteerd en in juni 1964 bij het Rivonia-proces tot levenslang veroordeeld.' } },
+        { type: 'tekst', inhoud: { en: 'Mandela spent the first 18 years of his sentence on Robben Island, a windswept island off Cape Town. He slept on a mat on the floor of a small cell, broke stones in a limestone quarry in the glare of the white rock, which damaged his eyes, and was at first allowed only one visit and one letter every six months. The prisoners turned the island into a school: they taught each other, argued politics and studied by correspondence. Mandela kept studying law for years, and finally received his degree in 1989, while still a prisoner.', nl: 'Mandela bracht de eerste 18 jaar van zijn straf door op Robbeneiland, een winderig eiland voor de kust bij Kaapstad. Hij sliep op een mat op de vloer van een kleine cel, hakte stenen in een kalksteengroeve in het felle licht van het witte gesteente, wat zijn ogen beschadigde, en mocht in het begin maar één keer per half jaar bezoek en één brief ontvangen. De gevangenen maakten van het eiland een school: ze leerden elkaar iets, discussieerden over politiek en studeerden via correspondentie. Mandela bleef jarenlang rechten studeren en kreeg zijn diploma uiteindelijk in 1989, toen hij nog gevangenzat.' } },
+        { type: 'tekst', inhoud: { en: 'In 1982 he was moved to the mainland, and later he started to talk secretly with government ministers. In office as president from 1994 to 1999, he stressed reconciliation between Black and white South Africans. He died on 5 December 2013, at the age of 95.', nl: 'In 1982 werd hij naar het vasteland overgebracht en later begon hij in het geheim met ministers van de regering te praten. Als president van 1994 tot 1999 legde hij de nadruk op verzoening tussen zwarte en blanke Zuid-Afrikanen. Hij overleed op 5 december 2013, op 95-jarige leeftijd.' } },
+      ],
+    },
+  ],
+};
+
+export const endOfTheBritishEmpire: Verhaal = {
+  id: 'end-of-the-british-empire',
+  beginJaar: 1952,
+  toegevoegdOp: '2026-12-08',
+  titel: { en: 'The End of the British Empire' },
+  ondertitel: { en: 'How the empire on which the sun never set came to an end in forty-five years' },
+  teaser: { en: 'In 1920 the British Empire covered about a quarter of the land and the people of the world. By 1997 only a few small territories were left. This event follows how it ended: the brutal war in Kenya, the humiliation at Suez, the joy of Ghana\'s independence in 1957, the "wind of change" and, at the very last, the handover of Hong Kong in the rain.' },
+  jaar: 1997,
+  periodeLabel: '1952 - 1997',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['end-of-the-british-empire'],
+  portretKleur: '#6B5B4E',
+  uitgelicht: false,
+  volgorde: 49,
+  tijdperkId: 'twintigste-eeuw',
+  themas: ['kolonialisme', 'onafhankelijkheid', 'britse-rijk', 'afrika', 'azie'],
+  leestijdMinuten: 6,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'The End of the British Empire' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'The Emergency in Kenya' },
+      afbeelding: SCENE_IMAGES['end-of-the-british-empire-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-the-british-empire-1'], alt: { en: 'A fenced village of thatched round huts surrounded by barbed wire with a wooden watchtower, where a line of women carrying bundles of firewood walks through the gate past soldiers in khaki shorts, with misty green hills behind.' }, bijschrift: { en: 'Kenya, 1950s: villages are fenced in during the Emergency.' } },
+        { type: 'tekst', inhoud: { en: 'By 1950 Britain had already begun to give up its empire. India and Pakistan had become independent in 1947, and it had left Burma and Ceylon soon afterwards. But in Africa, many British people still thought that colonies would stay for generations. Kenya was one of the richest of them, with fertile highlands where white settlers had farmed since the early 20th century, on land that the Kikuyu people regarded as theirs.' } },
+        { type: 'tekst', inhoud: { en: 'Many Kikuyu had lost their land and worked for settlers as farm labourers or lived in poverty in Nairobi. In the early 1950s a secret movement, which the British called Mau Mau, took oaths of loyalty and attacked settlers, but even more often other Kikuyu who sided with the government. On 20 October 1952 the colonial government declared a state of emergency and arrested Jomo Kenyatta, a leading nationalist, who was later jailed.' } },
+        { type: 'kop', tekst: { en: 'Camps and Villages' } },
+        { type: 'tekst', inhoud: { en: 'Britain sent troops and fought a hard war in the forests of the Aberdare mountains. Tens of thousands of Kikuyu were detained in camps, where many were beaten and abused, and about a million people were moved into fenced villages. In March 1959, 11 prisoners were beaten to death at the Hola camp. The death toll is disputed: the government counted about 11,000 rebels killed, while Kenyan researchers estimate far more, and some say up to 90,000 killed, tortured or maimed.' } },
+        { type: 'sleutelmoment', jaar: 1952, tekst: { en: 'The British declare a state of emergency in Kenya on 20 October.' } },
+        { type: 'tekst', inhoud: { en: 'The scandal at Hola shocked opinion in Britain, and the cost of keeping the colony was huge. Kenya became independent in December 1963, with Kenyatta as its first prime minister. In 2013, after a court case brought by elderly survivors, the British government expressed regret and agreed to pay compensation to more than five thousand of them.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Suez' },
+      afbeelding: SCENE_IMAGES['end-of-the-british-empire-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-the-british-empire-2'], alt: { en: 'The funnels and masts of sunken ships stick out of the narrow water of the Suez Canal between desert banks and palm trees, with small boats and a floating crane, and black smoke far away.' }, bijschrift: { en: 'The Suez Canal, November 1956: sunken ships block the waterway.' } },
+        { type: 'tekst', inhoud: { en: 'The Suez Canal in Egypt, which shortens the sea route between Europe and Asia, was owned by a company controlled by Britain and France. For Britain it was the road to its oil in the Gulf and to what was left of its empire in the East. In July 1956 the new Egyptian president, Gamal Abdel Nasser, who wanted money for a dam on the Nile and an end to foreign control, took over the canal.' } },
+        { type: 'tekst', inhoud: { en: 'British Prime Minister Anthony Eden thought Nasser was a dictator who had to be stopped. In secret, Britain and France agreed with Israel on a plan: Israel would attack Egypt, and then the two European powers would step in as "peacemakers", and take the canal. On 29 October Israeli troops entered the Sinai desert. Two days later British and French planes began to bomb Egypt, and on 5 and 6 November their paratroopers and marines landed.' } },
+        { type: 'kop', tekst: { en: 'The Superpowers Say No' } },
+        { type: 'tekst', inhoud: { en: 'The plan collapsed within days. The United States, led by President Eisenhower, was furious not to have been told, and feared that the attack would push Arab countries towards the Soviet Union. Washington refused to support the British currency, which was under heavy pressure, and made it clear that Britain would get no loan until it withdrew. Egypt had sunk dozens of ships in the canal to block it. At the UN, nearly the whole world condemned the invasion.' } },
+        { type: 'sleutelmoment', jaar: 1956, tekst: { en: 'Britain and France invade Egypt, and are forced to withdraw within weeks.' } },
+        { type: 'tekst', inhoud: { en: 'A ceasefire came on 6 November, and the troops left by December. Eden, who was ill and under strain, resigned in January 1957. Suez showed that Britain could no longer act as a great power without the permission of the United States. Colonies in Africa and Asia drew their own conclusions.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'Ghana Is Free' },
+      afbeelding: SCENE_IMAGES['end-of-the-british-empire-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-the-british-empire-3'], alt: { en: 'A huge joyful crowd of men and women in brightly patterned cloth and white clothes dances and cheers in an open square at night under palm trees, with drummers and strings of lights.' }, bijschrift: { en: 'Accra, 6 March 1957: the Gold Coast becomes Ghana.' } },
+        { type: 'tekst', inhoud: { en: 'The Gold Coast, on the west coast of Africa, was a prosperous British colony known for cocoa and gold. After the Second World War, its people demanded a say in government. A young leader called Kwame Nkrumah, who had studied in the United States and Britain, founded a party that called for "self-government now". He was jailed for organising strikes, but when his party won the 1951 election he was released to become the leader of government.' } },
+        { type: 'tekst', inhoud: { en: 'Britain agreed to independence step by step. At midnight on 5 to 6 March 1957, in the capital Accra, huge crowds gathered to celebrate, with music, drums and dancing in the streets. The Gold Coast took the name of Ghana, after an ancient West African empire. It was the first British colony in sub-Saharan Africa to become independent.' } },
+        { type: 'kop', tekst: { en: 'A Signal to a Continent' } },
+        { type: 'tekst', inhoud: { en: 'The example travelled fast. Nkrumah, who became prime minister and later president, argued that Ghana\'s freedom meant nothing unless the whole of Africa was free, and he invited African leaders and activists to Accra. Other colonies, in British, French and Belgian Africa, soon pressed for independence too. In 1960 alone, seventeen African countries became independent, which is why it is called the Year of Africa.' } },
+        { type: 'sleutelmoment', jaar: 1957, tekst: { en: 'Ghana becomes independent on 6 March.' } },
+        { type: 'tekst', inhoud: { en: 'Independence did not solve everything. Ghana\'s politics became harsher under Nkrumah, who was overthrown by the army in 1966, and many new states struggled with poverty, weak institutions and borders that colonial rulers had drawn. But the moment itself, when a colony became a country in one night, was remembered across Africa.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'The Wind of Change' },
+      afbeelding: SCENE_IMAGES['end-of-the-british-empire-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-the-british-empire-4'], alt: { en: 'An elderly statesman in a grey suit with a white moustache speaks from a lectern in a wood-panelled parliament chamber while rows of men in dark suits listen on green leather benches.' }, bijschrift: { en: 'Cape Town, 3 February 1960: Harold Macmillan addresses the South African parliament.' } },
+        { type: 'tekst', inhoud: { en: 'In January 1960 the British Prime Minister, Harold Macmillan, set off on a six-week tour of Africa. He saw for himself how strong the wish for independence had become, from Ghana and Nigeria to Rhodesia and South Africa. On 3 February he was invited to speak to both houses of the South African parliament in Cape Town, where the white government was building apartheid.' } },
+        { type: 'tekst', inhoud: { en: 'Macmillan said that the growth of national feeling in Africa was a political fact, and that, whether the government liked it or not, "the wind of change" was blowing through the continent. He added politely, but plainly, that Britain could not support policies it disagreed with. His words were heard by the audience in stunned silence, and the speech became famous around the world.' } },
+        { type: 'kop', tekst: { en: 'A Rush to Leave' } },
+        { type: 'tekst', inhoud: { en: 'The British government accepted that colonial rule could not be kept for much longer. In the next few years most of Britain\'s African and Caribbean colonies became independent: Nigeria in 1960, Sierra Leone and Tanganyika in 1961, Jamaica, Trinidad and Uganda in 1962, Kenya in 1963, and many more. Most joined the Commonwealth, a voluntary club of former parts of the empire, which kept links of language, law and sport.' } },
+        { type: 'sleutelmoment', jaar: 1960, tekst: { en: 'Macmillan\'s "wind of change" speech in Cape Town.' } },
+        { type: 'tekst', inhoud: { en: 'Not every handover was peaceful. In Rhodesia, a white minority government declared independence on its own in 1965, rather than accept Black majority rule, and a long war followed before Zimbabwe became independent in 1980. In 1968 Britain also announced that it would pull its forces out of bases east of Suez.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'Hong Kong, 1997' },
+      afbeelding: SCENE_IMAGES['end-of-the-british-empire-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['end-of-the-british-empire-5'], alt: { en: 'A dark-hulled steam yacht with a white superstructure and a single funnel, lit with strings of lights, leaves a floodlit waterfront at midnight in heavy rain while a guard of honour in white uniforms stands on the quay and skyscrapers glitter behind.' }, bijschrift: { en: 'Hong Kong, 30 June 1997: after 156 years, the last big colony is handed back.' } },
+        { type: 'tekst', inhoud: { en: 'By the 1990s the British Empire had shrunk to a handful of small territories, but one of them was far from small. Hong Kong had been taken by Britain in 1841 after the First Opium War, a war fought to force China to buy opium and open its ports. The island had been formally ceded in 1842, and Britain later added Kowloon and, in 1898, a large piece of land known as the New Territories, which it leased from China for 99 years.' } },
+        { type: 'tekst', inhoud: { en: 'By then, Hong Kong was a thriving city of about six million, one of the world\'s great financial centres. The lease on the New Territories ran out in 1997, and the colony could not survive without them. In 1984 Margaret Thatcher and the Chinese leadership signed an agreement: all of Hong Kong would return to China in 1997, which promised to keep the way of life of the city, its legal system and its freedoms for fifty years, under the principle of "one country, two systems".' } },
+        { type: 'kop', tekst: { en: 'The Last Night' } },
+        { type: 'tekst', inhoud: { en: 'On the night of 30 June 1997, in heavy rain, a ceremony was held in Hong Kong. The British governor, Chris Patten, and Prince Charles, with the Prime Minister Tony Blair and many guests, watched as the British flag came down at midnight and the Chinese flag went up. Afterwards, the governor and the prince boarded the royal yacht Britannia and sailed out of the harbour.' } },
+        { type: 'sleutelmoment', jaar: 1997, tekst: { en: 'Hong Kong is handed back to China at midnight on 30 June.' } },
+        { type: 'tekst', inhoud: { en: 'How well the promises have been kept is argued about to this day, and views differ widely between governments and within Hong Kong itself. Britain still has fourteen small overseas territories, from the Falkland Islands to Gibraltar. Most of the empire has long gone, but its language, laws, sports and borders remain in countries across the world.' } },
+      ],
+    },
+  ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 5,
+      titel: { en: 'Elizabeth II: A Queen of a Changing Empire', nl: 'Elizabeth II: een koningin van een veranderend rijk' },
+      persoon: {
+        naam: 'Elizabeth II',
+        afbeelding: CHARACTER_IMAGES['elizabeth-ii'],
+        verhaalId: 'elizabeth-ii',
+        kaart: {
+          rol: { en: 'Queen of the United Kingdom, 1926-2022', nl: 'Koningin van het Verenigd Koninkrijk, 1926-2022' },
+          tekst: { en: 'Elizabeth II reigned for more than seventy years, from 1952 to 2022. She became queen at the start of the end of the empire and spent her reign as head of the Commonwealth.', nl: 'Elizabeth II regeerde meer dan zeventig jaar, van 1952 tot 2022. Ze werd koningin aan het begin van het einde van het rijk en bracht haar regering door als hoofd van het Gemenebest.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Elizabeth was born in London in 1926, and was not expected to be queen, until her uncle gave up the throne in 1936 and her father became King George VI. During the Second World War she trained as a driver and mechanic in the army. On 6 February 1952 she was on a tour in Kenya, as a young princess, when her father died. She flew home as queen. She was crowned on 2 June 1953, in the first coronation to be shown in full on television.', nl: 'Elizabeth werd in 1926 in Londen geboren en werd niet als toekomstige koningin gezien, tot haar oom in 1936 de troon opgaf en haar vader koning George VI werd. In de Tweede Wereldoorlog werd ze in het leger opgeleid tot chauffeur en monteur. Op 6 februari 1952 was ze als jonge prinses op reis in Kenia toen haar vader overleed. Ze vloog naar huis als koningin. Ze werd gekroond op 2 juni 1953, bij de eerste kroning die volledig op televisie werd uitgezonden.' } },
+        { type: 'tekst', inhoud: { en: 'Her reign coincided with the end of the empire. As the colonies became independent, most joined the Commonwealth. She was its head, and it grew from eight members in 1952 to 56 by the time she died. She visited well over a hundred countries, among them Ghana in 1961, despite warnings about security, and she kept her calm when others lost theirs. In 1997 she did not go to Hong Kong, where Prince Charles represented her.', nl: 'Haar regering viel samen met het einde van het rijk. Toen de koloniën onafhankelijk werden, sloten de meeste zich aan bij het Gemenebest. Zij was het hoofd ervan, en het groeide van acht leden in 1952 tot 56 toen ze overleed. Ze bezocht ruim honderd landen, onder meer Ghana in 1961, ondanks waarschuwingen over de veiligheid, en ze bleef kalm als anderen de rust verloren. In 1997 ging ze niet naar Hongkong, waar prins Charles haar vertegenwoordigde.' } },
+        { type: 'tekst', inhoud: { en: 'In 2015 she became the longest-reigning British monarch, and in 2022 she celebrated 70 years on the throne. She died on 8 September 2022 at Balmoral Castle in Scotland, aged 96.', nl: 'In 2015 werd ze de langst regerende Britse vorst en in 2022 vierde ze 70 jaar op de troon. Ze overleed op 8 september 2022 op Balmoral Castle in Schotland, op 96-jarige leeftijd.' } },
+      ],
+    },
+  ],
+};
+export const twintigsteEeuwEvents: Verhaal[] = [discoveryOfRadioactivity, riseOfNaziGermany, secondWorldWar, atomicBomb, indiasIndependence, chineseRevolution, civilRightsMovement, cubanMissileCrisis, endOfApartheid, endOfTheBritishEmpire];

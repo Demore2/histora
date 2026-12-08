@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What were \"subprime\" mortgages?",
+      "options": [
+        "Loans to the government",
+        "Loans that were risk-free",
+        "Loans to people who earlier would not have qualified, often with payments that jumped after a few years",
+        "Loans only for companies"
+      ],
+      "explanation": "Banks bundled such mortgages and sold them on to investors around the world.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat waren \"subprime\"-hypotheken?",
+          "options": [
+            "Leningen aan de overheid",
+            "Risicoloze leningen",
+            "Leningen aan mensen die vroeger niet in aanmerking kwamen, vaak met termijnen die na een paar jaar omhoogsprongen",
+            "Leningen alleen voor bedrijven"
+          ],
+          "explanation": "Banken bundelden zulke hypotheken en verkochten ze door aan beleggers over de hele wereld."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What happened on the weekend of 12-14 September 2008?",
+      "options": [
+        "Wall Street banks and officials failed to find a way to save Lehman Brothers",
+        "The stock market was closed for a week",
+        "Iceland went bankrupt",
+        "Greece joined the euro"
+      ],
+      "explanation": "Merrill Lynch was sold to Bank of America on the Sunday, and Lehman filed for bankruptcy early on Monday.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in het weekend van 12-14 september 2008?",
+          "options": [
+            "Banken van Wall Street en functionarissen vonden geen manier om Lehman Brothers te redden",
+            "De beurs ging een week dicht",
+            "IJsland ging failliet",
+            "Griekenland trad toe tot de euro"
+          ],
+          "explanation": "Merrill Lynch werd zondag verkocht aan Bank of America en Lehman vroeg maandagochtend vroeg faillissement aan."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Which company did the central bank rescue with 85 billion dollars the day after Lehman fell?",
+      "options": [
+        "Barclays",
+        "Bear Stearns",
+        "Fannie Mae",
+        "AIG"
+      ],
+      "explanation": "AIG had sold insurance against defaults on a huge scale, and its collapse would have dragged down many banks.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk bedrijf redde de centrale bank de dag na de val van Lehman met 85 miljard dollar?",
+          "options": [
+            "Barclays",
+            "Bear Stearns",
+            "Fannie Mae",
+            "AIG"
+          ],
+          "explanation": "AIG had op grote schaal verzekeringen tegen wanbetaling verkocht en haar ondergang zou veel banken hebben meegesleurd."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What did Iceland do differently from most countries?",
+      "options": [
+        "It rescued all its banks",
+        "It let its failed banks go bankrupt and protected savers at home",
+        "It left the IMF",
+        "It joined the euro"
+      ],
+      "explanation": "Several bank executives were prosecuted, and the economy recovered within a few years.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed IJsland anders dan de meeste landen?",
+          "options": [
+            "Het redde al zijn banken",
+            "Het liet zijn omgevallen banken failliet gaan en beschermde spaarders in eigen land",
+            "Het verliet het IMF",
+            "Het trad toe tot de euro"
+          ],
+          "explanation": "Verschillende bankiers werden vervolgd en de economie herstelde binnen enkele jaren."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the Occupy Wall Street protesters say?",
+      "options": [
+        "\"We are the 1 per cent\"",
+        "\"Save the banks\"",
+        "\"We are the 99 per cent\"",
+        "\"Stop the euro\""
+      ],
+      "explanation": "The protests began in New York in September 2011 and spread to cities around the world.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zeiden de Occupy Wall Street-demonstranten?",
+          "options": [
+            "\"We zijn de 1 procent\"",
+            "\"Red de banken\"",
+            "\"We zijn de 99 procent\"",
+            "\"Stop de euro\""
+          ],
+          "explanation": "De protesten begonnen in september 2011 in New York en verspreidden zich naar steden over de hele wereld."
+        }
+      }
+    }
+  ]
+}

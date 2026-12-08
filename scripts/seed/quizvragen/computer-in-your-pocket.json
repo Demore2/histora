@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did the Intel 4004 of 1971 contain?",
+      "options": [
+        "A complete processor on one small chip",
+        "A whole computer with screen",
+        "The first mobile phone",
+        "A television tube"
+      ],
+      "explanation": "It held about 2,300 transistors and was the first commercial microprocessor.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bevatte de Intel 4004 uit 1971?",
+          "options": [
+            "Een complete processor op één kleine chip",
+            "Een hele computer met scherm",
+            "De eerste mobiele telefoon",
+            "Een televisiebuis"
+          ],
+          "explanation": "Hij had zo'n 2300 transistoren en was de eerste commerciële microprocessor."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who made the first call from a handheld mobile phone in 1973?",
+      "options": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Martin Cooper",
+        "Gordon Moore"
+      ],
+      "explanation": "Cooper of Motorola phoned a rival at Bell Labs from a street in New York.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie belde in 1973 voor het eerst vanaf een draagbare mobiele telefoon?",
+          "options": [
+            "Steve Jobs",
+            "Bill Gates",
+            "Martin Cooper",
+            "Gordon Moore"
+          ],
+          "explanation": "Cooper van Motorola belde een concurrent bij Bell Labs vanaf een straat in New York."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was the Homebrew Computer Club?",
+      "options": [
+        "A beer brewery",
+        "A school for programmers",
+        "A Japanese calculator firm",
+        "A group of hobbyists who shared their home-built computers"
+      ],
+      "explanation": "It met in Menlo Park from 1975, and Steve Wozniak was among its visitors.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Homebrew Computer Club?",
+          "options": [
+            "Een bierbrouwerij",
+            "Een school voor programmeurs",
+            "Een Japans rekenmachinebedrijf",
+            "Een groep hobbyisten die hun zelfgebouwde computers deelden"
+          ],
+          "explanation": "Het kwam vanaf 1975 samen in Menlo Park en Steve Wozniak was een van de bezoekers."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Why did Microsoft gain so much from the IBM deal?",
+      "options": [
+        "IBM gave it a factory",
+        "It kept the right to sell its system to other computer makers",
+        "IBM paid a billion dollars",
+        "It got IBM's chips for free"
+      ],
+      "explanation": "When clones of the IBM PC appeared, they all ran Microsoft's system.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom won Microsoft zo veel bij de deal met IBM?",
+          "options": [
+            "IBM gaf het een fabriek",
+            "Het behield het recht zijn systeem aan andere computerbouwers te verkopen",
+            "IBM betaalde een miljard dollar",
+            "Het kreeg de chips van IBM gratis"
+          ],
+          "explanation": "Toen klonen van de IBM-pc verschenen, draaiden ze allemaal op het systeem van Microsoft."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "When did the first iPhone go on sale?",
+      "options": [
+        "1997",
+        "2007",
+        "1987",
+        "2017"
+      ],
+      "explanation": "It was shown in January 2007 and sold from June. The app shop followed in 2008.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wanneer kwam de eerste iPhone in de verkoop?",
+          "options": [
+            "1997",
+            "2007",
+            "1987",
+            "2017"
+          ],
+          "explanation": "Hij werd in januari 2007 getoond en vanaf juni verkocht. De app-winkel volgde in 2008."
+        }
+      }
+    }
+  ]
+}

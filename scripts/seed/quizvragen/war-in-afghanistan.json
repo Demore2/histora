@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who helped the Americans fight the Taliban on the ground in 2001?",
+      "options": [
+        "The Northern Alliance",
+        "The Soviet army",
+        "The Pakistani army",
+        "The Chinese army"
+      ],
+      "explanation": "Afghan fighters of the Northern Alliance, with American air support, took Kabul in November 2001.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie hielp de Amerikanen in 2001 op de grond tegen de Taliban?",
+          "options": [
+            "De Noordelijke Alliantie",
+            "Het Sovjetleger",
+            "Het Pakistaanse leger",
+            "Het Chinese leger"
+          ],
+          "explanation": "Afghaanse strijders van de Noordelijke Alliantie namen met Amerikaanse luchtsteun in november 2001 Kabul in."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What changed for many Afghan girls after 2001?",
+      "options": [
+        "They were sent abroad",
+        "They could go to school again",
+        "Schools were closed for everyone",
+        "Nothing changed"
+      ],
+      "explanation": "Millions of girls went to school, which had been banned under the Taliban.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat veranderde er na 2001 voor veel Afghaanse meisjes?",
+          "options": [
+            "Ze werden naar het buitenland gestuurd",
+            "Ze konden weer naar school",
+            "Scholen werden voor iedereen gesloten",
+            "Er veranderde niets"
+          ],
+          "explanation": "Miljoenen meisjes gingen naar school, wat onder de Taliban verboden was."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did President Obama order in 2009?",
+      "options": [
+        "A complete withdrawal",
+        "Talks in Qatar",
+        "The bombing of Pakistan",
+        "About 30,000 extra troops for Afghanistan"
+      ],
+      "explanation": "The surge came with a promise to start withdrawing in 2011.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gelastte president Obama in 2009?",
+          "options": [
+            "Een volledige terugtrekking",
+            "Gesprekken in Qatar",
+            "Het bombarderen van Pakistan",
+            "Ongeveer 30.000 extra militairen voor Afghanistan"
+          ],
+          "explanation": "De troepentoename ging gepaard met de belofte in 2011 met terugtrekken te beginnen."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What did the Doha agreement of February 2020 say?",
+      "options": [
+        "The US would withdraw its troops within 14 months, and the Taliban would not let Afghanistan be used against others",
+        "The war would last another ten years",
+        "The Taliban would leave Kabul",
+        "Afghanistan would join NATO"
+      ],
+      "explanation": "The Afghan government was not at the table.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zei het akkoord van Doha van februari 2020?",
+          "options": [
+            "De VS zouden hun troepen binnen veertien maanden terugtrekken en de Taliban zouden Afghanistan niet tegen anderen laten gebruiken",
+            "De oorlog zou nog tien jaar duren",
+            "De Taliban zouden Kabul verlaten",
+            "Afghanistan zou lid worden van de NAVO"
+          ],
+          "explanation": "De Afghaanse regering zat niet aan tafel."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened on 15 August 2021?",
+      "options": [
+        "The war began",
+        "The Taliban entered Kabul and President Ghani left the country",
+        "The first elections were held",
+        "NATO took over the airport for good"
+      ],
+      "explanation": "More than 120,000 people were flown out of Kabul before the last American plane left on 30 August.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er op 15 augustus 2021?",
+          "options": [
+            "De oorlog begon",
+            "De Taliban trokken Kabul binnen en president Ghani verliet het land",
+            "De eerste verkiezingen werden gehouden",
+            "De NAVO nam het vliegveld voorgoed over"
+          ],
+          "explanation": "Meer dan 120.000 mensen werden uit Kabul gevlogen voor het laatste Amerikaanse vliegtuig op 30 augustus vertrok."
+        }
+      }
+    }
+  ]
+}

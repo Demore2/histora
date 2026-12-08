@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did Rachel Carson warn about in Silent Spring?",
+      "options": [
+        "The danger of nuclear tests",
+        "Pesticides such as DDT used without enough care",
+        "Overfishing in the oceans",
+        "The loss of the ozone layer"
+      ],
+      "explanation": "She argued that poisons travelled through food chains and that the public had a right to know the risks.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarvoor waarschuwde Rachel Carson in Silent Spring?",
+          "options": [
+            "Het gevaar van kernproeven",
+            "Bestrijdingsmiddelen zoals DDT die zonder genoeg zorg werden gebruikt",
+            "Overbevissing van de oceanen",
+            "Het verdwijnen van de ozonlaag"
+          ],
+          "explanation": "Ze betoogde dat gifstoffen zich via voedselketens verspreidden en dat het publiek het recht had de risico's te kennen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Where did Charles Keeling start measuring carbon dioxide in 1958?",
+      "options": [
+        "On Mauna Loa in Hawaii",
+        "In Antarctica",
+        "In Kyoto",
+        "On top of the Eiffel Tower"
+      ],
+      "explanation": "The volcano is far from cities, so the air there is well mixed. His readings became the Keeling Curve.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar begon Charles Keeling in 1958 met het meten van koolstofdioxide?",
+          "options": [
+            "Op Mauna Loa op Hawaï",
+            "Op Antarctica",
+            "In Kyoto",
+            "Op de Eiffeltoren"
+          ],
+          "explanation": "De vulkaan ligt ver van steden, dus de lucht is er goed gemengd. Zijn metingen werden de Keelingkromme."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Which treaty protects the ozone layer?",
+      "options": [
+        "The Kyoto Protocol",
+        "The Paris Agreement",
+        "The Rio Declaration",
+        "The Montreal Protocol"
+      ],
+      "explanation": "Signed in 1987, it phased out CFCs and is joined by every country.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk verdrag beschermt de ozonlaag?",
+          "options": [
+            "Het Protocol van Kyoto",
+            "Het Akkoord van Parijs",
+            "De Verklaring van Rio",
+            "Het Protocol van Montreal"
+          ],
+          "explanation": "In 1987 ondertekend; het schafte CFK's af en alle landen deden mee."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What was the main weakness of the Kyoto Protocol?",
+      "options": [
+        "It only covered rich countries and the United States never ratified it",
+        "It banned all cars",
+        "It was never signed by anyone",
+        "It only dealt with the ozone layer"
+      ],
+      "explanation": "Emissions from fast-growing economies were left out, and the US stayed outside.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de grootste zwakte van het Protocol van Kyoto?",
+          "options": [
+            "Het gold alleen voor rijke landen en de Verenigde Staten bekrachtigden het nooit",
+            "Het verbood alle auto's",
+            "Niemand ondertekende het",
+            "Het ging alleen over de ozonlaag"
+          ],
+          "explanation": "De uitstoot van snelgroeiende economieën bleef erbuiten en de VS bleven buiten het verdrag."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "How does the Paris Agreement work?",
+      "options": [
+        "A UN court fines countries that pollute",
+        "Every country makes its own pledge, to be reviewed and strengthened every five years",
+        "Only rich countries must cut emissions",
+        "All countries must cut by exactly five per cent"
+      ],
+      "explanation": "The pledges are voluntary, which made agreement possible but also makes success uncertain.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe werkt het Akkoord van Parijs?",
+          "options": [
+            "Een VN-rechtbank beboet landen die vervuilen",
+            "Elk land doet een eigen belofte, die elke vijf jaar wordt getoetst en aangescherpt",
+            "Alleen rijke landen moeten hun uitstoot verminderen",
+            "Alle landen moeten precies vijf procent minder uitstoten"
+          ],
+          "explanation": "De beloftes zijn vrijwillig, wat een akkoord mogelijk maakte maar het succes onzeker maakt."
+        }
+      }
+    }
+  ]
+}

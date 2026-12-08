@@ -108,6 +108,27 @@ export const valVanDeMuur: Verhaal = {
       ],
     },
   ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 4,
+      titel: { en: 'Angela Merkel: A Scientist from the East', nl: 'Angela Merkel: een natuurkundige uit het Oosten' },
+      persoon: {
+        naam: 'Angela Merkel',
+        afbeelding: CHARACTER_IMAGES['angela-merkel'],
+        verhaalId: 'angela-merkel',
+        kaart: {
+          rol: { en: 'Chancellor of Germany, 2005-2021, born 1954', nl: 'Bondskanselier van Duitsland, 2005-2021, geboren in 1954' },
+          tekst: { en: 'Angela Merkel grew up in East Germany, trained as a physicist and entered politics after the Wall fell. She led reunified Germany as chancellor for sixteen years, the first woman to hold the office.', nl: 'Angela Merkel groeide op in Oost-Duitsland, werd natuurkundige en ging na de val van de Muur de politiek in. Ze leidde het herenigde Duitsland zestien jaar als bondskanselier, als eerste vrouw in dat ambt.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Angela Kasner was born in Hamburg in 1954. A few weeks later her father, a Lutheran pastor, took the family to East Germany, to a small town north of Berlin, at a time when most people were moving the other way. She grew up in the East German state under a government that watched its churches closely, and was a gifted pupil, who won prizes for her Russian.', nl: 'Angela Kasner werd in 1954 in Hamburg geboren. Een paar weken later nam haar vader, een luthers predikant, het gezin mee naar Oost-Duitsland, naar een klein stadje ten noorden van Berlijn, in een tijd waarin de meeste mensen de andere kant op gingen. Ze groeide op in de Oost-Duitse staat onder een regering die kerken scherp in de gaten hield en was een begaafde leerling, die prijzen won met haar Russisch.' } },
+        { type: 'tekst', inhoud: { en: 'She studied physics in Leipzig and earned a doctorate in quantum chemistry, and worked as a scientist at an academy in East Berlin. She has said that on the evening the Wall opened she went to her usual sauna session first, and only then walked across to the West. She entered politics in the weeks that followed and, a year later, was elected to the parliament of the reunified Germany.', nl: 'Ze studeerde natuurkunde in Leipzig, promoveerde in de kwantumchemie en werkte als wetenschapper bij een academie in Oost-Berlijn. Ze heeft verteld dat ze op de avond dat de Muur openging eerst naar haar gewone saunabezoek ging en pas daarna naar het Westen liep. In de weken daarna ging ze de politiek in en een jaar later werd ze gekozen in het parlement van het herenigde Duitsland.' } },
+        { type: 'tekst', inhoud: { en: 'She rose quickly in the Christian Democrats and became chancellor in 2005, the first woman and the first person from the former East to hold the post. She led through the financial crisis, the euro crisis and the arrival of about a million refugees in 2015, and was known for her calm and cautious style. Her policies were praised by some and criticised by others. She stepped down in December 2021.', nl: 'Ze steeg snel in de christendemocraten en werd in 2005 bondskanselier, de eerste vrouw en de eerste uit het voormalige Oosten in dat ambt. Ze leidde het land door de financiële crisis, de eurocrisis en de komst van ongeveer een miljoen vluchtelingen in 2015 en stond bekend om haar rustige en voorzichtige stijl. Haar beleid werd door sommigen geprezen en door anderen bekritiseerd. In december 2021 trad ze af.' } },
+      ],
+    },
+  ],
 };
 
 export const maanlanding: Verhaal = {

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did the Kenyan Emergency begin in 1952?",
+      "options": [
+        "A rebellion by a secret movement, linked to land lost by the Kikuyu, led the colonial government to declare it",
+        "A war between Kenya and Egypt",
+        "An election was cancelled",
+        "A volcano erupted"
+      ],
+      "explanation": "The death toll is disputed: official counts and estimates by Kenyan researchers differ enormously.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom begon de noodtoestand in Kenia in 1952?",
+          "options": [
+            "Een opstand van een geheime beweging, verbonden met door de Kikuyu verloren land, bracht de koloniale regering ertoe hem uit te roepen",
+            "Een oorlog tussen Kenia en Egypte",
+            "Een verkiezing werd afgelast",
+            "Een vulkaan barstte uit"
+          ],
+          "explanation": "Het dodental is omstreden: officiële tellingen en schattingen van Keniaanse onderzoekers lopen enorm uiteen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did Britain have to withdraw from Egypt in 1956?",
+      "options": [
+        "Egypt won the battle",
+        "The Soviet army arrived",
+        "The United States refused to support it, and the pound was under pressure",
+        "The canal ran dry"
+      ],
+      "explanation": "Suez showed that Britain could no longer act as a great power without American backing.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom moest Groot-Brittannië zich in 1956 uit Egypte terugtrekken?",
+          "options": [
+            "Egypte won de slag",
+            "Het Sovjetleger arriveerde",
+            "De Verenigde Staten weigerden het te steunen en het pond stond onder druk",
+            "Het kanaal viel droog"
+          ],
+          "explanation": "Suez liet zien dat Groot-Brittannië niet meer als grote mogendheid kon optreden zonder Amerikaanse steun."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was special about Ghana's independence in 1957?",
+      "options": [
+        "Ghana was the last colony in Africa",
+        "It was the first British colony in sub-Saharan Africa to become independent",
+        "It was won by war",
+        "It was given by the United Nations"
+      ],
+      "explanation": "Seventeen African countries became independent in 1960 alone.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was er bijzonder aan de onafhankelijkheid van Ghana in 1957?",
+          "options": [
+            "Ghana was de laatste kolonie in Afrika",
+            "Het was de eerste Britse kolonie in Afrika ten zuiden van de Sahara die onafhankelijk werd",
+            "Het werd bevochten in een oorlog",
+            "Het werd door de Verenigde Naties gegeven"
+          ],
+          "explanation": "Alleen al in 1960 werden zeventien Afrikaanse landen onafhankelijk."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Where did Macmillan give his \"wind of change\" speech in 1960?",
+      "options": [
+        "In Nairobi",
+        "In Accra",
+        "In London",
+        "In Cape Town"
+      ],
+      "explanation": "He spoke to the South African parliament, where apartheid was being built.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar hield Macmillan in 1960 zijn toespraak over de \"wind van verandering\"?",
+          "options": [
+            "In Nairobi",
+            "In Accra",
+            "In Londen",
+            "In Kaapstad"
+          ],
+          "explanation": "Hij sprak het Zuid-Afrikaanse parlement toe, waar de apartheid werd opgebouwd."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Why did Britain hand Hong Kong back to China in 1997?",
+      "options": [
+        "China conquered it",
+        "The New Territories lease expired and Britain and China agreed on a handover in 1984",
+        "The UN ordered it",
+        "Hong Kong voted to leave"
+      ],
+      "explanation": "The deal promised \"one country, two systems\" for fifty years.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom gaf Groot-Brittannië Hongkong in 1997 aan China terug?",
+          "options": [
+            "China veroverde het",
+            "De huur van de Nieuwe Territoriën liep af en Groot-Brittannië en China kwamen in 1984 een overdracht overeen",
+            "De VN gelastte het",
+            "Hongkong stemde voor vertrek"
+          ],
+          "explanation": "Het akkoord beloofde \"één land, twee systemen\" voor vijftig jaar."
+        }
+      }
+    }
+  ]
+}
