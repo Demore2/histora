@@ -10,7 +10,7 @@ import { DOEK_H, DOEK_W, teken, type Pose } from './poppetje';
 
 export type V3 = [number, number, number];
 export type Plek = { p: V3; r?: V3; s?: V3 | number; k?: string };
-const CamPos = createContext<V3>([0, 0, 0]);
+export const CamPos = createContext<V3>([0, 0, 0]);
 const INKT = '#2B1A1C';
 
 export const doek = (w: number, h: number, f: (c: CanvasRenderingContext2D) => void, herhaal?: [number, number]) => {
@@ -164,7 +164,7 @@ export const Toneel = ({ children, pos, kijk, fov = 40, rol, zon = [-26, 34, 26]
   );
 };
 
-const naarCam = (c: V3, p: V3) => Math.atan2(c[0] - p[0], c[2] - p[2]);
+export const naarCam = (c: V3, p: V3) => Math.atan2(c[0] - p[0], c[2] - p[2]);
 const BORD = new THREE.PlaneGeometry(DOEK_W / DOEK_H, 1).translate(0, 0.5 - 22 / DOEK_H, 0);
 
 /** Eén poppetje dat elk frame opnieuw wordt getekend. h = hoogte van het hele doek. */

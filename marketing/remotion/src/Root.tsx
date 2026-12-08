@@ -5,6 +5,7 @@ import { SCHEPEN_DUUR, SchepenProef } from './toon/SchepenProef';
 import { ToonBanner } from './toon/Banner';
 import { SCHEPEN_V2_DUUR, SchepenV2 } from './toon/SchepenV2';
 import { Loopgraaf, LOOPGRAAF_DUUR } from './toon/Loopgraaf';
+import { Postduif, POSTDUIF_DUUR } from './toon/Postduif';
 import { SCHEPEN_VOL_DUUR, SchepenOmslag, SchepenVol } from './toon/SchepenVol';
 import { Cover } from './sjabloon/Cover';
 import { ThirtySeconds } from './sjabloon/ThirtySeconds';
@@ -246,6 +247,7 @@ export const Root = () => (
     <Composition id="toon-schepen" component={SchepenVol} durationInFrames={SCHEPEN_VOL_DUUR} fps={FPS} width={W} height={H} />
     <Composition id="toon-schepen-v2" component={SchepenV2} durationInFrames={SCHEPEN_V2_DUUR} fps={FPS} width={W} height={H} />
     <Composition id="toon-loopgraaf" component={Loopgraaf} durationInFrames={LOOPGRAAF_DUUR} fps={FPS} width={W} height={H} />
+    <Composition id="toon-postduif" component={Postduif} durationInFrames={POSTDUIF_DUUR} fps={FPS} width={W} height={H} />
     <Still id="toon-banner" component={ToonBanner} width={2560} height={1440} />
     <Still id="toon-schepen-omslag" component={SchepenOmslag} width={W} height={H} />
   </>

@@ -3,7 +3,7 @@
  * Eigen ontwerp: warme huidkleur, knoopneus, blosjes, wantenhanden. Voeten op y = 0, omhoog is negatief.
  */
 export type Mond = 'gaap' | 'gil' | 'grijns' | 'recht' | 'oh' | 'lach';
-export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster';
+export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet';
 export type Pose = {
   hoed: Hoed;
   tuniek: string;
@@ -33,7 +33,7 @@ export type Pose = {
   /** voeten: laars (standaard), sok, bleek (koude voeten) of bloot */
   voet?: 'laars' | 'sok' | 'bleek' | 'bloot';
   /** voorwerp aan de rechterhand */
-  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien';
+  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi';
   propN?: number;
   propKleur?: string;
 };
@@ -49,7 +49,7 @@ const donker = (hex: string, f = 0.78) => {
 
 type C = CanvasRenderingContext2D;
 /** Vlak met schaduwkant rechts en een dikke inktlijn. */
-const vlak = (c: C, pad: Path2D, kleur: string, o: { lijn?: number; dx?: number; dy?: number } = {}) => {
+export const vlak = (c: C, pad: Path2D, kleur: string, o: { lijn?: number; dx?: number; dy?: number } = {}) => {
   const { lijn = 10, dx = -26, dy = -10 } = o;
   c.fillStyle = donker(kleur);
   c.fill(pad);
@@ -66,12 +66,12 @@ const vlak = (c: C, pad: Path2D, kleur: string, o: { lijn?: number; dx?: number;
   c.lineWidth = lijn;
   c.stroke(pad);
 };
-const lijn = (c: C, d: string, w = 8, kleur = INKT) => {
+export const lijn = (c: C, d: string, w = 8, kleur = INKT) => {
   c.strokeStyle = kleur;
   c.lineWidth = w;
   c.stroke(new Path2D(d));
 };
-const ovaal = (x: number, y: number, rx: number, ry: number, r = 0) => {
+export const ovaal = (x: number, y: number, rx: number, ry: number, r = 0) => {
   const p = new Path2D();
   p.ellipse(x, y, rx, ry, r, 0, Math.PI * 2);
   return p;
@@ -150,6 +150,32 @@ const hoed = (c: C, p: Pose) => {
     vlak(c, new Path2D('M-98 -474 Q0 -456 98 -474 Q0 -498 -98 -474Z'), '#4A3A28', { lijn: 7, dx: -4 });
     vlak(c, ovaal(0, -520, 17, 15), '#E3A93B', { lijn: 6, dx: -3 });
     vlak(c, ovaal(0, -632, 9, 7), '#6E6A3E', { lijn: 6, dx: 0 });
+  } else if (p.hoed === 'kepi') {
+    // Frans 1870: kepi hoog op het voorhoofd, korte klep, ogen en wenkbrauwen vrij
+    vlak(c, new Path2D('M-126 -536 L-118 -606 Q0 -632 118 -600 L130 -536 Q0 -568 -126 -536Z'), '#C9352E');
+    vlak(c, ovaal(2, -606, 112, 20, -0.06), '#D9564C', { lijn: 8, dx: -12, dy: -2 });
+    vlak(c, new Path2D('M-130 -528 Q0 -560 132 -528 L128 -556 Q0 -588 -126 -556Z'), '#27407A', { lijn: 8, dx: -16 });
+    vlak(c, new Path2D('M-132 -548 Q0 -524 140 -548 L130 -536 Q0 -512 -122 -536Z'), '#2A1E1C', { lijn: 7, dx: -6 });
+    vlak(c, ovaal(0, -552, 13, 10), '#E3A93B', { lijn: 5, dx: -2 });
+  } else if (p.hoed === 'pickel') {
+    // Pruisische pickelhaube: zwart leer, gouden plaat, band en punt
+    vlak(c, new Path2D('M-132 -476 C-138 -600 -62 -656 0 -656 C62 -656 138 -600 132 -476 Q0 -526 -132 -476Z'), '#2A2D3A');
+    vlak(c, new Path2D('M-140 -474 Q0 -522 140 -474 L146 -450 Q0 -500 -146 -450Z'), '#1E2029', { lijn: 8, dx: -10 });
+    vlak(c, new Path2D('M-34 -560 Q0 -586 34 -560 Q42 -520 0 -508 Q-42 -520 -34 -560Z'), '#E3B13F', { lijn: 7, dx: -6 });
+    vlak(c, new Path2D('M-12 -650 L0 -748 L12 -650Z'), '#E3B13F', { lijn: 7, dx: -3 });
+    vlak(c, ovaal(0, -652, 20, 12), '#E3B13F', { lijn: 6, dx: -4 });
+    c.restore();
+  } else if (p.hoed === 'cilinder') {
+    vlak(c, new Path2D('M-88 -594 L-78 -774 Q0 -792 78 -774 L88 -594Z'), '#2A2A33');
+    vlak(c, new Path2D('M-92 -622 L92 -622 L90 -594 L-90 -594Z'), a, { lijn: 7, dx: -10 });
+    vlak(c, new Path2D('M-160 -552 Q0 -594 160 -552 Q80 -524 0 -524 Q-80 -524 -160 -552Z'), '#1F1F27', { lijn: 8, dx: -14 });
+  } else if (p.hoed === 'platpet') {
+    vlak(c, new Path2D('M-134 -520 Q-110 -604 0 -600 Q112 -604 136 -522 Q0 -560 -134 -520Z'), a);
+    vlak(c, ovaal(0, -598, 100, 18), a, { lijn: 8, dx: -10 });
+    vlak(c, new Path2D('M30 -540 Q100 -532 150 -552 L140 -562 Q90 -566 30 -556Z'), '#2A1E1C', { lijn: 7, dx: -4 });
+  } else if (p.hoed === 'baret') {
+    vlak(c, ovaal(-14, -566, 150, 52, -0.08), a, { lijn: 9, dx: -14 });
+    vlak(c, ovaal(0, -616, 12, 14), a, { lijn: 6, dx: -2 });
   } else if (p.hoed === 'grijs') {
     vlak(c, ovaal(0, -648, 52, 44), '#D6D6DC');
     vlak(c, new Path2D('M-134 -470 C-140 -600 -70 -622 0 -620 C70 -622 140 -600 134 -470 C110 -520 60 -536 0 -532 C-60 -536 -110 -520 -134 -470Z'), '#D6D6DC');
@@ -358,6 +384,16 @@ const voorwerp = (c: C, p: Pose, x: number, y: number) => {
     lijn(c, 'M0 0 L0 150', 9, '#F2E6C8');
     lijn(c, 'M-100 70 L100 70', 9, '#F2E6C8');
     vlak(c, ovaal(0, 70, 22, 16), '#F2E6C8', { lijn: 7 });
+  } else if (p.prop === 'kooi') {
+    vlak(c, new Path2D('M-100 20 L100 20 L100 170 L-100 170Z'), '#D9C9A0', { lijn: 9 });
+    for (const [dx, k] of [[-52, '#8FA3B8'], [4, '#A9B7C6'], [58, '#7D90A6']] as [number, string][]) {
+      vlak(c, ovaal(dx, 128, 30, 26), k, { lijn: 6, dx: -4 });
+      c.fillStyle = '#F28A1E'; c.beginPath(); c.arc(dx + 10, 118, 8, 0, 7); c.fill();
+      c.fillStyle = INKT; c.beginPath(); c.arc(dx + 11, 118, 4, 0, 7); c.fill();
+    }
+    for (let i = -4; i <= 4; i++) lijn(c, `M${i * 22} 20 L${i * 22} 170`, 5, '#6B4A2B');
+    lijn(c, 'M-100 90 L100 90', 5, '#6B4A2B');
+    lijn(c, 'M-100 20 Q0 -50 100 20', 11);
   } else if (p.prop === 'breien') {
     lijn(c, 'M-70 150 L40 -10', 14);
     lijn(c, 'M-70 150 L40 -10', 7, '#C9A06A');

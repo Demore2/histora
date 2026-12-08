@@ -40,6 +40,7 @@ const nl: Vertaaltabel = {
   "4db9c6b7": "De Zuid-Duitse staten sloten zich aan bij Pruisen. Duitse legers waren sneller dan de Franse, en hun stalen kanonnen van de firma Krupp reikten verder dan de Franse. In augustus versloegen ze Franse legers bij Metz, en op 1 september 1870 sloten ze bij Sedan het hoofdleger en keizer Napoleon III in. De volgende dag gaf hij zich over met ongeveer 100.000 man. In Parijs viel het Franse keizerrijk en werd een republiek uitgeroepen.",
   "5e7fb471": "De Franse keizer Napoleon III geeft zich op 2 september over bij Sedan.",
   "3b2d4b25": "De oorlog eindigde daar niet. De nieuwe Franse regering vocht door, en Duitse legers belegerden Parijs vier maanden. Mensen aten katten, honden en dierentuindieren en stuurden brieven met ballonnen weg. Parijs gaf zich in januari 1871 over, nadat de Duitsers de stad waren gaan beschieten.",
+  "59ccf69d": "De ballonnen namen ook postduiven mee, Parijs uit. Berichten werden verkleind op piepkleine strookjes film en aan de vogels vastgemaakt, die ermee naar huis vlogen. De meeste duiven haalden het niet, maar de paar dozijn die terugkwamen brachten meer dan 100.000 berichten mee. Eén ballon dreef helemaal af naar Noorwegen.",
   "ebb360ce": "Een keizerrijk in de Spiegelzaal",
   "818c9fc2": "Honderden Duitse officieren in donkerblauwe en witte uniformen en punthelmen heffen hun zwaarden in een vergulde spiegelzaal rond een oude man op een laag podium.",
   "91bc04e4": "Versailles, 18 januari 1871: het Duitse Keizerrijk wordt uitgeroepen in de Spiegelzaal.",

@@ -49,3 +49,7 @@ Alles komt uit het app-verhaal. "Two weeks": beleg vanaf begin april, schepen ov
 - Instagram (trial, 10:35): https://www.instagram.com/reel/DgrsZTCSzI9/
 - YouTube Short (alleen Engels): https://youtube.com/shorts/USK7z6N1uL8
 - v1 is door de eigenaar van YouTube verwijderd.
+
+## v2 als gewone reel (8 december 2026, 21:31)
+- Instagram: https://www.instagram.com/reel/Dgs3gt4Ol7x/ (eigenaar meldt dat de trial offline is)
+- YouTube na 10 u 47 min: 1.1K weergaven, 57,7% bleef kijken, 0:37 gemiddeld, 638 volledige weergaven, 16 likes, 0 deelacties, 0 abonnees.

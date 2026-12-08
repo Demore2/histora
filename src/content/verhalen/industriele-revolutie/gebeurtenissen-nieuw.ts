@@ -882,6 +882,7 @@ export const germanUnification: Verhaal = {
         { type: 'tekst', inhoud: { en: 'The South German states joined Prussia. German armies moved faster than the French, and their steel cannon made by the firm Krupp outranged the French guns. In August they beat French armies near Metz, and on 1 September 1870 they trapped the main army and Emperor Napoleon III at Sedan. Next day he surrendered with about 100,000 men. In Paris the French empire fell and a republic was declared.' } },
         { type: 'sleutelmoment', jaar: 1870, tekst: { en: 'French Emperor Napoleon III surrenders at Sedan on 2 September.' } },
         { type: 'tekst', inhoud: { en: 'The war did not end there. The new French government fought on, and German armies besieged Paris for four months. People ate cats, dogs and zoo animals, and sent letters out by balloon. Paris surrendered in January 1871, after the Germans had begun shelling the city.' } },
+        { type: 'weetje', tekst: { en: 'The balloons also carried homing pigeons out of Paris. Messages were photographed onto tiny strips of film and tied to the birds, which flew home with them. Most pigeons never made it, but the few dozen that did brought in more than 100,000 messages. One balloon drifted all the way to Norway.' } },
       ],
     },
     {

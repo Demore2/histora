@@ -1,0 +1,17 @@
+# Voortgang 26 postduif (Matje)
+- [x] stem.mp3 + stem.json gegenereerd 8 dec 18:23 (480 credits). NIET opnieuw maken.
+- [x] sfx (15 stuks, ~160 cr) + muziek parijs 10s, ballon 14s, finale 12s gegenereerd in remotion/public/toon/eleven/ (NIET opnieuw)
+- [x] norm2.py gedraaid: nieuwe sfx als .wav
+- [x] copy german-unification-4.webp naar public/toon (hoofdstuk-kaart slot)
+- [x] code: src/toon/Postduif.tsx, duif.tsx, postduifTeken.ts, Root: toon-postduif (eerste versie, nog niet visueel gecontroleerd)
+- [x] 19:11 hervat; v2 herblokking (basket lager, camera's verder, zolder/lab/binden/aankomst/post herschreven); nog stills opnieuw bekijken
+- [x] sfx/muziek-cues in code gezet; start volledige render -> 26-toon-postduif/ruw.mp4
+- [x] ruw.mp4 gerenderd 55.74 s, freeze n=0.001 d=0.2: 0
+- [x] v3: grap 2/3 herblokt, whoosh bij 2 cuts; volledige herrender ruw.mp4 gestart; daarna master -14 LUFS -> postduif.mp4
+- [x] bug: mand-texture werd wit in videorender -> effen kleur; herrender
+- [x] posten.md, caption.txt, reactie.txt geschreven
+- [x] echte oorzaak witte mand: PAAL(1,1) per render nieuw voor instanced touwen (alleen in multi-frame render); gefixt met constante; herrender
+- [x] FINAL: postduif.mp4, ig-upload.mp4, yt-upload.mp4, overzicht.png klaar; 55,8 s, freeze 0, -14,3 LUFS
+- [x] 5 beeldfixes (open, kepi/cilinder/pickel, zoo, platpet, lab) in code; stills ronde 1
+- [x] stills ronde 2 goedgekeurd; volledige render gestart
+- [x] RENDER KLAAR: 5 beeldfixes, master -14,3 LUFS, freeze 0, uploads+overzicht vernieuwd, tsc+lint schoon

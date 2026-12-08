@@ -103,4 +103,4 @@ Fase 2 van het introplan. **Native** (Google Sign-In), dus versie 1.5.0 + EAS-bu
 - Gasten in de intro (of op een auth-scherm) worden met rust gelaten: de intro-stap "profiel" vraagt de naam al.
   Een echt account zonder geladen `profiles`-rij (offline) telt als "heeft naam", anders zou het scherm ten onrechte opduiken.
 - Validatie: 3-20 tekens, letters/cijfers/underscore (`controleerKeuzenaam`); `wijzigGebruikersnaam(naam, true)` is de strenge variant. Instellingen blijft de losse variant (max 30).
-- Discord: `supabase/nieuwe-lezer-melding-migratie-4.sql` meldt pas zodra `username` gezet is (trigger `nieuwe_lezer_na_naam`). De eigenaar draait hem zelf.
+- Discord: `supabase/nieuwe-lezer-melding-migratie-4.sql` meldt pas zodra `username` gezet is (trigger `nieuwe_lezer_na_naam`). De eigenaar draait hem zelf. Ronde 5 (`nieuwe-lezer-melding-migratie-5.sql`, 2026-12-08) telt ook de naam van Apple/Google (`full_name`/`name`), want dan verschijnt `/kies-naam` nooit.
