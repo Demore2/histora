@@ -1,5 +1,5 @@
 import type { ComponentProps } from 'react';
-import type { Ionicons } from '@expo/vector-icons';
+import type Ionicons from '@expo/vector-icons/Ionicons';
 import type { ImageSourcePropType } from 'react-native';
 
 export type IoniconNaam = ComponentProps<typeof Ionicons>['name'];

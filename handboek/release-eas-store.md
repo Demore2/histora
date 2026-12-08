@@ -89,3 +89,8 @@ the Play Console** — `listing.md` (all copy plus the answer to every Console f
 - Anything claimed in the listing copy must be checked against the content first — the
   "every chapter opens with an illustrated scene" line is backed by 152 `afbeelding` blocks, not by
   assumption.
+
+### Maximaal 1000 bestanden per EAS-update (2026-12-08)
+
+De server weigert een update met meer dan 1000 bestanden (beelden + lettertypes + de bundel zelf), ook al noemt de CLI 2000. Stand op 8 december 2026: Android 983 + 1, iOS 979 + 1, dus ruimte voor ongeveer 3 events (5 scenes; een omslag die een exacte kopie van een scene is telt niet mee).
+Importeer iconen daarom per set (`import Ionicons from '@expo/vector-icons/Ionicons'`), nooit uit `'@expo/vector-icons'` zelf: dat sleept 17 ongebruikte lettertypes mee.

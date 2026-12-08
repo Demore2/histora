@@ -1,4 +1,4 @@
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import type { ImageSourcePropType } from 'react-native';
 import { Modal, Pressable, StyleSheet, View } from 'react-native';
