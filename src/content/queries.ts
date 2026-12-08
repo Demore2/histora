@@ -123,7 +123,7 @@ export function getReisTijdlijn(): Verhaal[] {
  * als zijhoofdstuk in een event, via een link, de doorgaan-kaart en de persoonskaart. Tijdperk 2 t/m 5
  * volgen later: zet hier hun id bij.
  */
-export const EVENTS_ALLEEN_TIJDPERKEN: readonly string[] = ['oudheid', 'middeleeuwen', 'vroegmoderne-tijd'];
+export const EVENTS_ALLEEN_TIJDPERKEN: readonly string[] = ['oudheid', 'middeleeuwen', 'vroegmoderne-tijd', 'industriele-revolutie'];
 
 /** Is dit een persoonsverhaal uit een tijdperk dat nu alleen events toont? */
 export function isPersoonInEventsTijdperk(verhaal: Verhaal): boolean {

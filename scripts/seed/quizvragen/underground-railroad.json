@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the Underground Railroad?",
+      "options": [
+        "A tunnel system",
+        "A loose network of people and safe houses helping people flee slavery",
+        "A real train line",
+        "A Southern army"
+      ],
+      "explanation": "It was not underground and not a railroad: the name came from railway words used as code.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Underground Railroad?",
+          "options": [
+            "Een tunnelsysteem",
+            "Een los netwerk van mensen en schuilhuizen die vluchtten uit de slavernij hielpen",
+            "Een echte treinlijn",
+            "Een Zuidelijk leger"
+          ],
+          "explanation": "Het was niet ondergronds en geen spoorweg: de naam kwam van spoorwegwoorden die als code werden gebruikt."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What do historians say about quilts with secret codes?",
+      "options": [
+        "They were proven in the 1850s",
+        "There is no evidence from the time",
+        "They were sold for money",
+        "They are in a museum in London"
+      ],
+      "explanation": "The idea first appeared in the 1990s and is not supported by sources from the period.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat zeggen historici over quilts met geheime codes?",
+          "options": [
+            "Ze waren in de jaren 1850 bewezen",
+            "Er is geen bewijs uit de tijd zelf",
+            "Ze werden voor geld verkocht",
+            "Ze hangen in een museum in Londen"
+          ],
+          "explanation": "Het idee dook pas in de jaren 1990 op en wordt niet gesteund door bronnen uit de periode."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "In which year did Harriet Tubman escape?",
+      "options": [
+        "1829",
+        "1849",
+        "1861",
+        "1863"
+      ],
+      "explanation": "She escaped from Maryland in September 1849 and reached Pennsylvania.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk jaar ontsnapte Harriet Tubman?",
+          "options": [
+            "1829",
+            "1849",
+            "1861",
+            "1863"
+          ],
+          "explanation": "Ze ontsnapte in september 1849 uit Maryland en bereikte Pennsylvania."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "About how many people did Tubman bring out herself?",
+      "options": [
+        "About 7",
+        "About 70",
+        "About 300",
+        "About 3,000"
+      ],
+      "explanation": "Records support about thirteen trips and about 70 people. The figure of 300 is an exaggeration.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel mensen bracht Tubman zelf weg?",
+          "options": [
+            "Ongeveer 7",
+            "Ongeveer 70",
+            "Ongeveer 300",
+            "Ongeveer 3.000"
+          ],
+          "explanation": "De bronnen ondersteunen ongeveer dertien reizen en ongeveer 70 mensen. Het getal 300 is een overdrijving."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened in the Combahee River Raid of 1863?",
+      "options": [
+        "A battle in Virginia",
+        "More than 700 enslaved people were freed in one night",
+        "Tubman was captured",
+        "Slavery was abolished"
+      ],
+      "explanation": "Tubman helped guide Union gunboats and Black soldiers up the river in South Carolina.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er bij de Combahee River Raid van 1863?",
+          "options": [
+            "Een slag in Virginia",
+            "In één nacht werden meer dan 700 tot slaaf gemaakte mensen bevrijd",
+            "Tubman werd gevangengenomen",
+            "De slavernij werd afgeschaft"
+          ],
+          "explanation": "Tubman hielp kanonneerboten van de Unie en zwarte soldaten de rivier in Zuid-Carolina op te loodsen."
+        }
+      }
+    }
+  ]
+}

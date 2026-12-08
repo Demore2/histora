@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why were the first steam engines built?",
+      "options": [
+        "To pump water out of mines",
+        "To drive ships",
+        "To spin cotton",
+        "To pull trains"
+      ],
+      "explanation": "Newcomen's engine of 1712 was built to pump flooded coal mines dry.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom werden de eerste stoommachines gebouwd?",
+          "options": [
+            "Om water uit mijnen te pompen",
+            "Om schepen aan te drijven",
+            "Om katoen te spinnen",
+            "Om treinen te trekken"
+          ],
+          "explanation": "De machine van Newcomen uit 1712 werd gebouwd om ondergelopen kolenmijnen leeg te pompen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Watt's separate condenser do?",
+      "options": [
+        "It made the engine smaller",
+        "It saved most of the coal by keeping the cylinder hot",
+        "It made the engine turn a wheel",
+        "It cooled the boiler"
+      ],
+      "explanation": "With a separate condenser the cylinder stayed hot, so the engine used only about a quarter of the coal.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed de aparte condensor van Watt?",
+          "options": [
+            "Hij maakte de machine kleiner",
+            "Hij bespaarde veel kolen doordat de cilinder heet bleef",
+            "Hij liet de machine een wiel draaien",
+            "Hij koelde de ketel"
+          ],
+          "explanation": "Met een aparte condensor bleef de cilinder heet, zodat de machine maar ongeveer een kwart van de kolen nodig had."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did the Factory Act of 1833 do?",
+      "options": [
+        "It banned all factories",
+        "It protected children by limiting their work in textile mills",
+        "It made steam engines free",
+        "It closed the mines"
+      ],
+      "explanation": "It banned children under nine from textile mills and created inspectors.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed de Fabriekswet van 1833?",
+          "options": [
+            "Ze verbood alle fabrieken",
+            "Ze beschermde kinderen door hun werk in textielfabrieken te beperken",
+            "Ze maakte stoommachines gratis",
+            "Ze sloot de mijnen"
+          ],
+          "explanation": "Kinderen onder de negen mochten niet meer in textielfabrieken werken en er kwamen inspecteurs."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which locomotive won the Rainhill contest in 1829?",
+      "options": [
+        "The Rocket",
+        "The Clermont",
+        "The Sirius",
+        "The Great Western"
+      ],
+      "explanation": "George and Robert Stephenson's Rocket won, and the line to Manchester opened in 1830.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke locomotief won in 1829 de wedstrijd bij Rainhill?",
+          "options": [
+            "De Rocket",
+            "De Clermont",
+            "De Sirius",
+            "De Great Western"
+          ],
+          "explanation": "De Rocket van George en Robert Stephenson won, en de lijn naar Manchester ging in 1830 open."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the Sirius and the Great Western do in 1838?",
+      "options": [
+        "They raced on rails",
+        "They crossed the Atlantic under steam",
+        "They pumped out a mine",
+        "They carried the first mail by air"
+      ],
+      "explanation": "The crossing took about two weeks, while a voyage under sail could take a month.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deden de Sirius en de Great Western in 1838?",
+          "options": [
+            "Ze reden een wedstrijd op rails",
+            "Ze staken op stoom de Atlantische Oceaan over",
+            "Ze pompten een mijn leeg",
+            "Ze brachten de eerste luchtpost"
+          ],
+          "explanation": "De oversteek duurde ongeveer twee weken, terwijl een reis onder zeil een maand kon duren."
+        }
+      }
+    }
+  ]
+}

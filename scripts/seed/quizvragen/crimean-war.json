@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who fought on the Ottoman side against Russia from 1854?",
+      "options": [
+        "Britain and France",
+        "Austria and Prussia",
+        "Spain and Portugal",
+        "The United States"
+      ],
+      "explanation": "Britain and France joined the Ottoman Empire to stop Russian power from growing.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie vochten vanaf 1854 aan Ottomaanse kant tegen Rusland?",
+          "options": [
+            "Groot-Brittannië en Frankrijk",
+            "Oostenrijk en Pruisen",
+            "Spanje en Portugal",
+            "De Verenigde Staten"
+          ],
+          "explanation": "Groot-Brittannië en Frankrijk sloten zich bij het Ottomaanse Rijk aan om te voorkomen dat Rusland te machtig werd."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did the Charge of the Light Brigade happen?",
+      "options": [
+        "A planned attack",
+        "A misunderstood order",
+        "A trap by the French",
+        "A mutiny"
+      ],
+      "explanation": "A muddled order sent about 670 horsemen down the wrong valley against Russian guns.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom vond de charge van de Lichte Brigade plaats?",
+          "options": [
+            "Een geplande aanval",
+            "Een verkeerd begrepen bevel",
+            "Een val van de Fransen",
+            "Een muiterij"
+          ],
+          "explanation": "Een onduidelijk bevel stuurde ongeveer 670 ruiters door het verkeerde dal tegen Russische kanonnen."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What killed most British soldiers in the Crimea?",
+      "options": [
+        "Cannon fire",
+        "Disease",
+        "Drowning",
+        "Cavalry"
+      ],
+      "explanation": "About four of every five British deaths were from disease.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat doodde de meeste Britse soldaten op de Krim?",
+          "options": [
+            "Kanonvuur",
+            "Ziekte",
+            "Verdrinking",
+            "Cavalerie"
+          ],
+          "explanation": "Ongeveer vier van de vijf Britse doden stierven aan ziekte."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What really brought the death rate down at Scutari?",
+      "options": [
+        "Nightingale's lamp",
+        "A cleaning of sewers and ventilation by the Sanitary Commission",
+        "New cannons",
+        "More doctors"
+      ],
+      "explanation": "The Sanitary Commission that arrived in March 1855 flushed sewers and let in air, and deaths fell sharply.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bracht het sterftecijfer in Scutari echt omlaag?",
+          "options": [
+            "De lamp van Nightingale",
+            "Het schoonmaken van riolen en het ventileren door de Sanitaire Commissie",
+            "Nieuwe kanonnen",
+            "Meer artsen"
+          ],
+          "explanation": "De Sanitaire Commissie die in maart 1855 aankwam spoelde riolen door en liet lucht binnen, en het aantal doden daalde sterk."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did Florence Nightingale open in London in 1860?",
+      "options": [
+        "A training school for nurses",
+        "A newspaper",
+        "A hotel for soldiers",
+        "A military academy"
+      ],
+      "explanation": "The school at St Thomas' Hospital helped to turn nursing into a skilled profession.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat opende Florence Nightingale in 1860 in Londen?",
+          "options": [
+            "Een opleiding voor verpleegsters",
+            "Een krant",
+            "Een hotel voor soldaten",
+            "Een militaire academie"
+          ],
+          "explanation": "De school bij het St Thomas' Hospital hielp om van verpleging een echt vak te maken."
+        }
+      }
+    }
+  ]
+}

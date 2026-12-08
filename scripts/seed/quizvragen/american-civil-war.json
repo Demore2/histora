@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Where did the Civil War begin in April 1861?",
+      "options": [
+        "Gettysburg",
+        "Fort Sumter",
+        "Richmond",
+        "Antietam"
+      ],
+      "explanation": "Confederate guns fired on Fort Sumter in Charleston harbour and nobody was killed in the bombardment.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar begon de Burgeroorlog in april 1861?",
+          "options": [
+            "Gettysburg",
+            "Fort Sumter",
+            "Richmond",
+            "Antietam"
+          ],
+          "explanation": "Zuidelijke kanonnen openden het vuur op Fort Sumter in de haven van Charleston en niemand kwam om bij de beschieting."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What happened at Antietam in 1862?",
+      "options": [
+        "The bloodiest single day in American history",
+        "The end of the war",
+        "The first battle",
+        "Lee's surrender"
+      ],
+      "explanation": "About 22,700 men were killed, wounded or missing in about twelve hours.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er bij Antietam in 1862?",
+          "options": [
+            "De bloedigste enkele dag uit de Amerikaanse geschiedenis",
+            "Het einde van de oorlog",
+            "De eerste slag",
+            "De overgave van Lee"
+          ],
+          "explanation": "Ongeveer 22.700 man werden in ongeveer twaalf uur gedood, gewond of vermist."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Whom did the Emancipation Proclamation free?",
+      "options": [
+        "All enslaved people in the country",
+        "Enslaved people in the states in rebellion",
+        "Only children",
+        "Nobody"
+      ],
+      "explanation": "It did not cover the border states. Slavery ended everywhere only with the 13th Amendment in 1865.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie bevrijdde de Emancipatieproclamatie?",
+          "options": [
+            "Alle tot slaaf gemaakte mensen in het land",
+            "Tot slaaf gemaakte mensen in de opstandige staten",
+            "Alleen kinderen",
+            "Niemand"
+          ],
+          "explanation": "Ze gold niet voor de grensstaten. De slavernij eindigde overal pas met het 13e Amendement in 1865."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How long was Lincoln's Gettysburg Address?",
+      "options": [
+        "About two minutes",
+        "About two hours",
+        "About ten minutes",
+        "About half a day"
+      ],
+      "explanation": "It was only about 270 words. The main speaker before him talked for two hours.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe lang duurde de Gettysburg Address van Lincoln?",
+          "options": [
+            "Ongeveer twee minuten",
+            "Ongeveer twee uur",
+            "Ongeveer tien minuten",
+            "Ongeveer een halve dag"
+          ],
+          "explanation": "Het waren maar ongeveer 270 woorden. De hoofdspreker vóór hem sprak twee uur."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Where did Lee surrender to Grant?",
+      "options": [
+        "Appomattox Court House",
+        "Gettysburg",
+        "Atlanta",
+        "Fort Sumter"
+      ],
+      "explanation": "Lee surrendered on 9 April 1865 in Virginia, and Grant gave generous terms.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar gaf Lee zich over aan Grant?",
+          "options": [
+            "Appomattox Court House",
+            "Gettysburg",
+            "Atlanta",
+            "Fort Sumter"
+          ],
+          "explanation": "Lee gaf zich op 9 april 1865 over in Virginia, en Grant stelde royale voorwaarden."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the Zollverein?",
+      "options": [
+        "A German parliament",
+        "A customs union led by Prussia",
+        "An army",
+        "A railway company"
+      ],
+      "explanation": "The customs union of 1834 removed trade barriers between most German states but left out Austria.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Zollverein?",
+          "options": [
+            "Een Duits parlement",
+            "Een douane-unie onder leiding van Pruisen",
+            "Een leger",
+            "Een spoorwegmaatschappij"
+          ],
+          "explanation": "De douane-unie van 1834 haalde handelsbarrières tussen de meeste Duitse staten weg, maar sloot Oostenrijk uit."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which two countries beat Denmark in 1864?",
+      "options": [
+        "Prussia and Austria",
+        "Prussia and France",
+        "Austria and Russia",
+        "Bavaria and Saxony"
+      ],
+      "explanation": "Bismarck brought Austria in so the war looked like a German cause.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke twee landen versloegen Denemarken in 1864?",
+          "options": [
+            "Pruisen en Oostenrijk",
+            "Pruisen en Frankrijk",
+            "Oostenrijk en Rusland",
+            "Beieren en Saksen"
+          ],
+          "explanation": "Bismarck haalde Oostenrijk erbij zodat de oorlog een Duitse zaak leek."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What gave Prussia an edge at Königgrätz in 1866?",
+      "options": [
+        "Its rifle that loaded at the breech, and fast railway movement",
+        "Its navy",
+        "Its elephants",
+        "Its machine guns"
+      ],
+      "explanation": "The Dreyse needle gun and Moltke's use of railways and the telegraph helped decide it.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gaf Pruisen in 1866 bij Königgrätz een voorsprong?",
+          "options": [
+            "Het achterlaadgeweer en de snelle verplaatsing per spoor",
+            "De marine",
+            "Olifanten",
+            "Machinegeweren"
+          ],
+          "explanation": "Het Dreyse-naaldgeweer en Moltkes gebruik van spoorwegen en telegraaf hielpen de zaak te beslissen."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What is true about the Ems Dispatch?",
+      "options": [
+        "It was fully forged by Bismarck",
+        "Bismarck shortened it so that it sounded much sharper",
+        "It was written by Napoleon III",
+        "It was lost"
+      ],
+      "explanation": "He edited the telegram to change its tone and publicised it. France declared war on 19 July 1870.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is waar over de Emser Depesche?",
+          "options": [
+            "Bismarck vervalste hem helemaal",
+            "Bismarck kortte hem in, zodat hij veel scherper klonk",
+            "Napoleon III schreef hem",
+            "Hij raakte kwijt"
+          ],
+          "explanation": "Hij bewerkte het telegram om de toon te veranderen en maakte het openbaar. Frankrijk verklaarde op 19 juli 1870 de oorlog."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Where was the German Empire proclaimed in 1871?",
+      "options": [
+        "Berlin",
+        "Vienna",
+        "The Hall of Mirrors at Versailles",
+        "Frankfurt"
+      ],
+      "explanation": "King Wilhelm of Prussia became German Emperor on 18 January 1871 in the palace of Versailles.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waar werd in 1871 het Duitse Keizerrijk uitgeroepen?",
+          "options": [
+            "Berlijn",
+            "Wenen",
+            "De Spiegelzaal van Versailles",
+            "Frankfurt"
+          ],
+          "explanation": "Koning Wilhelm van Pruisen werd op 18 januari 1871 in het paleis van Versailles Duits keizer."
+        }
+      }
+    }
+  ]
+}

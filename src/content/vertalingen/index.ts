@@ -98,6 +98,15 @@ import scientificRevolutionNl from './nl/scientific-revolution';
 import spanishArmadaNl from './nl/spanish-armada';
 import versaillesSunKingNl from './nl/versailles-sun-king';
 import riseOfRussiaNl from './nl/rise-of-russia';
+import ageOfSteamNl from './nl/age-of-steam';
+import napoleonicWarsNl from './nl/napoleonic-wars';
+import theoryOfEvolutionNl from './nl/theory-of-evolution';
+import victorianAgeNl from './nl/victorian-age';
+import undergroundRailroadNl from './nl/underground-railroad';
+import crimeanWarNl from './nl/crimean-war';
+import americanCivilWarNl from './nl/american-civil-war';
+import germanUnificationNl from './nl/german-unification';
+import warOfTheCurrentsNl from './nl/war-of-the-currents';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -204,6 +213,15 @@ const NL: Record<string, Vertaaltabel> = {
   'spanish-armada': spanishArmadaNl,
   'versailles-sun-king': versaillesSunKingNl,
   'rise-of-russia': riseOfRussiaNl,
+  'age-of-steam': ageOfSteamNl,
+  'napoleonic-wars': napoleonicWarsNl,
+  'theory-of-evolution': theoryOfEvolutionNl,
+  'victorian-age': victorianAgeNl,
+  'underground-railroad': undergroundRailroadNl,
+  'crimean-war': crimeanWarNl,
+  'american-civil-war': americanCivilWarNl,
+  'german-unification': germanUnificationNl,
+  'war-of-the-currents': warOfTheCurrentsNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

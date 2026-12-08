@@ -10,6 +10,7 @@ const SETS = {
   'rise-of-greece': 'rise-of-greece', 'kalinga-war': 'kalinga-war', 'great-wall-of-china': 'great-wall-of-china',
   'charlemagnes-empire': 'charlemagnes-empire', 'battle-of-hastings': 'battle-of-hastings', 'the-crusades': 'the-crusades', 'the-mongol-empire': 'the-mongol-empire', 'malis-golden-age': 'malis-golden-age', 'hundred-years-war': 'hundred-years-war', 'the-printing-press': 'the-printing-press',
   'the-renaissance': 'the-renaissance', 'columbus-americas': 'columbus-americas', 'the-reformation': 'the-reformation', 'fall-of-the-aztec-empire': 'fall-of-the-aztec-empire', 'ottoman-golden-age': 'ottoman-golden-age', 'england-breaks-with-rome': 'england-breaks-with-rome', 'scientific-revolution': 'scientific-revolution', 'spanish-armada': 'spanish-armada', 'versailles-sun-king': 'versailles-sun-king', 'rise-of-russia': 'rise-of-russia',
+  'age-of-steam': 'age-of-steam', 'napoleonic-wars': 'napoleonic-wars', 'theory-of-evolution': 'theory-of-evolution', 'victorian-age': 'victorian-age', 'underground-railroad': 'underground-railroad', 'crimean-war': 'crimean-war', 'american-civil-war': 'american-civil-war', 'german-unification': 'german-unification', 'war-of-the-currents': 'war-of-the-currents',
 };
 const rijen = Object.entries(SETS).flatMap(([bestand, story_id]) =>
   JSON.parse(fs.readFileSync(new URL(`./quizvragen/${bestand}.json`, import.meta.url), 'utf8')).nieuw.map((q) => ({

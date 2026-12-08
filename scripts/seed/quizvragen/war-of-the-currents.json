@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who invented the first light bulb?",
+      "options": [
+        "Edison, alone",
+        "Nobody, many people made bulbs before and around him",
+        "Tesla",
+        "Westinghouse"
+      ],
+      "explanation": "Joseph Swan and others had made bulbs. Edison made one that lasted and built a whole system around it.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie vond de eerste gloeilamp uit?",
+          "options": [
+            "Edison, alleen",
+            "Niemand: veel mensen maakten lampen vóór en naast hem",
+            "Tesla",
+            "Westinghouse"
+          ],
+          "explanation": "Joseph Swan en anderen hadden lampen gemaakt. Edison maakte er een die lang meeging en bouwde er een heel systeem omheen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was the weakness of Edison's direct current?",
+      "options": [
+        "It could only light one lamp",
+        "It lost too much energy over long distances",
+        "It was too cheap",
+        "It needed water"
+      ],
+      "explanation": "At low voltage a station could reach only about a mile.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de zwakte van Edisons gelijkstroom?",
+          "options": [
+            "Hij kon maar één lamp laten branden",
+            "Hij verloor te veel energie over lange afstanden",
+            "Hij was te goedkoop",
+            "Hij had water nodig"
+          ],
+          "explanation": "Bij lage spanning kon een centrale maar ongeveer anderhalve kilometer bereiken."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did Tesla invent that helped AC succeed?",
+      "options": [
+        "The telegraph",
+        "The induction motor",
+        "The phonograph",
+        "The air brake"
+      ],
+      "explanation": "His induction motor ran on alternating current and was simple and strong.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat vond Tesla uit dat AC hielp te slagen?",
+          "options": [
+            "De telegraaf",
+            "De inductiemotor",
+            "De fonograaf",
+            "De luchtrem"
+          ],
+          "explanation": "Zijn inductiemotor liep op wisselstroom en was eenvoudig en sterk."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What was the electric chair used for in the \"war\"?",
+      "options": [
+        "Edison's side hoped to link AC with death",
+        "It was Tesla's idea",
+        "It lit the Chicago fair",
+        "It was a type of lamp"
+      ],
+      "explanation": "Harold Brown, supported by Edison's company, helped design a chair that used AC.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarvoor werd de elektrische stoel in de \"oorlog\" gebruikt?",
+          "options": [
+            "Edisons kant hoopte AC met de dood te verbinden",
+            "Het was Tesla's idee",
+            "Hij verlichtte de wereldtentoonstelling in Chicago",
+            "Het was een soort lamp"
+          ],
+          "explanation": "Harold Brown, gesteund door Edisons bedrijf, hielp een stoel te ontwerpen die AC gebruikte."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the elephant Topsy have to do with the \"war\"?",
+      "options": [
+        "Edison ordered her death to scare people about AC",
+        "Nothing: she died in 1903, ten years later, and Edison did not order it",
+        "Tesla rode her",
+        "Westinghouse owned her"
+      ],
+      "explanation": "Topsy was killed in 1903 at Luna Park after killing a man, and the \"war\" was long over.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat had de olifant Topsy met de \"oorlog\" te maken?",
+          "options": [
+            "Edison liet haar doden om mensen bang te maken voor AC",
+            "Niets: ze stierf in 1903, tien jaar later, en Edison gaf er geen opdracht toe",
+            "Tesla reed op haar",
+            "Westinghouse was haar eigenaar"
+          ],
+          "explanation": "Topsy werd in 1903 in Luna Park gedood nadat ze een man had gedood, en de \"oorlog\" was allang voorbij."
+        }
+      }
+    }
+  ]
+}

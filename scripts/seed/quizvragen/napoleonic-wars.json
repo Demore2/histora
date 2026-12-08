@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the result of the Battle of Trafalgar in 1805?",
+      "options": [
+        "A French victory",
+        "A draw",
+        "A British victory that ended the invasion threat",
+        "Spain left the war"
+      ],
+      "explanation": "Nelson's fleet destroyed or captured about twenty enemy ships and lost none.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de uitkomst van de slag bij Trafalgar in 1805?",
+          "options": [
+            "Een Franse overwinning",
+            "Een gelijkspel",
+            "Een Britse overwinning die de invasiedreiging beëindigde",
+            "Spanje trok zich terug uit de oorlog"
+          ],
+          "explanation": "De vloot van Nelson vernietigde of veroverde ongeveer twintig vijandelijke schepen en verloor er geen."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How did Napoleon win at Austerlitz?",
+      "options": [
+        "By pretending his right flank was weak and then striking the enemy centre",
+        "By using a navy",
+        "By waiting for winter",
+        "By using the telegraph"
+      ],
+      "explanation": "He lured the allies into attacking his right, then broke their weakened centre.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe won Napoleon bij Austerlitz?",
+          "options": [
+            "Door zijn rechterflank zwak te laten lijken en dan het vijandelijke centrum te raken",
+            "Met een marine",
+            "Door op de winter te wachten",
+            "Met de telegraaf"
+          ],
+          "explanation": "Hij lokte de geallieerden naar zijn rechterflank en brak toen hun verzwakte centrum."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was the Continental System?",
+      "options": [
+        "A railway across Europe",
+        "A blockade closing European ports to British trade",
+        "A law code",
+        "A system of alliances with Russia"
+      ],
+      "explanation": "Napoleon's Berlin Decree of 1806 tried to starve Britain of trade.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was het Continentaal Stelsel?",
+          "options": [
+            "Een spoorweg door Europa",
+            "Een blokkade die Europese havens voor Britse handel sloot",
+            "Een wetboek",
+            "Een stelsel van bondgenootschappen met Rusland"
+          ],
+          "explanation": "Napoleons Berlijnse Decreet van 1806 probeerde Groot-Brittannië van handel uit te hongeren."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which is a better explanation of the Russian disaster of 1812?",
+      "options": [
+        "Only the cold",
+        "A mix of distance, hunger, disease, Russian retreat and cold",
+        "A single big battle",
+        "A navy attack"
+      ],
+      "explanation": "Historians point to the whole campaign, and disease killed more than the cold in the first weeks.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke verklaring van de Russische ramp van 1812 is het beste?",
+          "options": [
+            "Alleen de kou",
+            "Een mix van afstand, honger, ziekte, Russische terugtocht en kou",
+            "Eén grote veldslag",
+            "Een aanval van de marine"
+          ],
+          "explanation": "Historici wijzen op de hele veldtocht, en ziekte doodde in de eerste weken meer dan de kou."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Who came to help Wellington late in the day at Waterloo?",
+      "options": [
+        "The Russians",
+        "The Austrians",
+        "The Spanish",
+        "The Prussians under Blücher"
+      ],
+      "explanation": "Blücher's Prussian army hit the French flank and the French army broke.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie kwamen Wellington bij Waterloo laat op de dag te hulp?",
+          "options": [
+            "De Russen",
+            "De Oostenrijkers",
+            "De Spanjaarden",
+            "De Pruisen onder Blücher"
+          ],
+          "explanation": "Het Pruisische leger van Blücher raakte de Franse flank en het Franse leger brak."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the name of Darwin's ship?",
+      "options": [
+        "HMS Victory",
+        "HMS Beagle",
+        "HMS Endeavour",
+        "HMS Rocket"
+      ],
+      "explanation": "Darwin sailed on HMS Beagle from 1831 to 1836.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heette Darwins schip?",
+          "options": [
+            "HMS Victory",
+            "HMS Beagle",
+            "HMS Endeavour",
+            "HMS Rocket"
+          ],
+          "explanation": "Darwin voer van 1831 tot 1836 op de HMS Beagle."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Who explained to Darwin that his small birds were a group of finches?",
+      "options": [
+        "Charles Lyell",
+        "Thomas Huxley",
+        "John Gould",
+        "Alfred Wallace"
+      ],
+      "explanation": "The bird expert John Gould told him in London in 1837. The name \"Darwin's finches\" came much later.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie legde Darwin uit dat zijn kleine vogels een groep vinken waren?",
+          "options": [
+            "Charles Lyell",
+            "Thomas Huxley",
+            "John Gould",
+            "Alfred Wallace"
+          ],
+          "explanation": "De vogelkenner John Gould vertelde het hem in 1837 in Londen. De naam \"Darwinvinken\" kwam veel later."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Who came to the same idea of natural selection independently in 1858?",
+      "options": [
+        "Gregor Mendel",
+        "Alfred Russel Wallace",
+        "Herbert Spencer",
+        "Thomas Malthus"
+      ],
+      "explanation": "Wallace's letter from the islands of Indonesia pushed Darwin to publish.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie kwam in 1858 onafhankelijk tot hetzelfde idee van natuurlijke selectie?",
+          "options": [
+            "Gregor Mendel",
+            "Alfred Russel Wallace",
+            "Herbert Spencer",
+            "Thomas Malthus"
+          ],
+          "explanation": "De brief van Wallace van de eilanden van Indonesië zette Darwin ertoe aan te publiceren."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Which phrase did Darwin not coin himself?",
+      "options": [
+        "Natural selection",
+        "Struggle for existence",
+        "Survival of the fittest",
+        "Tree of life"
+      ],
+      "explanation": "Herbert Spencer coined \"survival of the fittest\" and Darwin added it to later editions.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke uitdrukking bedacht Darwin niet zelf?",
+          "options": [
+            "Natuurlijke selectie",
+            "Strijd om het bestaan",
+            "Survival of the fittest",
+            "Levensboom"
+          ],
+          "explanation": "Herbert Spencer bedacht \"survival of the fittest\" en Darwin nam het op in latere edities."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What is true about the famous Oxford debate of 1860?",
+      "options": [
+        "Darwin gave the speech",
+        "There is no exact record, and accounts differ",
+        "It ended with a vote",
+        "It took place on the Beagle"
+      ],
+      "explanation": "The famous exchange between Wilberforce and Huxley is known only from differing accounts.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat is waar over het beroemde debat in Oxford in 1860?",
+          "options": [
+            "Darwin hield de toespraak",
+            "Er is geen exact verslag en de getuigenissen verschillen",
+            "Het eindigde met een stemming",
+            "Het vond plaats op de Beagle"
+          ],
+          "explanation": "De beroemde woordenwisseling tussen Wilberforce en Huxley is alleen bekend uit uiteenlopende getuigenissen."
+        }
+      }
+    }
+  ]
+}
