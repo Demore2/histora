@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What conclusion did Mao draw after the events of 1927?",
+      "options": [
+        "That cities were the key to victory",
+        "That China needed an emperor",
+        "That the revolution could only succeed with foreign help",
+        "That poor peasants could be the force of the revolution"
+      ],
+      "explanation": "He wrote that hundreds of millions of peasants would rise, and began a base in Jiangxi.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke conclusie trok Mao na de gebeurtenissen van 1927?",
+          "options": [
+            "Dat steden de sleutel tot de overwinning waren",
+            "Dat China een keizer nodig had",
+            "Dat de revolutie alleen met buitenlandse hulp kon slagen",
+            "Dat arme boeren de drijvende kracht van de revolutie konden zijn"
+          ],
+          "explanation": "Hij schreef dat honderden miljoenen boeren zouden opstaan, en begon een basis in Jiangxi."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was the Long March?",
+      "options": [
+        "A retreat of about 9,000 km, after which only about one in ten arrived",
+        "A victory parade through Beijing",
+        "An attack on Japan",
+        "A pilgrimage to Tibet"
+      ],
+      "explanation": "The Red Army broke out of Jiangxi in 1934 and reached Shaanxi about a year later.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Lange Mars?",
+          "options": [
+            "Een terugtocht van ongeveer 9.000 km, waarna maar zo'n een op de tien aankwam",
+            "Een overwinningsparade door Peking",
+            "Een aanval op Japan",
+            "Een bedevaart naar Tibet"
+          ],
+          "explanation": "Het Rode Leger brak in 1934 uit Jiangxi en bereikte ongeveer een jaar later Shaanxi."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Where did Chiang Kai-shek and his followers flee in 1949?",
+      "options": [
+        "Japan",
+        "Hong Kong",
+        "Taiwan",
+        "Mongolia"
+      ],
+      "explanation": "About one and a half million people went with him, and the dispute over the island lasts today.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarheen vluchtten Chiang Kai-shek en zijn volgelingen in 1949?",
+          "options": [
+            "Japan",
+            "Hongkong",
+            "Taiwan",
+            "Mongolië"
+          ],
+          "explanation": "Ongeveer anderhalf miljoen mensen gingen met hem mee, en het geschil over het eiland duurt tot vandaag."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "About how many people died in the famine of the Great Leap Forward, according to most historians?",
+      "options": [
+        "About 3 million",
+        "About 30 million",
+        "About 300 million",
+        "About 300,000"
+      ],
+      "explanation": "Estimates range from 15 to 45 million, and most historians settle at around 30 million.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel mensen stierven volgens de meeste historici in de hongersnood van de Grote Sprong Voorwaarts?",
+          "options": [
+            "Ongeveer 3 miljoen",
+            "Ongeveer 30 miljoen",
+            "Ongeveer 300 miljoen",
+            "Ongeveer 300.000"
+          ],
+          "explanation": "De schattingen lopen van 15 tot 45 miljoen, en de meeste historici komen uit op zo'n 30 miljoen."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Who were the Red Guards?",
+      "options": [
+        "Soldiers of the Nationalist army",
+        "Guards of the Forbidden City",
+        "Students who attacked supposed \"bourgeois\" elements during the Cultural Revolution",
+        "Peasants who took part in the Long March"
+      ],
+      "explanation": "They destroyed temples and books and humiliated teachers and officials.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie waren de Rode Gardes?",
+          "options": [
+            "Soldaten van het nationalistische leger",
+            "Bewakers van de Verboden Stad",
+            "Studenten die tijdens de Culturele Revolutie vermeende \"burgerlijke\" elementen aanvielen",
+            "Boeren die meededen aan de Lange Mars"
+          ],
+          "explanation": "Ze vernielden tempels en boeken en vernederden leraren en functionarissen."
+        }
+      }
+    }
+  ]
+}

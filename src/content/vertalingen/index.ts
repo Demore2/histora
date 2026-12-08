@@ -107,6 +107,14 @@ import crimeanWarNl from './nl/crimean-war';
 import americanCivilWarNl from './nl/american-civil-war';
 import germanUnificationNl from './nl/german-unification';
 import warOfTheCurrentsNl from './nl/war-of-the-currents';
+import discoveryOfRadioactivityNl from './nl/discovery-of-radioactivity';
+import riseOfNaziGermanyNl from './nl/rise-of-nazi-germany';
+import secondWorldWarNl from './nl/second-world-war';
+import atomicBombNl from './nl/atomic-bomb';
+import indiasIndependenceNl from './nl/indias-independence';
+import chineseRevolutionNl from './nl/chinese-revolution';
+import civilRightsMovementNl from './nl/civil-rights-movement';
+import cubanMissileCrisisNl from './nl/cuban-missile-crisis';
 
 // Vertalingen van de verhaaltekst, één bestand per verhaal per taal, gesleuteld op
 // `vertaalSleutel(en)`. Bewust een expliciete lijst (zoals CHARACTER_IMAGES): een verhaal dat
@@ -222,6 +230,14 @@ const NL: Record<string, Vertaaltabel> = {
   'american-civil-war': americanCivilWarNl,
   'german-unification': germanUnificationNl,
   'war-of-the-currents': warOfTheCurrentsNl,
+  'discovery-of-radioactivity': discoveryOfRadioactivityNl,
+  'rise-of-nazi-germany': riseOfNaziGermanyNl,
+  'second-world-war': secondWorldWarNl,
+  'atomic-bomb': atomicBombNl,
+  'indias-independence': indiasIndependenceNl,
+  'chinese-revolution': chineseRevolutionNl,
+  'civil-rights-movement': civilRightsMovementNl,
+  'cuban-missile-crisis': cubanMissileCrisisNl,
 };
 
 export const VERTALINGEN = { nl: NL } as const;

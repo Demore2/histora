@@ -209,6 +209,27 @@ export const maanlanding: Verhaal = {
       ],
     },
   ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 4,
+      titel: { en: 'Neil Armstrong: A Quiet Test Pilot', nl: 'Neil Armstrong: een stille testpiloot' },
+      persoon: {
+        naam: 'Neil Armstrong',
+        afbeelding: CHARACTER_IMAGES['neil-armstrong'],
+        verhaalId: 'neil-armstrong',
+        kaart: {
+          rol: { en: 'Astronaut and test pilot, 1930-2012', nl: 'Astronaut en testpiloot, 1930-2012' },
+          tekst: { en: 'Neil Armstrong was an American test pilot and astronaut who, in July 1969, became the first person to walk on the Moon. He was a modest man who avoided fame all his life.', nl: 'Neil Armstrong was een Amerikaanse testpiloot en astronaut die in juli 1969 de eerste mens werd die op de Maan liep. Hij was een bescheiden man die zijn hele leven roem meed.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Armstrong was born in 1930 in Ohio, and he was fascinated by flying from childhood. He earned his pilot\'s licence at sixteen, before he could drive a car. He flew combat missions from an aircraft carrier in the Korean War, and then became a test pilot, flying the X-15 rocket plane to the edge of space. In 1962 he became one of NASA\'s astronauts.', nl: 'Armstrong werd in 1930 geboren in Ohio en was van jongs af gefascineerd door vliegen. Hij haalde zijn brevet op zijn zestiende, voordat hij een auto mocht besturen. Hij vloog in de Koreaanse Oorlog gevechtsmissies vanaf een vliegdekschip en werd daarna testpiloot, waarbij hij met het raketvliegtuig X-15 tot de rand van de ruimte vloog. In 1962 werd hij een van de astronauten van NASA.' } },
+        { type: 'tekst', inhoud: { en: 'He was known for staying calm when things went wrong. In 1966, on the Gemini 8 mission, his spacecraft docked with another vehicle, and then began to spin wildly. Armstrong got it under control and landed safely. In 1968 he ejected seconds before a training vehicle for the lunar landing crashed. His famous words on the surface, "one small step for man", were meant to be "for a man", he said, though the audio makes it hard to be sure.', nl: 'Hij stond bekend om zijn kalmte als er iets misging. In 1966 koppelde zijn ruimtevaartuig tijdens de Gemini 8-missie aan een ander voertuig en begon daarna wild te tollen. Armstrong kreeg het onder controle en landde veilig. In 1968 katapulteerde hij zich seconden voordat een trainingsvoertuig voor de maanlanding neerstortte uit het toestel. Zijn beroemde woorden op het oppervlak, "one small step for man", waren bedoeld als "for a man", zei hij, al maakt de opname dat moeilijk met zekerheid vast te stellen.' } },
+        { type: 'tekst', inhoud: { en: 'After Apollo 11 he left NASA, taught engineering at a university in Ohio and turned down most offers of money and attention. He was reserved, and disliked the idea of being a hero, and always insisted that the mission was the work of hundreds of thousands. He helped to investigate the Challenger disaster in 1986. He died in 2012, aged 82.', nl: 'Na Apollo 11 verliet hij NASA, gaf les in de technische wetenschappen aan een universiteit in Ohio en sloeg de meeste aanbiedingen van geld en aandacht af. Hij was gereserveerd, hield niet van het idee een held te zijn en benadrukte altijd dat de missie het werk was van honderdduizenden mensen. Hij hielp mee aan het onderzoek naar de Challenger-ramp in 1986. Hij stierf in 2012, op 82-jarige leeftijd.' } },
+      ],
+    },
+  ],
 };
 
 export const titanic: Verhaal = {
@@ -565,6 +586,27 @@ export const russischeRevolutie: Verhaal = {
         { type: 'tekst', inhoud: { en: 'Nicholas II, his wife and their five children had been held prisoner since his abdication. In July 1918, as White forces approached the town of Yekaterinburg where they were kept, the family, their doctor and three servants were woken in the night, led down to a cellar and shot.' } },
         { type: 'sleutelmoment', jaar: 1922, tekst: { en: 'In December the Union of Soviet Socialist Republics, the Soviet Union, is founded.' } },
         { type: 'tekst', inhoud: { en: 'By 1921 the Reds had won. In 1922 Russia and several neighbouring republics were joined into the Soviet Union, the world\'s first communist state. Lenin died in 1924, and after a bitter power struggle his place was taken by Joseph Stalin. The Soviet Union would last until 1991, and its revolution would inspire, and frighten, the world for most of the century.' } },
+      ],
+    },
+  ],
+  zijhoofdstukken: [
+    {
+      id: 101,
+      na: 5,
+      titel: { en: 'Joseph Stalin: The Man of Steel', nl: 'Jozef Stalin: de man van staal' },
+      persoon: {
+        naam: 'Joseph Stalin',
+        afbeelding: CHARACTER_IMAGES['joseph-stalin'],
+        verhaalId: 'joseph-stalin',
+        kaart: {
+          rol: { en: 'Soviet leader, 1878-1953', nl: 'Sovjetleider, 1878-1953' },
+          tekst: { en: 'Joseph Stalin was a Georgian-born revolutionary who ruled the Soviet Union as a dictator for about thirty years. Millions of people died in the famines, purges and labour camps of his rule.', nl: 'Jozef Stalin was een in Georgië geboren revolutionair die de Sovjet-Unie ongeveer dertig jaar als dictator regeerde. Miljoenen mensen kwamen om in de hongersnoden, zuiveringen en werkkampen van zijn bewind.' },
+        },
+      },
+      blokken: [
+        { type: 'tekst', inhoud: { en: 'Stalin was born Ioseb Jughashvili in 1878 in Gori, in Georgia, then part of the Russian empire. His mother wanted him to be a priest and sent him to a seminary, but he was expelled and turned to revolution. He took the name Stalin, from the Russian word for steel, and helped the Bolsheviks with strikes, propaganda and robberies. He was arrested and sent to Siberia several times.', nl: 'Stalin werd in 1878 geboren als Ioseb Dzjoegasjvili in Gori, in Georgië, toen nog onderdeel van het Russische keizerrijk. Zijn moeder wilde dat hij priester werd en stuurde hem naar een seminarie, maar hij werd weggestuurd en koos voor de revolutie. Hij nam de naam Stalin aan, van het Russische woord voor staal, en hielp de bolsjewieken met stakingen, propaganda en overvallen. Hij werd meerdere keren gearresteerd en naar Siberië gestuurd.' } },
+        { type: 'tekst', inhoud: { en: 'After the civil war he looked like a grey administrator, but in 1922 he became general secretary of the party, a post that let him appoint officials all over the country. Lenin, ill after strokes, came to fear him and wrote that he was too rude and should be removed. The warning was kept from the Soviet public until 1956. After Lenin\'s death in 1924 Stalin first allied himself with some rivals against Leon Trotsky, then turned on his allies one by one. Trotsky was expelled in 1929 and killed in Mexico in 1940 by one of Stalin\'s agents.', nl: 'Na de burgeroorlog leek hij een grijze bureaucraat, maar in 1922 werd hij secretaris-generaal van de partij, een functie waarmee hij overal in het land functionarissen kon benoemen. Lenin, ziek na beroertes, ging hem vrezen en schreef dat hij te grof was en moest worden vervangen. De waarschuwing bleef tot 1956 verborgen voor de Sovjetbevolking. Na Lenins dood in 1924 verbond Stalin zich eerst met enkele rivalen tegen Leon Trotski, en keerde zich daarna een voor een tegen zijn bondgenoten. Trotski werd in 1929 het land uitgezet en in 1940 in Mexico gedood door een agent van Stalin.' } },
+        { type: 'tekst', inhoud: { en: 'By 1929 Stalin was the undisputed leader. He forced peasants into collective farms and the grain he took helped to cause the great famine of 1932 and 1933, which killed millions, in Ukraine alone around four million. In the Great Terror of 1937 and 1938 about 700,000 people were shot after sham trials or none at all, and far more were sent to the Gulag labour camps. Stalin died in March 1953.', nl: 'In 1929 was Stalin de onbetwiste leider. Hij dwong boeren in collectieve landbouwbedrijven en het graan dat hij innam droeg bij aan de grote hongersnood van 1932 en 1933, die miljoenen mensen doodde, alleen al in Oekraïne ongeveer vier miljoen. In de Grote Terreur van 1937 en 1938 werden ongeveer 700.000 mensen na een schijnproces of zonder proces doodgeschoten, en veel meer werden naar de werkkampen van de Goelag gestuurd. Stalin stierf in maart 1953.' } },
       ],
     },
   ],

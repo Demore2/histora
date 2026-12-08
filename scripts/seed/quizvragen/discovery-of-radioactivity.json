@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did Henri Becquerel find in 1896?",
+      "options": [
+        "Uranium salt made a new metal",
+        "X-rays come from sunlight",
+        "Uranium gives off rays by itself, without sunlight",
+        "Pitchblende is lighter than lead"
+      ],
+      "explanation": "Plates in a drawer were fogged by uranium, so the rays needed no sunlight.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat ontdekte Henri Becquerel in 1896?",
+          "options": [
+            "Uraniumzout maakte een nieuw metaal",
+            "Röntgenstralen komen van zonlicht",
+            "Uranium zendt uit zichzelf stralen uit, zonder zonlicht",
+            "Pekblende is lichter dan lood"
+          ],
+          "explanation": "Platen in een la werden door uranium beslagen, dus de stralen hadden geen zonlicht nodig."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What name did Marie Curie give to the phenomenon of the rays?",
+      "options": [
+        "Radioactivity",
+        "Fission",
+        "Polonium",
+        "X-radiation"
+      ],
+      "explanation": "She called it radioactivity and saw it as a property of the atom itself.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke naam gaf Marie Curie aan het verschijnsel van de stralen?",
+          "options": [
+            "Radioactiviteit",
+            "Kernsplijting",
+            "Polonium",
+            "Röntgenstraling"
+          ],
+          "explanation": "Ze noemde het radioactiviteit en zag het als een eigenschap van het atoom zelf."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "After which country did Marie Curie name the element polonium?",
+      "options": [
+        "France",
+        "Poland",
+        "Portugal",
+        "Prussia"
+      ],
+      "explanation": "She named it after her native Poland, then divided between three empires.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Naar welk land noemde Marie Curie het element polonium?",
+          "options": [
+            "Frankrijk",
+            "Polen",
+            "Portugal",
+            "Pruisen"
+          ],
+          "explanation": "Ze noemde het naar haar vaderland Polen, dat toen over drie keizerrijken was verdeeld."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How was the Nobel Prize in Physics of 1903 divided?",
+      "options": [
+        "Marie Curie received all of it",
+        "Pierre and Marie Curie received all of it",
+        "Becquerel received all of it",
+        "Half for Becquerel, half shared by Pierre and Marie Curie"
+      ],
+      "explanation": "Becquerel got one half, and Pierre and Marie Curie shared the other half.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe werd de Nobelprijs voor Natuurkunde van 1903 verdeeld?",
+          "options": [
+            "Marie Curie kreeg alles",
+            "Pierre en Marie Curie kregen alles",
+            "Becquerel kreeg alles",
+            "De ene helft voor Becquerel, de andere helft gedeeld door Pierre en Marie Curie"
+          ],
+          "explanation": "Becquerel kreeg de ene helft, en Pierre en Marie Curie deelden de andere helft."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "In which field did Marie Curie win a second Nobel Prize, alone, in 1911?",
+      "options": [
+        "Physics",
+        "Medicine",
+        "Chemistry",
+        "Peace"
+      ],
+      "explanation": "The 1911 prize in Chemistry honoured her discovery of polonium and radium.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "In welk vak won Marie Curie in 1911 alleen een tweede Nobelprijs?",
+          "options": [
+            "Natuurkunde",
+            "Geneeskunde",
+            "Scheikunde",
+            "Vrede"
+          ],
+          "explanation": "De prijs voor Scheikunde van 1911 was voor haar ontdekking van polonium en radium."
+        }
+      }
+    }
+  ]
+}

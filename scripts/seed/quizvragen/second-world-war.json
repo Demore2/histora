@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What happened at Dunkirk in May and June 1940?",
+      "options": [
+        "More than 330,000 soldiers were evacuated by sea",
+        "The Allies won a great land battle",
+        "Germany invaded Britain",
+        "France surrendered on the beach"
+      ],
+      "explanation": "Warships and small civilian boats carried the trapped army home to England.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in mei en juni 1940 bij Duinkerke?",
+          "options": [
+            "Meer dan 330.000 soldaten werden over zee geëvacueerd",
+            "De geallieerden wonnen een grote landslag",
+            "Duitsland viel Groot-Brittannië binnen",
+            "Frankrijk gaf zich over op het strand"
+          ],
+          "explanation": "Oorlogsschepen en kleine burgerboten brachten het ingesloten leger naar Engeland."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Which two things helped Britain win the Battle of Britain?",
+      "options": [
+        "Tanks and submarines",
+        "Gas and artillery",
+        "Radar stations and fighters such as the Spitfire",
+        "A large army and a long coastline"
+      ],
+      "explanation": "A chain of radar stations and fighter planes held off the German air force.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke twee dingen hielpen Groot-Brittannië de Slag om Engeland te winnen?",
+          "options": [
+            "Tanks en onderzeeërs",
+            "Gas en artillerie",
+            "Radarstations en jachtvliegtuigen zoals de Spitfire",
+            "Een groot leger en een lange kust"
+          ],
+          "explanation": "Een keten van radarstations en jachtvliegtuigen hield de Duitse luchtmacht tegen."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What happened to the German Sixth Army at Stalingrad?",
+      "options": [
+        "It captured the city",
+        "It was surrounded and surrendered in February 1943",
+        "It retreated to Berlin",
+        "It was sent to France"
+      ],
+      "explanation": "The Red Army surrounded it in November 1942, and the last men gave up on 2 February 1943.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er met het Duitse Zesde Leger bij Stalingrad?",
+          "options": [
+            "Het veroverde de stad",
+            "Het werd omsingeld en gaf zich in februari 1943 over",
+            "Het trok zich terug naar Berlijn",
+            "Het werd naar Frankrijk gestuurd"
+          ],
+          "explanation": "Het Rode Leger omsingelde het in november 1942, en de laatste mannen gaven zich op 2 februari 1943 over."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "About how many Jews were murdered in the Holocaust?",
+      "options": [
+        "About 600,000",
+        "About two million",
+        "About twenty million",
+        "About six million"
+      ],
+      "explanation": "Nazi Germany and its helpers murdered about six million Jews, roughly two out of three in Europe.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel Joden werden in de Holocaust vermoord?",
+          "options": [
+            "Ongeveer 600.000",
+            "Ongeveer twee miljoen",
+            "Ongeveer twintig miljoen",
+            "Ongeveer zes miljoen"
+          ],
+          "explanation": "Nazi-Duitsland en zijn handlangers vermoordden ongeveer zes miljoen Joden, ruwweg twee op de drie in Europa."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Which event in December 1941 brought the United States into the war?",
+      "options": [
+        "The Japanese attack on Pearl Harbor",
+        "The fall of Paris",
+        "The siege of Leningrad",
+        "The Battle of Midway"
+      ],
+      "explanation": "Japanese aircraft attacked the American fleet at Pearl Harbor on 7 December 1941.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Welke gebeurtenis bracht de Verenigde Staten in december 1941 in de oorlog?",
+          "options": [
+            "De Japanse aanval op Pearl Harbor",
+            "De val van Parijs",
+            "Het beleg van Leningrad",
+            "De Slag om Midway"
+          ],
+          "explanation": "Japanse vliegtuigen vielen de Amerikaanse vloot bij Pearl Harbor aan op 7 december 1941."
+        }
+      }
+    }
+  ]
+}

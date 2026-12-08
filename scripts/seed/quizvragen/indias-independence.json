@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What happened at Amritsar on 13 April 1919?",
+      "options": [
+        "Gandhi began the Salt March",
+        "British troops fired on an unarmed crowd in a walled garden",
+        "India became independent",
+        "The railways were opened"
+      ],
+      "explanation": "General Dyer ordered his soldiers to fire at the Jallianwala Bagh. The official toll was 379 dead.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er op 13 april 1919 in Amritsar?",
+          "options": [
+            "Gandhi begon de Zoutmars",
+            "Britse troepen schoten op een ongewapende menigte in een ommuurde tuin",
+            "India werd onafhankelijk",
+            "De spoorwegen werden geopend"
+          ],
+          "explanation": "Generaal Dyer beval zijn soldaten te schieten in de Jallianwala Bagh. Het officiële aantal doden was 379."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did Gandhi choose salt for his 1930 protest?",
+      "options": [
+        "It was taxed and under a British monopoly",
+        "It was the only food in India",
+        "It was sold only in Britain",
+        "It was used to make weapons"
+      ],
+      "explanation": "Indians were not allowed to make their own salt, even though every family needed it.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom koos Gandhi in 1930 zout voor zijn protest?",
+          "options": [
+            "Het werd belast en viel onder een Brits monopolie",
+            "Het was het enige voedsel in India",
+            "Het werd alleen in Groot-Brittannië verkocht",
+            "Het werd gebruikt om wapens te maken"
+          ],
+          "explanation": "Indiërs mochten geen eigen zout maken, hoewel elk gezin het nodig had."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did Gandhi call for in August 1942?",
+      "options": [
+        "A war against Japan",
+        "Talks in London",
+        "That Britain leave India",
+        "A new constitution"
+      ],
+      "explanation": "His \"do or die\" call came at Bombay, and the whole Congress leadership was arrested the next morning.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waartoe riep Gandhi in augustus 1942 op?",
+          "options": [
+            "Een oorlog tegen Japan",
+            "Gesprekken in Londen",
+            "Dat Groot-Brittannië India zou verlaten",
+            "Een nieuwe grondwet"
+          ],
+          "explanation": "Zijn \"doen of sterven\" werd in Bombay uitgesproken, en de hele leiding van het Congres werd de volgende ochtend gearresteerd."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Who drew the borders of India and Pakistan, and in about how much time?",
+      "options": [
+        "Gandhi, in a year",
+        "Nehru, in a month",
+        "Jinnah, in a week",
+        "Cyril Radcliffe, in about five weeks"
+      ],
+      "explanation": "Radcliffe was a British lawyer who had never been to India.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie trok de grenzen van India en Pakistan, en in ongeveer hoeveel tijd?",
+          "options": [
+            "Gandhi, in een jaar",
+            "Nehru, in een maand",
+            "Jinnah, in een week",
+            "Cyril Radcliffe, in ongeveer vijf weken"
+          ],
+          "explanation": "Radcliffe was een Britse jurist die nog nooit in India was geweest."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What happened on 26 January 1950?",
+      "options": [
+        "Gandhi was killed",
+        "India's constitution took effect and it became a republic",
+        "The first war over Kashmir began",
+        "The British left India"
+      ],
+      "explanation": "B. R. Ambedkar played a major part in shaping the constitution.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er op 26 januari 1950?",
+          "options": [
+            "Gandhi werd vermoord",
+            "De Indiase grondwet trad in werking en India werd een republiek",
+            "De eerste oorlog om Kasjmir begon",
+            "De Britten verlieten India"
+          ],
+          "explanation": "B. R. Ambedkar speelde een grote rol bij het vormgeven van de grondwet."
+        }
+      }
+    }
+  ]
+}

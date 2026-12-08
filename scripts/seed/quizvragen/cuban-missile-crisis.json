@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What was the Bay of Pigs?",
+      "options": [
+        "A failed invasion of Cuba by CIA-trained exiles in 1961",
+        "A Soviet submarine base",
+        "A naval blockade",
+        "A meeting of Kennedy and Khrushchev"
+      ],
+      "explanation": "Castro's forces beat the invaders in three days, and he asked the Soviet Union for protection.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Varkensbaai?",
+          "options": [
+            "Een mislukte invasie van Cuba door door de CIA getrainde ballingen in 1961",
+            "Een Sovjetonderzeebootbasis",
+            "Een zeeblokkade",
+            "Een ontmoeting van Kennedy en Chroesjtsjov"
+          ],
+          "explanation": "De troepen van Castro versloegen de indringers in drie dagen, en hij vroeg de Sovjet-Unie om bescherming."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How did the United States discover the missiles in Cuba?",
+      "options": [
+        "A Cuban defector told them",
+        "A newspaper reported it",
+        "A radio message was decoded",
+        "A U-2 spy plane took photographs"
+      ],
+      "explanation": "The photographs of 14 October were studied the next day, and Kennedy saw them on 16 October.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe ontdekten de Verenigde Staten de raketten op Cuba?",
+          "options": [
+            "Een Cubaanse overloper vertelde het hun",
+            "Een krant meldde het",
+            "Een radiobericht werd ontcijferd",
+            "Een U-2 spionagevliegtuig maakte foto's"
+          ],
+          "explanation": "De foto's van 14 oktober werden de volgende dag bestudeerd, en Kennedy zag ze op 16 oktober."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did Robert Kennedy secretly promise the Soviet ambassador on 27 October?",
+      "options": [
+        "That the US would attack Cuba",
+        "That the US would not invade Cuba, and that its missiles in Turkey would be removed later",
+        "That the Soviet Union could keep its missiles",
+        "That Castro would be replaced"
+      ],
+      "explanation": "The Turkish part of the deal was kept secret for years.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat beloofde Robert Kennedy op 27 oktober in het geheim aan de Sovjetambassadeur?",
+          "options": [
+            "Dat de VS Cuba zouden aanvallen",
+            "Dat de VS Cuba niet zouden binnenvallen, en dat de raketten in Turkije later zouden worden weggehaald",
+            "Dat de Sovjet-Unie haar raketten mocht houden",
+            "Dat Castro zou worden vervangen"
+          ],
+          "explanation": "Het Turkse deel van de afspraak bleef jarenlang geheim."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What was special about the Soviet submarine B-59?",
+      "options": [
+        "It was the largest submarine in the world",
+        "It had been sunk by the Americans",
+        "It carried a nuclear torpedo that the Americans did not know about",
+        "It carried the Soviet leader"
+      ],
+      "explanation": "Accounts say the officer Vasily Arkhipov refused to agree to fire it, though historians debate the details.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was bijzonder aan de Sovjetonderzeeër B-59?",
+          "options": [
+            "Het was de grootste onderzeeër ter wereld",
+            "Ze was door de Amerikanen tot zinken gebracht",
+            "Ze had een kerntorpedo aan boord waarvan de Amerikanen niets wisten",
+            "Ze vervoerde de Sovjetleider"
+          ],
+          "explanation": "Volgens verhalen weigerde officier Vasili Archipov in te stemmen met het afvuren ervan, al bespreken historici de details."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did Washington and Moscow set up in 1963 after the crisis?",
+      "options": [
+        "A direct message line, the hotline",
+        "A joint army",
+        "A shared space station",
+        "A common currency"
+      ],
+      "explanation": "They also signed a treaty banning nuclear tests in the atmosphere, in space and under water.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat richtten Washington en Moskou in 1963 na de crisis in?",
+          "options": [
+            "Een directe berichtenlijn, de hotline",
+            "Een gezamenlijk leger",
+            "Een gedeeld ruimtestation",
+            "Een gezamenlijke munt"
+          ],
+          "explanation": "Ze ondertekenden ook een verdrag dat kernproeven in de atmosfeer, in de ruimte en onder water verbood."
+        }
+      }
+    }
+  ]
+}

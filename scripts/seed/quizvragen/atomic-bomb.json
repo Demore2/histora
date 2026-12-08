@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Who worked out that the uranium atom had split in two?",
+      "options": [
+        "Hahn and Strassmann on their own",
+        "Lise Meitner and Otto Frisch",
+        "Einstein and Roosevelt",
+        "Fermi and Oppenheimer"
+      ],
+      "explanation": "Meitner and her nephew Frisch explained the barium that Hahn found, and Frisch named it fission.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wie ontdekte dat het uraniumatoom in tweeën was gespleten?",
+          "options": [
+            "Hahn en Strassmann zelf",
+            "Lise Meitner en Otto Frisch",
+            "Einstein en Roosevelt",
+            "Fermi en Oppenheimer"
+          ],
+          "explanation": "Meitner en haar neef Frisch verklaarden het barium dat Hahn vond, en Frisch noemde het kernsplijting."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Enrico Fermi's team achieve in Chicago on 2 December 1942?",
+      "options": [
+        "The first nuclear test",
+        "A reactor that exploded",
+        "The first controlled chain reaction",
+        "A new element"
+      ],
+      "explanation": "Their pile of graphite and uranium ran for about half an hour before it was shut down.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat bereikte het team van Enrico Fermi op 2 december 1942 in Chicago?",
+          "options": [
+            "De eerste kernproef",
+            "Een reactor die explodeerde",
+            "De eerste beheersbare kettingreactie",
+            "Een nieuw element"
+          ],
+          "explanation": "Hun stapel grafiet en uranium draaide ongeveer een half uur voordat hij werd uitgeschakeld."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What was the Trinity test?",
+      "options": [
+        "The first test of a nuclear weapon, in New Mexico in July 1945",
+        "The bombing of Hiroshima",
+        "A meeting at Potsdam",
+        "Fermi's first reactor"
+      ],
+      "explanation": "The plutonium bomb was set off on a tower in the desert on 16 July 1945.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was de Trinity-proef?",
+          "options": [
+            "De eerste test van een kernwapen, in New Mexico in juli 1945",
+            "Het bombardement op Hiroshima",
+            "Een bijeenkomst in Potsdam",
+            "Fermi's eerste reactor"
+          ],
+          "explanation": "De plutoniumbom werd op 16 juli 1945 op een toren in de woestijn tot ontploffing gebracht."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What are the survivors of the bombings called in Japan?",
+      "options": [
+        "Issei",
+        "Hibakusha",
+        "Nisei",
+        "Sansei"
+      ],
+      "explanation": "Hibakusha means \"people affected by the bomb\". Many were shunned for years.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe heten de overlevenden van de bombardementen in Japan?",
+          "options": [
+            "Issei",
+            "Hibakusha",
+            "Nisei",
+            "Sansei"
+          ],
+          "explanation": "Hibakusha betekent \"mensen die door de bom zijn getroffen\". Velen werden jarenlang gemeden."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What do supporters of the bombings argue?",
+      "options": [
+        "That Japan had already surrendered",
+        "That the bombs were never needed",
+        "That they shortened the war and spared the cost of an invasion",
+        "That they were a mistake in the target"
+      ],
+      "explanation": "Critics argue Japan was close to defeat, and that other options were not tried. Both views are held by scholars.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat stellen voorstanders van de bombardementen?",
+          "options": [
+            "Dat Japan zich al had overgegeven",
+            "Dat de bommen nooit nodig waren",
+            "Dat ze de oorlog bekortten en de kosten van een invasie bespaarden",
+            "Dat het doelwit per ongeluk was gekozen"
+          ],
+          "explanation": "Critici zeggen dat Japan bijna verslagen was en dat andere opties niet werden geprobeerd. Beide opvattingen leven onder wetenschappers."
+        }
+      }
+    }
+  ]
+}

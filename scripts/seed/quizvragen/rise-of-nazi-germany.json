@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What happened to German money in 1923?",
+      "options": [
+        "It was replaced by gold coins",
+        "It became almost worthless as prices soared",
+        "It gained value against the dollar",
+        "It was shared with France"
+      ],
+      "explanation": "Hyperinflation made savings worthless and a loaf of bread cost hundreds of billions of marks.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in 1923 met het Duitse geld?",
+          "options": [
+            "Het werd vervangen door gouden munten",
+            "Het werd bijna waardeloos doordat de prijzen omhoogschoten",
+            "Het won aan waarde ten opzichte van de dollar",
+            "Het werd gedeeld met Frankrijk"
+          ],
+          "explanation": "Door hyperinflatie werd spaargeld waardeloos en kostte een brood miljarden mark."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What did Hitler do in prison after the failed Munich putsch?",
+      "options": [
+        "He dictated the book Mein Kampf",
+        "He wrote the constitution",
+        "He fled abroad",
+        "He joined the army again"
+      ],
+      "explanation": "In Landsberg he dictated Mein Kampf, which set out his hatred of Jews and his plans.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed Hitler in de gevangenis na de mislukte staatsgreep in München?",
+          "options": [
+            "Hij dicteerde het boek Mein Kampf",
+            "Hij schreef de grondwet",
+            "Hij vluchtte naar het buitenland",
+            "Hij ging weer in het leger"
+          ],
+          "explanation": "In Landsberg dicteerde hij Mein Kampf, waarin zijn haat tegen Joden en zijn plannen stonden."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What share of the vote did the Nazis win in the free election of July 1932?",
+      "options": [
+        "More than 60 percent",
+        "A little over half",
+        "About 2.6 percent",
+        "About 37 percent, not a majority"
+      ],
+      "explanation": "With 37.3 percent they were the largest party, but never won a majority in a free election.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Welk deel van de stemmen haalden de nazi's bij de vrije verkiezingen van juli 1932?",
+          "options": [
+            "Meer dan 60 procent",
+            "Iets meer dan de helft",
+            "Ongeveer 2,6 procent",
+            "Ongeveer 37 procent, geen meerderheid"
+          ],
+          "explanation": "Met 37,3 procent waren ze de grootste partij, maar ze haalden nooit een meerderheid in een vrije verkiezing."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "How did Hitler become chancellor in January 1933?",
+      "options": [
+        "He won a majority in an election",
+        "He took power in a coup",
+        "President Hindenburg appointed him",
+        "Parliament elected him"
+      ],
+      "explanation": "Hindenburg named him chancellor at the head of a coalition, after conservatives thought they could control him.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe werd Hitler in januari 1933 kanselier?",
+          "options": [
+            "Hij won een meerderheid bij verkiezingen",
+            "Hij greep de macht met een staatsgreep",
+            "President Hindenburg benoemde hem",
+            "Het parlement koos hem"
+          ],
+          "explanation": "Hindenburg benoemde hem tot kanselier aan het hoofd van een coalitie, nadat conservatieven dachten hem in de hand te kunnen houden."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What led Britain and France to declare war on Germany in September 1939?",
+      "options": [
+        "The occupation of Austria",
+        "The German invasion of Poland",
+        "The Munich Agreement",
+        "The burning of the Reichstag"
+      ],
+      "explanation": "After German troops entered Poland on 1 September, Britain and France declared war two days later.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waardoor verklaarden Groot-Brittannië en Frankrijk in september 1939 de oorlog aan Duitsland?",
+          "options": [
+            "De bezetting van Oostenrijk",
+            "De Duitse inval in Polen",
+            "Het Verdrag van München",
+            "De brand in de Rijksdag"
+          ],
+          "explanation": "Nadat Duitse troepen op 1 september Polen binnenvielen, verklaarden Groot-Brittannië en Frankrijk twee dagen later de oorlog."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "What did the Supreme Court rule in Brown v. Board of Education in 1954?",
+      "options": [
+        "Buses must be segregated",
+        "Black citizens must pass a test to vote",
+        "Schools were to stay as they were",
+        "Separate public schools for Black and white children were unconstitutional"
+      ],
+      "explanation": "Many southern states ignored the ruling, and white resistance grew.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat oordeelde het Hooggerechtshof in 1954 in Brown tegen de Onderwijsraad?",
+          "options": [
+            "Bussen moesten gescheiden blijven",
+            "Zwarte burgers moesten een toets halen om te stemmen",
+            "Scholen bleven zoals ze waren",
+            "Aparte openbare scholen voor zwarte en witte kinderen waren ongrondwettelijk"
+          ],
+          "explanation": "Veel zuidelijke staten negeerden de uitspraak en het blanke verzet groeide."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "How long did the Montgomery bus boycott last?",
+      "options": [
+        "Three days",
+        "Two months",
+        "381 days",
+        "Ten years"
+      ],
+      "explanation": "Thousands walked or shared cars from December 1955 until buses were desegregated in December 1956.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe lang duurde de busboycot van Montgomery?",
+          "options": [
+            "Drie dagen",
+            "Twee maanden",
+            "381 dagen",
+            "Tien jaar"
+          ],
+          "explanation": "Duizenden mensen liepen of deelden auto's van december 1955 tot de bussen in december 1956 werden gedesegregeerd."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "What did four students do in Greensboro on 1 February 1960?",
+      "options": [
+        "They marched to Washington",
+        "They sat down at a whites-only lunch counter and stayed",
+        "They boarded a bus",
+        "They enrolled at a white school"
+      ],
+      "explanation": "Their sit-in spread to dozens of cities within weeks.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deden vier studenten op 1 februari 1960 in Greensboro?",
+          "options": [
+            "Ze marcheerden naar Washington",
+            "Ze gingen aan een lunchbalie voor blanken zitten en bleven zitten",
+            "Ze stapten in een bus",
+            "Ze schreven zich in op een witte school"
+          ],
+          "explanation": "Hun sit-in verspreidde zich binnen enkele weken naar tientallen steden."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "About how many people took part in the March on Washington in August 1963?",
+      "options": [
+        "A quarter of a million",
+        "Two thousand",
+        "About ten thousand",
+        "Five million"
+      ],
+      "explanation": "A. Philip Randolph and Bayard Rustin organised it, and King gave his \"I Have a Dream\" speech.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Ongeveer hoeveel mensen namen in augustus 1963 deel aan de Mars op Washington?",
+          "options": [
+            "Een kwart miljoen",
+            "Tweeduizend",
+            "Ongeveer tienduizend",
+            "Vijf miljoen"
+          ],
+          "explanation": "A. Philip Randolph en Bayard Rustin organiseerden hem, en King hield zijn toespraak \"I Have a Dream\"."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What did the Voting Rights Act of 1965 do?",
+      "options": [
+        "It ended slavery",
+        "It desegregated schools",
+        "It created a national holiday",
+        "It banned the tests that kept Black citizens from voting"
+      ],
+      "explanation": "Federal officials could also oversee registration, and Black voter registration rose sharply.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat deed de Voting Rights Act van 1965?",
+          "options": [
+            "Ze schafte de slavernij af",
+            "Ze desegregeerde scholen",
+            "Ze creëerde een nationale feestdag",
+            "Ze verbood de toetsen die zwarte burgers van het stemmen weerhielden"
+          ],
+          "explanation": "Federale ambtenaren konden ook toezicht houden op de registratie, en de registratie van zwarte kiezers steeg sterk."
+        }
+      }
+    }
+  ]
+}
