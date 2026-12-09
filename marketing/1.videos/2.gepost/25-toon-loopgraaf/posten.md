@@ -49,3 +49,9 @@ Brits, winter 1914-15; officier controleert dagelijks de voeten, sokken wisselen
 - Instagram: omgezet met omslag.png, nieuw queue-id 37c82fa9-15a2-46e4-93ef-e91d23b0da23 (9 dec 17:00, zelfde caption + eerste reactie). Oud f9dc682f geannuleerd.
 - YouTube: omslag.png als thumbnail op 0LfC5SqQcR8 gezet (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
 - TikTok: opnieuw gepland met omslag.png als eigen cover, 9 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.
+
+## Status 9 dec 17:05 (Wouter): LIVE + reacties vastgezet
+- Instagram: live (queue 37c82fa9), eerste reactie (debatvraag) stond er al en was vastgezet (pin-icoon bevestigd).
+- YouTube: live (https://youtube.com/shorts/0LfC5SqQcR8), debatvraag geplaatst als @gethistora en vastgezet ("Vastgezet door @gethistora").
+- TikTok: live (9 dec 17:00, 16 views), vraag staat in de caption.
+- Map verplaatst naar 2.gepost.
