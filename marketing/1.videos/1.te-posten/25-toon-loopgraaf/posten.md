@@ -3,10 +3,12 @@
 Eén video voor Instagram én YouTube Shorts: `loopgraaf.mp4` (9:16, max 58 s, stem + muziek zitten erin, geen nummer toevoegen). Geen omslag, geen varianten. Uploadkopieën: `ig-upload.mp4` (Instagram, <= ~36 MB) en `yt-upload.mp4` (YouTube, < 10 MB), zelfde video.
 App-verhaal: How the First World War Began, hoofdstuk 4 "The Trenches". Script, shotlijst en feitencheck: `script.md`.
 
-## Status (8 dec, Wouter)
-- YouTube: gepland, 9 dec 2026 17:00 (Europe/Amsterdam, openbaar), titel nu "Why Soldiers Rubbed Each Other's Feet", alleen Engels, geen vertalingen. https://youtube.com/shorts/4nzqZQyR1_s. Vastgezette reactie pas als live.
-- TikTok: gepland, 9 dec 17:00 (GMT+1 Amsterdam), iedereen, geen omslag/geluid toegevoegd. Nieuwe caption "Why Soldiers Rubbed Each Other's Feet in the trenches of World War 1..." (oude post verwijderd en opnieuw ingepland, 8 dec).
-- Instagram: stond al in de wachtrij (niet aangeraakt).
+## Status (9 dec, Wouter)
+- 9 dec: omgewisseld naar machineversie (0.machine-proef), oude bestanden in werk/oud.
+- YouTube: nieuwe versie gepland, 9 dec 2026 17:00 (Europe/Amsterdam, openbaar), zelfde titel/beschrijving, alleen Engels, geen vertalingen. https://youtube.com/shorts/0LfC5SqQcR8 (id 0LfC5SqQcR8). Oude 4nzqZQyR1_s verwijderd. Vastgezette reactie pas als live.
+- TikTok: nieuwe versie (yt-upload.mp4) gepland, 9 dec 17:00 (GMT+1 Amsterdam), zelfde caption. Oude geplande post verwijderd.
+- Instagram: nieuwe normale reel in wachtrij, queue-id f9dc682f-6374-4174-a3b0-ef621a5301fa, 9 dec 17:00, met eerste reactie. Oude db45cb56-1291-4873-ac88-13160158b7eb geannuleerd.
+- Eerdere status (8 dec): oude YT 4nzqZQyR1_s, IG db45cb56.
 
 ## Instagram
 **Caption:**

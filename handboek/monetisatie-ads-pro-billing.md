@@ -42,6 +42,9 @@ Pro sees none of the three.
   against Google's published list now and then). `app.config.js` only strips `@react-native-firebase/*`
   on iOS, never the ads plugin; Firebase stays off on iOS (no `GoogleService-Info.plist`).
   The iOS AdMob app needs verification (App Store Marketing URL + app-ads.txt) before ads fill.
+  Marketing URL `https://demore2.github.io/` is live since 1.5.4 (9 Dec 2026); app-ads.txt lives at
+  `https://demore2.github.io/app-ads.txt` (root of the host, not in `docs/`). AdMob re-check clicked
+  9 Dec; AdMob in Chrome needs `?authuser=1` (authuser 0 is another Google account → signup page).
 - **1.4.3: banners also on Profiel (under the character collection) and at the bottom of the Shop**,
   and a **rewarded ad on Explore** ("Watch an ad for +1 life", only in the no-lives panel, only when
   one is preloaded — `beloondKlaar` in `advertentie-store`). **Still no banner on the trivia screen**

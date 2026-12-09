@@ -9,6 +9,7 @@
     "timing": "node scripts/timing.mjs",
     "music": "node scripts/music.mjs",
     "render": "node scripts/render.mjs",
+    "toon": "node scripts/toon.mjs",
     "typecheck": "tsc --noEmit",
     "vo:kokoro": "node scripts/kokoro.mjs"
   },

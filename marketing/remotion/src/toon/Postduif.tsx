@@ -5,12 +5,19 @@ import type { Pose } from './poppetje';
 import { DIK, lin, veer, zacht } from './SchepenProef';
 import { Duif, ZwermDuif, type DuifPose } from './duif';
 import * as D from './postduifTeken';
-import timing from './postduif-timing.json';
+import timing from './postduif-v2-timing.json';
 import { Bord, BOL, CIL, doek, DOOS, KEGEL, PAAL, Pop, Toneel, Vorm, type Plek, type V3 } from './wereld';
 
 /** Toon-short "Why Paris Put Pigeons in Balloons" (app: German Unification, hoofdstuk 4). Parijs 1870: gasballonnen, Pruisen met pickelhaube, Fransen met kepi. */
 type Zin = { begin: number; eind: number; woorden: { w: string; a: number }[] };
-const Z = timing as Zin[];
+export const Z: Zin[] = [...(timing as Zin[])];
+/** De toon-machine levert de woordtijden van de echte stem (v1-tekst); zet ze in dezelfde vorm als de v2-timing waar de scenes op rekenen. */
+export const zetZinnen = (zt: { begin: number; eind: number; woorden: { w: string; a: number }[] }[]) => {
+  const v = (i: number, skip = 0) => zt[i].woorden.slice(skip);
+  const rij = [v(0, 2), v(1), v(2), v(3), v(4), v(5), v(6), v(7, 5), v(9, 4), [zt[10].woorden[0], ...v(10, 5)], v(11), v(12), v(13), v(13), v(14)];
+  Z.length = 0;
+  rij.forEach((w) => Z.push({ begin: w[0].a, eind: w.at(-1)!.a, woorden: w }));
+};
 const fr = (s: number) => Math.round(s * 30);
 /** begin (frame) van woord n in zin i */
 export const T = (i: number, n = 0) => Math.max(0, fr(Z[i].woorden[n].a) - 1);
@@ -68,7 +75,7 @@ const raamTex = () =>
       }
   });
 type Geb = { x: number; z: number; b: number; h: number; d: number; y?: number };
-const Gebouwen = ({ lijst }: { lijst: Geb[] }) => {
+export const Gebouwen = ({ lijst }: { lijst: Geb[] }) => {
   const raam = useMemo(raamTex, []);
   const { muur, dak, pijp } = useMemo(
     () => ({
@@ -86,10 +93,10 @@ const Gebouwen = ({ lijst }: { lijst: Geb[] }) => {
     </>
   );
 };
-const rij = (xs: number[], z: number, h0: number, b = 4.2, d = 3): Geb[] => xs.map((x, i) => ({ x, z, b, h: h0 + (i % 3) * 0.9, d }));
-const PLEIN_GEB: Geb[] = [...rij([-17, -12.6, -8.2, -3.8, 0.6, 5, 9.4, 13.8, 18.2], -13, 6), ...rij([-9.5, -9.5, -9.5].map((x) => x), -8, 5.5).map((g, i) => ({ ...g, z: -8 + i * 4.2, b: 3.4, d: 4 })), ...[0, 1, 2].map((i): Geb => ({ x: 9.5, z: -8 + i * 4.2, b: 3.4, h: 6 + (i % 2) * 0.8, d: 4 }))];
-const MINI_GEB: Geb[] = Array.from({ length: 22 }, (_, i): Geb => ({ x: (random(`mx${i}`) - 0.5) * 8, z: (random(`mz${i}`) - 0.5) * 6, b: 1.2 + random(`mb${i}`) * 0.6, h: 1.0 + random(`mh${i}`) * 0.7, d: 1.1 }));
-const SMALL_GEB: Geb[] = Array.from({ length: 14 }, (_, i): Geb => ({ x: -16 + i * 2.6, z: -2.4 - (i % 3) * 1.6, b: 1.8, h: 1.6 + (i % 4) * 0.4, d: 1.5 }));
+export const rij = (xs: number[], z: number, h0: number, b = 4.2, d = 3): Geb[] => xs.map((x, i) => ({ x, z, b, h: h0 + (i % 3) * 0.9, d }));
+export const PLEIN_GEB: Geb[] = [...rij([-17, -12.6, -8.2, -3.8, 0.6, 5, 9.4, 13.8, 18.2], -13, 6), ...rij([-9.5, -9.5, -9.5].map((x) => x), -8, 5.5).map((g, i) => ({ ...g, z: -8 + i * 4.2, b: 3.4, d: 4 })), ...[0, 1, 2].map((i): Geb => ({ x: 9.5, z: -8 + i * 4.2, b: 3.4, h: 6 + (i % 2) * 0.8, d: 4 }))];
+export const MINI_GEB: Geb[] = Array.from({ length: 22 }, (_, i): Geb => ({ x: (random(`mx${i}`) - 0.5) * 8, z: (random(`mz${i}`) - 0.5) * 6, b: 1.2 + random(`mb${i}`) * 0.6, h: 1.0 + random(`mh${i}`) * 0.7, d: 1.1 }));
+export const SMALL_GEB: Geb[] = Array.from({ length: 14 }, (_, i): Geb => ({ x: -16 + i * 2.6, z: -2.4 - (i % 3) * 1.6, b: 1.8, h: 1.6 + (i % 4) * 0.4, d: 1.5 }));
 
 const stenen = () =>
   doek(
@@ -108,9 +115,9 @@ const stenen = () =>
     },
     [26, 26],
   );
-const Grond = ({ kleur = '#fff', map, y = -0.1, maat = 140 }: { kleur?: string; map?: THREE.Texture; y?: number; maat?: number }) => <Vorm geo={DOOS} kleur={kleur} map={map} pos={[0, y, -20]} schaal={[maat, 0.2, maat]} dikte={0} />;
+export const Grond = ({ kleur = '#fff', map, y = -0.1, maat = 140 }: { kleur?: string; map?: THREE.Texture; y?: number; maat?: number }) => <Vorm geo={DOOS} kleur={kleur} map={map} pos={[0, y, -20]} schaal={[maat, 0.2, maat]} dikte={0} />;
 
-const Plein = () => {
+export const Plein = () => {
   const map = useMemo(stenen, []);
   const lantaarns = useMemo<Plek[]>(() => [-4.5, 4.5, -4.5, 4.5].map((x, i) => ({ p: [x, 1.7, -2 - (i > 1 ? 5 : 0)], s: [0.07, 3.4, 0.07], k: '#2F3340' })), []);
   return (
@@ -163,7 +170,7 @@ const touwPlekken = (): Plek[] => {
 };
 const TOUWEN = touwPlekken();
 /** Gasballon met net, mand en zandzakken (geen brander, geen vuur). Mand-vloer op pos. */
-const Ballon = ({ pos, s = 1, v = 0, zakken = true, leeg = 0 }: { pos: V3; s?: number; v?: number; zakken?: boolean; leeg?: number }) => {
+export const Ballon = ({ pos, s = 1, v = 0, zakken = true, leeg = 0 }: { pos: V3; s?: number; v?: number; zakken?: boolean; leeg?: number }) => {
   const tex = useMemo(() => ballonTex(v), [v]);
   return (
     <group position={pos} scale={s}>
@@ -182,9 +189,9 @@ const Ballon = ({ pos, s = 1, v = 0, zakken = true, leeg = 0 }: { pos: V3; s?: n
   );
 };
 /** Basis voor een figuur in de mand van een ballon op pos (wereldcoördinaten). */
-const inMand = (pos: V3, dx = 0, dz = -0.05): V3 => [pos[0] + dx, pos[1] + 0.14, pos[2] + dz];
+export const inMand = (pos: V3, dx = 0, dz = -0.05): V3 => [pos[0] + dx, pos[1] + 0.14, pos[2] + dz];
 
-const Zaal = ({ b = 9, d = 8, h = 4.6, vloer = '#9B6F42', muur = '#D9B98A', plafond = true, children }: { b?: number; d?: number; h?: number; vloer?: string; muur?: string; plafond?: boolean; children?: ReactNode }) => (
+export const Zaal = ({ b = 9, d = 8, h = 4.6, vloer = '#9B6F42', muur = '#D9B98A', plafond = true, children }: { b?: number; d?: number; h?: number; vloer?: string; muur?: string; plafond?: boolean; children?: ReactNode }) => (
   <>
     <Vorm geo={DOOS} kleur={vloer} pos={[0, -0.1, 1 - d / 2]} schaal={[b, 0.2, d]} dikte={0} />
     <Vorm geo={DOOS} kleur={muur} pos={[0, h / 2, 1 - d]} schaal={[b, h, 0.2]} dikte={0} />
@@ -250,12 +257,12 @@ const Stijgen = () => {
   );
 };
 /** 3: de kooi, vol duiven; de held staart recht in de camera. */
-const KooiShot = () => {
+const KooiShot = ({ slot }: { slot?: boolean }) => {
   const f = useCurrentFrame();
   return (
-    <Sc cam={{ c: [[0.2, 0.95, 4.0], [0.0, 0.9, 3.0]], k: [[0, 0.8, 0], [0, 0.8, 0]], fov: [40, 40] }} z={0}>
+    <Sc cam={slot ? { c: [[0.0, 0.9, 3.0], [0.25, 0.95, 4.2]], k: [[0, 0.8, 0], [0, 0.8, 0]], fov: [40, 40] } : { c: [[0.2, 0.95, 4.0], [0.0, 0.9, 3.0]], k: [[0, 0.8, 0], [0, 0.8, 0]], fov: [40, 40] }} z={0}>
       <Bord naam="pd-kooi" w={420} hp={360} f={D.tekenKooi} pos={[0, 0.05, 0.3]} h={2.0} rol={sw(f, 50, 0.02)} />
-      <Duif pose={{ kijk: [0, 0], lid: 0.4, brauw: 1 }} pos={[-0.12, 0.42, 0.05]} h={1.15} />
+      <Duif pose={{ kijk: [0, 0], lid: 0.4, brauw: 1, koker: slot }} pos={[-0.12, 0.42, 0.05]} h={1.15} />
       <ZwermDuif f={f} pos={[-0.78, 0.36, 0.0]} h={0.95} fase={0.3} soort="grijs" />
       <ZwermDuif f={f} pos={[0.82, 0.36, 0.0]} h={0.95} fase={0.7} soort="bruin" spiegel />
       <ZwermDuif f={f} pos={[-0.3, 0.9, -0.1]} h={0.85} fase={0.5} soort="wit" />
@@ -296,6 +303,7 @@ const Omsingeld = () => {
         {[0, 1, 2, 3, 4].map((i) => <Bord key={i} naam="pd-vlam" w={200} hp={260} f={D.tekenVlam} pos={[Math.cos(i * 1.3) * 6, 0.1, Math.sin(i * 1.3) * 5 - 1]} h={0.55 + sw(f + i * 5, 9, 0.06)} />)}
       </Sc>
       <Tint kleur="#C9D6E6" o={0.45} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', fontFamily: DIK, fontSize: 130, lineHeight: 1, color: '#FFD044', WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `rotate(-3deg) scale(${0.6 + veer(f, 3) * 0.4})` }}>PARIS, 1870</div>
     </>
   );
 };
@@ -460,14 +468,14 @@ const Nacht = () => {
     </>
   );
 };
-const Spar = ({ x, z, s = 1 }: { x: number; z: number; s?: number }) => (
+export const Spar = ({ x, z, s = 1 }: { x: number; z: number; s?: number }) => (
   <>
     <Vorm geo={PAAL(0.12, 0.6)} kleur="#6B4A2B" pos={[x, 0.3, z]} dikte={0.02} />
     {[0, 1, 2].map((i) => <Vorm key={i} geo={KEGEL} kleur="#2F7D4B" pos={[x, 0.9 + i * 0.75 * s, z]} schaal={[(1.2 - i * 0.3) * s, 1.1 * s, (1.2 - i * 0.3) * s]} dikte={0.03} />)}
     <Vorm geo={KEGEL} kleur="#F4F8FC" pos={[x, 2.45 * s, z]} schaal={[0.45 * s, 0.5 * s, 0.45 * s]} dikte={0.02} />
   </>
 );
-const Sneeuwland = ({ children, f = 0 }: { children?: ReactNode; f?: number }) => (
+export const Sneeuwland = ({ children, f = 0 }: { children?: ReactNode; f?: number }) => (
   <>
     <Grond kleur="#F2F6FB" />
     {[-14, -6, 4, 14].map((x, i) => <Vorm key={i} geo={KEGEL} kleur={i % 2 ? '#8FA3BF' : '#7E94B2'} pos={[x, 4 + (i % 2) * 1.2, -18 - (i % 3) * 3]} schaal={[10, 9 + (i % 2) * 2.4, 8]} dikte={0.04} />)}
@@ -516,7 +524,7 @@ const NietNoorwegen = () => {
 const EenRichting = () => {
   const f = useCurrentFrame(), n = useN();
   const bx = lin(f, 0, n, -2.4, 2.2), b: V3 = [bx, 2.0 + sw(f, 50, 0.1), -1.0];
-  const bord = T(7, 5) - T(7, 0);
+  const bord = 14;
   return (
     <>
       <Sc cam={{ c: [[-1.8, 2.0, 8.0], [0.9, 2.0, 8.0]], k: [[-1.4, 1.8, 0], [1.1, 1.9, 0]], fov: [44, 44] }} avond>
@@ -555,7 +563,7 @@ const Zolder = () => {
 /** 18: de fotograaf fotografeert grote vellen brieven en verkleint ze tot een piepklein filmpje. */
 const Lab = () => {
   const f = useCurrentFrame();
-  const flits = T(9, 6) - T(9, 0) + 3;
+  const flits = T(8, 2) - T(8, 0) + 3;
   const krimp = glad((f - flits) / 16);
   const push = glad((f - flits - 6) / 40);
   const ox = 0.55;
@@ -590,7 +598,7 @@ const Lab = () => {
 /** 19: film oprollen, aan de STAARTVEER binden, loslaten; camera volgt omhoog. */
 const Binden = () => {
   const f = useCurrentFrame();
-  const rol = T(10, 1) - T(10, 0), bind = T(10, 8) - T(10, 0), los = T(10, 11) - T(10, 0);
+  const rol = 0, bind = T(9, 6) - T(9, 0), los = T(9, 7) - T(9, 0);
   const koker = f > bind - 4;
   const t = glad((f - los) / 26);
   const dp: V3 = [0.55 + t * 1.6, 0.62 + t * 2.6, 0.5];
@@ -609,7 +617,7 @@ const Binden = () => {
 /** 20: het podium: één truc. */
 const Podium = () => {
   const f = useCurrentFrame(), n = useN();
-  const ta = T(11, 8) - T(11, 0);
+  const ta = T(10, 8) - T(10, 0);
   return (
     <>
       <Sc cam={{ c: [[0, 1.4, 6.0], [0, 1.5, 4.6]], k: [[0, 1.3, 0], [0, 1.4, 0]], fov: [42, 42] }} avond mist={[60, 200]}>
@@ -666,7 +674,7 @@ const Aankomst = () => {
   const f = useCurrentFrame();
   const a = [8, 24, 40, 56];
   const duivenH = a.map((t, i) => ({ i, q: glad((f - t) / 14), x: lin(f, t, t + 14, 2.4, -0.8 + i * 0.55), y: lin(f, t, t + 14, 2.6, 0.5), vlieg: f >= t && f < t + 14, xe: -0.8 + i * 0.55 }));
-  const start = T(12, 9) - T(12, 4), eind = T(12, 12) - T(12, 4) + 6;
+  const start = T(11, 9) - T(11, 4), eind = T(11, 12) - T(11, 4) + 6;
   const getal = Math.round(lin(f, start, eind, 0, 100000) / 100) * 100;
   return (
     <>
@@ -735,14 +743,14 @@ const Einde = () => {
 
 // ---------- montage ----------
 const SHOTS: [ReactNode, number][] = [
-  [<Open key="1" />, 0], [<Stijgen key="2" />, T(0, 2)], [<KooiShot key="3" />, T(0, 10)],
+  [<Open key="1" />, 0], [<Stijgen key="2" />, T(0, 3)], [<KooiShot key="3" />, T(0, 8)],
   [<DuifStaar key="4" />, T(1, 0)], [<Omsingeld key="5" />, T(2, 0)], [<Knip key="6" />, T(2, 7)],
   [<Dierentuin key="7" />, T(3, 0)], [<NietLekker key="8" />, T(3, 8)],
   [<Omhoog key="9" />, T(4, 0)], [<Zakken key="10" />, T(4, 6)], [<Vijand key="11" />, T(4, 13)],
   [<Roer key="12" />, T(5, 0)], [<Nacht key="13" />, T(6, 0)], [<Noorwegen key="14" />, T(6, 6)], [<NietNoorwegen key="15" />, T(6, 10)],
-  [<EenRichting key="16" />, T(7, 0)], [<Zolder key="17" />, T(8, 0)], [<Lab key="18" />, T(9, 0)], [<Binden key="19" />, T(10, 0)],
-  [<Podium key="20" />, T(11, 0)], [<Vlucht key="21" />, T(11, 9)], [<Storm key="22" />, T(12, 0)], [<Aankomst key="23" />, T(12, 4)],
-  [<Post key="24" />, T(13, 0)], [<Einde key="25" />, T(14, 0)],
+  [<EenRichting key="16" />, T(7, 0)], [<Lab key="18" />, T(8, 0)], [<Binden key="19" />, T(9, 0)],
+  [<Podium key="20" />, T(10, 0)], [<Vlucht key="21" />, T(10, 9)], [<Storm key="22" />, T(11, 0)], [<Aankomst key="23" />, T(11, 4)],
+  [<Post key="24" />, T(12, 0)], [<KooiShot key="24b" slot />, T(12, 0) + 74], [<Einde key="25" />, T(14, 0)],
 ];
 
 const e = (n: string) => `toon/eleven/${n}.wav`, t = (n: string) => `toon/sfx-${n}.wav`, w = (n: string) => `watals-sfx/${n}.wav`;
@@ -751,8 +759,8 @@ const s = (sec: number) => fr(sec);
 const SFX: [string, number, number][] = [
   // 1-3 plein, mand, kooi
   [e('touw'), 4, 0.4], [e('plank'), 6, 0.3], [e('kooi'), 10, 0.5], [e('koer'), 14, 0.35],
-  [e('touw'), T(0, 2) + 4, 0.45], [e('gas'), T(0, 2) + 12, 0.4], [w('menigte'), T(0, 2), 0.3], [w('whoosh'), T(0, 2) + 30, 0.3],
-  [e('kooi'), T(0, 10) + 1, 0.5], [e('koer'), T(0, 10) + 6, 0.5],
+  [e('touw'), T(0, 3) + 4, 0.45], [e('gas'), T(0, 3) + 10, 0.4], [w('menigte'), T(0, 3), 0.3], [w('whoosh'), T(0, 8) - 8, 0.3],
+  [e('kooi'), T(0, 8) + 1, 0.5], [e('koer'), T(0, 8) + 6, 0.5],
   // grap 1: stilte, staren, dan een vleugel
   [e('koer'), T(1, 0) + 3, 0.4], [e('vleugel'), T(1, 6), 0.6], [e('klap'), T(1, 6) + 8, 0.4],
   // omsingeld, knip
@@ -774,25 +782,25 @@ const SFX: [string, number, number][] = [
   // grap 3: bijna stilte, alleen wind en een knipoog
   [w('wind'), T(6, 10) + 2, 0.25], [e('knipper'), T(6, 10) + 26, 0.3],
   // brieven en eenrichting
-  [e('rooster'), T(7, 0) + 3, 0.45], [e('rooster'), T(7, 0) + 20, 0.4], [w('whoosh'), T(7, 5) - 4, 0.3], [e('snuif'), T(7, 5) + 10, 0.3],
-  // zolder
-  [e('koer'), T(8, 0) + 3, 0.5], [e('kooi'), T(8, 0) + 12, 0.5], [e('vleugel'), T(8, 0) + 36, 0.35], [e('koer'), T(8, 6), 0.5], [e('klap'), T(8, 6) + 8, 0.3],
-  [w('whoosh'), T(6, 0) - 2, 0.3], [e('popop'), T(12, 4) + 1, 0.4], [e('klap'), T(12, 4) + 2, 0.35],
+  [e('rooster'), T(7, 0) + 3, 0.45], [e('rooster'), T(7, 0) + 12, 0.4], [w('whoosh'), T(7, 0) + 2, 0.3], [e('snuif'), T(7, 0) + 22, 0.3],
+  [w('whoosh'), T(6, 0) - 2, 0.3], [e('popop'), T(11, 4) + 1, 0.4], [e('klap'), T(11, 4) + 2, 0.35],
   // lab
-  [e('kaart'), T(9, 0) + 6, 0.3], [e('flits'), T(9, 6) + 3, 0.6], [e('tel'), T(9, 6) + 12, 0.4], [e('knipper'), T(9, 6) + 34, 0.3],
+  [e('kaart'), T(8, 0) + 6, 0.3], [e('flits'), T(8, 2) + 3, 0.6], [e('tel'), T(8, 2) + 12, 0.4], [e('knipper'), T(8, 2) + 34, 0.3],
   // film, binden, loslaten
-  [t('papier'), T(10, 1), 0.4], [e('pakket'), T(10, 5), 0.5], [e('knipper'), T(10, 8), 0.4], [e('vleugel'), T(10, 11), 0.7], [e('klap'), T(10, 11) + 8, 0.4], [w('whoosh'), T(10, 11) + 8, 0.3],
+  [t('papier'), T(9, 0) + 1, 0.4], [e('pakket'), T(9, 1), 0.5], [e('knipper'), T(9, 6), 0.4], [e('vleugel'), T(9, 7), 0.7], [e('klap'), T(9, 7) + 8, 0.4], [w('whoosh'), T(9, 7) + 8, 0.3],
   // podium, truc
-  [t('trom'), T(11, 0) + 2, 0.5], [e('popop'), T(11, 8), 0.5], [e('vleugel'), T(11, 8) + 2, 0.5], [w('glans'), T(11, 8) + 3, 0.35],
+  [t('trom'), T(10, 0) + 2, 0.5], [e('popop'), T(10, 8), 0.5], [e('vleugel'), T(10, 8) + 2, 0.5], [w('glans'), T(10, 8) + 3, 0.35],
   // vlucht naar huis
-  [w('wind'), T(11, 9), 0.35], ...[0, 1, 2, 3, 4, 5].map((i): [string, number, number] => [e('klap'), T(11, 9) + 4 + i * 14, 0.3]), [e('koer'), T(11, 13), 0.4],
+  [w('wind'), T(10, 9), 0.35], ...[0, 1, 2, 3, 4, 5].map((i): [string, number, number] => [e('klap'), T(10, 9) + 4 + i * 14, 0.3]), [e('koer'), T(10, 13), 0.4],
   // storm
-  [w('wind'), T(12, 0), 0.7], [e('vleugel'), T(12, 0) + 4, 0.3], [e('klap'), T(12, 0) + 24, 0.25],
+  [w('wind'), T(11, 0), 0.7], [e('vleugel'), T(11, 0) + 4, 0.3], [e('klap'), T(11, 0) + 24, 0.25],
   // aankomst en teller
-  ...[22, 38, 54, 70].map((d): [string, number, number] => [e('klap'), T(12, 4) + d, 0.4]), [e('bel'), T(12, 4) + 24, 0.5], [e('bel'), T(12, 4) + 64, 0.45], [e('koer'), T(12, 4) + 30, 0.4],
-  [e('tel'), T(12, 9), 0.5], [e('tel'), T(12, 11), 0.4], [e('bel'), T(12, 12) + 6, 0.4],
+  ...[22, 38, 54, 70].map((d): [string, number, number] => [e('klap'), T(11, 4) + d, 0.4]), [e('bel'), T(11, 4) + 24, 0.5], [e('bel'), T(11, 4) + 64, 0.45], [e('koer'), T(11, 4) + 30, 0.4],
+  [e('tel'), T(11, 9), 0.5], [e('tel'), T(11, 11), 0.4], [e('bel'), T(11, 12) + 6, 0.4],
   // ballonnen = post, duif = antwoord
-  [w('wind'), T(13, 0), 0.3], [e('gas'), T(13, 0) + 5, 0.35], [e('touw'), T(13, 0) + 14, 0.3], [e('koer'), T(13, 5) + 2, 0.6], [e('klap'), T(13, 5) + 12, 0.3],
+  [w('wind'), T(12, 0), 0.3], [e('gas'), T(12, 0) + 5, 0.35], [e('touw'), T(12, 0) + 14, 0.3], [e('koer'), T(12, 5) + 2, 0.6], [e('klap'), T(12, 5) + 12, 0.3],
+  // kooi-slot: de kooi uit de opening, nu met een kokertje
+  [e('kooi'), T(12, 0) + 76, 0.4], [e('koer'), T(12, 0) + 82, 0.5],
   // slot
   [e('koer'), T(14, 0) + 3, 0.5], [e('popop'), T(14, 0) + 12, 0.4], [e('klok'), T(14, 0) + 6, 0.3],
 ];
@@ -803,10 +811,10 @@ const MUZIEK: [string, number, number, number, number][] = [
   ['lg-zorg', T(2, 0), T(3, 7), 0, 0.3],
   ['ballon', T(4, 0), T(6, 9) + 8, 0, 0.3],
   ['lg-komisch', T(7, 0), T(8, 0), s(3), 0.26],
-  ['schepen', T(8, 0), T(10, 0), s(10), 0.22],
-  ['ballon', T(10, 0), T(12, 0), s(6), 0.28],
-  ['treur', T(12, 0) - 4, T(12, 4) - 3, 0, 0.3],
-  ['finale', T(12, 4), POSTDUIF_DUUR, 0, 0.32],
+  ['schepen', T(8, 0), T(9, 0), s(10), 0.22],
+  ['ballon', T(9, 0), T(11, 0), s(6), 0.28],
+  ['treur', T(11, 0) - 4, T(11, 4) - 3, 0, 0.3],
+  ['finale', T(11, 4), POSTDUIF_DUUR, 0, 0.32],
 ];
 
 const ACCENT = /^(pigeons?|balloons?|paris|norway|zoo|delicious|film|home|history|enemy|letters|messages?|mail|reply|fly|hundreds?|thousands?|hungry|up|night|steer|trick|german)/i;
@@ -840,3 +848,6 @@ export const Postduif = () => (
     {SFX.map(([n, a, v], i) => <Sequence key={i} from={a} durationInFrames={90}><Audio src={staticFile(n)} volume={v} /></Sequence>)}
   </AbsoluteFill>
 );
+
+/** Scenes voor de toon-machine (setting type v1). */
+export const SCENES: Record<string, (p: any) => ReactNode> = { Open, Stijgen, KooiShot, DuifStaar, Omsingeld, Knip, Dierentuin, NietLekker, Omhoog, Zakken, Vijand, Roer, Nacht, Noorwegen, NietNoorwegen, EenRichting, Zolder, Lab, Binden, Podium, Vlucht, Storm, Aankomst, Post, Einde };

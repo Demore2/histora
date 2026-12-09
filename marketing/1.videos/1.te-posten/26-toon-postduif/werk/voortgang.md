@@ -15,3 +15,5 @@
 - [x] 5 beeldfixes (open, kepi/cilinder/pickel, zoo, platpet, lab) in code; stills ronde 1
 - [x] stills ronde 2 goedgekeurd; volledige render gestart
 - [x] RENDER KLAAR: 5 beeldfixes, master -14,3 LUFS, freeze 0, uploads+overzicht vernieuwd, tsc+lint schoon
+- [x] 9 dec v2 RUW: postduif-v2-ruw.mp4 (51,0 s, 1529 fr, freeze 0, -14,4 LUFS), overzicht-v2.png, tekst-v2.txt. Stem geknipt in postduif-v2-stem.wav (v2.py, geen nieuwe opname behalve vraag.mp3, 26 credits). Code Postduif.tsx leest postduif-v2-timing.json. Opnieuw gerenderd: frames 0-89, 154-212, 759-984, 1337-1425 (rest = oude frames uit ruw.mp4, assembleer-v2.py).
+- [ ] afwerken (wacht op go Dave): postduif-v2.mp4, ig-upload-v2.mp4, yt-upload-v2.mp4 (<10 MB), posten.md bijwerken (tijdcodes grappen: 0:03,7 / 0:11,9 / 0:23,6 minus ~1,5 s)

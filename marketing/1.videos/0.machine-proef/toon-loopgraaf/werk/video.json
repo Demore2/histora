@@ -1,0 +1,365 @@
+{
+  "naam": "loopgraaf-machine",
+  "titel": "How to survive a trench",
+  "stem": {
+    "model": "eleven_v4",
+    "tempo": 1.13,
+    "maxpauze": 0.17,
+    "zinpauze": 0.15,
+    "importeer": {
+      "mp3": "G:/History App/marketing/1.videos/1.te-posten/25-toon-loopgraaf/werk/stem.mp3",
+      "json": "G:/History App/marketing/1.videos/1.te-posten/25-toon-loopgraaf/werk/stem.json"
+    }
+  },
+  "accent": "^(boots|trench|foot|numb|swollen|sick|thousands|hospital|strange|socks?|wet|whale|friend|really|works|knit|front|mud|dry|letter|never|history|full|cold|hundred|switzerland|rule)",
+  "zinnen": [
+    { "id": "z1", "tekst": "[shocked] You're in a trench in 1915, and the officer yells, \"Boots off!\"" },
+    { "id": "z2", "tekst": "[deadpan] It's not a joke. Every day, an officer checks every foot in the trench." },
+    { "id": "z3", "tekst": "[serious] The trenches run about seven hundred kilometres, from the sea to Switzerland, and in winter they fill with cold water." },
+    { "id": "z4", "tekst": "[worried] Stand in it for days, and your feet turn numb, swollen, and sick. They call it trench foot." },
+    { "id": "z5", "tekst": "[deadpan] Wet socks, tight boots, nowhere to get warm. That's all it takes." },
+    { "id": "z6", "tekst": "[serious] In the first winter, thousands of British soldiers are sent to hospital with it." },
+    { "id": "z7", "tekst": "[excited] So the army invents some very strange rules." },
+    { "id": "z8", "tekst": "[excited] Rule one: change your socks, at least twice a day!" },
+    { "id": "z9", "tekst": "[deadpan] You carry three pairs. All of them are wet." },
+    { "id": "z10", "tekst": "[mischievously] Rule two: rub your feet with whale oil. [deadpan] It smells exactly like you imagine." },
+    { "id": "z11", "tekst": "[excited] Rule three: find a friend. You rub his feet, and he rubs yours." },
+    { "id": "z12", "tekst": "[deadpan] Yes, really.", "pauzeVoor": 0.55 },
+    { "id": "z13", "tekst": "[friendly] And slowly, it works.", "pauzeVoor": 0.3 },
+    { "id": "z14", "tekst": "[friendly] Back home, grandmothers and schoolchildren knit socks and post them to the front." },
+    { "id": "z15", "tekst": "[serious] In a war of mud, a dry pair of socks is a letter from someone you'll never meet." },
+    { "id": "z16", "tekst": "[friendly] Comment HISTORY, and I'll send you the full story.", "pauzeVoor": 0.3 }
+  ],
+  "staart": 1.2,
+  "controle": {
+    "hookObject": "een laars die uit moet, met een officier die 'Boots off!' schreeuwt (zin 1, shot s01)",
+    "eindSlaatTerug": "laatste shot: twee soldaten met droge sokken op de kist, het antwoord op de laars uit shot 1"
+  },
+  "posten": {
+    "app": "How the First World War Began, hoofdstuk 4 'The Trenches'.",
+    "feiten": [
+      "Brits, winter 1914-15; officieren controleren dagelijks de voeten, sokken wisselen, walvisolie, voeten wrijven bij een maat (buddy system), drie paar sokken (Spartacus Educational).",
+      "Oma's en schoolkinderen breien sokken voor het front. Soldaten dragen de zachte pet (Brodie-helm pas vanaf eind 1915/1916).",
+      "De loopgraven liepen ruim 700 km van de zee naar Zwitserland. 'Slowly, it works': meldingen daalden, geen getal genoemd."
+    ],
+    "slagingskans": "Proef van de machine: dezelfde inhoud als 25-toon-loopgraaf (live 9 dec), alleen opnieuw opgebouwd uit de bibliotheek. Slagingskans zie posten.md van 25."
+  },
+  "shots": [
+    {
+      "id": "s01", "muziek": "komisch",
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [1.4, 1.45, 4.6], "kijk": [0, 1, 0], "fov": 42 } },
+      "cast": [
+        { "wie": "soldaat", "pos": [0.1, 0.6], "h": 2.3, "actie": { "naam": "toon", "mond": "oh", "per": 8, "amp": 50 }, "pose": { "voet": "sok", "ogen": 1.15, "brauw": 0.9, "prop": "laars", "zweet": true } },
+        { "wie": "officier", "pos": { "van": [-0.35, -11], "naar": [-0.35, -3] }, "h": 2.3, "actie": { "naam": "loopt", "mond": "recht", "brauw": -1 } }
+      ],
+      "sfx": [ { "naam": "laars", "t": 0.33, "vol": 0.55 }, { "naam": "plank", "t": 0.87, "vol": 0.35 }, { "naam": "plank", "t": 1.87, "vol": 0.35 }, { "naam": "popop", "woord": "z1.10", "vol": 0.45 } ]
+    },
+    {
+      "id": "s02", "start": { "zin": "z1", "woord": 6 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [-0.7, 0.8, 3.4], "kijk": [0, 1.55, 0], "fov": 46 } },
+      "cast": [
+        { "wie": "officier", "pos": [0, 0.4], "h": 2.8, "actie": "brul" },
+        { "wie": "soldaat", "pos": [0.45, -3.2], "h": 2.2, "actie": "schrik", "pose": { "voet": "sok" } }
+      ],
+      "sfx": [ { "naam": "os", "t": 0.1, "vol": 0.4 }, { "naam": "laars", "woord": "z2.0", "t": 0.03, "vol": 0.55 } ]
+    },
+    {
+      "id": "s03", "start": { "zin": "z2", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.9, 0.7, 3.4], "kijk": [0, 0.7, 0], "fov": 46 } },
+      "cast": [ { "wie": "soldaat", "pos": [0.1, 0], "h": 2.6, "actie": "lach", "pose": { "voet": "sok", "ogen": 0.5, "brauw": 0.5, "stap": 1.4 } } ],
+      "props": [
+        { "type": "laars", "pos": [-0.3, 0.06, 1.0], "h": 0.55, "rol": -0.6 },
+        { "type": "laars", "pos": [0.25, 0.06, 1.4], "h": 0.55, "rol": 0.4 },
+        { "type": "damp", "pos": [-0.3, 0.2, 1.0], "h": 0.3, "anim": "stijg", "herhaal": 3, "sterkte": 1.0 }
+      ],
+      "sfx": [ { "naam": "klodder", "t": 0.67, "vol": 0.4 }, { "naam": "plank", "t": 1.3, "vol": 0.3 }, { "naam": "knipper", "t": 1.6, "vol": 0.4 } ]
+    },
+    {
+      "id": "s04", "start": { "zin": "z3", "woord": 0 }, "muziek": "zorg",
+      "setting": {
+        "type": "vlak", "achtergrond": "#EAD9A8",
+        "items": [ { "type": "kaart", "a": "NORTH SEA", "b": "SWITZERLAND", "label": "700 KM", "route": { "van": 0, "naar": 1, "t0": 0.1, "t1": 3.2 }, "zoom": { "van": 1, "naar": 1.5, "t0": 1.6, "t1": 3.0 }, "midden": { "van": [540, 960], "naar": [780, 1440], "t0": 1.6, "t1": 3.0 } } ]
+      },
+      "sfx": [ { "naam": "kaart", "t": 0.05, "vol": 0.4 }, { "naam": "krabbel", "t": 0.3, "vol": 0.5 }, { "naam": "krabbel", "t": 0.9, "vol": 0.5 }, { "naam": "krabbel", "t": 1.5, "vol": 0.5 }, { "naam": "w:whoosh", "t": 1.55, "vol": 0.3 }, { "naam": "meeuw", "woord": "z3.8", "vol": 0.3 }, { "naam": "vlag", "woord": "z3.11", "vol": 0.4 } ]
+    },
+    {
+      "id": "s05", "start": { "zin": "z3", "woord": 12 },
+      "setting": { "type": "greppel", "water": { "van": 0.02, "naar": 0.62, "t0": 0.13 } },
+      "camera": { "van": { "pos": [0.8, 1.7, 8.6], "kijk": [0, 0.7, 0], "fov": 46 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0.6], "h": 2.2, "actie": "bezorgd" }, { "wie": "maat", "pos": [-0.9, 2.2], "h": 2.2, "actie": "bezorgd" } ],
+      "props": [
+        { "type": "laars", "pos": { "van": [-0.8, -0.03, 1.8], "naar": [-0.8, 0.5, 1.8], "t0": 0.13 }, "h": 0.5, "anim": "zweef", "sterkte": 0.03 },
+        { "type": "laars", "pos": { "van": [0.7, -0.03, 1.2], "naar": [0.7, 0.5, 1.2], "t0": 0.13 }, "h": 0.5, "rol": 0.4, "anim": "zweef", "sterkte": 0.03 },
+        { "type": "druppel", "pos": [-1.0, 2.2, 0.5], "h": 0.25, "anim": "val", "herhaal": 3, "sterkte": 2.0 },
+        { "type": "druppel", "pos": [1.0, 2.2, 0.5], "h": 0.25, "anim": "val", "herhaal": 3, "sterkte": 2.0 }
+      ],
+      "sfx": [ { "naam": "plons", "t": 0.27, "vol": 0.3 }, { "naam": "druppel", "t": 0.93, "vol": 0.4 }, { "naam": "plons", "t": 1.5, "vol": 0.3 } ]
+    },
+    {
+      "id": "s06", "start": { "zin": "z4", "woord": 0 },
+      "setting": { "type": "greppel", "water": 0.5 },
+      "camera": { "van": { "pos": [0.5, 0.45, 3.4], "kijk": [0, 1, 0], "fov": 46 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0.2], "h": 2.4, "actie": "somber", "fasen": [ { "vanafOp": "z4.7", "pose": { "voet": "bleek" } } ] } ],
+      "overlay": [
+        { "type": "badge", "tekst": "DAY 1", "van": 0, "tot": 0.5 },
+        { "type": "badge", "tekst": "DAY 2", "van": 0.5, "tot": 1.0 },
+        { "type": "badge", "tekst": "DAY 3", "van": 1.0 },
+        { "type": "tint", "kleur": "#9FB8E8", "o": { "van": 0, "naar": 0.55, "t0": 1.1, "t1": 2.0 } },
+        { "type": "sneeuw", "n": 24, "snel": 3, "van": 1.1 }
+      ],
+      "sfx": [ { "naam": "popop", "t": 0, "vol": 0.3 }, { "naam": "druppel", "t": 0.33, "vol": 0.4 }, { "naam": "popop", "t": 0.5, "vol": 0.3 }, { "naam": "popop", "t": 1.0, "vol": 0.3 }, { "naam": "knipper", "woord": "z4.7", "t": 0.7, "vol": 0.4 } ]
+    },
+    {
+      "id": "s07", "start": { "zin": "z4", "woord": 10 },
+      "setting": {
+        "type": "vlak", "achtergrond": "#4A3A2C",
+        "items": [
+          { "type": "voet", "pos": [540, 1020], "schaal": 1.1, "kleur": "#A9C2E4", "zwel": { "van": 0, "naar": 1 }, "hoek": -3, "wiebel": 3 },
+          { "type": "stempel", "tekst": "TRENCH FOOT", "pos": [540, 760], "vanOp": "z4.13" }
+        ]
+      },
+      "sfx": [ { "naam": "opblaas", "t": 0.1, "vol": 0.55 }, { "naam": "opblaas", "t": 0.8, "vol": 0.5 }, { "naam": "t:hout", "woord": "z4.13", "t": 0.1, "vol": 0.7, "klap": true }, { "naam": "w:inslag", "woord": "z4.13", "t": 0.1, "vol": 0.35 } ]
+    },
+    {
+      "id": "s08", "start": { "zin": "z5", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.9, 1.0, 3.8], "kijk": [0, 1, 0], "fov": 46 } },
+      "cast": [ { "wie": "soldaat", "pos": [-0.3, 0], "h": 2.4, "actie": "rilt" } ],
+      "props": [
+        { "type": "sok", "kleur": "#9A9784", "pos": { "van": [-0.9, 3.2, 0.3], "naar": [-0.9, 0.12, 0.3], "t0": 0.1, "t1": 0.4 }, "h": 0.7, "rol": 0.4 },
+        { "type": "doos", "kleur": "#4C4C54", "pos": [0.75, 0.3, 0.2], "schaal": [0.6, 0.6, 0.6] },
+        { "type": "vlam", "pos": [0.75, 0.55, 0.2], "h": { "van": 0.8, "naar": 0.04, "t0": 0.5, "t1": 3.0 } },
+        { "type": "wolk", "kleur": "#6B6573", "kleur2": "#8C8794", "pos": [0.75, 0.9, 0.2], "h": { "van": 0.4, "naar": 1.0, "t0": 0.5, "t1": 3.0 }, "anim": "stijg", "sterkte": 0.8 }
+      ],
+      "overlay": [ { "type": "tint", "kleur": "#8CA4C8", "o": 0.35 } ],
+      "sfx": [ { "naam": "natsok", "t": 0.4, "vol": 0.7 }, { "naam": "knipper", "t": 1.0, "vol": 0.35 }, { "naam": "knipper", "t": 1.6, "vol": 0.35 }, { "naam": "poef", "t": 2.3, "vol": 0.4 } ]
+    },
+    {
+      "id": "s09", "start": { "zin": "z6", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0, 1.25, 7.2], "kijk": [0, 0.95, -2], "fov": 46 } },
+      "cast": [
+        { "wie": "extra", "i": 0, "pos": { "van": [-0.45, -26], "naar": [-0.45, -6] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" },
+        { "wie": "extra", "i": 1, "pos": { "van": [0.45, -22.4], "naar": [0.45, -2.4] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" },
+        { "wie": "extra", "i": 2, "pos": { "van": [-0.45, -18.8], "naar": [-0.45, 1.2] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" },
+        { "wie": "extra", "i": 3, "pos": { "van": [0.45, -15.2], "naar": [0.45, 4.8] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" },
+        { "wie": "extra", "i": 4, "pos": { "van": [-0.45, -11.6], "naar": [-0.45, 8.4] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" },
+        { "wie": "extra", "i": 5, "pos": { "van": [0.45, -8], "naar": [0.45, 12] }, "h": 2.1, "fijn": 1.2, "actie": "strompel" }
+      ],
+      "overlay": [ { "type": "tint", "kleur": "#B7C4D8", "o": 0.45 }, { "type": "sneeuw", "n": 70, "snel": 6 } ],
+      "sfx": [ { "naam": "plank", "t": 0.13, "vol": 0.25 }, { "naam": "plank", "woord": "z6.4", "t": 0, "vol": 0.4 }, { "naam": "plank", "woord": "z6.4", "t": 0.47, "vol": 0.4 }, { "naam": "plank", "woord": "z6.4", "t": 0.93, "vol": 0.4 }, { "naam": "plank", "woord": "z6.4", "t": 1.4, "vol": 0.4 } ]
+    },
+    {
+      "id": "s10", "start": { "zin": "z6", "woord": 10 },
+      "setting": { "type": "kamer", "kleur": "#E6EDF0" },
+      "camera": { "van": { "pos": [0, 1.5, 4.8], "kijk": [0, 1, 0], "fov": 46 } },
+      "cast": [
+        { "wie": "patient", "i": 0, "pos": [-0.85, 0.5, -0.8], "h": 2.2, "actie": { "naam": "toon", "per": 16, "amp": 30 }, "pose": { "ogen": 0.7 } },
+        { "wie": "patient", "i": 1, "pos": [0.85, 0.5, -0.8], "h": 2.2, "actie": { "naam": "toon", "per": 14, "amp": 30 }, "pose": { "ogen": 0.7 } },
+        { "wie": "zuster", "pos": { "van": [3.0, 1.6], "naar": [-3.0, 1.6] }, "h": 2.4, "actie": "loopt" }
+      ],
+      "props": [
+        { "type": "kruis", "pos": [0, 2.5, -3.0], "h": 1.4 },
+        { "type": "doos", "kleur": "#F4F8FA", "pos": [-0.85, 0.25, 0], "schaal": [1.6, 0.5, 2.0] },
+        { "type": "doos", "kleur": "#F4F8FA", "pos": [0.85, 0.25, 0], "schaal": [1.6, 0.5, 2.0] },
+        { "type": "doos", "kleur": "#B8352F", "pos": [-0.85, 0.52, 0.3], "schaal": [1.62, 0.05, 0.6], "h": 0 },
+        { "type": "doos", "kleur": "#B8352F", "pos": [0.85, 0.52, 0.3], "schaal": [1.62, 0.05, 0.6], "h": 0 }
+      ],
+      "sfx": [ { "naam": "klok", "t": 0.07, "vol": 0.35 }, { "naam": "plank", "t": 0.3, "vol": 0.3 }, { "naam": "plank", "t": 0.8, "vol": 0.3 } ]
+    },
+    {
+      "id": "s11", "start": { "zin": "z7", "woord": 0 }, "muziek": "komisch",
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0, 1.3, 6.9], "kijk": [0, 1, 0], "fov": 44 }, "naar": { "pos": [0, 1.3, 6.7], "kijk": [0, 1, 0], "fov": 44 } },
+      "cast": [ { "wie": "officier", "pos": [0.85, 0.2], "h": 2, "actie": { "naam": "naarBord", "druk": true }, "pose": { "brauw": -0.2 } } ],
+      "props": [
+        { "type": "bord", "pos": [-0.48, 1.0, 0], "h": 1.12, "titel": "RULES", "lijnen": ["1. DRY SOCKS", "2. WHALE OIL", "3. FIND A FRIEND"], "onthul": { "van": 0.4, "naar": 3.6, "t0": 0, "t1": 2.2 } },
+        { "type": "paal", "pos": [-1.1, 0.5, -0.1] },
+        { "type": "paal", "pos": [0.14, 0.5, -0.1] }
+      ],
+      "sfx": [ { "naam": "kaart", "t": 0, "vol": 0.4 }, { "naam": "krabbel", "t": 0.27, "vol": 0.15 }, { "naam": "krabbel", "t": 0.87, "vol": 0.15 }, { "naam": "krabbel", "t": 1.47, "vol": 0.15 } ]
+    },
+    {
+      "id": "s12", "start": { "zin": "z8", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.9, 1.25, 4.2], "kijk": [0, 1, 0], "fov": 44 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0.4], "h": 2.3, "actie": { "naam": "toon", "per": 20, "amp": 40, "mond": "grijns" }, "pose": { "voet": "sok", "brauw": 0.6, "prop": "sok", "propKleur": "#9A9784" }, "fasen": [ { "vanaf": 0.67, "actie": { "naam": "toon", "per": 20, "amp": 10 }, "pose": { "voet": "sok", "prop": null } } ] } ],
+      "props": [
+        { "type": "sok", "kleur": "#9A9784", "pos": { "van": [0.5, 1.1, 0.5], "naar": [-1.9, 1.5, 0.5], "t0": 0.67, "t1": 1.27 }, "h": 0.7, "anim": "draai", "van": 0.67, "tot": 1.27 },
+        { "type": "sok", "kleur": "#F4EEDA", "pos": [0.45, 0.9, 0.5], "h": 0.7, "rol": 0.3, "van": 1.27 }
+      ],
+      "overlay": [ { "type": "badge", "tekst": "2X A DAY", "vanOp": "z8.5" } ],
+      "sfx": [ { "naam": "popop", "t": 0, "vol": 0.4 }, { "naam": "zeil", "t": 0.73, "vol": 0.4 }, { "naam": "natsok", "t": 1.13, "vol": 0.55 }, { "naam": "klok", "woord": "z8.5", "t": 0.1, "vol": 0.4 } ]
+    },
+    {
+      "id": "s13", "start": { "zin": "z9", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.6, 1.3, 4.2], "kijk": [0, 1.1, 0], "fov": 44 }, "naar": { "pos": [1.0, 1.3, 2.6], "kijk": [0.5, 1.15, 0], "fov": 40 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0.4], "h": 2.4, "actie": { "naam": "toon", "per": 40, "amp": 12 }, "pose": { "voet": "sok", "prop": "sokken", "propN": 1, "brauw": -0.4 },
+        "fasen": [ { "vanaf": 0.47, "pose": { "propN": 2 } }, { "vanaf": 0.83, "pose": { "propN": 3 } }, { "vanafOp": "z9.4", "actie": { "naam": "toon", "per": 40, "amp": 12, "mond": "recht" }, "pose": { "propN": 3, "ogen": 0.7, "brauw": 0.4 } } ] } ],
+      "props": [
+        { "type": "druppel", "pos": [0.65, 1.1, 0.7], "h": 0.2, "anim": "val", "herhaal": 4, "sterkte": 1.0, "vanOp": "z9.4" },
+        { "type": "doos", "kleur": "#6A5C45", "pos": [0.55, 0.1, 0.6], "schaal": { "van": [0.4, 0.02, 0.2], "naar": [1.3, 0.02, 0.65], "t0": 1.4 }, "h": 0, "vanOp": "z9.4" }
+      ],
+      "sfx": [ { "naam": "popop", "woord": "z9.1", "vol": 0.35 }, { "naam": "popop", "woord": "z9.2", "vol": 0.35 }, { "naam": "popop", "woord": "z9.3", "vol": 0.35 }, { "naam": "druppel", "woord": "z9.4", "t": 0.2, "vol": 0.5 }, { "naam": "wring", "woord": "z9.4", "t": 0.47, "vol": 0.4 }, { "naam": "druppel", "woord": "z9.4", "t": 0.93, "vol": 0.5 }, { "naam": "druppel", "woord": "z9.4", "t": 1.47, "vol": 0.5 } ]
+    },
+    {
+      "id": "s14", "start": { "zin": "z10", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.4, 1.0, 3.2], "kijk": [0, 0.7, 0], "fov": 44 } },
+      "cast": [ { "wie": "soldaat", "pos": [-0.2, -1.0], "h": 2.0, "actie": "staan", "pose": { "mond": "oh", "ogen": 1.1, "brauw": 0.7, "kijk": [0, 0.8] } } ],
+      "props": [
+        { "type": "doos", "kleur": "#B88B5A", "pos": [0, 0.3, 0.4], "schaal": [1.1, 0.5, 0.8] },
+        { "type": "blik", "pos": { "van": [0, 1.9, 0.4], "naar": [0, 0.55, 0.4], "t0": 0.13, "t1": 0.47, "ease": "zacht" }, "h": 0.8 },
+        { "type": "deksel", "pos": { "van": [0.1, 1.2, 0.5], "naar": [1.0, 1.4, 0.5], "t0": 0.6, "t1": 1.1 }, "h": 0.25, "anim": "draai", "van": 0.6 }
+      ],
+      "sfx": [ { "naam": "popop", "t": 0, "vol": 0.4 }, { "naam": "t:plop", "t": 0.4, "vol": 0.5 }, { "naam": "blik", "t": 0.6, "vol": 0.6 } ]
+    },
+    {
+      "id": "s15", "start": { "zin": "z10", "woord": 4 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.9, 0.95, 3.0], "kijk": [0, 0.7, 0], "fov": 44 }, "naar": { "pos": [0.1, 1.2, 4.4], "kijk": [0, 1, 0], "fov": 44 }, "stijl": "land", "landOp": 0.9 },
+      "cast": [
+        { "wie": "soldaat", "pos": { "van": [0, 0.4], "naar": [-0.6, 0.4], "t0": 0.8, "t1": 1.6 }, "h": 2.3, "actie": "wrijf", "pose": { "voet": "bloot", "kantel": 0.38, "brauw": -0.2, "ogen": 0.6 }, "fasen": [ { "vanafOp": "z10.8", "actie": "lach", "pose": { "voet": "bloot" } } ] },
+        { "wie": "maat", "pos": [0.7, 0.2], "h": 2.2, "actie": "walg", "vanOp": "z10.8" }
+      ],
+      "props": [
+        { "type": "ster", "pos": [-0.35, 0.18, 0.9], "h": 0.14, "anim": "fonkel", "herhaal": 3, "totOp": "z10.8" },
+        { "type": "wolk", "kleur": "#6E9A3A", "kleur2": "#90C04A", "pos": [-0.6, 0.3, 0.8], "h": 0.4, "anim": "stijg", "herhaal": 4, "sterkte": 1.8, "vanOp": "z10.8" }
+      ],
+      "sfx": [ { "naam": "klodder", "t": 0.07, "vol": 0.35 }, { "naam": "klodder", "t": 0.4, "vol": 0.35 }, { "naam": "klodder", "t": 0.9, "vol": 0.3 }, { "naam": "stank", "woord": "z10.8", "t": 0.13, "vol": 0.5 } ]
+    },
+    {
+      "id": "s16", "start": { "zin": "z11", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0, 1.25, 4.8], "kijk": [0, 1, 0], "fov": 44 }, "naar": { "pos": [0, 1.2, 4.3], "kijk": [0, 1, 0], "fov": 44 } },
+      "cast": [
+        { "wie": "soldaat", "pos": [-0.65, 0.3], "h": 2.3, "actie": "lach", "pose": { "kijk": [0.9, 0], "armR": [120, -190] } },
+        { "wie": "maat", "pos": [0.65, 0.3], "h": 2.3, "actie": "lach", "pose": { "kijk": [-0.9, 0], "armL": [-120, -190] }, "fasen": [ { "vanaf": 0.6, "actie": "lach", "pose": { "kijk": [-0.9, 0], "armL": [-110, -240] } } ] }
+      ],
+      "sfx": [ { "naam": "popop", "t": 0, "vol": 0.4 }, { "naam": "plank", "t": 0.1, "vol": 0.3 }, { "naam": "grinnik", "t": 0.67, "vol": 0.3 }, { "naam": "klap", "t": 0.62, "vol": 0.3 } ]
+    },
+    {
+      "id": "s17", "start": { "zin": "z11", "woord": 5 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0, 1.0, 5.4], "kijk": [0, 0.65, 0], "fov": 42 } },
+      "cast": [
+        { "wie": "maat", "pos": [0.45, 0.55, 0.3], "h": 2.0, "actie": "zit" },
+        { "wie": "soldaat", "pos": [-0.42, 0.6], "h": 2.0, "actie": "wrijf" }
+      ],
+      "props": [
+        { "type": "doos", "kleur": "#B88B5A", "pos": [0.5, 0.28, 0.1], "schaal": [0.9, 0.52, 0.7] },
+        { "type": "ster", "pos": [-0.1, 0.75, 0.9], "h": 0.13, "anim": "fonkel", "herhaal": 2 }
+      ],
+      "sfx": [ { "naam": "klodder", "t": 0.13, "vol": 0.2 }, { "naam": "giechel", "t": 0.33, "vol": 0.4 }, { "naam": "klodder", "woord": "z11.9", "t": 0.13, "vol": 0.2 }, { "naam": "giechel", "woord": "z11.9", "t": 0.47, "vol": 0.4 } ]
+    },
+    {
+      "id": "s18", "start": { "zin": "z12", "woord": 0 }, "muziek": "stil",
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.15, 1.25, 5.2], "kijk": [0, 1.2, 0], "fov": 40 }, "naar": { "pos": [0.15, 1.25, 3.6], "kijk": [0, 1.2, 0], "fov": 40 } },
+      "cast": [
+        { "wie": "soldaat", "pos": [-0.5, 0.3], "h": 2.4, "actie": "staan", "pose": { "voet": "bloot", "ogen": 0.55, "brauw": 0.1 } },
+        { "wie": "maat", "pos": [0.55, 0.3], "h": 2.4, "actie": "staan", "pose": { "voet": "bloot", "ogen": 0.55, "brauw": 0.1 } }
+      ],
+      "sfx": [ { "naam": "knipper", "t": 0.8, "vol": 0.3 } ]
+    },
+    {
+      "id": "s19", "start": { "zin": "z13", "woord": 0 }, "muziek": "teder",
+      "setting": { "type": "buiten" },
+      "camera": { "van": { "pos": [0, 1.0, 6.5], "kijk": [0, 2.0, 0], "fov": 46 } },
+      "cast": [
+        { "wie": "soldaat", "pos": { "van": [-0.5, -3], "naar": [-0.5, 0.8] }, "h": 2.2, "actie": "loopt" },
+        { "wie": "maat", "pos": { "van": [0.5, -3.5], "naar": [0.5, 0.4] }, "h": 2.2, "actie": { "naam": "loopt", "fase": 1 } }
+      ],
+      "props": [ { "type": "zon", "pos": [0.3, 4.4, -14], "h": 7, "anim": "draai" } ],
+      "overlay": [ { "type": "tint", "kleur": "#FFE9A8", "o": 0.35 } ],
+      "sfx": [ { "naam": "popop", "t": 0.07, "vol": 0.35 }, { "naam": "plank", "t": 0.2, "vol": 0.3 }, { "naam": "meeuw", "t": 0.27, "vol": 0.2 }, { "naam": "plank", "t": 0.67, "vol": 0.3 } ]
+    },
+    {
+      "id": "s20", "start": { "zin": "z14", "woord": 0 },
+      "setting": { "type": "kamer" },
+      "camera": { "van": { "pos": [0, 1.5, 6.2], "kijk": [0, 1.2, 0], "fov": 46 }, "naar": { "pos": [0, 1.4, 5.6], "kijk": [0, 1.2, 0], "fov": 46 } },
+      "cast": [
+        { "wie": "oma", "i": 0, "pos": [-0.8, 0.55, 0], "h": 2.3, "actie": "brei" },
+        { "wie": "oma", "i": 1, "pos": [0.8, 0.55, 0], "h": 2.3, "actie": "brei" },
+        { "wie": "kind", "i": 0, "pos": [-2.1, 0.06, 1.2], "h": 1.7, "actie": { "naam": "brei", "per": 8, "amp": 20 } },
+        { "wie": "kind", "i": 1, "pos": [2.1, 0.06, 1.2], "h": 1.7, "actie": { "naam": "brei", "per": 9, "amp": 20 } }
+      ],
+      "props": [
+        { "type": "raam", "pos": [2.2, 1.0, -3.0], "h": 2.2 },
+        { "type": "doos", "kleur": "#8E4A3A", "pos": [-0.8, 0.35, 0], "schaal": [1.3, 0.7, 0.9] },
+        { "type": "doos", "kleur": "#8E4A3A", "pos": [0.8, 0.35, 0], "schaal": [1.3, 0.7, 0.9] }
+      ],
+      "sfx": [ { "naam": "breien", "t": 0.2, "vol": 0.5 }, { "naam": "breien", "t": 1.2, "vol": 0.45 } ]
+    },
+    {
+      "id": "s21", "start": { "zin": "z14", "woord": 7 },
+      "setting": { "type": "kamer" },
+      "camera": { "van": { "pos": [0, 1.3, 4.4], "kijk": [0, 1.1, 0], "fov": 44 }, "naar": { "pos": [0.2, 1.3, 4.0], "kijk": [0, 1.1, 0], "fov": 44 } },
+      "cast": [
+        { "wie": "oma", "i": 0, "pos": [-0.75, 0.2], "h": 2.3, "actie": { "naam": "toon", "per": 30, "amp": 12 }, "pose": { "prop": "pakket" } },
+        { "wie": "burger", "i": 0, "pos": [0.9, 0.2], "h": 2.3, "actie": "lach", "pose": { "armL": [-150, -200] } }
+      ],
+      "sfx": [ { "naam": "pakket", "t": 0, "vol": 0.55 }, { "naam": "touw", "t": 0.25, "vol": 0.4 } ]
+    },
+    {
+      "id": "s22", "start": { "zin": "z14", "woord": 9 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.6, 1.3, 4.2], "kijk": [0, 1.1, 0], "fov": 44 } },
+      "cast": [
+        { "wie": "soldaat", "pos": [-0.35, 0.3], "h": 2.3, "actie": { "naam": "toon", "per": 20, "amp": 20, "mond": "oh" }, "pose": { "voet": "sok", "prop": "pakket", "brauw": 0.3 }, "fasen": [ { "vanaf": 0.5, "actie": { "naam": "toon", "per": 14, "amp": 12 }, "pose": { "voet": "sok", "prop": "sok", "propKleur": "#F4EEDA", "brauw": -0.5 } } ] },
+        { "wie": "maat", "pos": [0.75, 0.3], "h": 2.3, "actie": "lach" }
+      ],
+      "props": [ { "type": "ster", "pos": [-0.1, 1.5, 0.8], "h": 0.14, "anim": "cirkel", "herhaal": 3, "van": 0.5 } ],
+      "sfx": [ { "naam": "pakket", "t": 0, "vol": 0.5 }, { "naam": "trein", "t": 0.1, "vol": 0.3 }, { "naam": "popop", "t": 0.55, "vol": 0.35 } ]
+    },
+    {
+      "id": "s23", "start": { "zin": "z15", "woord": 0 },
+      "setting": { "type": "greppel", "water": 0.3 },
+      "camera": { "van": { "pos": [0, 5.6, 9.5], "kijk": [0, 0.2, -3], "fov": 50 }, "naar": { "pos": [0, 5.6, 10.1], "kijk": [0, 0.2, -3], "fov": 50 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0], "h": 2, "actie": "somber" } ],
+      "overlay": [ { "type": "tint", "kleur": "#B79B72", "o": 0.6 } ],
+      "sfx": [ { "naam": "druppel", "t": 0.67, "vol": 0.25 }, { "naam": "plons", "t": 1.1, "vol": 0.2 } ]
+    },
+    {
+      "id": "s24", "start": { "zin": "z15", "woord": 5 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0.5, 1.2, 3.8], "kijk": [0, 1.1, 0], "fov": 42 } },
+      "cast": [ { "wie": "soldaat", "pos": [0, 0.2], "h": 2.4, "actie": { "naam": "toon", "per": 24, "amp": 24, "mond": "oh" }, "pose": { "voet": "sok", "ogen": 1.1, "brauw": 0.4, "prop": "pakket" },
+        "fasen": [ { "vanaf": 0.6, "actie": { "naam": "toon", "per": 14, "amp": 10 }, "pose": { "voet": "sok", "brauw": -0.5, "prop": "sok", "propKleur": "#F4EEDA" } } ] } ],
+      "props": [ { "type": "ster", "pos": [0.2, 1.4, 0.8], "h": 0.14, "anim": "cirkel", "herhaal": 5, "van": 0.6 } ],
+      "overlay": [ { "type": "gloed", "van": 0.6 } ],
+      "sfx": [ { "naam": "pakket", "t": 0.07, "vol": 0.5 }, { "naam": "popop", "t": 0.8, "vol": 0.35 } ]
+    },
+    {
+      "id": "s25", "start": { "zin": "z15", "woord": 12 },
+      "setting": {
+        "type": "vlak", "achtergrond": "#7A5A3A", "planken": true,
+        "items": [
+          { "type": "brief", "pos": [540, 880], "hoek": -4, "schaal": { "van": 1, "naar": 1.18 }, "regels": ["KEEP", "WARM!"] },
+          { "type": "sok", "pos": [850, 1500], "hoek": 14, "schaal": 1.4, "kleur": "#F4EEDA" }
+        ]
+      },
+      "overlay": [ { "type": "gloed", "kleur": "rgba(255,214,120,.4)" } ],
+      "sfx": [ { "naam": "kaart", "t": 0.13, "vol": 0.4 } ]
+    },
+    {
+      "id": "s26", "start": { "zin": "z16", "woord": 0 },
+      "setting": { "type": "greppel" },
+      "camera": { "van": { "pos": [0, 1.0, 5.2], "kijk": [0, 1.55, 0], "fov": 44 } },
+      "cast": [
+        { "wie": "soldaat", "pos": [-0.45, 0.58, 0.2], "h": 2.0, "actie": "lach", "pose": { "voet": "sok" } },
+        { "wie": "maat", "pos": [0.5, 0.58, 0.2], "h": 2.0, "actie": { "naam": "lach", "fase": 2 }, "pose": { "voet": "sok" } }
+      ],
+      "props": [ { "type": "doos", "kleur": "#B88B5A", "pos": [0, 0.3, 0.2], "schaal": [1.9, 0.5, 0.9] } ],
+      "overlay": [
+        { "type": "tint", "kleur": "#FFE9B8", "o": 0.3 },
+        { "type": "kaartje", "img": "toon/first-world-war-4.webp", "tekst": "CHAPTER 4: THE TRENCHES" }
+      ],
+      "sfx": [ { "naam": "popop", "t": 0.1, "vol": 0.4 }, { "naam": "klok", "t": 1.0, "vol": 0.25 } ]
+    }
+  ]
+}

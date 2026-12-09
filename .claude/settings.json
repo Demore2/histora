@@ -8,7 +8,10 @@
       "ClaudeInChromeDomain(localhost:8081)",
       "mcp__claude-in-chrome__browser_batch",
       "ClaudeInChromeDomain(developer.apple.com)",
-      "mcp__claude-in-chrome__computer"
+      "mcp__claude-in-chrome__computer",
+      "ClaudeInChromeDomain(admob.google.com)",
+      "ClaudeInChromeDomain(bit.ly)",
+      "ClaudeInChromeDomain(apple.co)"
     ],
     "fileOperations": {
       "canRead": true,

@@ -145,6 +145,15 @@ Gekozen op: past bij ons publiek (Turks/Indiaas/Iraans, mannelijk, 25-34), niche
 
 Reserve: #romanhistory, #medievalwarfare, #ancientpersia (Iran 4%), #coldwarhistory.
 
+## Gemeten bij toon-concurrenten (YouTube Shorts, Youp, 9 dec 2026)
+
+Echte data (van YouTube zelf), details in `marketing/2.stats/concurrenten-captions-hashtags-2026-12-09.md`. Voor IG/TikTok is er niets gemeten: de concurrenten hebben daar geen echt kanaal. De tag-groottes hierboven blijven **geschat**.
+
+- Squire Explains, Segment Zero, Wobbly Tales: **3-5 hashtags, alleen onderaan de beschrijving**, nooit meer dan 5. #history bij alle, #shorts bij 3 van de 4 (Rick: geen enkele tag). Vaste stijl-tags: #shorts #history, daarna onderwerp (#sparta, #thermopylae, #windmill), Wobbly ook #weirdhistory.
+- **Geen hashtags in de titel**: de toppers (tot 7 mln views) hebben ze nooit; de nieuwste uploads van Squire en Wobbly mét tags in de titel zitten op 19-54K (patroon, geen bewijs).
+- YouTube-voorstel voor ons: `#shorts #history #[onderwerp]` (+ #weirdhistory), 3-4 tags.
+- Nog te doen: echte grootte van #weirdhistory en #historyedits in de IG-zoekbalk.
+
 ## Captionformat (vast, eigenaar 3 dec 2026)
 
 Doel: elke caption stuurt op de comment-loop. Mensen reageren HISTORY, ManyChat laat ze volgen en stuurt een DM met de gratis app (Android/iPhone). Daaruit komen gebruikers, feedback en nieuwe personen.

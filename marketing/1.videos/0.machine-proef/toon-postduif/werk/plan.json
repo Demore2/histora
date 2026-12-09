@@ -1,0 +1,2622 @@
+{
+ "duur": 1716,
+ "timing": [
+  {
+   "id": "z1",
+   "begin": 0.071,
+   "eind": 4.482,
+   "woorden": [
+    {
+     "w": "Paris,",
+     "a": 0.071,
+     "b": 0.566
+    },
+    {
+     "w": "1870.",
+     "a": 0.673,
+     "b": 1.522
+    },
+    {
+     "w": "A",
+     "a": 1.557,
+     "b": 1.592
+    },
+    {
+     "w": "man",
+     "a": 1.663,
+     "b": 1.876
+    },
+    {
+     "w": "climbs",
+     "a": 1.911,
+     "b": 2.159
+    },
+    {
+     "w": "into",
+     "a": 2.265,
+     "b": 2.371
+    },
+    {
+     "w": "a",
+     "a": 2.442,
+     "b": 2.489
+    },
+    {
+     "w": "balloon",
+     "a": 2.537,
+     "b": 2.796
+    },
+    {
+     "w": "with",
+     "a": 2.867,
+     "b": 2.937
+    },
+    {
+     "w": "a",
+     "a": 3.079,
+     "b": 3.15
+    },
+    {
+     "w": "cage",
+     "a": 3.221,
+     "b": 3.362
+    },
+    {
+     "w": "full",
+     "a": 3.575,
+     "b": 3.716
+    },
+    {
+     "w": "of",
+     "a": 3.787,
+     "b": 3.858
+    },
+    {
+     "w": "pigeons.",
+     "a": 3.893,
+     "b": 4.482
+    }
+   ]
+  },
+  {
+   "id": "z2",
+   "begin": 4.901,
+   "eind": 6.994,
+   "woorden": [
+    {
+     "w": "Pigeons.",
+     "a": 4.901,
+     "b": 5.511
+    },
+    {
+     "w": "The",
+     "a": 5.546,
+     "b": 5.582
+    },
+    {
+     "w": "ones",
+     "a": 5.653,
+     "b": 5.794
+    },
+    {
+     "w": "that",
+     "a": 5.829,
+     "b": 5.865
+    },
+    {
+     "w": "can",
+     "a": 5.935,
+     "b": 6.077
+    },
+    {
+     "w": "already",
+     "a": 6.254,
+     "b": 6.431
+    },
+    {
+     "w": "fly.",
+     "a": 6.503,
+     "b": 6.994
+    }
+   ]
+  },
+  {
+   "id": "z3",
+   "begin": 7.19,
+   "eind": 11.302,
+   "woorden": [
+    {
+     "w": "The",
+     "a": 7.19,
+     "b": 7.261
+    },
+    {
+     "w": "German",
+     "a": 7.402,
+     "b": 7.544
+    },
+    {
+     "w": "army",
+     "a": 7.615,
+     "b": 7.898
+    },
+    {
+     "w": "has",
+     "a": 7.969,
+     "b": 8.04
+    },
+    {
+     "w": "surrounded",
+     "a": 8.146,
+     "b": 8.535
+    },
+    {
+     "w": "the",
+     "a": 8.606,
+     "b": 8.677
+    },
+    {
+     "w": "city.",
+     "a": 8.783,
+     "b": 9.084
+    },
+    {
+     "w": "No",
+     "a": 9.154,
+     "b": 9.225
+    },
+    {
+     "w": "trains,",
+     "a": 9.296,
+     "b": 9.862
+    },
+    {
+     "w": "no",
+     "a": 9.933,
+     "b": 10.004
+    },
+    {
+     "w": "telegraph,",
+     "a": 10.11,
+     "b": 10.712
+    },
+    {
+     "w": "no",
+     "a": 10.818,
+     "b": 10.924
+    },
+    {
+     "w": "mail.",
+     "a": 11.066,
+     "b": 11.302
+    }
+   ]
+  },
+  {
+   "id": "z4",
+   "begin": 11.499,
+   "eind": 15.896,
+   "woorden": [
+    {
+     "w": "People",
+     "a": 11.499,
+     "b": 11.711
+    },
+    {
+     "w": "are",
+     "a": 11.818,
+     "b": 11.924
+    },
+    {
+     "w": "so",
+     "a": 12.031,
+     "b": 12.136
+    },
+    {
+     "w": "hungry,",
+     "a": 12.207,
+     "b": 12.703
+    },
+    {
+     "w": "they're",
+     "a": 12.738,
+     "b": 12.916
+    },
+    {
+     "w": "eating",
+     "a": 13.021,
+     "b": 13.127
+    },
+    {
+     "w": "the",
+     "a": 13.198,
+     "b": 13.34
+    },
+    {
+     "w": "zoo.",
+     "a": 13.41,
+     "b": 13.855
+    },
+    {
+     "w": "The",
+     "a": 13.976,
+     "b": 13.996
+    },
+    {
+     "w": "pigeons",
+     "a": 14.068,
+     "b": 14.421
+    },
+    {
+     "w": "try",
+     "a": 14.563,
+     "b": 14.704
+    },
+    {
+     "w": "not",
+     "a": 14.776,
+     "b": 14.988
+    },
+    {
+     "w": "to",
+     "a": 15.023,
+     "b": 15.059
+    },
+    {
+     "w": "look",
+     "a": 15.129,
+     "b": 15.201
+    },
+    {
+     "w": "delicious.",
+     "a": 15.271,
+     "b": 15.896
+    }
+   ]
+  },
+  {
+   "id": "z5",
+   "begin": 16.093,
+   "eind": 20.579,
+   "woorden": [
+    {
+     "w": "The",
+     "a": 16.093,
+     "b": 16.235
+    },
+    {
+     "w": "only",
+     "a": 16.305,
+     "b": 16.518
+    },
+    {
+     "w": "way",
+     "a": 16.624,
+     "b": 16.73
+    },
+    {
+     "w": "out",
+     "a": 16.801,
+     "b": 17.013
+    },
+    {
+     "w": "is",
+     "a": 17.085,
+     "b": 17.297
+    },
+    {
+     "w": "up.",
+     "a": 17.367,
+     "b": 17.681
+    },
+    {
+     "w": "So",
+     "a": 17.752,
+     "b": 17.822
+    },
+    {
+     "w": "Paris",
+     "a": 17.893,
+     "b": 18.176
+    },
+    {
+     "w": "sends",
+     "a": 18.212,
+     "b": 18.318
+    },
+    {
+     "w": "its",
+     "a": 18.389,
+     "b": 18.53
+    },
+    {
+     "w": "letters",
+     "a": 18.672,
+     "b": 18.814
+    },
+    {
+     "w": "by",
+     "a": 18.884,
+     "b": 18.955
+    },
+    {
+     "w": "balloon,",
+     "a": 19.026,
+     "b": 19.592
+    },
+    {
+     "w": "right",
+     "a": 19.663,
+     "b": 19.805
+    },
+    {
+     "w": "over",
+     "a": 19.876,
+     "b": 20.017
+    },
+    {
+     "w": "the",
+     "a": 20.053,
+     "b": 20.088
+    },
+    {
+     "w": "enemy!",
+     "a": 20.159,
+     "b": 20.579
+    }
+   ]
+  },
+  {
+   "id": "z6",
+   "begin": 20.848,
+   "eind": 23.386,
+   "woorden": [
+    {
+     "w": "One",
+     "a": 20.848,
+     "b": 20.99
+    },
+    {
+     "w": "small",
+     "a": 21.06,
+     "b": 21.344
+    },
+    {
+     "w": "problem:",
+     "a": 21.556,
+     "b": 21.939
+    },
+    {
+     "w": "you",
+     "a": 22.01,
+     "b": 22.152
+    },
+    {
+     "w": "can't",
+     "a": 22.223,
+     "b": 22.435
+    },
+    {
+     "w": "steer",
+     "a": 22.506,
+     "b": 22.789
+    },
+    {
+     "w": "a",
+     "a": 22.824,
+     "b": 22.86
+    },
+    {
+     "w": "balloon.",
+     "a": 22.93,
+     "b": 23.386
+    }
+   ]
+  },
+  {
+   "id": "z7",
+   "begin": 23.584,
+   "eind": 27.697,
+   "woorden": [
+    {
+     "w": "One",
+     "a": 23.584,
+     "b": 23.725
+    },
+    {
+     "w": "crew",
+     "a": 23.797,
+     "b": 24.009
+    },
+    {
+     "w": "takes",
+     "a": 24.116,
+     "b": 24.221
+    },
+    {
+     "w": "off",
+     "a": 24.292,
+     "b": 24.363
+    },
+    {
+     "w": "at",
+     "a": 24.434,
+     "b": 24.504
+    },
+    {
+     "w": "night,",
+     "a": 24.576,
+     "b": 24.859
+    },
+    {
+     "w": "and",
+     "a": 24.929,
+     "b": 25.001
+    },
+    {
+     "w": "lands",
+     "a": 25.071,
+     "b": 25.284
+    },
+    {
+     "w": "in",
+     "a": 25.354,
+     "b": 25.425
+    },
+    {
+     "w": "NORWAY!",
+     "a": 25.495,
+     "b": 26.062
+    },
+    {
+     "w": "They",
+     "a": 26.132,
+     "b": 26.274
+    },
+    {
+     "w": "were",
+     "a": 26.38,
+     "b": 26.487
+    },
+    {
+     "w": "not",
+     "a": 26.557,
+     "b": 26.77
+    },
+    {
+     "w": "aiming",
+     "a": 26.84,
+     "b": 27.054
+    },
+    {
+     "w": "for",
+     "a": 27.123,
+     "b": 27.195
+    },
+    {
+     "w": "Norway.",
+     "a": 27.3,
+     "b": 27.697
+    }
+   ]
+  },
+  {
+   "id": "z8",
+   "begin": 27.894,
+   "eind": 30.961,
+   "woorden": [
+    {
+     "w": "So",
+     "a": 27.894,
+     "b": 28.035
+    },
+    {
+     "w": "letters",
+     "a": 28.177,
+     "b": 28.318
+    },
+    {
+     "w": "can",
+     "a": 28.389,
+     "b": 28.46
+    },
+    {
+     "w": "get",
+     "a": 28.531,
+     "b": 28.601
+    },
+    {
+     "w": "out.",
+     "a": 28.672,
+     "b": 29.011
+    },
+    {
+     "w": "But",
+     "a": 29.082,
+     "b": 29.153
+    },
+    {
+     "w": "no",
+     "a": 29.224,
+     "b": 29.365
+    },
+    {
+     "w": "balloon",
+     "a": 29.436,
+     "b": 29.719
+    },
+    {
+     "w": "can",
+     "a": 29.79,
+     "b": 29.932
+    },
+    {
+     "w": "find",
+     "a": 30.003,
+     "b": 30.073
+    },
+    {
+     "w": "its",
+     "a": 30.144,
+     "b": 30.286
+    },
+    {
+     "w": "way",
+     "a": 30.357,
+     "b": 30.427
+    },
+    {
+     "w": "back",
+     "a": 30.534,
+     "b": 30.64
+    },
+    {
+     "w": "in.",
+     "a": 30.711,
+     "b": 30.961
+    }
+   ]
+  },
+  {
+   "id": "z9",
+   "begin": 31.152,
+   "eind": 34.013,
+   "woorden": [
+    {
+     "w": "And",
+     "a": 31.152,
+     "b": 31.364
+    },
+    {
+     "w": "still,",
+     "a": 31.435,
+     "b": 31.861
+    },
+    {
+     "w": "they",
+     "a": 31.966,
+     "b": 32.073
+    },
+    {
+     "w": "keep",
+     "a": 32.179,
+     "b": 32.284
+    },
+    {
+     "w": "packing",
+     "a": 32.462,
+     "b": 32.638
+    },
+    {
+     "w": "pigeons.",
+     "a": 32.675,
+     "b": 33.309
+    },
+    {
+     "w": "Hundreds",
+     "a": 33.485,
+     "b": 33.663
+    },
+    {
+     "w": "of",
+     "a": 33.733,
+     "b": 33.805
+    },
+    {
+     "w": "them.",
+     "a": 33.876,
+     "b": 34.013
+    }
+   ]
+  },
+  {
+   "id": "z10",
+   "begin": 34.199,
+   "eind": 38.756,
+   "woorden": [
+    {
+     "w": "Far",
+     "a": 34.199,
+     "b": 34.305
+    },
+    {
+     "w": "outside",
+     "a": 34.376,
+     "b": 34.659
+    },
+    {
+     "w": "the",
+     "a": 34.73,
+     "b": 34.8
+    },
+    {
+     "w": "city,",
+     "a": 34.871,
+     "b": 35.225
+    },
+    {
+     "w": "a",
+     "a": 35.261,
+     "b": 35.296
+    },
+    {
+     "w": "photographer",
+     "a": 35.402,
+     "b": 35.862
+    },
+    {
+     "w": "shrinks",
+     "a": 35.933,
+     "b": 36.287
+    },
+    {
+     "w": "thousands",
+     "a": 36.358,
+     "b": 36.712
+    },
+    {
+     "w": "of",
+     "a": 36.783,
+     "b": 36.854
+    },
+    {
+     "w": "messages",
+     "a": 37.066,
+     "b": 37.278
+    },
+    {
+     "w": "onto",
+     "a": 37.349,
+     "b": 37.562
+    },
+    {
+     "w": "tiny",
+     "a": 37.632,
+     "b": 37.915
+    },
+    {
+     "w": "strips",
+     "a": 37.986,
+     "b": 38.199
+    },
+    {
+     "w": "of",
+     "a": 38.269,
+     "b": 38.411
+    },
+    {
+     "w": "film.",
+     "a": 38.553,
+     "b": 38.756
+    }
+   ]
+  },
+  {
+   "id": "z11",
+   "begin": 38.924,
+   "eind": 41.678,
+   "woorden": [
+    {
+     "w": "They",
+     "a": 38.924,
+     "b": 39.066
+    },
+    {
+     "w": "roll",
+     "a": 39.137,
+     "b": 39.208
+    },
+    {
+     "w": "up",
+     "a": 39.278,
+     "b": 39.349
+    },
+    {
+     "w": "the",
+     "a": 39.42,
+     "b": 39.491
+    },
+    {
+     "w": "film,",
+     "a": 39.632,
+     "b": 39.986
+    },
+    {
+     "w": "tie",
+     "a": 40.057,
+     "b": 40.128
+    },
+    {
+     "w": "it",
+     "a": 40.199,
+     "b": 40.27
+    },
+    {
+     "w": "to",
+     "a": 40.305,
+     "b": 40.34
+    },
+    {
+     "w": "a",
+     "a": 40.411,
+     "b": 40.482
+    },
+    {
+     "w": "pigeon,",
+     "a": 40.517,
+     "b": 40.978
+    },
+    {
+     "w": "and",
+     "a": 41.048,
+     "b": 41.119
+    },
+    {
+     "w": "let",
+     "a": 41.225,
+     "b": 41.332
+    },
+    {
+     "w": "go.",
+     "a": 41.473,
+     "b": 41.678
+    }
+   ]
+  },
+  {
+   "id": "z12",
+   "begin": 41.917,
+   "eind": 46.801,
+   "woorden": [
+    {
+     "w": "You",
+     "a": 41.917,
+     "b": 41.94
+    },
+    {
+     "w": "see,",
+     "a": 42.011,
+     "b": 42.223
+    },
+    {
+     "w": "a",
+     "a": 42.294,
+     "b": 42.365
+    },
+    {
+     "w": "homing",
+     "a": 42.4,
+     "b": 42.648
+    },
+    {
+     "w": "pigeon",
+     "a": 42.718,
+     "b": 43.002
+    },
+    {
+     "w": "only",
+     "a": 43.072,
+     "b": 43.215
+    },
+    {
+     "w": "knows",
+     "a": 43.285,
+     "b": 43.498
+    },
+    {
+     "w": "one",
+     "a": 43.568,
+     "b": 43.71
+    },
+    {
+     "w": "trick:",
+     "a": 43.781,
+     "b": 44.12
+    },
+    {
+     "w": "it",
+     "a": 44.191,
+     "b": 44.334
+    },
+    {
+     "w": "flies",
+     "a": 44.474,
+     "b": 44.617
+    },
+    {
+     "w": "home.",
+     "a": 44.687,
+     "b": 44.988
+    },
+    {
+     "w": "And",
+     "a": 45.058,
+     "b": 45.271
+    },
+    {
+     "w": "these",
+     "a": 45.377,
+     "b": 45.483
+    },
+    {
+     "w": "pigeons",
+     "a": 45.555,
+     "b": 45.909
+    },
+    {
+     "w": "live",
+     "a": 45.978,
+     "b": 46.049
+    },
+    {
+     "w": "in",
+     "a": 46.12,
+     "b": 46.192
+    },
+    {
+     "w": "Paris.",
+     "a": 46.262,
+     "b": 46.801
+    }
+   ]
+  },
+  {
+   "id": "z13",
+   "begin": 47.04,
+   "eind": 51.177,
+   "woorden": [
+    {
+     "w": "Most",
+     "a": 47.04,
+     "b": 47.394
+    },
+    {
+     "w": "never",
+     "a": 47.465,
+     "b": 47.677
+    },
+    {
+     "w": "make",
+     "a": 47.748,
+     "b": 47.818
+    },
+    {
+     "w": "it.",
+     "a": 47.889,
+     "b": 48.187
+    },
+    {
+     "w": "A",
+     "a": 48.258,
+     "b": 48.305
+    },
+    {
+     "w": "few",
+     "a": 48.352,
+     "b": 48.399
+    },
+    {
+     "w": "dozen",
+     "a": 48.47,
+     "b": 48.753
+    },
+    {
+     "w": "do,",
+     "a": 48.966,
+     "b": 49.225
+    },
+    {
+     "w": "with",
+     "a": 49.273,
+     "b": 49.32
+    },
+    {
+     "w": "over",
+     "a": 49.391,
+     "b": 49.532
+    },
+    {
+     "w": "a",
+     "a": 49.745,
+     "b": 49.768
+    },
+    {
+     "w": "hundred",
+     "a": 49.791,
+     "b": 50.099
+    },
+    {
+     "w": "thousand",
+     "a": 50.213,
+     "b": 50.567
+    },
+    {
+     "w": "messages.",
+     "a": 50.991,
+     "b": 51.177
+    }
+   ]
+  },
+  {
+   "id": "z14",
+   "begin": 51.356,
+   "eind": 53.724,
+   "woorden": [
+    {
+     "w": "The",
+     "a": 51.356,
+     "b": 51.366
+    },
+    {
+     "w": "balloons",
+     "a": 51.436,
+     "b": 51.79
+    },
+    {
+     "w": "were",
+     "a": 51.861,
+     "b": 51.932
+    },
+    {
+     "w": "the",
+     "a": 51.967,
+     "b": 52.003
+    },
+    {
+     "w": "mail.",
+     "a": 52.074,
+     "b": 52.413
+    },
+    {
+     "w": "The",
+     "a": 52.448,
+     "b": 52.519
+    },
+    {
+     "w": "pigeons",
+     "a": 52.59,
+     "b": 52.944
+    },
+    {
+     "w": "were",
+     "a": 53.015,
+     "b": 53.086
+    },
+    {
+     "w": "the",
+     "a": 53.156,
+     "b": 53.227
+    },
+    {
+     "w": "reply.",
+     "a": 53.581,
+     "b": 53.724
+    }
+   ]
+  },
+  {
+   "id": "z15",
+   "begin": 53.874,
+   "eind": 56.069,
+   "woorden": [
+    {
+     "w": "Comment",
+     "a": 53.874,
+     "b": 54.087
+    },
+    {
+     "w": "HISTORY,",
+     "a": 54.157,
+     "b": 54.617
+    },
+    {
+     "w": "and",
+     "a": 54.653,
+     "b": 54.724
+    },
+    {
+     "w": "I'll",
+     "a": 54.771,
+     "b": 54.865
+    },
+    {
+     "w": "send",
+     "a": 54.936,
+     "b": 55.007
+    },
+    {
+     "w": "you",
+     "a": 55.042,
+     "b": 55.078
+    },
+    {
+     "w": "the",
+     "a": 55.148,
+     "b": 55.29
+    },
+    {
+     "w": "full",
+     "a": 55.396,
+     "b": 55.502
+    },
+    {
+     "w": "story.",
+     "a": 55.679,
+     "b": 56.069
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "van": 0,
+   "dur": 67,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Open"
+    }
+   },
+   "hash": "25b49af835"
+  },
+  {
+   "id": "s02",
+   "van": 67,
+   "dur": 29,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Stijgen"
+    }
+   },
+   "hash": "7fa05fc26b"
+  },
+  {
+   "id": "s03",
+   "van": 96,
+   "dur": 50,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "KooiShot"
+    }
+   },
+   "hash": "b962394535"
+  },
+  {
+   "id": "s04",
+   "van": 146,
+   "dur": 69,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "DuifStaar"
+    }
+   },
+   "hash": "4e0e18b947"
+  },
+  {
+   "id": "s05",
+   "van": 215,
+   "dur": 59,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Omsingeld"
+    }
+   },
+   "hash": "0a67ab159a"
+  },
+  {
+   "id": "s06",
+   "van": 274,
+   "dur": 70,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Knip"
+    }
+   },
+   "hash": "1ecda39abd"
+  },
+  {
+   "id": "s07",
+   "van": 344,
+   "dur": 74,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Dierentuin"
+    }
+   },
+   "hash": "6c7ba9225b"
+  },
+  {
+   "id": "s08",
+   "van": 418,
+   "dur": 64,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "NietLekker"
+    }
+   },
+   "hash": "83484107e2"
+  },
+  {
+   "id": "s09",
+   "van": 482,
+   "dur": 50,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Omhoog"
+    }
+   },
+   "hash": "da7e7c0b9c"
+  },
+  {
+   "id": "s10",
+   "van": 532,
+   "dur": 57,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Zakken"
+    }
+   },
+   "hash": "c6507fb4b8"
+  },
+  {
+   "id": "s11",
+   "van": 589,
+   "dur": 35,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Vijand"
+    }
+   },
+   "hash": "65db0fa822"
+  },
+  {
+   "id": "s12",
+   "van": 624,
+   "dur": 83,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Roer"
+    }
+   },
+   "hash": "b7bec85c65"
+  },
+  {
+   "id": "s13",
+   "van": 707,
+   "dur": 40,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Nacht"
+    }
+   },
+   "hash": "72922cdb2c"
+  },
+  {
+   "id": "s14",
+   "van": 747,
+   "dur": 36,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Noorwegen"
+    }
+   },
+   "hash": "3dc2793cd3"
+  },
+  {
+   "id": "s15",
+   "van": 783,
+   "dur": 53,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "NietNoorwegen"
+    }
+   },
+   "hash": "7e38e22bf6"
+  },
+  {
+   "id": "s16",
+   "van": 836,
+   "dur": 98,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "EenRichting"
+    }
+   },
+   "hash": "82be218b1d"
+  },
+  {
+   "id": "s17",
+   "van": 934,
+   "dur": 123,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Zolder"
+    }
+   },
+   "hash": "7cdaf84906"
+  },
+  {
+   "id": "s18",
+   "van": 1057,
+   "dur": 110,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Lab"
+    }
+   },
+   "hash": "b1992def6a"
+  },
+  {
+   "id": "s19",
+   "van": 1167,
+   "dur": 90,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Binden"
+    }
+   },
+   "hash": "b843db5975"
+  },
+  {
+   "id": "s20",
+   "van": 1257,
+   "dur": 68,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Podium"
+    }
+   },
+   "hash": "7d3452b8bf"
+  },
+  {
+   "id": "s21",
+   "van": 1325,
+   "dur": 85,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Vlucht"
+    }
+   },
+   "hash": "553e63a665"
+  },
+  {
+   "id": "s22",
+   "van": 1410,
+   "dur": 37,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Storm"
+    }
+   },
+   "hash": "257d93d62f"
+  },
+  {
+   "id": "s23",
+   "van": 1447,
+   "dur": 93,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Aankomst"
+    }
+   },
+   "hash": "9b0712a2dd"
+  },
+  {
+   "id": "s24",
+   "van": 1540,
+   "dur": 75,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Post"
+    }
+   },
+   "hash": "44d20dc341"
+  },
+  {
+   "id": "s26",
+   "van": 1615,
+   "dur": 101,
+   "spec": {
+    "setting": {
+     "type": "v1",
+     "scene": "Einde"
+    }
+   },
+   "hash": "b6e00282eb"
+  }
+ ],
+ "blokken": [
+  {
+   "t": "Paris,",
+   "a": 1,
+   "k": true
+  },
+  {
+   "t": "1870.",
+   "a": 19,
+   "k": false
+  },
+  {
+   "t": "A man climbs",
+   "a": 46,
+   "k": false
+  },
+  {
+   "t": "into a balloon",
+   "a": 67,
+   "k": true
+  },
+  {
+   "t": "with a cage",
+   "a": 85,
+   "k": false
+  },
+  {
+   "t": "full of",
+   "a": 106,
+   "k": false
+  },
+  {
+   "t": "pigeons.",
+   "a": 116,
+   "k": true
+  },
+  {
+   "t": "Pigeons.",
+   "a": 146,
+   "k": true
+  },
+  {
+   "t": "The ones that",
+   "a": 165,
+   "k": false
+  },
+  {
+   "t": "can already",
+   "a": 177,
+   "k": false
+  },
+  {
+   "t": "fly.",
+   "a": 194,
+   "k": true
+  },
+  {
+   "t": "The German",
+   "a": 215,
+   "k": true
+  },
+  {
+   "t": "army has",
+   "a": 227,
+   "k": false
+  },
+  {
+   "t": "surrounded the",
+   "a": 243,
+   "k": false
+  },
+  {
+   "t": "city.",
+   "a": 262,
+   "k": false
+  },
+  {
+   "t": "No trains,",
+   "a": 274,
+   "k": false
+  },
+  {
+   "t": "no telegraph,",
+   "a": 297,
+   "k": false
+  },
+  {
+   "t": "no mail.",
+   "a": 324,
+   "k": true
+  },
+  {
+   "t": "People are so",
+   "a": 344,
+   "k": false
+  },
+  {
+   "t": "hungry,",
+   "a": 365,
+   "k": true
+  },
+  {
+   "t": "they're eating",
+   "a": 381,
+   "k": false
+  },
+  {
+   "t": "the zoo.",
+   "a": 395,
+   "k": true
+  },
+  {
+   "t": "The pigeons",
+   "a": 418,
+   "k": true
+  },
+  {
+   "t": "try not to",
+   "a": 436,
+   "k": false
+  },
+  {
+   "t": "look",
+   "a": 453,
+   "k": false
+  },
+  {
+   "t": "delicious.",
+   "a": 457,
+   "k": true
+  },
+  {
+   "t": "The only way",
+   "a": 482,
+   "k": false
+  },
+  {
+   "t": "out is up.",
+   "a": 503,
+   "k": true
+  },
+  {
+   "t": "So Paris sends",
+   "a": 532,
+   "k": true
+  },
+  {
+   "t": "its letters by",
+   "a": 551,
+   "k": true
+  },
+  {
+   "t": "balloon,",
+   "a": 570,
+   "k": true
+  },
+  {
+   "t": "right over the",
+   "a": 589,
+   "k": false
+  },
+  {
+   "t": "enemy!",
+   "a": 604,
+   "k": true
+  },
+  {
+   "t": "One small",
+   "a": 624,
+   "k": false
+  },
+  {
+   "t": "problem: you",
+   "a": 646,
+   "k": false
+  },
+  {
+   "t": "can't steer a",
+   "a": 666,
+   "k": true
+  },
+  {
+   "t": "balloon.",
+   "a": 687,
+   "k": true
+  },
+  {
+   "t": "One crew takes",
+   "a": 707,
+   "k": false
+  },
+  {
+   "t": "off at night,",
+   "a": 728,
+   "k": true
+  },
+  {
+   "t": "and lands in",
+   "a": 747,
+   "k": false
+  },
+  {
+   "t": "NORWAY!",
+   "a": 764,
+   "k": true
+  },
+  {
+   "t": "They were not",
+   "a": 783,
+   "k": false
+  },
+  {
+   "t": "aiming for",
+   "a": 804,
+   "k": false
+  },
+  {
+   "t": "Norway.",
+   "a": 818,
+   "k": true
+  },
+  {
+   "t": "So letters can",
+   "a": 836,
+   "k": true
+  },
+  {
+   "t": "get out.",
+   "a": 855,
+   "k": false
+  },
+  {
+   "t": "But no balloon",
+   "a": 871,
+   "k": true
+  },
+  {
+   "t": "can find its",
+   "a": 893,
+   "k": false
+  },
+  {
+   "t": "way back in.",
+   "a": 910,
+   "k": false
+  },
+  {
+   "t": "And still,",
+   "a": 934,
+   "k": false
+  },
+  {
+   "t": "they keep",
+   "a": 958,
+   "k": false
+  },
+  {
+   "t": "packing",
+   "a": 973,
+   "k": false
+  },
+  {
+   "t": "pigeons.",
+   "a": 979,
+   "k": true
+  },
+  {
+   "t": "Hundreds of",
+   "a": 1004,
+   "k": true
+  },
+  {
+   "t": "them.",
+   "a": 1015,
+   "k": false
+  },
+  {
+   "t": "Far outside",
+   "a": 1025,
+   "k": false
+  },
+  {
+   "t": "the city,",
+   "a": 1041,
+   "k": false
+  },
+  {
+   "t": "a photographer",
+   "a": 1057,
+   "k": false
+  },
+  {
+   "t": "shrinks",
+   "a": 1077,
+   "k": false
+  },
+  {
+   "t": "thousands of",
+   "a": 1090,
+   "k": true
+  },
+  {
+   "t": "messages onto",
+   "a": 1111,
+   "k": true
+  },
+  {
+   "t": "tiny strips of",
+   "a": 1128,
+   "k": false
+  },
+  {
+   "t": "film.",
+   "a": 1156,
+   "k": true
+  },
+  {
+   "t": "They roll up",
+   "a": 1167,
+   "k": true
+  },
+  {
+   "t": "the film,",
+   "a": 1182,
+   "k": true
+  },
+  {
+   "t": "tie it to a",
+   "a": 1201,
+   "k": false
+  },
+  {
+   "t": "pigeon,",
+   "a": 1215,
+   "k": true
+  },
+  {
+   "t": "and let go.",
+   "a": 1230,
+   "k": false
+  },
+  {
+   "t": "You see,",
+   "a": 1257,
+   "k": false
+  },
+  {
+   "t": "a homing",
+   "a": 1268,
+   "k": false
+  },
+  {
+   "t": "pigeon only",
+   "a": 1281,
+   "k": true
+  },
+  {
+   "t": "knows one",
+   "a": 1298,
+   "k": false
+  },
+  {
+   "t": "trick: it",
+   "a": 1312,
+   "k": true
+  },
+  {
+   "t": "flies home.",
+   "a": 1333,
+   "k": true
+  },
+  {
+   "t": "And these",
+   "a": 1351,
+   "k": false
+  },
+  {
+   "t": "pigeons live",
+   "a": 1366,
+   "k": true
+  },
+  {
+   "t": "in Paris.",
+   "a": 1383,
+   "k": true
+  },
+  {
+   "t": "Most never",
+   "a": 1410,
+   "k": false
+  },
+  {
+   "t": "make it.",
+   "a": 1431,
+   "k": false
+  },
+  {
+   "t": "A few dozen",
+   "a": 1447,
+   "k": false
+  },
+  {
+   "t": "do,",
+   "a": 1468,
+   "k": false
+  },
+  {
+   "t": "with over a",
+   "a": 1477,
+   "k": false
+  },
+  {
+   "t": "hundred",
+   "a": 1493,
+   "k": true
+  },
+  {
+   "t": "thousand",
+   "a": 1505,
+   "k": true
+  },
+  {
+   "t": "messages.",
+   "a": 1529,
+   "k": true
+  },
+  {
+   "t": "The balloons",
+   "a": 1540,
+   "k": true
+  },
+  {
+   "t": "were the mail.",
+   "a": 1555,
+   "k": true
+  },
+  {
+   "t": "The pigeons",
+   "a": 1572,
+   "k": true
+  },
+  {
+   "t": "were the",
+   "a": 1589,
+   "k": false
+  },
+  {
+   "t": "reply.",
+   "a": 1606,
+   "k": true
+  },
+  {
+   "t": "Comment",
+   "a": 1615,
+   "k": false
+  },
+  {
+   "t": "HISTORY,",
+   "a": 1624,
+   "k": true
+  },
+  {
+   "t": "and I'll send",
+   "a": 1639,
+   "k": false
+  },
+  {
+   "t": "you the full",
+   "a": 1650,
+   "k": false
+  },
+  {
+   "t": "story.",
+   "a": 1669,
+   "k": false
+  }
+ ],
+ "cues": [
+  {
+   "shot": "s01",
+   "naam": "touw",
+   "klap": false,
+   "at": 0.133,
+   "vol": 0.4
+  },
+  {
+   "shot": "s01",
+   "naam": "plank",
+   "klap": false,
+   "at": 0.2,
+   "vol": 0.3
+  },
+  {
+   "shot": "s01",
+   "naam": "kooi",
+   "klap": false,
+   "at": 0.333,
+   "vol": 0.5
+  },
+  {
+   "shot": "s01",
+   "naam": "koer",
+   "klap": false,
+   "at": 0.467,
+   "vol": 0.35
+  },
+  {
+   "shot": "s02",
+   "naam": "touw",
+   "klap": false,
+   "at": 2.398,
+   "vol": 0.45
+  },
+  {
+   "shot": "s02",
+   "naam": "gas",
+   "klap": false,
+   "at": 2.5980000000000003,
+   "vol": 0.4
+  },
+  {
+   "shot": "s02",
+   "naam": "w:menigte",
+   "klap": false,
+   "at": 2.265,
+   "vol": 0.3
+  },
+  {
+   "shot": "s02",
+   "naam": "w:whoosh",
+   "klap": false,
+   "at": 2.954,
+   "vol": 0.3
+  },
+  {
+   "shot": "s03",
+   "naam": "kooi",
+   "klap": false,
+   "at": 3.254,
+   "vol": 0.5
+  },
+  {
+   "shot": "s03",
+   "naam": "koer",
+   "klap": false,
+   "at": 3.4210000000000003,
+   "vol": 0.5
+  },
+  {
+   "shot": "s04",
+   "naam": "koer",
+   "klap": false,
+   "at": 5.0009999999999994,
+   "vol": 0.4
+  },
+  {
+   "shot": "s04",
+   "naam": "vleugel",
+   "klap": false,
+   "at": 6.503,
+   "vol": 0.6
+  },
+  {
+   "shot": "s04",
+   "naam": "klap",
+   "klap": false,
+   "at": 6.7700000000000005,
+   "vol": 0.4
+  },
+  {
+   "shot": "s05",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 7.19,
+   "vol": 0.3
+  },
+  {
+   "shot": "s05",
+   "naam": "w:vuur",
+   "klap": false,
+   "at": 7.390000000000001,
+   "vol": 0.3
+  },
+  {
+   "shot": "s06",
+   "naam": "trein",
+   "klap": false,
+   "at": 9.254,
+   "vol": 0.35
+  },
+  {
+   "shot": "s06",
+   "naam": "schaar",
+   "klap": false,
+   "at": 9.933,
+   "vol": 0.7
+  },
+  {
+   "shot": "s06",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 9.154,
+   "vol": 0.25
+  },
+  {
+   "shot": "s06",
+   "naam": "fout",
+   "klap": false,
+   "at": 10.951,
+   "vol": 0.3
+  },
+  {
+   "shot": "s07",
+   "naam": "maag",
+   "klap": false,
+   "at": 11.632000000000001,
+   "vol": 0.6
+  },
+  {
+   "shot": "s07",
+   "naam": "blik",
+   "klap": false,
+   "at": 13.021,
+   "vol": 0.3
+  },
+  {
+   "shot": "s07",
+   "naam": "gil",
+   "klap": false,
+   "at": 13.221,
+   "vol": 0.25
+  },
+  {
+   "shot": "s08",
+   "naam": "fluit",
+   "klap": false,
+   "at": 14.109000000000002,
+   "vol": 0.5
+  },
+  {
+   "shot": "s08",
+   "naam": "kooi",
+   "klap": false,
+   "at": 14.576,
+   "vol": 0.35
+  },
+  {
+   "shot": "s08",
+   "naam": "druppel",
+   "klap": false,
+   "at": 14.843,
+   "vol": 0.3
+  },
+  {
+   "shot": "s08",
+   "naam": "koer",
+   "klap": false,
+   "at": 15.176,
+   "vol": 0.3
+  },
+  {
+   "shot": "s09",
+   "naam": "gas",
+   "klap": false,
+   "at": 16.093,
+   "vol": 0.5
+  },
+  {
+   "shot": "s09",
+   "naam": "touw",
+   "klap": false,
+   "at": 16.293,
+   "vol": 0.4
+  },
+  {
+   "shot": "s09",
+   "naam": "w:whoosh",
+   "klap": false,
+   "at": 16.76,
+   "vol": 0.3
+  },
+  {
+   "shot": "s10",
+   "naam": "zand",
+   "klap": false,
+   "at": 18.419,
+   "vol": 0.5
+  },
+  {
+   "shot": "s10",
+   "naam": "zand",
+   "klap": false,
+   "at": 19.019,
+   "vol": 0.5
+  },
+  {
+   "shot": "s10",
+   "naam": "zand",
+   "klap": false,
+   "at": 19.619,
+   "vol": 0.5
+  },
+  {
+   "shot": "s11",
+   "naam": "w:vuur",
+   "klap": false,
+   "at": 19.663,
+   "vol": 0.3
+  },
+  {
+   "shot": "s11",
+   "naam": "popop",
+   "klap": false,
+   "at": 19.763,
+   "vol": 0.3
+  },
+  {
+   "shot": "s11",
+   "naam": "gas",
+   "klap": false,
+   "at": 20.063,
+   "vol": 0.3
+  },
+  {
+   "shot": "s12",
+   "naam": "draai",
+   "klap": false,
+   "at": 20.915,
+   "vol": 0.5
+  },
+  {
+   "shot": "s12",
+   "naam": "draai",
+   "klap": false,
+   "at": 21.314999999999998,
+   "vol": 0.5
+  },
+  {
+   "shot": "s12",
+   "naam": "draai",
+   "klap": false,
+   "at": 21.715,
+   "vol": 0.5
+  },
+  {
+   "shot": "s12",
+   "naam": "gil",
+   "klap": false,
+   "at": 21.115,
+   "vol": 0.3
+  },
+  {
+   "shot": "s12",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 22.01,
+   "vol": 0.5
+  },
+  {
+   "shot": "s12",
+   "naam": "uitglij",
+   "klap": false,
+   "at": 22.21,
+   "vol": 0.4
+  },
+  {
+   "shot": "s12",
+   "naam": "w:whoosh",
+   "klap": false,
+   "at": 23.517,
+   "vol": 0.3
+  },
+  {
+   "shot": "s13",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 23.584,
+   "vol": 0.2
+  },
+  {
+   "shot": "s13",
+   "naam": "touw",
+   "klap": false,
+   "at": 23.684,
+   "vol": 0.45
+  },
+  {
+   "shot": "s13",
+   "naam": "gas",
+   "klap": false,
+   "at": 24.051,
+   "vol": 0.4
+  },
+  {
+   "shot": "s14",
+   "naam": "crash",
+   "klap": false,
+   "at": 25.128999999999998,
+   "vol": 0.4
+  },
+  {
+   "shot": "s14",
+   "naam": "gil",
+   "klap": false,
+   "at": 25.061999999999998,
+   "vol": 0.35
+  },
+  {
+   "shot": "s14",
+   "naam": "sneeuw",
+   "klap": false,
+   "at": 25.328999999999997,
+   "vol": 0.5
+  },
+  {
+   "shot": "s14",
+   "naam": "gas",
+   "klap": false,
+   "at": 25.462,
+   "vol": 0.5
+  },
+  {
+   "shot": "s14",
+   "naam": "poef",
+   "klap": false,
+   "at": 25.796,
+   "vol": 0.4
+  },
+  {
+   "shot": "s15",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 26.199,
+   "vol": 0.25
+  },
+  {
+   "shot": "s16",
+   "naam": "knipper",
+   "klap": false,
+   "at": 26.999000000000002,
+   "vol": 0.3
+  },
+  {
+   "shot": "s16",
+   "naam": "rooster",
+   "klap": false,
+   "at": 29.182000000000002,
+   "vol": 0.45
+  },
+  {
+   "shot": "s16",
+   "naam": "rooster",
+   "klap": false,
+   "at": 29.482,
+   "vol": 0.4
+  },
+  {
+   "shot": "s16",
+   "naam": "w:whoosh",
+   "klap": false,
+   "at": 29.149,
+   "vol": 0.3
+  },
+  {
+   "shot": "s16",
+   "naam": "snuif",
+   "klap": false,
+   "at": 29.815,
+   "vol": 0.3
+  },
+  {
+   "shot": "s17",
+   "naam": "kooi",
+   "klap": false,
+   "at": 31.433333333333334,
+   "vol": 0.4
+  },
+  {
+   "shot": "s17",
+   "naam": "koer",
+   "klap": false,
+   "at": 32.03333333333333,
+   "vol": 0.45
+  },
+  {
+   "shot": "s17",
+   "naam": "koer",
+   "klap": false,
+   "at": 32.462,
+   "vol": 0.4
+  },
+  {
+   "shot": "s18",
+   "naam": "kaart",
+   "klap": false,
+   "at": 35.461000000000006,
+   "vol": 0.3
+  },
+  {
+   "shot": "s18",
+   "naam": "flits",
+   "klap": false,
+   "at": 36.033,
+   "vol": 0.6
+  },
+  {
+   "shot": "s18",
+   "naam": "tel",
+   "klap": false,
+   "at": 36.333,
+   "vol": 0.4
+  },
+  {
+   "shot": "s18",
+   "naam": "knipper",
+   "klap": false,
+   "at": 37.066,
+   "vol": 0.3
+  },
+  {
+   "shot": "s19",
+   "naam": "t:papier",
+   "klap": false,
+   "at": 38.957,
+   "vol": 0.4
+  },
+  {
+   "shot": "s19",
+   "naam": "pakket",
+   "klap": false,
+   "at": 40.057,
+   "vol": 0.5
+  },
+  {
+   "shot": "s19",
+   "naam": "knipper",
+   "klap": false,
+   "at": 41.048,
+   "vol": 0.4
+  },
+  {
+   "shot": "s19",
+   "naam": "vleugel",
+   "klap": false,
+   "at": 41.225,
+   "vol": 0.7
+  },
+  {
+   "shot": "s19",
+   "naam": "klap",
+   "klap": false,
+   "at": 41.492000000000004,
+   "vol": 0.4
+  },
+  {
+   "shot": "s19",
+   "naam": "w:whoosh",
+   "klap": false,
+   "at": 41.492000000000004,
+   "vol": 0.3
+  },
+  {
+   "shot": "s20",
+   "naam": "t:trom",
+   "klap": false,
+   "at": 41.984,
+   "vol": 0.5
+  },
+  {
+   "shot": "s20",
+   "naam": "popop",
+   "klap": false,
+   "at": 43.781,
+   "vol": 0.5
+  },
+  {
+   "shot": "s20",
+   "naam": "vleugel",
+   "klap": false,
+   "at": 43.848,
+   "vol": 0.5
+  },
+  {
+   "shot": "s20",
+   "naam": "w:glans",
+   "klap": false,
+   "at": 43.881,
+   "vol": 0.35
+  },
+  {
+   "shot": "s21",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 44.191,
+   "vol": 0.35
+  },
+  {
+   "shot": "s21",
+   "naam": "koer",
+   "klap": false,
+   "at": 45.377,
+   "vol": 0.4
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 44.324000000000005,
+   "vol": 0.3
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 44.791000000000004,
+   "vol": 0.3
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 45.258,
+   "vol": 0.3
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 45.724000000000004,
+   "vol": 0.3
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 46.191,
+   "vol": 0.3
+  },
+  {
+   "shot": "s21",
+   "naam": "klap",
+   "klap": false,
+   "at": 46.658,
+   "vol": 0.3
+  },
+  {
+   "shot": "s22",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 47.04,
+   "vol": 0.7
+  },
+  {
+   "shot": "s22",
+   "naam": "vleugel",
+   "klap": false,
+   "at": 47.173,
+   "vol": 0.3
+  },
+  {
+   "shot": "s22",
+   "naam": "klap",
+   "klap": false,
+   "at": 47.839999999999996,
+   "vol": 0.25
+  },
+  {
+   "shot": "s23",
+   "naam": "popop",
+   "klap": false,
+   "at": 48.291000000000004,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "klap",
+   "klap": false,
+   "at": 48.325,
+   "vol": 0.35
+  },
+  {
+   "shot": "s23",
+   "naam": "bel",
+   "klap": false,
+   "at": 49.058,
+   "vol": 0.5
+  },
+  {
+   "shot": "s23",
+   "naam": "bel",
+   "klap": false,
+   "at": 50.391000000000005,
+   "vol": 0.45
+  },
+  {
+   "shot": "s23",
+   "naam": "koer",
+   "klap": false,
+   "at": 49.258,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "tel",
+   "klap": false,
+   "at": 49.391,
+   "vol": 0.5
+  },
+  {
+   "shot": "s23",
+   "naam": "tel",
+   "klap": false,
+   "at": 49.791,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "bel",
+   "klap": false,
+   "at": 50.413000000000004,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "klap",
+   "klap": false,
+   "at": 48.991,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "klap",
+   "klap": false,
+   "at": 49.525000000000006,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "klap",
+   "klap": false,
+   "at": 50.058,
+   "vol": 0.4
+  },
+  {
+   "shot": "s23",
+   "naam": "klap",
+   "klap": false,
+   "at": 50.591,
+   "vol": 0.4
+  },
+  {
+   "shot": "s24",
+   "naam": "w:wind",
+   "klap": false,
+   "at": 51.356,
+   "vol": 0.3
+  },
+  {
+   "shot": "s24",
+   "naam": "gas",
+   "klap": false,
+   "at": 51.523,
+   "vol": 0.35
+  },
+  {
+   "shot": "s24",
+   "naam": "touw",
+   "klap": false,
+   "at": 51.823,
+   "vol": 0.3
+  },
+  {
+   "shot": "s24",
+   "naam": "koer",
+   "klap": false,
+   "at": 52.515,
+   "vol": 0.6
+  },
+  {
+   "shot": "s24",
+   "naam": "klap",
+   "klap": false,
+   "at": 52.848,
+   "vol": 0.3
+  },
+  {
+   "shot": "s26",
+   "naam": "koer",
+   "klap": false,
+   "at": 53.974000000000004,
+   "vol": 0.5
+  },
+  {
+   "shot": "s26",
+   "naam": "popop",
+   "klap": false,
+   "at": 54.274,
+   "vol": 0.4
+  },
+  {
+   "shot": "s26",
+   "naam": "klok",
+   "klap": false,
+   "at": 54.074000000000005,
+   "vol": 0.3
+  }
+ ],
+ "muziek": [
+  {
+   "stemming": "parijs",
+   "van": 0,
+   "tot": 4.866666666666666
+  },
+  {
+   "stemming": "zorg",
+   "van": 7.166666666666667,
+   "tot": 13.933333333333334
+  },
+  {
+   "stemming": "ballon",
+   "van": 16.066666666666666,
+   "tot": 27.866666666666667
+  },
+  {
+   "stemming": "komisch",
+   "van": 27.866666666666667,
+   "tot": 35.233333333333334
+  },
+  {
+   "stemming": "schepen",
+   "van": 35.233333333333334,
+   "tot": 38.9
+  },
+  {
+   "stemming": "ballon",
+   "van": 38.9,
+   "tot": 47
+  },
+  {
+   "stemming": "treur",
+   "van": 47,
+   "tot": 48.233333333333334
+  },
+  {
+   "stemming": "finale",
+   "van": 48.233333333333334,
+   "tot": 57.2
+  }
+ ],
+ "voorDeStaart": 55.99800973451327
+}

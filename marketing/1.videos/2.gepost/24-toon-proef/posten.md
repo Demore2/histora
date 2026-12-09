@@ -53,3 +53,10 @@ Alles komt uit het app-verhaal. "Two weeks": beleg vanaf begin april, schepen ov
 ## v2 als gewone reel (8 december 2026, 21:31)
 - Instagram: https://www.instagram.com/reel/Dgs3gt4Ol7x/ (eigenaar meldt dat de trial offline is)
 - YouTube na 10 u 47 min: 1.1K weergaven, 57,7% bleef kijken, 0:37 gemiddeld, 638 volledige weergaven, 16 likes, 0 deelacties, 0 abonnees.
+
+## YouTube-stand 9 december 2026, 09:20 (Wouter, alleen gelezen)
+- 1,1K weergaven, 645 volledig, 57,9% bleef kijken, gem. 0:36 van 0:52, 17 likes, 0 deelacties, 0 abonnees. 97,6% uit de Shorts-feed.
+- Groei vlakte af na ca. 3 tot 4 uur (rond 14:00 op 8 dec), laatste uur 0 views: typisch een testbatch die niet doorgezet wordt.
+- Retentiecurve nog niet beschikbaar in Studio (verwerking tot 2 dagen); opnieuw lezen 10 dec na 12:00.
+- Titel op YouTube is nu "The Day 70 Warships Sailed Down a Hill".
+- Details en script-tijden: `marketing/2.stats/ships-v2-retentie-2026-12-09.md`.

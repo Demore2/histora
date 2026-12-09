@@ -1,0 +1,111 @@
+import { useMemo, type ReactNode } from 'react';
+import { random } from 'remotion';
+import { BOL, DOOS, Heuvel, hoogte, padX, PAAL, type Plek, Schip, Toneel, Vorm, Water, type V3 } from '../wereld';
+import { val } from './hulp';
+
+/** 3D-settings (decor + toneelinstellingen). Elke setting krijgt de opties uit video.json en rendert zijn decor. */
+const AARDE = '#8E6C47', MODDER = '#6A5238';
+const POST = PAAL(0.09, 2.5);
+const zakkenPlek = (z0: number, z1: number): Plek[] => {
+  const o: Plek[] = [];
+  for (const k of [-1, 1])
+    for (let r = 0; r < 2; r++)
+      for (let z = z0 + (r % 2) * 0.3; z < z1; z += 0.62) {
+        const j = random(`zak${k}${r}${z}`);
+        o.push({ p: [k * (1.62 + r * 0.05 + j * 0.06), 2.55 + r * 0.28, z], r: [0, j * 0.3 - 0.15, 0], s: [0.3, 0.17, 0.4], k: ['#B8A67C', '#A8996F', '#C4B48A'][Math.floor(j * 3)] });
+      }
+  return o;
+};
+const plankPlek = (z0: number, z1: number): Plek[] => {
+  const o: Plek[] = [];
+  for (let z = z0, i = 0; z < z1; z += 0.64, i++) o.push({ p: [0, 0.04, z], s: [1.3, 0.08, 0.52], k: i % 2 ? '#A87C4B' : '#B68A55' });
+  return o;
+};
+const postPlek = (z0: number, z1: number): Plek[] => {
+  const o: Plek[] = [];
+  for (let z = z0; z < z1; z += 4) for (const k of [-1, 1]) o.push({ p: [k * 1.58, 1.2, z], k: '#6B4A2B' });
+  return o;
+};
+
+/** Loopgraaf met zandzakken, planken en (optioneel) stijgend water. */
+const Greppel = ({ water = 0, z0 = -34, z1 = 16 }: { water?: number; z0?: number; z1?: number }) => {
+  const zc = (z0 + z1) / 2, len = z1 - z0;
+  const zakken = useMemo(() => zakkenPlek(z0, z1), [z0, z1]);
+  const planken = useMemo(() => plankPlek(z0, z1), [z0, z1]);
+  const posten = useMemo(() => postPlek(z0, z1), [z0, z1]);
+  return (
+    <>
+      <Vorm geo={DOOS} kleur={MODDER} pos={[0, -0.3, zc]} schaal={[3.4, 0.6, len]} dikte={0} />
+      <Vorm geo={DOOS} kleur={AARDE} pos={[21.7, 1.2, zc]} schaal={[40, 2.4, len]} dikte={0} />
+      <Vorm geo={DOOS} kleur={AARDE} pos={[-21.7, 1.2, zc]} schaal={[40, 2.4, len]} dikte={0} />
+      <Vorm geo={DOOS} kleur="#7D7A4A" pos={[0, 1.2, z0 - 0.3]} schaal={[3.6, 2.4, 0.6]} dikte={0} />
+      <Vorm geo={DOOS} kleur="#7D7A4A" pos={[0, 1.2, z1 + 0.3]} schaal={[3.6, 2.4, 0.6]} dikte={0} />
+      <Vorm geo={DOOS} plekken={planken} dikte={0.02} />
+      <Vorm geo={BOL} plekken={zakken} dikte={0.03} />
+      <Vorm geo={POST} plekken={posten} dikte={0.02} />
+      {water > 0 && (
+        <mesh position={[0, water, zc]} rotation={[-Math.PI / 2, 0, 0]}>
+          <planeGeometry args={[3.4, len]} />
+          <meshBasicMaterial color="#7C6F55" transparent opacity={0.86} />
+        </mesh>
+      )}
+    </>
+  );
+};
+
+/** Kamer (thuis, school, veldhospitaal): vloer, achterwand en lambrisering. */
+const Kamer = ({ kleur = '#E8D2A8' }: { kleur?: string }) => (
+  <>
+    <Vorm geo={DOOS} kleur="#B8834F" pos={[0, -0.1, 0]} schaal={[14, 0.2, 14]} dikte={0} />
+    <Vorm geo={DOOS} kleur={kleur} pos={[0, 2.5, -3.2]} schaal={[14, 5, 0.3]} dikte={0} />
+    <Vorm geo={DOOS} kleur="#9B6F42" pos={[0, 0.5, -3.0]} schaal={[14, 1, 0.1]} dikte={0} />
+  </>
+);
+
+/** Open veld: grote vlakke grond in een kleur. */
+const Buiten = ({ grond = '#8CC24A' }: { grond?: string }) => <Vorm geo={DOOS} kleur={grond} pos={[0, -0.3, 0]} schaal={[120, 0.6, 120]} dikte={0} />;
+
+export type SettingSpec = { type: string; [k: string]: any };
+
+/** Alles wat een setting nodig heeft om het Toneel (camera, licht, schaduwbereik) in te stellen. */
+export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos: V3; kijk: V3; fov: number }; f: number; n: number; children?: ReactNode }) => {
+  const t = s.type;
+  if (t === 'greppel')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, s.z ?? 0]} bereik={13} mist={[22, 62]} avond={s.avond}>
+        <Greppel water={val(s.water ?? 0, f, n)} />
+        {children}
+      </Toneel>
+    );
+  if (t === 'kamer')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={11} mist={[30, 80]} avond={s.avond}>
+        <Kamer kleur={s.kleur} />
+        {children}
+      </Toneel>
+    );
+  if (t === 'heuvel') {
+    const x = padX(-9), y = hoogte(x, -9);
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[x, y, -8]} bereik={24} avond={s.avond}>
+        <Heuvel f={f} />
+        {children}
+      </Toneel>
+    );
+  }
+  if (t === 'zee')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={20} avond={s.avond}>
+        <Water f={f} />
+        {s.schip && <Schip pos={val(s.schip.pos ?? [0, -0.1, 0], f, n)} rot={val(s.schip.rot ?? [0, 0, 0], f, n)} schaal={s.schip.schaal ?? 1} soort={s.schip.soort ?? 0} />}
+        {children}
+      </Toneel>
+    );
+  // buiten (standaard)
+  return (
+    <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={20} avond={s.avond}>
+      <Buiten grond={s.grond} />
+      {children}
+    </Toneel>
+  );
+};
