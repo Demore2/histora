@@ -52,6 +52,7 @@ const nl: Vertaaltabel = {
   "7e315b66": "Op 8 mei geeft Duitsland zich over en eindigt de oorlog in Europa.",
   "ed7048f3": "De „D” in D-Day staat nergens bijzonders voor. Militaire planners gebruikten „D-Day” voor de start van elke operatie en „H-Hour” voor het eerste uur ervan, zodat er plannen gemaakt konden worden voordat de datum bekend was.",
   "df207137": "Vandaag zijn de stranden weer stil, met vakantiehuizen en gedenktekens langs de kust. Boven Omaha Beach staan op de Amerikaanse begraafplaats meer dan 9.000 witte grafstenen. Elk jaar op 6 juni komen veteranen, hun families en duizenden bezoekers er samen om te herdenken.",
+  "a2765c02": "In de nacht van 5 op 6 juni liet een kleine operatie met de codenaam Titanic honderden nep-parachutisten landen, door de soldaten \"Ruperts\" genoemd. Het waren jutepoppen van net onder een meter, met knalstukken die klonken als geweervuur en een ladinkje waardoor de pop verbrandde. Kleine SAS-teams op de grond speelden met luidsprekers opnames van gevechtsgeluid af. Het zorgde voor uren verwarring, en sommige Duitse eenheden werden weggelokt van de echte landingen.",
 };
 
 export default nl;

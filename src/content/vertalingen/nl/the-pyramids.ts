@@ -86,6 +86,7 @@ const nl: Vertaaltabel = {
   "25dfa24f": "Cleopatra's regering was één lange evenwichtsoefening. Egypte werd rijk van graan, dat Rome nodig had, en haar doel was het als bondgenoot te houden en niet als provincie. Ze liet munten slaan en liet zichzelf als farao op tempelmuren afbeelden, zoals in Dendera.",
   "b80f6d93": "Ons beeld van haar komt vooral van de Romeinen die haar versloegen, en die deden hun best haar er gevaarlijk uit te laten zien. Haar echte gezicht is moeilijk te kennen: munten tonen een sterke neus en kin, helemaal niet zoals de filmsterren die haar speelden.",
   "9e07711e": "Haar volledige verhaal heeft een eigen plek in Histora.",
+  "06b54daf": "Een muurschildering in het graf van Djehutihotep, van ongeveer 1900 tot 1800 v.Chr., toont een man die water op het zand giet voor een slede met een enorm beeld. In 2014 lieten natuurkundigen uit Amsterdam zien waarom: een beetje water maakt zand stijver, waardoor de slede ongeveer de helft van de trekkracht nodig heeft. Te veel water werkt echter averechts.",
 };
 
 export default nl;

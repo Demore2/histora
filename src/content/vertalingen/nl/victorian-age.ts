@@ -49,6 +49,7 @@ const nl: Vertaaltabel = {
   "d08714d3": "In december 1861 overleed prins Albert op 42-jarige leeftijd aan een ziekte die toen voor tyfus werd gehouden, en de koningin was vernietigd van verdriet. Ze droeg de rest van haar leven zwart en bleef jarenlang uit het openbaar, wat haar een tijd lang impopulair maakte. Bij haar gouden jubileum in 1887 en haar diamanten jubileum in 1897 was ze een symbool van de natie geworden, en enorme menigten kwamen juichen voor een kleine, bejaarde vrouw.",
   "c9e43cf5": "Victoria wordt uitgeroepen tot keizerin van India.",
   "a37c9beb": "Victoria overleed op 22 januari 1901 op Osborne House op het eiland Wight, na een regering die langer duurde dan die van elke Britse vorst voor haar. Haar zoon werd Edward VII. Haar naam staat nog steeds voor een tijdperk van zelfvertrouwen, goede manieren en ijzeren machines, en ook voor grote ongelijkheid en schade die in het buitenland werd aangericht.",
+  "52604371": "Naar verluidt hingen er voor de ramen van het parlement gordijnen gedrenkt in chloorkalk (chloride of lime) tegen de stank. Benjamin Disraeli noemde de Theems \"a Stygian pool, reeking with ineffable and intolerable horrors\", ofwel een poel uit de onderwereld, stinkend van onuitsprekelijke gruwelen. De meeste mensen geloofden nog dat vuile lucht zelf ziektes verspreidde, en uit angst nam het parlement de wet voor een nieuw rioolstelsel in ongeveer 18 dagen aan.",
 };
 
 export default nl;
