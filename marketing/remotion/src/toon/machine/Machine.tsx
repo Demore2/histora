@@ -73,7 +73,26 @@ const Overlay = ({ o, f, n }: { o: OverlaySpec; f: number; n: number }) => {
   if (o.type === 'gloed') return <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 55%, ${o.kleur ?? 'rgba(255,214,120,.55)'}, transparent 70%)`, opacity: val(o.o ?? 1, f, n) }} />;
   if (o.type === 'badge') {
     const lf = f - (o.van ?? 0) * FPS;
-    return <div style={{ position: 'absolute', left: 0, right: 0, top: o.top ?? 330, textAlign: 'center', fontFamily: DIK, fontSize: 150, lineHeight: 1, color: '#FFD044', WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `scale(${0.6 + veer(lf, 0) * 0.4}) rotate(${-3 + Math.sin(f * 0.2) * 1}deg)` }}>{o.tekst}</div>;
+    return <div style={{ position: 'absolute', left: 0, right: 0, top: o.top ?? 330, textAlign: 'center', fontFamily: DIK, fontSize: 150, lineHeight: 1, color: ONDERTITEL_ACCENT, WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `scale(${0.6 + veer(lf, 0) * 0.4}) rotate(${-3 + Math.sin(f * 0.2) * 1}deg)` }}>{o.tekst}</div>;
+  }
+  if (o.type === 'kracht') {
+    // twee balken: hoeveel trekkracht (geen getallen; w = 0..1 van de volle breedte)
+    const lf = f - (o.van ?? 0) * FPS;
+    return (
+      <svg viewBox="0 0 1080 1920" width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
+        <text x={540} y={250} textAnchor="middle" fontFamily={DIK} fontSize={78} fill="#fff" stroke="#2B1A1C" strokeWidth={18} paintOrder="stroke fill">{o.titel ?? 'PULL FORCE'}</text>
+        {(o.rijen ?? []).map((r: any, i: number) => {
+          const q = Math.min(1, Math.max(0, (lf - i * 10) / 14)), e = q * q * (3 - 2 * q), y = 290 + i * 130;
+          return (
+            <g key={i} opacity={Math.min(1, lf / 5 + 0.2)}>
+              <rect x={120} y={y} width={840} height={96} rx={16} fill="#FFF6DE" stroke="#2B1A1C" strokeWidth={10} />
+              <rect x={120} y={y} width={Math.max(0, 840 * r.w * e)} height={96} rx={16} fill={r.kleur ?? '#EE7A3E'} stroke="#2B1A1C" strokeWidth={10} />
+              <text x={150} y={y + 68} fontFamily={DIK} fontSize={60} fill="#fff" stroke="#2B1A1C" strokeWidth={12} paintOrder="stroke fill">{r.label}</text>
+            </g>
+          );
+        })}
+      </svg>
+    );
   }
   if (o.type === 'kaartje')
     return (

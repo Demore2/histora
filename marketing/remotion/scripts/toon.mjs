@@ -16,6 +16,7 @@ const PUB = path.join(ROOT, 'public');
 const ELEVEN = process.env.TOON_ELEVEN ?? 'G:/dev-tools/stem/eleven.py';
 const PYTHON = process.env.TOON_PYTHON ?? 'python';
 const FPS = 30;
+const MAXDUUR = 81; // s; toon-shorts: harde grens 1:20 (eigenaar 9 dec), mik op 78-80 s (was 58, tijdelijk 95)
 const CTA = "Comment HISTORY, and I'll send you the full story.";
 
 class Fout extends Error { constructor(code, msg) { super(msg); this.code = code; } }
@@ -128,7 +129,7 @@ function importeerStem(v) {
   });
 }
 function maakStem(v) {
-  if (v.stem?.importeer) importeerStem(v);
+  if (v.stem?.importeer && v.zinnen.some((z) => !fs.existsSync(path.join(WERK, 'stem', `${z.id}.mp3`)))) importeerStem(v); // zinnen mogen geschrapt zijn: dan zijn de losse zin-bestanden al klaar
   const ontbreekt = v.zinnen.filter((z) => !fs.existsSync(path.join(WERK, 'stem', `${z.id}.mp3`)) || !fs.existsSync(path.join(WERK, 'stem', `${z.id}.json`)));
   if (!ontbreekt.length) { log('stem: alle zinnen hebben al audio (geen ElevenLabs-credits)'); return 0; }
   if (ontbreekt.length > 30) throw new Fout(20, `${ontbreekt.length} zinnen zonder audio: te veel om onbewaakt te betalen`);
@@ -207,7 +208,7 @@ function maakPlan(v, zinT, eindStem, cat) {
   const Z = Object.fromEntries(zinT.map((z) => [z.id, z]));
   const woordA = (ref) => { const [zid, wi = '0'] = String(ref).split('.'); const z = Z[zid]; if (!z) throw new Fout(10, `onbekende zin ${zid}`); const w = z.woorden[+wi]; if (!w) throw new Fout(10, `zin ${zid} heeft geen woord ${wi} (heeft ${z.woorden.length})`); return w.a; };
   const duur = fr(eindStem + (v.staart ?? 1.2));
-  if (duur > 58 * FPS) throw new Fout(10, `te lang: ${(duur / FPS).toFixed(1)} s (max 58 s). Schrap tekst of verhoog stem.tempo.`);
+  if (duur > MAXDUUR * FPS) throw new Fout(10, `te lang: ${(duur / FPS).toFixed(1)} s (max ${MAXDUUR} s). Schrap tekst of verhoog stem.tempo.`);
   const blokken = maakBlokken(zinT, v.accent);
   const vans = v.shots.map((s, i) => (i === 0 ? 0 : s.start.zin ? Math.max(0, fr(woordA(`${s.start.zin}.${s.start.woord ?? 0}`)) - 1) : fr(s.start.t)));
   vans.forEach((a, i) => { if (i > 0 && a <= vans[i - 1]) throw new Fout(10, `shot ${v.shots[i].id} begint niet na de vorige shot`); if (a >= duur) throw new Fout(10, `shot ${v.shots[i].id} begint na het einde`); });
@@ -385,7 +386,7 @@ function postenMd(v, zinT, plan, res) {
     '## Slagingskans', p.slagingskans ?? '(niet ingevuld)', '',
     '## Controles (machine)', '',
     '| Controle | Uitkomst |', '|---|---|',
-    `| Duur | ${(plan.duur / FPS).toFixed(1)} s (max 58) |`,
+    `| Duur | ${(plan.duur / FPS).toFixed(1)} s (max ${MAXDUUR}) |`,
     `| Woorden/s | ${res.recept.wps.toFixed(2)} (3,3-3,8) |`,
     `| Framewissels/min | ${res.recept.wissels.toFixed(1)} (24-29), ${plan.shots.length} shots |`,
     `| Ondertitel = stem | ${res.sub.ok ? 'ja' : 'NEE'}: ${res.sub.rapport.samenvatting} |`,
@@ -437,7 +438,7 @@ async function main() {
   res.sub = bron ? ondertitelCheck(bron) : { ok: true, rapport: { samenvatting: 'OVERGESLAGEN (--zonder-whisper)' } };
   if (!bron) warn('whisper-check overgeslagen');
   const fouten = [];
-  if (probeDuur(eind) > 58) fouten.push(`duur ${probeDuur(eind).toFixed(1)} s > 58 s`);
+  if (probeDuur(eind) > MAXDUUR) fouten.push(`duur ${probeDuur(eind).toFixed(1)} s > ${MAXDUUR} s`);
   if (res.bevroren.length) fouten.push(`bevroren beeld op ${res.bevroren.join(', ')} s`);
   if (!res.sub.ok) fouten.push('ondertitel komt niet woord voor woord overeen met de stem: ' + res.sub.rapport.samenvatting);
   if (Math.abs(res.lu.lufs + 14) > 1.5 || res.lu.tp > -1.0) fouten.push(`luidheid ${res.lu.lufs} LUFS / piek ${res.lu.tp} dBFS buiten doel`);

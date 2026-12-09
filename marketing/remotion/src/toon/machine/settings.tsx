@@ -65,6 +65,15 @@ const Kamer = ({ kleur = '#E8D2A8' }: { kleur?: string }) => (
 /** Open veld: grote vlakke grond in een kleur. */
 const Buiten = ({ grond = '#8CC24A' }: { grond?: string }) => <Vorm geo={DOOS} kleur={grond} pos={[0, -0.3, 0]} schaal={[120, 0.6, 120]} dikte={0} />;
 
+/** Woestijn: zandvlakte (kleur via `grond`), een paar duinen en optioneel een nat (donkerder) stuk grond. */
+const DUINEN: Plek[] = [[-14, -22, 9, 2.2], [10, -26, 12, 3], [-30, -30, 14, 3.2], [26, -18, 8, 1.8], [2, -40, 18, 4]].map(([x, z, r, h], i) => ({ p: [x, -0.2, z] as V3, s: [r, h, r * 0.7] as V3, k: i % 2 ? '#E3BC74' : '#DCB46C' }));
+const Woestijn = ({ grond = '#EBCB8A' }: { grond?: string }) => (
+  <>
+    <Vorm geo={DOOS} kleur={grond} pos={[0, -0.3, 0]} schaal={[160, 0.6, 160]} dikte={0} />
+    <Vorm geo={BOL} plekken={DUINEN} dikte={0} />
+  </>
+);
+
 export type SettingSpec = { type: string; [k: string]: any };
 
 /** Alles wat een setting nodig heeft om het Toneel (camera, licht, schaduwbereik) in te stellen. */
@@ -98,6 +107,13 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
       <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={20} avond={s.avond}>
         <Water f={f} />
         {s.schip && <Schip pos={val(s.schip.pos ?? [0, -0.1, 0], f, n)} rot={val(s.schip.rot ?? [0, 0, 0], f, n)} schaal={s.schip.schaal ?? 1} soort={s.schip.soort ?? 0} />}
+        {children}
+      </Toneel>
+    );
+  if (t === 'woestijn')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={16} mist={[26, 70]} avond={s.avond}>
+        <Woestijn grond={s.grond} />
         {children}
       </Toneel>
     );

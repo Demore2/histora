@@ -18,6 +18,7 @@ def tokens(woorden):
     uit = []
     for i, w in enumerate(woorden):
         t = schoon(w)
+        t = VARIANT.get(t, t)
         if not t:
             continue
         if t.isdigit() or t in GETAL or re.fullmatch(r"\d+(st|nd|rd|th)", t):
@@ -28,7 +29,9 @@ def tokens(woorden):
     return uit
 
 zinnen = json.load(open(timing_f, encoding="utf-8"))
-script = [(w["w"], w["a"]) for z in zinnen for w in z["woorden"]]
+# woorden met een koppelteken ("stone-dragging") horen als twee woorden; Brits/Amerikaans gelijk
+script = [(p, w["a"]) for z in zinnen for w in z["woorden"] for p in (w["w"].split("-") if "-" in w["w"].strip("-") else [w["w"]])]
+VARIANT = {"ploughs": "plows", "plough": "plow", "ploughed": "plowed", "colour": "color", "grey": "gray"}
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 segs, _ = model.transcribe(audio, word_timestamps=True, language="en", condition_on_previous_text=False, beam_size=5)
 gehoord = [(w.word.strip(), w.start) for s in segs for w in (s.words or [])]

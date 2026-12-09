@@ -1,7 +1,7 @@
 import type React from 'react';
 import { AbsoluteFill, random } from 'remotion';
 import { DIK, veer } from '../SchepenProef';
-import { LETTERBREEDTE } from './catalogus';
+import { LETTERBREEDTE, ONDERTITEL_ACCENT } from './catalogus';
 import { val, zichtbaar } from './hulp';
 
 /** 2D-settings: een gekleurd vlak met getekende items (kaart, stempel, voet, klok, pakket, trein ...), 1080 x 1920. */
@@ -32,7 +32,7 @@ const Kaart = ({ it, f, n }: { it: Item; f: number; n: number }) => {
       <g transform={`translate(860 1300) skewY(${Math.sin(f * 0.3) * 4})`}><rect width={110} height={76} fill="#D8342F" stroke="#2B1A1C" strokeWidth={7} /><path d="M55 14V62M24 38H86" stroke="#fff" strokeWidth={16} /></g>
       <path d={route} fill="none" stroke="#2B1A1C" strokeWidth={40} strokeDasharray={1700} strokeDashoffset={1700 * (1 - p)} />
       <path d={route} fill="none" stroke="#B2693A" strokeWidth={24} strokeDasharray={1700} strokeDashoffset={1700 * (1 - p)} />
-      {p > 0.55 && it.label && <g transform="translate(560 1060)">{tekst(0, 0, it.label, 96, '#FFD044', -8)}</g>}
+      {p > 0.55 && it.label && <g transform="translate(560 1060)">{tekst(0, 0, it.label, 96, ONDERTITEL_ACCENT, -8)}</g>}
       {it.a && tekst(190, 190, it.a, 70, '#fff')}
       {it.b && tekst(880, 1700, it.b, 64, '#fff')}
     </g>
@@ -111,7 +111,7 @@ const ItemEl = ({ it, f, n }: { it: Item; f: number; n: number }) => {
   const pop = it.pop ? 0.6 + Math.min(1, veer(f - (it.van ?? 0) * 30, 0)) * 0.4 : 1;
   let inh = null as null | React.ReactElement;
   switch (it.type) {
-    case 'tekst': inh = tekst(0, 0, it.tekst, it.grootte ?? 150, it.kleur ?? '#FFD044'); break;
+    case 'tekst': inh = tekst(0, 0, it.tekst, it.grootte ?? 150, it.kleur ?? ONDERTITEL_ACCENT); break;
     case 'stempel': inh = <Stempel it={it} f={f - (it.van ?? 0) * 30} />; break;
     case 'voet': { const z = val(it.zwel ?? 0, f, n) as number; inh = <Voet kleur={it.kleur} zwel={z + Math.sin(f * 0.5) * 0.04} schaal={1} />; break; }
     case 'sok': inh = <SokVorm kleur={it.kleur} />; break;

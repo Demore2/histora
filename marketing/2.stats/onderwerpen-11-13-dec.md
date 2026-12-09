@@ -3,7 +3,8 @@
 ## STAND / NOG TE DOEN
 - **Klaar:** 3 keuzes + 2 reserves, feiten met bronnen, scriptschetsen (~315 woorden) voor alle drie. Eigenaar moet de keuze nog goedkeuren via Dave.
 - **Advies:** Vr 11 = piramide-zand, Za 12 = D-Day-poppen, Zo 13 = Great Stink (Dave's voorstel verschuift naar zondag, uitleg hieronder).
-- **Nog te doen:** (1) PRL-abstract 2014 zelf openen (piramide) en een tweede bron voor de Ruperts; (2) script Great Stink corrigeren: Disraeli was in 1858 Chancellor/Leader of the House, niet "Prime Minister's rival", en "cholera never returned in the same way" vervangen door de app-zin ("ended cholera there"); (3) Sven: drie app-aanvullingen (onderaan); (4) daarna pas naar Matje, na go van de eigenaar.
+- **Gedaan door Dave (9 dec, na 12:40):** PRL-abstract bevestigd (Fall, Weber, ..., Wagner, Bonn, PRL 112, 175502, 29-4-2014: wat water verlaagt de wrijving fors, te veel keert het om; capillaire bruggetjes maken het zand stijver; 'ongeveer de helft' komt uit het UvA-persbericht). Ruperts: 2e bron (Wikipedia Paradummy, Task & Purpose, TWZ): ca. 400, jute, **net onder 90 cm** (dus niet mensgroot -> script aangepast), pintails = knalstukken; SAS had **luidsprekers** met opnames, 'gramophone' niet bevestigd -> script aangepast. Great Stink: Disraeli -> 'a leading MP', slotzin -> 'And it ended cholera there.'
+- **Oorspronkelijk nog te doen:** (1) PRL-abstract 2014 zelf openen (piramide) en een tweede bron voor de Ruperts; (2) script Great Stink corrigeren: Disraeli was in 1858 Chancellor/Leader of the House, niet "Prime Minister's rival", en "cholera never returned in the same way" vervangen door de app-zin ("ended cholera there"); (3) Sven: drie app-aanvullingen (onderaan); (4) daarna pas naar Matje, na go van de eigenaar.
 
 Alle drie: 17:00 op IG, YT en TikTok, Engels, ~90 s (300-330 woorden, 3,3-3,8 w/s). Eén mp4, geen A/B/C, geen omslag (afspraak 8 dec). Titel zonder hashtags, Title Case, 30-45 tekens.
 
@@ -80,7 +81,7 @@ Gemeenschappelijk: een gewoon ding (zand, stro, gordijn) krijgt een onverwachte 
 
 > June 5th, 1944. Hours before the first soldier hit the beach, the Allies dropped hundreds of men made of straw into Normandy.
 >
-> They looked like paratroopers. They fell like paratroopers. But they were made of burlap sacks, filled with straw or sand, about the size of a small man, with a little parachute on top.
+> They looked like paratroopers. They fell like paratroopers. But they were made of burlap sacks, filled with straw or sand, only about half the size of a man, with a little parachute on top. In the dark, from far away, nobody could tell.
 >
 > Why would anyone do that?
 >
@@ -88,7 +89,7 @@ Gemeenschappelijk: een gewoon ding (zand, stro, gordijn) krijgt een onverwachte 
 >
 > So each straw man carried a firecracker pack that popped like rifle fire when it hit the ground. And a small charge, set to burn the dummy after landing, like a soldier destroying his own parachute.
 >
-> Then came the real men. Tiny teams of British special forces, the SAS, landed among the dummies. And they brought a gramophone, to play recordings of shouting and gunfire through the dark.
+> Then came the real men. Tiny teams of British special forces, the SAS, landed among the dummies. And they brought loudspeakers, to play recordings of shouting and gunfire through the dark.
 >
 > Imagine being a German officer that night. Phones ringing. Reports of paratroopers dropping in a dozen places at once. Gunfire in the fields. Nobody knows where the real attack is. So units are sent chasing ghosts, while the real landings are happening somewhere else.
 >
@@ -127,7 +128,7 @@ Gemeenschappelijk: een gewoon ding (zand, stro, gordijn) krijgt een onverwachte 
 >
 > It did not work.
 >
-> Prime Minister's rival, Benjamin Disraeli, described the river as a "Stygian pool, reeking with ineffable and intolerable horrors." Members of Parliament walked around with handkerchiefs over their noses.
+> Benjamin Disraeli, a leading MP, described the river as a "Stygian pool, reeking with ineffable and intolerable horrors." Members of Parliament walked around with handkerchiefs over their noses.
 >
 > You see, they weren't just disgusted. They were terrified. Back then, most doctors believed disease travelled in bad air, which they called miasma. If the air smelled of death, they thought it could kill you. And London had already lost tens of thousands of people to cholera.
 >
@@ -135,7 +136,7 @@ Gemeenschappelijk: een gewoon ding (zand, stro, gordijn) krijgt een onverwachte 
 >
 > Here is the funny part. They were wrong about the reason, but the fear was enough. Parliament, that normally argues for years, passed the sewer bill in about eighteen days.
 >
-> Engineer Joseph Bazalgette then built roughly 1,800 kilometres of sewers under London. Cholera never returned in the same way.
+> Engineer Joseph Bazalgette then built roughly 1,800 kilometres of sewers under London. And it ended cholera there.
 >
 > So London was saved, not by the right idea, but by the smell that made MPs panic. And by the curtains that didn't work.
 >

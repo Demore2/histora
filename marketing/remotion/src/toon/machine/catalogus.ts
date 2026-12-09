@@ -33,6 +33,10 @@ export const PERSONAGES: Record<string, PersoonFn> = {
   pruis: (i) => ({ hoed: 'pickel', tuniek: ['#27346E', '#2D3B78', '#222E62'][i % 3], accent: '#C9352E', huid: ['#F0BC90', '#E3AE80', '#D49C70'][i % 3], snor: i % 2 ? '#4A2C22' : '#7A5A3A' }),
   burger: (i) => ({ hoed: i % 3 === 2 ? 'baret' : 'cilinder', tuniek: ['#6B4A3A', '#4A5A6A', '#7A4A5A', '#5A6A4A'][i % 4], accent: ['#C9352E', '#2F5A7A', '#E3A93B'][i % 3], huid: ['#F2BE90', '#E3AE80', '#D49C70', '#F0C8A0'][i % 4] }),
   fotograaf: () => ({ hoed: 'baret', tuniek: '#E8E0D0', accent: '#7A2E3A', huid: '#F2BE90', snor: '#3A2A22' }),
+  // Egypte ca. 1900 v.Chr. + lab Amsterdam 2014 (Piramide-zand)
+  egyptenaar: (i) => ({ hoed: 'kap', tuniek: '#F4EDE0', accent: '#D9A93B', huid: ['#C98F62', '#B87F54', '#D49C70'][i % 3] }),
+  werker: (i) => ({ hoed: 'bloot', tuniek: ['#EFE3C8', '#E8DCC0', '#F4EDE0'][i % 3], accent: '#C9A25A', huid: ['#C98F62', '#B87F54', '#D49C70', '#C28858'][i % 4], mond: 'recht' }),
+  onderzoeker: (i) => ({ hoed: 'bloot', tuniek: '#F4F8FA', accent: '#2F7FB0', huid: ['#F2BE90', '#E3AE80'][i % 2], snor: i % 2 ? '#4A2C22' : undefined }),
   // Constantinopel 1453 (Schepen)
   wacht: () => ({ hoed: 'helm', tuniek: '#7A3E8E', accent: '#C43A31' }),
   kapitein: () => ({ hoed: 'tulband', tuniek: '#2F8C82', accent: '#C43A31', snor: '#2A1A18', huid: '#E9B486' }),
@@ -72,15 +76,19 @@ export const ACTIES: Record<string, ActieFn> = {
   walg: (f) => ({ mond: 'gil', ogen: 0, brauw: 1, armR: [30, -440], kantel: sw(f, 5, 0.05) }),
   /** wordt flauw en valt om (rol loopt op in de eerste 0,7 s) */
   flauw: (f) => { const v = Math.min(1, f / 22); const z = v * v * (3 - 2 * v); return { mond: z > 0.3 ? 'oh' : 'recht', ogen: z > 0.4 ? 0 : 1, brauw: 0.6, rol: z * 1.35, stap: f < 6 ? f * 0.5 : undefined }; },
+  /** trekt aan een touw (naar links; zet spiegel: true om naar rechts te trekken) */
+  trek: (f, _n, o) => ({ stap: f * 0.34 * (o.snel ?? 1) + ph(o), kantel: 0.22 + sw(f, 14, 0.03, ph(o)), armL: [-70, -226], armR: [-128, -240], kijk: [0.9, 0.2], mond: o.mond ?? 'gil', ogen: 0.8, brauw: o.brauw ?? -0.9, zweet: o.zweet ?? false }),
+  /** giet water uit een emmer (emmer in de rechterhand, vooruit gestrekt) */
+  giet: (f, _n, o) => ({ emmer: true, armR: [190, -250 + sw(f, o.per ?? 16, 12)], mond: 'lach', ogen: 1, brauw: -0.3, kantel: 0.06 + sw(f, 30, 0.02) }),
   /** breit */
   brei: (f, _n, o) => ({ mond: 'lach', ogen: knip(f, 90, ph(o) * 30), brauw: 0.3, prop: 'breien', armR: [60, -140 + sw(f, o.per ?? 10, o.amp ?? 18, ph(o))], kantel: sw(f, 60, 0.03, ph(o)) }),
   /** wijst met de linkerhand omhoog naar een bord */
   naarBord: (f, _n, o) => ({ mond: 'lach', brauw: -0.2, kijk: [-0.7, 0], armL: [-210, -330 - (o.druk ? Math.sin(f * 0.6) * 20 : 0)], kantel: sw(f, 36, 0.02) }),
 };
 
-export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal'] as const;
-export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1'] as const;
-export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje'] as const;
+export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak'] as const;
+export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn'] as const;
+export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje', 'kracht'] as const;
 export const ITEMS = ['tekst', 'stempel', 'voet', 'sok', 'laars', 'klok', 'brief', 'pakket', 'trein', 'kaart', 'grond'] as const;
 export const MUZIEK: Record<string, { bestand: string; vol: number }> = {
   komisch: { bestand: 'muziek-lg-komisch', vol: 0.26 },

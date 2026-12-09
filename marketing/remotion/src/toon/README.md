@@ -16,7 +16,7 @@ De machine doet: valideren, stem (ElevenLabs Dan, `eleven_v4`, alleen voor zinne
 
 Bovenin de map: `<naam>.mp4` (master), `ig-upload.mp4`, `yt-upload.mp4` (< 10 MB, ook voor TikTok), `posten.md` (feiten, tekst in beeld, controles; caption/hashtags schrijft Wouter), `overzicht.png` (contactsheet: per shot een beeld met tijd en ondertitel). Al het andere staat in `werk/`: `video.json`, `stem/` (audio + alignment per zin), `stem.wav`, `timing.json`, `plan.json`, `clips/` (gerenderde shots), `mix.wav`, `master.wav`, `ruw.mp4`, `whisper.json`, **`machine.log`** en **`status.json`**.
 
-Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 58 s) · `20` stem/ElevenLabs mislukt (nooit automatisch herhaald: kost credits) · `30` render · `40` audio/ffmpeg · `50` controle mislukt (ondertitel ≠ stem, bevroren beeld, duur, luidheid) · `60` er loopt al een run · `1` onverwacht.
+Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 81 s) · `20` stem/ElevenLabs mislukt (nooit automatisch herhaald: kost credits) · `30` render · `40` audio/ffmpeg · `50` controle mislukt (ondertitel ≠ stem, bevroren beeld, duur, luidheid) · `60` er loopt al een run · `1` onverwacht.
 
 ## Schema van `video.json` (kort)
 
@@ -26,7 +26,7 @@ Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 58 s) · `20` ste
   "titel": "How to survive a trench",
   "stem": { "model": "eleven_v4", "tempo": 1.13, "maxpauze": 0.17, "zinpauze": 0.15,
             "importeer": { "mp3": "...", "json": "..." } },   // optioneel: bestaande stem (1 regel per zin) opknippen i.p.v. betalen
-  "accent": "^(boots|trench|...)",        // regex: woorden die geel in de ondertitel staan
+  "accent": "^(boots|trench|...)",        // regex: belangrijke woorden in Histora-oranje (ONDERTITEL_ACCENT) in de witte ondertitel; nergens geel
   "zinnen": [ { "id": "z1", "tekst": "[shocked] You're in a trench ...", "pauzeVoor": 0.55 } ],  // emotietag mag; pauzeVoor = stilte vóór de punchline
   "controle": { "hookObject": "...", "eindSlaatTerug": "..." },   // de machine eist dat dit is ingevuld
   "posten": { "app": "...", "feiten": ["..."], "slagingskans": "..." },
@@ -62,7 +62,7 @@ Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 58 s) · `20` ste
 
 ## Controles die de run laten falen of waarschuwen
 
-* **Fout (exit 10/50)**: > 58 s; laatste zin ≠ CTA; onbekende naam; shot zonder geluid; ondertitel ≠ stem; `freezedetect n=0.001:d=0.2` vindt bevroren beeld; luidheid niet -14 ± 1,5 LUFS of piek > -1 dBFS.
+* **Fout (exit 10/50)**: > 81 s; laatste zin ≠ CTA; onbekende naam; shot zonder geluid; ondertitel ≠ stem; `freezedetect n=0.001:d=0.2` vindt bevroren beeld; luidheid niet -14 ± 1,5 LUFS of piek > -1 dBFS.
 * **Ondertitel = stem**: ondertitelblokken komen uit de woordtiming van de ElevenLabs-alignment (nooit uit de scripttekst gegokt). Daarna luistert whisper (`small.en`) naar de **eindvideo** en `scripts/toon/whisper_check.py` legt woord voor woord naast `timing.json` (getallen als één token): max 3 afwijkende woorden én max 5 %, tijdverschil mediaan <= 0,35 s en nergens > 0,9 s.
 * **Waarschuwing (staat in `posten.md` en het log)**: woorden/s buiten 3,3-3,8; framewissels/min buiten 24-29; geen `pauzeVoor >= 0,4`; `controle` leeg; een shot > 2,4 s met te weinig geluid. Wat de machine niet kan beoordelen: of de hook "een vreemde daad met een object" is, of het eind teruggrijpt op het begin, en of beeld en grap kloppen. Dat blijft oordeel van Matje/de eigenaar; `controle.*` dwingt alleen af dat het bewust is opgeschreven.
 
