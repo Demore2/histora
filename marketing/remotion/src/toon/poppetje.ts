@@ -36,6 +36,8 @@ export type Pose = {
   prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi';
   propN?: number;
   propKleur?: string;
+  /** Phoxy: de vos als dit personage (vossenkop, oren, snuit, bril, staart, blauwe sjaal); uniform en hoed blijven. */
+  vos?: boolean;
 };
 
 const INKT = '#2B1A1C';
@@ -241,9 +243,96 @@ const mond = (c: C, m: Mond) => {
   c.stroke(p);
 };
 
+const VACHT = '#E8743B', ROOM = '#FFF1DC', POOT = '#4A2C22', SJAAL = '#0EA5E9';
+/** Vossenstaart met crème punt, achter het lijf. */
+const vosStaart = (c: C) => {
+  const staart = new Path2D('M60 -100 C150 -40 250 -70 254 -176 C256 -236 226 -274 206 -318 C168 -270 170 -226 160 -190 C150 -158 110 -150 70 -164Z');
+  vlak(c, staart, VACHT);
+  c.save();
+  c.clip(staart);
+  vlak(c, new Path2D('M140 -340 L280 -340 L280 -206 L250 -226 L226 -196 L200 -226 L172 -200 L140 -222Z'), ROOM, { lijn: 8, dx: -10 });
+  c.restore();
+  c.strokeStyle = INKT;
+  c.lineWidth = 10;
+  c.stroke(staart);
+};
+/** Blauwe sjaal om de nek, een flap hangt over het uniform (komt onder de kraag uit). */
+const vosSjaal = (c: C) => {
+  vlak(c, new Path2D('M30 -300 L90 -300 L96 -172 Q66 -162 36 -172Z'), SJAAL, { lijn: 9, dx: -12 });
+  vlak(c, new Path2D('M-104 -326 Q0 -286 104 -326 Q126 -300 106 -272 Q0 -232 -106 -272 Q-126 -300 -104 -326Z'), SJAAL, { lijn: 9, dx: -18 });
+  lijn(c, 'M-84 -296 Q-40 -276 10 -276', 6, '#0B6FA3');
+};
+/** Vossenkop in poppetje-formaat: oren, snuit, ronde bril, neus; de hoed zit hoog tussen de oren en nooit over bril of ogen. */
+const vosKop = (c: C, p: Pose) => {
+  const kop = new Path2D('M0 -606 C96 -606 150 -546 152 -460 L188 -424 L162 -410 L168 -380 L136 -376 C108 -326 60 -308 0 -308 C-60 -308 -108 -326 -136 -376 L-168 -380 L-162 -410 L-188 -424 L-152 -460 C-150 -546 -96 -606 0 -606Z');
+  vlak(c, kop, VACHT, { dx: -20, dy: -12 });
+  c.save();
+  c.clip(kop);
+  c.fillStyle = ROOM;
+  c.fill(new Path2D('M-200 -424 C-130 -440 -70 -420 0 -440 C70 -420 130 -440 200 -424 L200 -290 L-200 -290Z'));
+  c.restore();
+  c.strokeStyle = INKT;
+  c.lineWidth = 10;
+  c.stroke(kop);
+  // hoed: hoog op de schedel, daarna oren erdoorheen
+  if (p.hoed !== 'bloot') {
+    c.save();
+    c.translate(0, -84);
+    hoed(c, p);
+    c.restore();
+  } else vlak(c, new Path2D('M-30 -596 Q-22 -640 8 -646 Q4 -624 14 -616 Q30 -634 50 -628 Q38 -612 40 -594 Q4 -612 -30 -596Z'), VACHT, { lijn: 8, dx: -6 });
+  for (const k of [-1, 1]) {
+    const oor = new Path2D(`M${k * 92} -640 C${k * 120} -700 ${k * 150} -738 ${k * 186} -738 C${k * 214} -690 ${k * 206} -600 ${k * 170} -520Z`);
+    vlak(c, oor, VACHT, { dx: -14 });
+    c.save();
+    c.clip(oor);
+    c.fillStyle = POOT;
+    c.fillRect(-260, -760, 520, 74);
+    c.restore();
+    c.strokeStyle = INKT;
+    c.lineWidth = 10;
+    c.stroke(oor);
+    vlak(c, new Path2D(`M${k * 126} -640 C${k * 140} -666 ${k * 160} -690 ${k * 176} -696 C${k * 188} -660 ${k * 184} -620 ${k * 170} -576Z`), ROOM, { lijn: 7, dx: -6 });
+  }
+  // ogen, bril, wenkbrauwen
+  const [kx, ky] = p.kijk ?? [0, 0], o = p.ogen ?? 1, b = p.brauw ?? 0, pr = p.pupil ?? 20;
+  for (const k of [-1, 1]) {
+    if (o < 0.12) lijn(c, `M${k * 62 - 30} -474 q30 22 60 0`, 11);
+    else {
+      const e = ovaal(k * 62, -472, 35 * Math.min(1.12, 0.9 + o * 0.12), 40 * o);
+      c.fillStyle = '#FFFEFA';
+      c.fill(e);
+      c.save();
+      c.clip(e);
+      c.fillStyle = INKT;
+      c.fill(ovaal(k * 62 + kx * 14, -470 + ky * 14, pr, pr * 1.15));
+      c.fillStyle = '#fff';
+      c.fill(ovaal(k * 62 + kx * 14 - 7, -479 + ky * 14, 7, 8));
+      c.restore();
+      c.strokeStyle = INKT;
+      c.lineWidth = 7;
+      c.stroke(e);
+    }
+    c.strokeStyle = POOT;
+    c.lineWidth = 13;
+    c.stroke(ovaal(k * 62, -470, 54, 54));
+    lijn(c, `M${k * 116} -474 L${k * 150} -480`, 13, POOT);
+    const by = -552 - Math.max(0, o - 1) * 20;
+    lijn(c, `M${k * 30} ${by - b * 14} Q${k * 62} ${by - 14} ${k * 94} ${by + b * 14}`, 14, POOT);
+  }
+  lijn(c, 'M-10 -478 Q0 -486 10 -478', 13, POOT);
+  mond(c, p.mond ?? 'recht');
+  lijn(c, 'M0 -412 L0 -386', 8);
+  vlak(c, ovaal(0, -420, 24, 18), '#3A2320', { lijn: 8, dx: 0, dy: 0 });
+  c.fillStyle = '#B89A92';
+  c.fill(ovaal(-6, -427, 7, 4));
+  if (p.zweet) for (const [x, y] of [[-190, -520], [200, -500], [-206, -452]]) vlak(c, new Path2D(`M${x} ${y} q-18 28 0 36 q18 -8 0 -36Z`), '#8FD8F5', { lijn: 6, dx: -3 });
+};
+
 /** Tekent één pose; `fijn` = resolutieschaal van het doek. */
 export const teken = (c: C, p: Pose, fijn = 1) => {
-  const huid = p.huid ?? '#F6C79B';
+  const huid = p.vos ? '#E8743B' : (p.huid ?? '#F6C79B');
+  const hand = p.vos ? '#4A2C22' : huid;
   c.setTransform(fijn, 0, 0, fijn, 0, 0);
   c.clearRect(0, 0, DOEK_W, DOEK_H);
   c.lineCap = 'round';
@@ -258,10 +347,11 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
     lijn(c, `M${k * 40} -110 L${x} ${y - 12}`, 27, p.hoed === 'helm' ? '#8C5A3C' : p.hoed === 'pet' ? '#6F6A44' : '#E9D7B4');
     vlak(c, ovaal(x + k * 8, y - 4, 37, 20), p.voet === 'sok' ? '#E8E0C4' : p.voet === 'bleek' ? '#A9C2E4' : p.voet === 'bloot' ? huid : '#6B3F2B', { lijn: 9, dx: -8 });
   }
+  if (p.vos) vosStaart(c);
   const aL = p.armL ?? [-112, -158], aR = p.armR ?? [112, -158];
   const hoogL = aL[1] < -330, hoogR = aR[1] < -330;
-  if (!hoogL) arm(c, -1, aL, p.tuniek, huid);
-  if (!hoogR) arm(c, 1, aR, p.tuniek, huid, p.wijs);
+  if (!hoogL) arm(c, -1, aL, p.tuniek, hand);
+  if (!hoogR) arm(c, 1, aR, p.tuniek, hand, p.wijs);
   const romp = new Path2D('M-64 -342 Q-112 -200 -102 -84 Q0 -58 102 -84 Q112 -200 64 -342Z');
   vlak(c, romp, p.tuniek);
   c.save();
@@ -294,52 +384,56 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
   c.translate(0, -340);
   c.rotate(p.hoofd ?? 0);
   c.translate(0, 340);
-  for (const k of [-1, 1]) vlak(c, ovaal(k * 134, -436, 24, 29), huid, { lijn: 9, dx: -6 });
-  const kop = new Path2D('M0 -572 C92 -572 140 -520 138 -440 C136 -352 84 -312 0 -312 C-84 -312 -136 -352 -138 -440 C-140 -520 -92 -572 0 -572Z');
-  vlak(c, kop, huid, { dx: -22, dy: -12 });
-  if (p.baard) vlak(c, new Path2D('M-136 -430 C-138 -320 -70 -262 0 -256 C70 -262 138 -320 136 -430 Q112 -396 70 -408 Q0 -430 -70 -408 Q-112 -396 -136 -430Z'), p.baard);
-  const [kx, ky] = p.kijk ?? [0, 0];
-  c.save();
-  c.translate(kx * 14, ky * 5);
-  if (!p.baard) {
-    c.fillStyle = 'rgba(232,96,84,0.42)';
-    c.fill(ovaal(-90, -398, 25, 16));
-    c.fill(ovaal(90, -398, 25, 16));
-  }
-  const o = p.ogen ?? 1, b = p.brauw ?? 0, pr = p.pupil ?? 16;
-  for (const k of [-1, 1]) {
-    if (o < 0.12) lijn(c, `M${k * 50 - 28} -444 q28 20 56 0`, 10);
-    else {
-      const e = ovaal(k * 50, -452, 33 * Math.min(1.15, 0.9 + o * 0.12), 38 * o);
-      c.fillStyle = '#FFFEFA';
-      c.fill(e);
-      c.save();
-      c.clip(e);
-      c.fillStyle = INKT;
-      c.fill(ovaal(k * 50 + kx * 15, -450 + ky * 16, pr, pr * 1.12));
-      c.fillStyle = '#fff';
-      c.fill(ovaal(k * 50 + kx * 15 - pr * 0.3, -450 + ky * 16 - pr * 0.4, pr * 0.3, pr * 0.3));
-      c.restore();
-      c.strokeStyle = INKT;
-      c.lineWidth = 8;
-      c.stroke(e);
+  if (p.vos) vosKop(c, p);
+  else {
+    for (const k of [-1, 1]) vlak(c, ovaal(k * 134, -436, 24, 29), huid, { lijn: 9, dx: -6 });
+    const kop = new Path2D('M0 -572 C92 -572 140 -520 138 -440 C136 -352 84 -312 0 -312 C-84 -312 -136 -352 -138 -440 C-140 -520 -92 -572 0 -572Z');
+    vlak(c, kop, huid, { dx: -22, dy: -12 });
+    if (p.baard) vlak(c, new Path2D('M-136 -430 C-138 -320 -70 -262 0 -256 C70 -262 138 -320 136 -430 Q112 -396 70 -408 Q0 -430 -70 -408 Q-112 -396 -136 -430Z'), p.baard);
+    const [kx, ky] = p.kijk ?? [0, 0];
+    c.save();
+    c.translate(kx * 14, ky * 5);
+    if (!p.baard) {
+      c.fillStyle = 'rgba(232,96,84,0.42)';
+      c.fill(ovaal(-90, -398, 25, 16));
+      c.fill(ovaal(90, -398, 25, 16));
     }
-    const by = -506 - Math.max(0, o - 1) * 28;
-    lijn(c, `M${k * 22} ${by - b * 14} Q${k * 52} ${by - 12} ${k * 84} ${by + b * 14}`, 14, p.baard ?? p.snor ?? '#4A2C22');
+    const o = p.ogen ?? 1, b = p.brauw ?? 0, pr = p.pupil ?? 16;
+    for (const k of [-1, 1]) {
+      if (o < 0.12) lijn(c, `M${k * 50 - 28} -444 q28 20 56 0`, 10);
+      else {
+        const e = ovaal(k * 50, -452, 33 * Math.min(1.15, 0.9 + o * 0.12), 38 * o);
+        c.fillStyle = '#FFFEFA';
+        c.fill(e);
+        c.save();
+        c.clip(e);
+        c.fillStyle = INKT;
+        c.fill(ovaal(k * 50 + kx * 15, -450 + ky * 16, pr, pr * 1.12));
+        c.fillStyle = '#fff';
+        c.fill(ovaal(k * 50 + kx * 15 - pr * 0.3, -450 + ky * 16 - pr * 0.4, pr * 0.3, pr * 0.3));
+        c.restore();
+        c.strokeStyle = INKT;
+        c.lineWidth = 8;
+        c.stroke(e);
+      }
+      const by = -506 - Math.max(0, o - 1) * 28;
+      lijn(c, `M${k * 22} ${by - b * 14} Q${k * 52} ${by - 12} ${k * 84} ${by + b * 14}`, 14, p.baard ?? p.snor ?? '#4A2C22');
+    }
+    mond(c, p.mond ?? 'recht');
+    if (p.snor) vlak(c, new Path2D('M0 -410 C-40 -424 -76 -404 -98 -372 C-60 -376 -24 -384 0 -394 C24 -384 60 -376 98 -372 C76 -404 40 -424 0 -410Z'), p.snor, { lijn: 7, dx: -6 });
+    vlak(c, ovaal(4, -418, 17, 14), '#EFA27E', { lijn: 7, dx: -4 });
+    c.restore();
+    hoed(c, p);
   }
-  mond(c, p.mond ?? 'recht');
-  if (p.snor) vlak(c, new Path2D('M0 -410 C-40 -424 -76 -404 -98 -372 C-60 -376 -24 -384 0 -394 C24 -384 60 -376 98 -372 C76 -404 40 -424 0 -410Z'), p.snor, { lijn: 7, dx: -6 });
-  vlak(c, ovaal(4, -418, 17, 14), '#EFA27E', { lijn: 7, dx: -4 });
+  if (p.zweet && !p.vos) for (const [x, y] of [[-168, -520], [176, -500], [-186, -452]]) vlak(c, new Path2D(`M${x} ${y} q-18 28 0 36 q18 -8 0 -36Z`), '#8FD8F5', { lijn: 6, dx: -3 });
   c.restore();
-  hoed(c, p);
-  if (p.zweet) for (const [x, y] of [[-168, -520], [176, -500], [-186, -452]]) vlak(c, new Path2D(`M${x} ${y} q-18 28 0 36 q18 -8 0 -36Z`), '#8FD8F5', { lijn: 6, dx: -3 });
-  c.restore();
+  if (p.vos) vosSjaal(c);
   if (p.trom) {
     vlak(c, new Path2D('M-128 -236 L-112 -70 Q0 -30 112 -70 L128 -236Z'), '#C5352E');
     for (let i = -2; i < 3; i++) lijn(c, `M${i * 50} -214 L${i * 44 + 20} -56`, 6, '#F0BE50');
     vlak(c, ovaal(0, -236, 128, 34), '#FFF3DA', { lijn: 9 });
   }
-  if (hoogL || p.trom) arm(c, -1, aL, p.tuniek, huid);
+  if (hoogL || p.trom) arm(c, -1, aL, p.tuniek, hand);
   if (p.zwaard) {
     c.save();
     c.translate(aR[0], aR[1]);
@@ -348,7 +442,7 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
     vlak(c, new Path2D('M-44 -40 L44 -40 L44 -20 L-44 -20Z'), '#F0BE50', { lijn: 8 });
     c.restore();
   }
-  if (hoogR || p.trom || p.zwaard) arm(c, 1, aR, p.tuniek, huid, p.wijs);
+  if (hoogR || p.trom || p.zwaard) arm(c, 1, aR, p.tuniek, hand, p.wijs);
   if (p.trom) for (const [x, y, k] of [[...aL, 1], [...aR, -1]]) lijn(c, `M${x} ${y} l${k * 60} 46`, 13, '#7C4A2A');
   if (p.prop) voorwerp(c, p, aR[0], aR[1] + 22);
   if (p.emmer) {

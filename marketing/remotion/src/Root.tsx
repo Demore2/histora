@@ -5,6 +5,9 @@ import { SCHEPEN_DUUR, SchepenProef } from './toon/SchepenProef';
 import { ToonBanner } from './toon/Banner';
 import { LEGE_PLAN, ToonMachine, ToonOmslag } from './toon/machine/Machine';
 import { SCHEPEN_V2_DUUR, SchepenV2 } from './toon/SchepenV2';
+import { PHOXY_DUUR, PhoxyStijl } from './toon/PhoxyStijl';
+import { PhoxyVergelijk } from './toon/PhoxyVergelijk';
+import { LOOPGRAAF_B_DUUR, LoopgraafB } from './toon/inkt/LoopgraafB';
 import { Loopgraaf, LOOPGRAAF_DUUR } from './toon/Loopgraaf';
 import { Postduif, POSTDUIF_DUUR } from './toon/Postduif';
 import { SCHEPEN_VOL_DUUR, SchepenOmslag, SchepenVol } from './toon/SchepenVol';
@@ -90,6 +93,9 @@ export const Root = () => (
     <Composition id="watals-saladin-amour" component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ amour: true }} />
     <Composition id="watals-saladin-muziek"component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true }} />
     <Composition id="toon-omslag" component={ToonOmslag as any} durationInFrames={30} fps={FPS} width={W} height={H} defaultProps={{ spec: LEGE_PLAN.shots[0].spec, n: 30, regel1: 'LINE ONE', regel2: 'LINE TWO' }} calculateMetadata={({ props }: any) => ({ durationInFrames: Math.max(1, props.n) })} />
+    {(["A", "B", "C", "D"] as const).map((l) => <Composition key={`phoxy-stijl-${l}`} id={`phoxy-stijl-${l}`} component={PhoxyStijl} durationInFrames={PHOXY_DUUR} fps={FPS} width={W} height={H} defaultProps={{ stijl: l }} />)}
+    <Composition id="inkt-loopgraaf-B" component={LoopgraafB} durationInFrames={LOOPGRAAF_B_DUUR} fps={FPS} width={W} height={H} />
+    <Still id="phoxy-vergelijk" component={PhoxyVergelijk} width={2200} height={1060} />
     <Composition id="toon-machine" component={ToonMachine} durationInFrames={LEGE_PLAN.duur} fps={FPS} width={W} height={H} defaultProps={{ plan: LEGE_PLAN }} calculateMetadata={({ props }) => ({ durationInFrames: props.plan.duur })} />
     <Still id="highlight-app" component={CoverApp} width={W} height={H} />
     <Still id="highlight-legends" component={CoverLegends} width={W} height={H} />

@@ -1,0 +1,10 @@
+import { bundle } from '@remotion/bundler';
+import { renderMedia, selectComposition } from '@remotion/renderer';
+import path from 'node:path';
+const root = 'G:/History App/marketing/remotion';
+const [uit, scale, crf] = [process.argv[2], Number(process.argv[3] ?? 1), Number(process.argv[4] ?? 18)];
+const serveUrl = await bundle({ entryPoint: path.join(root, 'src/index.ts') });
+const composition = await selectComposition({ serveUrl, id: 'inkt-loopgraaf-B' });
+const t = Date.now();
+await renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: uit, muted: true, scale, crf, imageFormat: 'jpeg', jpegQuality: 90, logLevel: 'error', onProgress: (p) => { if (p.renderedFrames % 150 === 0) console.log(p.renderedFrames, Math.round((Date.now() - t) / 1000) + 's'); } });
+console.log('klaar', Math.round((Date.now() - t) / 1000), 's');

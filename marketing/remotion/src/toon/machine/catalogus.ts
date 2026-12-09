@@ -20,6 +20,8 @@ export type PersoonFn = (i: number) => Pose;
 export const PERSONAGES: Record<string, PersoonFn> = {
   // Loopgraaf 1915: zachte pet, geen Brodie-helm
   soldaat: () => ({ hoed: 'pet', tuniek: '#8F8A55', accent: '#6E6A3E', huid: '#F2BE90' }),
+  // Phoxy (vos met bril en sjaal) als hoofdsoldaat; `vos: true` werkt bij elk personage (cast Phoxy in welke rol dan ook)
+  phoxy: () => ({ hoed: 'pet', tuniek: '#8F8A55', accent: '#6E6A3E', vos: true }),
   maat: () => ({ hoed: 'pet', tuniek: '#7F8A52', accent: '#5F6A3A', huid: '#E3AE80', snor: '#4A2C22' }),
   officier: () => ({ hoed: 'pet', tuniek: '#66714A', accent: '#9B2D2D', huid: '#F0BC90', snor: '#5A3A2A', brauw: -1 }),
   extra: (i) => ({ hoed: 'pet', tuniek: ['#8F8A55', '#7E8650', '#948A5C', '#7A8352'][EX(i)], accent: ['#6E6A3E', '#5F6A3A', '#7A5A3A', '#4F5A38'][EX(i)], huid: ['#F2BE90', '#E3AE80', '#D49C70', '#F0C8A0'][EX(i)], snor: i % 2 ? '#4A2C22' : undefined }),
