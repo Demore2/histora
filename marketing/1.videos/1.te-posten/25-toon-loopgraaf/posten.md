@@ -44,3 +44,8 @@ Viral = meer dan 10K views op één platform. **Instagram 20%, YouTube 12%.** No
 
 ## Feiten (zie script.md voor de volledige lijst)
 Brits, winter 1914-15; officier controleert dagelijks de voeten, sokken wisselen, walvisolie, voeten wrijven bij een maat (buddy system), drie paar sokken (Spartacus Educational), oma's en schoolkinderen breien sokken voor het front. Soldaten dragen de zachte pet (Brodie-helm pas vanaf eind 1915/1916). "Slowly, it works": meldingen daalden, geen getal genoemd.
+
+## Status 9 dec 15:40 (Wouter): omslag toegevoegd
+- Instagram: omgezet met omslag.png, nieuw queue-id 37c82fa9-15a2-46e4-93ef-e91d23b0da23 (9 dec 17:00, zelfde caption + eerste reactie). Oud f9dc682f geannuleerd.
+- YouTube: omslag.png als thumbnail op 0LfC5SqQcR8 gezet (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
+- TikTok: opnieuw gepland met omslag.png als eigen cover, 9 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.

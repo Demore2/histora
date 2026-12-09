@@ -43,3 +43,8 @@ Ca. 35-40% kans op bovengemiddeld bereik (voor dit account: boven de ~2K kijkers
 - Instagram: gewone reel, queue-id 78cf084f-53d3-4d5c-95a1-40cb8efaf353 (status gepland, 16:00 UTC), eerste reactie (debatvraag) zit in de wachtrij. Vastgezet pinnen na live handmatig. ig-trial.mjs: MAX_SEC van 58 naar 90 gezet (toon-shorts ~90 s, eigenaar 9 dec).
 - YouTube Short: gepland vr 11 dec 17:00 openbaar, id N0OU_U1VY7g (https://youtube.com/shorts/N0OU_U1VY7g); Engels, geen vertalingen, niet voor kinderen, betaalde promotie Nee, AI-gebruik niet aangevinkt. Staat als Gepland in de Shorts-lijst. Eigen reactie pas als live.
 - TikTok: gepland vr 11 dec 17:00 (GMT+1 Amsterdam), iedereen, caption: "Why Egyptian pyramid builders poured water on the desert sand. Comment HISTORY and I'll send you the full story. #history #ancientegypt #pyramids #historytok". Bevestigd in Posts-lijst.
+
+## Status 9 dec 16:00 (Wouter): omslag toegevoegd
+- Instagram: opnieuw met omslag.png, nieuw queue-id b3f30f9c-9d0a-4281-908f-f106c3dc41b2 (11 dec 17:00, zelfde caption + eerste reactie). Oud 78cf084f geannuleerd.
+- YouTube: omslag.png als thumbnail op N0OU_U1VY7g (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
+- TikTok: opnieuw gepland met omslag.png als cover, 11 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.

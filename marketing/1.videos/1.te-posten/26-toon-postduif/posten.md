@@ -41,3 +41,8 @@ Gasballon zonder brander (mand, net, zandzakken). Ballon La Ville d'Orléans lan
 - 8 dec (Wouter): YouTube gepland, do 10 dec 2026 17:00 (Europe/Amsterdam, openbaar), titel "Why Paris Put Pigeons in Balloons", taal Engels, geen vertalingen, niet voor kinderen. https://youtube.com/shorts/41lxIWt5heA. Vastgezette reactie pas als live. AI-gebruik en betaalde promotie niet aangevinkt (bij de loopgraven-short stonden die ook leeg).
 - 8 dec (Wouter): TikTok gepland, 10 dec 17:00 (GMT+1 Amsterdam), iedereen, caption exact als hierboven, geen omslag/geluid toegevoegd. Beide gecontroleerd in de lijsten.
 - 9 dec (Wouter): omgewisseld naar de machineversie (postduif-machine.mp4 als postduif.mp4). Oude eindbestanden staan in werk/oud/. Nieuw: Instagram reel gepland do 10 dec 17:00, queue-id a0824770-d2d7-41af-bc8b-04b1f89d2003 (oude 60c3b04b geannuleerd). YouTube Short gepland do 10 dec 17:00 openbaar, nieuwe id 2g7BlG9BTaU (https://youtube.com/shorts/2g7BlG9BTaU; Engels, geen vertalingen, niet voor kinderen, betaalde promotie Nee; oude 41lxIWt5heA verwijderd). TikTok opnieuw gepland 10 dec 17:00, zelfde caption (oude post verwijderd).
+
+## Status 9 dec 15:55 (Wouter): omslag toegevoegd
+- Instagram: opnieuw met omslag.png, nieuw queue-id c093d8f4-499d-4b07-9063-9b7328e71c71 (10 dec 17:00, zelfde caption + eerste reactie). Oud a0824770 geannuleerd.
+- YouTube: omslag.png als thumbnail op 2g7BlG9BTaU (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
+- TikTok: opnieuw gepland met omslag.png als cover, 10 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.
