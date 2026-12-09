@@ -3,7 +3,7 @@ import { Bord, DOOS, PAAL, Vorm, type V3 } from '../wereld';
 import { PROPS } from './catalogus';
 import { val } from './hulp';
 
-const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1 };
+const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1, maatlat: 1 };
 /** Voorwerpen als getekend bord in de 3D-wereld (uit Loopgraaf). Eén tekening per type + kleurvariant, gedeeld over alle frames. */
 const INKT = '#2B1A1C';
 const ink = (c: CanvasRenderingContext2D, p: Path2D, kl: string, w = 9) => { c.fillStyle = kl; c.fill(p); c.strokeStyle = INKT; c.lineWidth = w; c.lineJoin = 'round'; c.stroke(p); };
@@ -145,7 +145,13 @@ const zakFiguur = (c: CanvasRenderingContext2D, cx: number, top: number) => {
   for (const x of [-22, -8, 8, 22]) { c.beginPath(); c.moveTo(cx + x, top + 42 + Math.abs(x) * -0.1); c.lineTo(cx + x, top + 54 - Math.abs(x) * 0.15); c.stroke(); }
 };
 const SCHERM = '#EFE6CF', SCHERM2 = '#B9A878';
-const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip' | 'gordijn' | 'parlement' | 'pomp' | 'riool' | 'stank' | 'roeiboot' | 'raamwand', Teken> = {
+const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip' | 'gordijn' | 'parlement' | 'pomp' | 'riool' | 'stank' | 'roeiboot' | 'raamwand' | 'maatlat', Teken> = {
+  /** gele maatlat/meetlint, rechtop, met streepjes */
+  maatlat: { w: 120, hp: 760, f: (c) => {
+    ink(c, new Path2D('M30 10 L90 10 L90 750 L30 750Z'), '#FFD044', 10);
+    c.strokeStyle = INKT; c.lineWidth = 6;
+    for (let i = 0; i < 18; i++) { const y = 40 + i * 40; c.beginPath(); c.moveTo(90, y); c.lineTo(i % 2 ? 66 : 48, y); c.stroke(); }
+  } },
   /** strozak aan een parachute (titel 'los' = zonder parachute, 'hoop' = alleen opgevouwen parachutedoek) */
   strozak: { w: 420, hp: 760, f: (c, o) => {
     if (o.titel === 'hoop') {
@@ -154,6 +160,16 @@ const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' 
       return;
     }
     if (o.titel === 'los') { zakFiguur(c, 210, 280); return; }
+    if (o.titel === 'kap') {
+      const kap = 'M16 250 Q20 30 210 22 Q400 30 404 250 Q370 218 335 250 Q300 218 262 250 Q236 218 210 250 Q184 218 158 250 Q120 218 85 250 Q50 218 16 250Z';
+      ink(c, new Path2D(kap), o.kleur ?? SCHERM, 10);
+      c.save(); c.clip(new Path2D(kap));
+      c.fillStyle = SCHERM2; for (const x of [70, 196, 322]) { c.beginPath(); c.moveTo(x + 24, 20); c.quadraticCurveTo(x - 20, 140, x + 8, 260); c.lineTo(x + 60, 260); c.quadraticCurveTo(x + 40, 140, x + 70, 20); c.fill(); }
+      c.restore();
+      c.strokeStyle = INKT; c.lineWidth = 5;
+      for (const [x, tx] of [[40, 90], [120, 90], [210, 90], [210, 330], [300, 330], [380, 330]]) { c.beginPath(); c.moveTo(x, 246); c.lineTo(tx, 520); c.stroke(); }
+      return;
+    }
     ink(c, new Path2D('M16 250 Q20 30 210 22 Q400 30 404 250 Q370 218 335 250 Q300 218 262 250 Q236 218 210 250 Q184 218 158 250 Q120 218 85 250 Q50 218 16 250Z'), o.kleur ?? SCHERM, 10);
     c.save(); c.clip(new Path2D('M16 250 Q20 30 210 22 Q400 30 404 250 Q370 218 335 250 Q300 218 262 250 Q236 218 210 250 Q184 218 158 250 Q120 218 85 250 Q50 218 16 250Z'));
     c.fillStyle = SCHERM2; for (const x of [70, 196, 322]) { c.beginPath(); c.moveTo(x + 24, 20); c.quadraticCurveTo(x - 20, 140, x + 8, 260); c.lineTo(x + 60, 260); c.quadraticCurveTo(x + 40, 140, x + 70, 20); c.fill(); }

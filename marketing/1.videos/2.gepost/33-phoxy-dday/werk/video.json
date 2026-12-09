@@ -1,0 +1,4695 @@
+{
+ "naam": "phoxy-dday",
+ "titel": "Why the Allies Dropped Dummies on D-Day",
+ "stem": {
+  "model": "eleven_v4",
+  "tempo": 1.18,
+  "maxpauze": 0.17,
+  "zinpauze": 0.15
+ },
+ "accent": "^(straw|burlap|dummy|dummies|firecrackers|loudspeakers|sas|phones|ringing|ghosts|noise|hours|confused|why|tanks|hundreds|parachute|smartest|lucky|distraction|trick|time|special|sacks|wrong)",
+ "omslag": {
+  "shot": "s06",
+  "t": 1,
+  "regel1": "ARMY OF",
+  "regel2": "STRAW MEN"
+ },
+ "zinnen": [
+  {
+   "id": "z1",
+   "tekst": "Hours before the first soldier hit the beach, the Allies dropped hundreds of men made of straw into Normandy."
+  },
+  {
+   "id": "z3",
+   "tekst": "But they were burlap sacks stuffed with straw, only half the size of a man."
+  },
+  {
+   "id": "z4",
+   "tekst": "Why would anyone do that?",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z5",
+   "tekst": "You see, the real invasion was coming from the sea, and German tanks were waiting inland."
+  },
+  {
+   "id": "z6",
+   "tekst": "If those tanks reached the beaches fast, thousands of soldiers would die in the water."
+  },
+  {
+   "id": "z8",
+   "tekst": "Each straw man carried firecrackers that popped like rifle fire when it hit the ground."
+  },
+  {
+   "id": "z9",
+   "tekst": "And a small charge that burned the dummy afterwards, like a soldier destroying his own parachute."
+  },
+  {
+   "id": "z10",
+   "tekst": "Then came the real men. Tiny teams of British special forces, the SAS, landing among the dummies."
+  },
+  {
+   "id": "z11",
+   "tekst": "They brought loudspeakers, playing recordings of shouting and gunfire through the dark."
+  },
+  {
+   "id": "z12",
+   "tekst": "Imagine being a German officer that night.",
+   "pauzeVoor": 0.5
+  },
+  {
+   "id": "z13",
+   "tekst": "Phones ringing. Paratroopers reported in a dozen places at once. Gunfire in the fields."
+  },
+  {
+   "id": "z15",
+   "tekst": "So units are sent chasing ghosts, while the real landings happen somewhere else."
+  },
+  {
+   "id": "z16",
+   "tekst": "Historians still debate how much it mattered."
+  },
+  {
+   "id": "z17",
+   "tekst": "But some German units were pulled away and confused, and on that night, confusion bought hours."
+  },
+  {
+   "id": "z18",
+   "tekst": "The straw men could not fight. They could not even stand. But they bought time, with nothing but noise."
+  },
+  {
+   "id": "z19",
+   "tekst": "So the next time someone says D-Day was won by courage and guns, remember the burlap sacks that fell first."
+  },
+  {
+   "id": "z20",
+   "tekst": "Smartest trick of the war, or just a lucky distraction? Tell me below."
+  },
+  {
+   "id": "z21",
+   "tekst": "Comment HISTORY, and I'll send you the full story."
+  }
+ ],
+ "staart": 1,
+ "controle": {
+  "hookObject": "Phoxy (SAS-para met baret, bril en blauwe sjaal) kijkt in de camera en wijst naar een strozak-parachutist die naast hem naar beneden daalt onder de maan (zin 1, shot s01)",
+  "eindSlaatTerug": "s39 en s41: zelfde camera en compositie als s01, Phoxy wijst naar de strozak die eerst viel (zin 19 en de CTA)"
+ },
+ "posten": {
+  "app": "D-Day, hoofdstuk 2 \"The Army That Did Not Exist\".",
+  "feiten": [
+   "Operation Titanic, nacht van 5 op 6 juni 1944: dummy-parachutisten ('Ruperts') van jute, gevuld met stro of zand, met knalstukken die geweervuur nabootsten en een kleine lading die de pop liet verbranden; kleine SAS-teams speelden opnames van gevechtsgeluid af via luidsprekers.",
+   "Aantal wisselt per bron (ca. 200 tot ca. 400): het script zegt 'hundreds'. Poppen ca. half zo groot als een man.",
+   "Effect: bronnen zeggen dat sommige Duitse eenheden werden weggetrokken en verward; hoe groot het effect was is onzeker, dus 'confusion bought hours', niet 'won the invasion'. SAS-verliezen (bronnen verschillen) niet genoemd. Geen hakenkruis of nazi-symbolen in beeld."
+  ],
+  "slagingskans": "Phoxy-variant van 28-toon-dday-poppen: zelfde tekst, stem en timing, Phoxy als SAS-para die de poppen uitzet; omwisselen alleen na go van de eigenaar."
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "muziek": "zorg",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.05,
+      1.3,
+      5.4
+     ],
+     "kijk": [
+      0.05,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.15,
+      1.35,
+      5
+     ],
+     "kijk": [
+      0.15,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       0.8,
+       1.9,
+       -1.2
+      ],
+      "naar": [
+       0.8,
+       0.4,
+       -1.2
+      ]
+     },
+     "h": 1.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "zeil",
+     "vol": 0.45,
+     "t": 0.05
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.25,
+     "t": 0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.4
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.3,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "wijs",
+     "pose": {
+      "vos": true,
+      "mond": "lach",
+      "ogen": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": {
+    "zin": "z1",
+    "woord": 4
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.4,
+      6.6
+     ],
+     "kijk": [
+      0,
+      1.2,
+      -40
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.45,
+      6.4
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      -40
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -8,
+      -0.1,
+      -58
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      6,
+      -0.1,
+      -72
+     ],
+     "h": 6.4,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -22,
+      -0.1,
+      -88
+     ],
+     "h": 6.8,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      12,
+      -0.1,
+      -70
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "JUNE 5, 1944",
+     "van": 0,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:zee",
+     "vol": 0.35,
+     "t": 0
+    },
+    {
+     "naam": "meeuw",
+     "vol": 0.2,
+     "t": 0.7
+    },
+    {
+     "naam": "w:whoosh",
+     "vol": 0.2,
+     "t": 1.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "s03",
+   "start": {
+    "zin": "z1",
+    "woord": 11
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      0.9,
+      6
+     ],
+     "kijk": [
+      0,
+      3.6,
+      -10
+     ],
+     "fov": 52
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      0.9,
+      5.4
+     ],
+     "kijk": [
+      0.3,
+      4.3,
+      -10
+     ],
+     "fov": 52
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -4,
+       6,
+       -4
+      ],
+      "naar": [
+       -4,
+       2.6,
+       -4
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -2.3000000000000003,
+       7.1,
+       -7
+      ],
+      "naar": [
+       -2.3000000000000003,
+       3.3,
+       -7
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -1.4,
+       8.2,
+       -10
+      ],
+      "naar": [
+       -1.4,
+       4,
+       -10
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       0.3000000000000004,
+       6,
+       -13
+      ],
+      "naar": [
+       0.3000000000000004,
+       2.6,
+       -13
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       1.2000000000000002,
+       7.1,
+       -4
+      ],
+      "naar": [
+       1.2000000000000002,
+       3.3,
+       -4
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       2.9,
+       8.2,
+       -7
+      ],
+      "naar": [
+       2.9,
+       4,
+       -7
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       3.8000000000000007,
+       6,
+       -10
+      ],
+      "naar": [
+       3.8000000000000007,
+       2.6,
+       -10
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "vliegtuig",
+     "pos": [
+      -9,
+      8.8,
+      -18
+     ],
+     "h": 3,
+     "anim": "zweef",
+     "sterkte": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.35,
+     "t": 0.5
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.3,
+     "t": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.15,
+      1.6
+     ],
+     "h": 2.3,
+     "actie": "vang",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": {
+    "zin": "z3",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.15,
+      1,
+      5.8
+     ],
+     "kijk": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      -0.05,
+      1.05,
+      5.6
+     ],
+     "kijk": [
+      0.05,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      10,
+      12,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      0.55,
+      -0.12,
+      0.2
+     ],
+     "h": 2.7,
+     "titel": "los"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "zand",
+     "vol": 0.3,
+     "t": 1.6
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.25,
+      0.4
+     ],
+     "h": 2.7,
+     "actie": "vul",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": {
+    "zin": "z3",
+    "woord": 8
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      0.8,
+      6.2
+     ],
+     "kijk": [
+      0.1,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      0.85,
+      5.9
+     ],
+     "kijk": [
+      0.15,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.75,
+      0.3
+     ],
+     "h": 2.3,
+     "actie": "meet",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "maatlat",
+     "pos": [
+      -0.1,
+      0.06,
+      0.35
+     ],
+     "h": 1.3
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      0.75,
+      -0.12,
+      0.35
+     ],
+     "h": 1.7,
+     "titel": "los"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knipper",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.35,
+     "t": 0.8
+    },
+    {
+     "naam": "giechel",
+     "vol": 0.2,
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": {
+    "zin": "z4",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      1.5,
+      6.2
+     ],
+     "kijk": [
+      0.1,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      -0.1,
+      1.6,
+      6
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.7,
+      0.3
+     ],
+     "h": 2.3,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "sas",
+     "i": 1,
+     "pos": [
+      -0.65,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      -0.2,
+      -0.12,
+      -0.6
+     ],
+     "h": 1.7,
+     "titel": "los"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "WHY?",
+     "van": 0.1,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "gaap",
+     "vol": 0.3,
+     "t": 0
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.2,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": {
+    "zin": "z5",
+    "woord": 0
+   },
+   "muziek": "schepen",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      1.5,
+      5.8
+     ],
+     "kijk": [
+      -2,
+      1,
+      -60
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.5,
+      5.8
+     ],
+     "kijk": [
+      2,
+      1,
+      -60
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -8,
+      -0.1,
+      -58
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      6,
+      -0.1,
+      -72
+     ],
+     "h": 6.4,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -22,
+      -0.1,
+      -88
+     ],
+     "h": 6.8,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -18,
+      -0.1,
+      -80
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      16,
+      -0.1,
+      -96
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:zee",
+     "vol": 0.4,
+     "t": 0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.3,
+     "t": 1
+    },
+    {
+     "naam": "meeuw",
+     "vol": 0.2,
+     "t": 2
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.1,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "kaartlees",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": {
+    "zin": "z5",
+    "woord": 12
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.6,
+      1.3,
+      9
+     ],
+     "kijk": [
+      -0.6,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.6,
+      1.3,
+      9.6
+     ],
+     "kijk": [
+      0.6,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "duitser",
+     "i": 0,
+     "pos": [
+      -3.2,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "staan"
+    },
+    {
+     "wie": "duitser",
+     "i": 1,
+     "pos": [
+      2.8,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "bezorgd"
+    },
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.2,
+      2.6
+     ],
+     "h": 2.3,
+     "actie": "verrek",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "tank",
+     "pos": [
+      -1.3,
+      0,
+      -1
+     ],
+     "h": 2
+    },
+    {
+     "type": "tank",
+     "pos": [
+      1.2,
+      0,
+      -2
+     ],
+     "h": 2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.45,
+     "t": 0.1
+    },
+    {
+     "naam": "t:metaal",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": {
+    "zin": "z6",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      1.3,
+      10
+     ],
+     "kijk": [
+      -0.3,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.6,
+      1.3,
+      8
+     ],
+     "kijk": [
+      0.6,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "tank",
+     "pos": {
+      "van": [
+       -3.5,
+       0,
+       -1
+      ],
+      "naar": [
+       2,
+       0,
+       -1
+      ]
+     },
+     "h": 2.2
+    },
+    {
+     "type": "tank",
+     "pos": {
+      "van": [
+       -6,
+       0,
+       -3
+      ],
+      "naar": [
+       0,
+       0,
+       -3
+      ]
+     },
+     "h": 2
+    },
+    {
+     "type": "damp",
+     "pos": [
+      -1,
+      0.1,
+      0.5
+     ],
+     "h": 0.6,
+     "anim": "stijg",
+     "herhaal": 3,
+     "sterkte": 1
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.5,
+     "t": 0.1
+    },
+    {
+     "naam": "houtrol",
+     "vol": 0.25,
+     "t": 0.6
+    },
+    {
+     "naam": "t:metaal",
+     "vol": 0.3,
+     "t": 1.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "s12",
+   "start": {
+    "zin": "z6",
+    "woord": 7
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.2,
+      0.9,
+      5.8
+     ],
+     "kijk": [
+      -3,
+      1.4,
+      -60
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      0.9,
+      5.8
+     ],
+     "kijk": [
+      3,
+      1.4,
+      -60
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       -6,
+       -0.1,
+       -60
+      ],
+      "naar": [
+       -2,
+       -0.1,
+       -60
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       8,
+       -0.1,
+       -74
+      ],
+      "naar": [
+       4,
+       -0.1,
+       -74
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       -18,
+       -0.1,
+       -90
+      ],
+      "naar": [
+       -14,
+       -0.1,
+       -90
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "tint",
+     "kleur": "#4B5A90",
+     "o": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:zee",
+     "vol": 0.45,
+     "t": 0
+    },
+    {
+     "naam": "plons",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.3,
+     "t": 0.5
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.4,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "eerbied",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": {
+    "zin": "z8",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.15,
+      8.4
+     ],
+     "kijk": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.2,
+      8
+     ],
+     "kijk": [
+      0.1,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      -0.75,
+      -0.25,
+      0
+     ],
+     "h": 3,
+     "titel": "los"
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -1.0499999999999998,
+      1,
+      0.5
+     ],
+     "schaal": [
+      0.12,
+      0.5,
+      0.12
+     ],
+     "kleur": "#C9352E",
+     "h": 0.1
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.7499999999999999,
+      1,
+      0.5
+     ],
+     "schaal": [
+      0.12,
+      0.5,
+      0.12
+     ],
+     "kleur": "#C9352E",
+     "h": 0.1
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.44999999999999996,
+      1,
+      0.5
+     ],
+     "schaal": [
+      0.12,
+      0.5,
+      0.12
+     ],
+     "kleur": "#C9352E",
+     "h": 0.1
+    },
+    {
+     "type": "ster",
+     "pos": [
+      0.85,
+      1.7,
+      0.3
+     ],
+     "h": 0.25,
+     "anim": "fonkel",
+     "herhaal": 3
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -1.3,
+      1,
+      0.3
+     ],
+     "h": 0.25,
+     "anim": "fonkel",
+     "herhaal": 3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "FIRECRACKERS",
+     "van": 0.1,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.35,
+     "t": 0.9
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 1.5
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.45,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "stokjes",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": {
+    "zin": "z8",
+    "woord": 6
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.1,
+      8.4
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.15,
+      8
+     ],
+     "kijk": [
+      0.1,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       0.85,
+       1.4,
+       0.2
+      ],
+      "naar": [
+       0.85,
+       -0.12,
+       0.2
+      ]
+     },
+     "h": 1.7,
+     "titel": "los"
+    },
+    {
+     "type": "flits",
+     "pos": [
+      0.04999999999999993,
+      0.5,
+      0.4
+     ],
+     "h": 1,
+     "van": 0.2,
+     "tot": 0.5
+    },
+    {
+     "type": "flits",
+     "pos": [
+      1.75,
+      0.7,
+      0.2
+     ],
+     "h": 1.2,
+     "van": 0.8,
+     "tot": 1.1
+    },
+    {
+     "type": "flits",
+     "pos": [
+      0.95,
+      0.4,
+      0.6
+     ],
+     "h": 1.1,
+     "van": 1.1,
+     "tot": 1.4
+    },
+    {
+     "type": "flits",
+     "pos": [
+      0.44999999999999996,
+      0.9,
+      0.1
+     ],
+     "h": 0.9,
+     "van": 1.4,
+     "tot": 1.7
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knal",
+     "vol": 0.55,
+     "t": 0.5
+    },
+    {
+     "naam": "knal",
+     "vol": 0.5,
+     "t": 0.8
+    },
+    {
+     "naam": "knal",
+     "vol": 0.5,
+     "t": 1.1
+    },
+    {
+     "naam": "knal",
+     "vol": 0.45,
+     "t": 1.4
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.85,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "oren",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": {
+    "zin": "z9",
+    "woord": 5
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.1,
+      8.2
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.15,
+      7.9
+     ],
+     "kijk": [
+      0.1,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      -0.7,
+      -0.12,
+      0
+     ],
+     "h": 1.8,
+     "titel": "los"
+    },
+    {
+     "type": "vlam",
+     "pos": [
+      -0.7,
+      0,
+      0.5
+     ],
+     "h": 0.9,
+     "anim": "puls"
+    },
+    {
+     "type": "vlam",
+     "pos": [
+      -1,
+      0,
+      0.4
+     ],
+     "h": 0.6,
+     "anim": "puls"
+    },
+    {
+     "type": "damp",
+     "pos": [
+      -0.8,
+      0.9,
+      0.3
+     ],
+     "h": 0.5,
+     "anim": "stijg",
+     "herhaal": 3,
+     "sterkte": 1
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,130,40,.4)",
+     "o": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:vuur",
+     "vol": 0.5,
+     "t": 0.1
+    },
+    {
+     "naam": "poef",
+     "vol": 0.3,
+     "t": 0.8
+    },
+    {
+     "naam": "gas",
+     "vol": 0.25,
+     "t": 1.4
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.05,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "vuur",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "start": {
+    "zin": "z9",
+    "woord": 12
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      0.8,
+      8.2
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      -0.1,
+      0.85,
+      7.8
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      0.55,
+      -0.05,
+      0
+     ],
+     "h": 1.6,
+     "titel": "hoop"
+    },
+    {
+     "type": "vlam",
+     "pos": [
+      0.55,
+      0.2,
+      0.4
+     ],
+     "h": 0.8,
+     "anim": "puls"
+    },
+    {
+     "type": "damp",
+     "pos": [
+      0.25,
+      0.9,
+      0.3
+     ],
+     "h": 0.5,
+     "anim": "stijg",
+     "herhaal": 3,
+     "sterkte": 1
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,130,40,.35)",
+     "o": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:vuur",
+     "vol": 0.5,
+     "t": 0.1
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.2,
+     "t": 1.5
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.6,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "lach",
+     "pose": {
+      "vos": true,
+      "mond": "lach",
+      "ogen": 0.9,
+      "kijk": [
+       0.9,
+       0.2
+      ],
+      "armR": [
+       205,
+       -255
+      ],
+      "armL": [
+       -90,
+       -190
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "start": {
+    "zin": "z10",
+    "woord": 0
+   },
+   "muziek": "mars",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      0.8,
+      6
+     ],
+     "kijk": [
+      0.3,
+      3,
+      -10
+     ],
+     "fov": 52
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      0.8,
+      5.6
+     ],
+     "kijk": [
+      0.1,
+      3.5,
+      -10
+     ],
+     "fov": 52
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "vliegtuig",
+     "pos": {
+      "van": [
+       -7,
+       9.2,
+       -16
+      ],
+      "naar": [
+       3,
+       9.2,
+       -16
+      ]
+     },
+     "h": 3.2
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -2.7,
+       6,
+       -3
+      ],
+      "naar": [
+       -2.7,
+       1,
+       -3
+      ]
+     },
+     "h": 1.6
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -1.7,
+       6,
+       -3
+      ],
+      "naar": [
+       -1.7,
+       1.4,
+       -3
+      ]
+     },
+     "h": 1.6
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       -0.9,
+       6,
+       -3
+      ],
+      "naar": [
+       -0.9,
+       1.8,
+       -3
+      ]
+     },
+     "h": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.45,
+     "t": 0.1
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.35,
+     "t": 0.6
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.25,
+     "t": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.35,
+      1.8
+     ],
+     "h": 2.2,
+     "actie": "brul",
+     "pose": {
+      "vos": true,
+      "brauw": -0.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "start": {
+    "zin": "z10",
+    "woord": 5
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.3,
+      7
+     ],
+     "kijk": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "hold"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 1,
+     "pos": {
+      "van": [
+       -0.95,
+       1.25,
+       -0.8
+      ],
+      "naar": [
+       -0.95,
+       0.45,
+       -0.8
+      ]
+     },
+     "h": 1.5,
+     "actie": {
+      "naam": "hangt",
+      "mond": "lach"
+     }
+    },
+    {
+     "wie": "sas",
+     "i": 2,
+     "pos": {
+      "van": [
+       0.95,
+       1.05,
+       -0.8
+      ],
+      "naar": [
+       0.95,
+       0.25,
+       -0.8
+      ]
+     },
+     "h": 1.5,
+     "actie": {
+      "naam": "hangt",
+      "mond": "lach"
+     }
+    },
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": {
+      "van": [
+       0,
+       1.2,
+       0.5
+      ],
+      "naar": [
+       0,
+       0.55,
+       0.5
+      ]
+     },
+     "h": 2,
+     "actie": {
+      "naam": "hangt",
+      "mond": "lach",
+      "dx": 160
+     },
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "titel": "kap",
+     "pos": {
+      "van": [
+       -0.95,
+       1.55,
+       -0.9
+      ],
+      "naar": [
+       -0.95,
+       0.75,
+       -0.9
+      ]
+     },
+     "h": 1.96
+    },
+    {
+     "type": "strozak",
+     "titel": "kap",
+     "pos": {
+      "van": [
+       0.95,
+       1.35,
+       -0.9
+      ],
+      "naar": [
+       0.95,
+       0.55,
+       -0.9
+      ]
+     },
+     "h": 1.96
+    },
+    {
+     "type": "strozak",
+     "titel": "kap",
+     "pos": {
+      "van": [
+       0,
+       1.75,
+       0.3
+      ],
+      "naar": [
+       0,
+       1.1,
+       0.3
+      ]
+     },
+     "h": 2.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "SAS",
+     "van": 0.2,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 0.5
+    },
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 0.9
+    },
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": {
+    "zin": "z10",
+    "woord": 13
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.5,
+      0.6,
+      7.5
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.9,
+      0.65,
+      7.2
+     ],
+     "kijk": [
+      0.3,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": {
+      "van": [
+       -0.7,
+       0.5
+      ],
+      "naar": [
+       0.5,
+       0.5
+      ]
+     },
+     "h": 2.3,
+     "actie": {
+      "naam": "sluip"
+     },
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      -1.5,
+      -0.12,
+      -0.6
+     ],
+     "h": 1.7,
+     "titel": "los"
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      1.5,
+      -0.12,
+      -1.2
+     ],
+     "h": 1.7,
+     "titel": "los"
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      0.2,
+      -0.12,
+      -2
+     ],
+     "h": 1.7,
+     "titel": "hoop"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "laars",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "laars",
+     "vol": 0.35,
+     "t": 0.6
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.3,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": {
+    "zin": "z11",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.3,
+      8.4
+     ],
+     "kijk": [
+      0.2,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1.35,
+      8.8
+     ],
+     "kijk": [
+      0.3,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.42,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "lach",
+     "pose": {
+      "vos": true,
+      "armR": [
+       150,
+       -250
+      ],
+      "ogen": 1,
+      "brauw": -0.3
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "luidspreker",
+     "pos": [
+      0.55,
+      -0.1,
+      0.1
+     ],
+     "h": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "t:metaal",
+     "vol": 0.35,
+     "t": 0.5
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "start": {
+    "zin": "z11",
+    "woord": 3
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1,
+      9
+     ],
+     "kijk": [
+      0,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1,
+      9.6
+     ],
+     "kijk": [
+      0.1,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "luidspreker",
+     "pos": [
+      0.7,
+      -0.1,
+      0.1
+     ],
+     "h": 2,
+     "anim": "puls"
+    },
+    {
+     "type": "flits",
+     "pos": [
+      1.2,
+      2.2,
+      -0.5
+     ],
+     "h": 0.7,
+     "van": 0.2,
+     "tot": 0.6
+    },
+    {
+     "type": "flits",
+     "pos": [
+      0.2,
+      2.9,
+      -0.3
+     ],
+     "h": 0.6,
+     "van": 0.7,
+     "tot": 1
+    },
+    {
+     "type": "flits",
+     "pos": [
+      1.9,
+      1,
+      -1
+     ],
+     "h": 0.7,
+     "van": 1.1,
+     "tot": 1.4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "LOUDSPEAKERS",
+     "van": 0.1,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knal-kort",
+     "vol": 0.4,
+     "t": 0.3
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.4,
+     "t": 0.8
+    },
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 1
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.35,
+     "t": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "plaat",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": {
+    "zin": "z12",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#6B5A44"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.5499999999999998,
+      8.5
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1.65,
+      9.01
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "duitsofficier",
+     "i": 0,
+     "pos": [
+      0,
+      0.3
+     ],
+     "h": 2.3,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "telefoon",
+     "pos": [
+      -1.3,
+      0.1,
+      0.1
+     ],
+     "h": 0.9
+    },
+    {
+     "type": "telefoon",
+     "pos": [
+      1.3,
+      0.1,
+      0.1
+     ],
+     "h": 0.9
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "schaal": [
+      4.2,
+      0.1,
+      1.2
+     ],
+     "kleur": "#7A5A38",
+     "h": 0
+    },
+    {
+     "type": "raam",
+     "pos": [
+      -2.4,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "raam",
+     "pos": [
+      2.6,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#C0A272",
+     "o": 0.55
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,170,70,.35)",
+     "o": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klok-kort",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 0.8
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.25,
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "start": {
+    "zin": "z13",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#6B5A44"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      0.9,
+      6.5
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1,
+      6.890000000000001
+     ],
+     "kijk": [
+      0.2,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "telefoon",
+     "pos": [
+      -1.05,
+      0,
+      0
+     ],
+     "h": 0.85,
+     "anim": "zweef",
+     "sterkte": 0.04
+    },
+    {
+     "type": "telefoon",
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "h": 1,
+     "anim": "zweef",
+     "sterkte": 0.05
+    },
+    {
+     "type": "telefoon",
+     "pos": [
+      1.05,
+      0,
+      0
+     ],
+     "h": 0.85,
+     "anim": "zweef",
+     "sterkte": 0.04
+    },
+    {
+     "type": "raam",
+     "pos": [
+      -2.4,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "raam",
+     "pos": [
+      2.6,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#C0A272",
+     "o": 0.55
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,170,70,.35)",
+     "o": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:telefoon-a",
+     "t": 0,
+     "vol": 0.5
+    },
+    {
+     "naam": "t:telefoon-b",
+     "t": 0.12,
+     "vol": 0.45
+    },
+    {
+     "naam": "t:telefoon-c",
+     "t": 0.26,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "start": {
+    "zin": "z13",
+    "woord": 2
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#6B5A44"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.5499999999999998,
+      9.5
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1.65,
+      10.07
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "duitsofficier",
+     "i": 0,
+     "pos": [
+      -0.9,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "schrik"
+    },
+    {
+     "wie": "duitser",
+     "i": 0,
+     "pos": [
+      0.9,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "bezorgd",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "telefoon",
+     "pos": [
+      -1.65,
+      0,
+      0.2
+     ],
+     "h": 0.7,
+     "anim": "zweef",
+     "sterkte": 0.04
+    },
+    {
+     "type": "telefoon",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "h": 0.7,
+     "anim": "zweef",
+     "sterkte": 0.04
+    },
+    {
+     "type": "telefoon",
+     "pos": [
+      1.7,
+      0,
+      0.5
+     ],
+     "h": 0.7,
+     "anim": "zweef",
+     "sterkte": 0.04
+    },
+    {
+     "type": "raam",
+     "pos": [
+      -2.4,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "raam",
+     "pos": [
+      2.6,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#C0A272",
+     "o": 0.55
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,170,70,.35)",
+     "o": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:telefoon-a",
+     "t": 0.4,
+     "vol": 0.32
+    },
+    {
+     "naam": "t:telefoon-c",
+     "t": 1,
+     "vol": 0.3
+    },
+    {
+     "naam": "t:telefoon-b",
+     "t": 1.6,
+     "vol": 0.26
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "start": {
+    "zin": "z13",
+    "woord": 10
+   },
+   "setting": {
+    "type": "normandie",
+    "zee": false
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.2,
+      6.2
+     ],
+     "kijk": [
+      0,
+      0.9,
+      -20
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.25,
+      5.9
+     ],
+     "kijk": [
+      0.2,
+      0.9,
+      -20
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -4.8,
+      0.7,
+      -14
+     ],
+     "h": 3,
+     "van": 0,
+     "tot": 0.4
+    },
+    {
+     "type": "flits",
+     "pos": [
+      4.9,
+      0.9,
+      -14
+     ],
+     "h": 3,
+     "van": 0.3,
+     "tot": 0.7
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -4.7,
+      0.6,
+      -14
+     ],
+     "h": 3,
+     "van": 0.6,
+     "tot": 1
+    },
+    {
+     "type": "flits",
+     "pos": [
+      5,
+      0.8,
+      -14
+     ],
+     "h": 3,
+     "van": 0.9,
+     "tot": 1.3
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -4.6,
+      0.8,
+      -14
+     ],
+     "h": 3,
+     "van": 1.2,
+     "tot": 1.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knal-kort",
+     "vol": 0.5,
+     "t": 0.1
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.5,
+     "t": 0.5
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.45,
+     "t": 0.9
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.45,
+     "t": 1.3
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": {
+      "van": [
+       -0.7,
+       1
+      ],
+      "naar": [
+       0.7,
+       1
+      ]
+     },
+     "h": 2.3,
+     "actie": {
+      "naam": "loopt",
+      "snel": 1.3,
+      "mond": "grijns",
+      "brauw": 0.2
+     },
+     "pose": {
+      "vos": true,
+      "kijk": [
+       -0.8,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "start": {
+    "zin": "z15",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.6,
+      1.2,
+      11
+     ],
+     "kijk": [
+      0.6,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.8,
+      1.2,
+      11.5
+     ],
+     "kijk": [
+      0.8,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "duitser",
+     "i": 0,
+     "pos": {
+      "van": [
+       -1.5,
+       0.4
+      ],
+      "naar": [
+       -0.7,
+       0.4
+      ]
+     },
+     "h": 2.3,
+     "actie": {
+      "naam": "loopt",
+      "snel": 1.2
+     }
+    },
+    {
+     "wie": "duitser",
+     "i": 1,
+     "pos": {
+      "van": [
+       -0.5,
+       0.6
+      ],
+      "naar": [
+       0.3,
+       0.6
+      ]
+     },
+     "h": 2.3,
+     "actie": {
+      "naam": "loopt",
+      "snel": 1.2
+     }
+    },
+    {
+     "wie": "duitser",
+     "i": 2,
+     "pos": {
+      "van": [
+       0.4,
+       0.3
+      ],
+      "naar": [
+       1.2,
+       0.3
+      ]
+     },
+     "h": 2.3,
+     "actie": {
+      "naam": "loopt",
+      "snel": 1.2
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      2.3,
+      -0.12,
+      -0.6
+     ],
+     "h": 1.7,
+     "titel": "los"
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      3.2,
+      -0.12,
+      -0.9
+     ],
+     "h": 1.7,
+     "titel": "los"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "GHOSTS",
+     "van": 0.5,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "ren",
+     "vol": 0.45,
+     "t": 0.1
+    },
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 0.5
+    },
+    {
+     "naam": "laars",
+     "vol": 0.4,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "start": {
+    "zin": "z15",
+    "woord": 10
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      1.5,
+      5.8
+     ],
+     "kijk": [
+      -2,
+      1,
+      -60
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.5,
+      5.8
+     ],
+     "kijk": [
+      2,
+      1,
+      -60
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       -8,
+       -0.1,
+       -60
+      ],
+      "naar": [
+       -4,
+       -0.1,
+       -60
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       2,
+       -0.1,
+       -72
+      ],
+      "naar": [
+       6,
+       -0.1,
+       -72
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": {
+      "van": [
+       14,
+       -0.1,
+       -84
+      ],
+      "naar": [
+       18,
+       -0.1,
+       -84
+      ]
+     },
+     "h": 7,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -3,
+      0.5,
+      -66
+     ],
+     "h": 1.2,
+     "van": 0.4,
+     "tot": 0.7
+    },
+    {
+     "type": "flits",
+     "pos": [
+      6,
+      0.6,
+      -70
+     ],
+     "h": 1.2,
+     "van": 1,
+     "tot": 1.3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.35,
+     "t": 0.7
+    },
+    {
+     "naam": "meeuw",
+     "vol": 0.2,
+     "t": 1.6
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "sst",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "start": {
+    "zin": "z16",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#6B5A44"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.5499999999999998,
+      6
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1.65,
+      6.36
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "onderzoeker",
+     "i": 0,
+     "pos": [
+      0,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      -2.4,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "raam",
+     "pos": [
+      2.6,
+      1.4,
+      -2.8
+     ],
+     "h": 2.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#C0A272",
+     "o": 0.55
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,170,70,.35)",
+     "o": 0.8
+    },
+    {
+     "type": "badge",
+     "tekst": "HOW MUCH?",
+     "van": 0.2,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "start": {
+    "zin": "z17",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.3,
+      11
+     ],
+     "kijk": [
+      0,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0,
+      1.3,
+      11.5
+     ],
+     "kijk": [
+      0,
+      1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "tank",
+     "pos": {
+      "van": [
+       0.4,
+       0,
+       -1
+      ],
+      "naar": [
+       -2.8,
+       0,
+       -1
+      ]
+     },
+     "h": 1.3
+    },
+    {
+     "type": "tank",
+     "pos": {
+      "van": [
+       1.5,
+       0,
+       -2.5
+      ],
+      "naar": [
+       -1.4,
+       0,
+       -2.5
+      ]
+     },
+     "h": 1.2
+    },
+    {
+     "type": "damp",
+     "pos": [
+      0,
+      0.1,
+      0.5
+     ],
+     "h": 0.6,
+     "anim": "stijg",
+     "herhaal": 3,
+     "sterkte": 1
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.5,
+     "t": 0.1
+    },
+    {
+     "naam": "houtrol",
+     "vol": 0.25,
+     "t": 0.7
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      1,
+      2.2
+     ],
+     "h": 2.3,
+     "actie": "zwaai",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "start": {
+    "zin": "z17",
+    "woord": 8
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.5499999999999998,
+      10
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.45,
+      1.65,
+      10.600000000000001
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "duitser",
+     "i": 0,
+     "pos": [
+      -1.55,
+      0.1
+     ],
+     "h": 2.1,
+     "actie": "bezorgd"
+    },
+    {
+     "wie": "duitsofficier",
+     "i": 0,
+     "pos": [
+      -0.7,
+      -1
+     ],
+     "h": 2.1,
+     "actie": "schrik"
+    },
+    {
+     "wie": "duitser",
+     "i": 1,
+     "pos": [
+      1.55,
+      0.1
+     ],
+     "h": 2.1,
+     "actie": "wijs",
+     "spiegel": true
+    },
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.45,
+      2.2
+     ],
+     "h": 2.2,
+     "actie": "horloge",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "CONFUSION",
+     "van": 0.1,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.35,
+     "t": 0.7
+    },
+    {
+     "naam": "fout",
+     "vol": 0.35,
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "start": {
+    "zin": "z18",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      0.9,
+      8.4
+     ],
+     "kijk": [
+      0.3,
+      0.8,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      0.9,
+      8.2
+     ],
+     "kijk": [
+      0.35,
+      0.8,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      -0.1,
+      0.1,
+      0
+     ],
+     "h": 1.9,
+     "titel": "los",
+     "rol": {
+      "van": 0,
+      "naar": -1.45,
+      "t0": 0.1,
+      "t1": 0.8
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "uitglij",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.45,
+     "t": 0.8
+    },
+    {
+     "naam": "zand",
+     "vol": 0.3,
+     "t": 1
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "facepalm",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "start": {
+    "zin": "z18",
+    "woord": 18
+   },
+   "muziek": "finale",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.3,
+      10
+     ],
+     "kijk": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.4,
+      9.6
+     ],
+     "kijk": [
+      0.2,
+      0.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "luidspreker",
+     "pos": [
+      -1.3,
+      -0.1,
+      0.2
+     ],
+     "h": 1.8,
+     "anim": "puls"
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      1.9,
+      -0.12,
+      0.1
+     ],
+     "h": 1.7,
+     "titel": "los"
+    },
+    {
+     "type": "flits",
+     "pos": [
+      0.9,
+      1.8,
+      -0.5
+     ],
+     "h": 0.7,
+     "van": 0.1,
+     "tot": 0.4
+    },
+    {
+     "type": "flits",
+     "pos": [
+      1.7,
+      1.1,
+      -0.5
+     ],
+     "h": 0.7,
+     "van": 0.5,
+     "tot": 0.8
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -0.2,
+      1.9,
+      -0.5
+     ],
+     "h": 0.7,
+     "van": 0.9,
+     "tot": 1.2
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "NOISE",
+     "van": 0.1,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knal-kort",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "knal-kort",
+     "vol": 0.4,
+     "t": 0.9
+    },
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 1.3
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0.3,
+      0.7
+     ],
+     "h": 2.3,
+     "actie": "toeter",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "start": {
+    "zin": "z19",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.2,
+      1,
+      8.6
+     ],
+     "kijk": [
+      0,
+      1,
+      -30
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1,
+      8.9
+     ],
+     "kijk": [
+      0,
+      1.2,
+      -30
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -1.5,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "groet"
+    },
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      0,
+      0.9
+     ],
+     "h": 2.5,
+     "actie": "staan",
+     "pose": {
+      "vos": true,
+      "brauw": -0.9,
+      "mond": "recht",
+      "armL": [
+       -150,
+       -112
+      ],
+      "armR": [
+       150,
+       -112
+      ]
+     }
+    },
+    {
+     "wie": "sas",
+     "i": 2,
+     "pos": [
+      1.5,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "groet"
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      -8,
+      -0.1,
+      -66
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    },
+    {
+     "type": "schip",
+     "pos": [
+      8,
+      -0.1,
+      -80
+     ],
+     "h": 6,
+     "anim": "zweef",
+     "sterkte": 0.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "laars",
+     "vol": 0.3,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "start": {
+    "zin": "z19",
+    "woord": 13
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.05,
+      1.3,
+      5.4
+     ],
+     "kijk": [
+      0.05,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.15,
+      1.35,
+      5
+     ],
+     "kijk": [
+      0.15,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       0.8,
+       1.9,
+       -1.2
+      ],
+      "naar": [
+       0.8,
+       0.4,
+       -1.2
+      ]
+     },
+     "h": 1.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "zeil",
+     "vol": 0.4,
+     "t": 0.05
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.15,
+     "t": 0.5
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.3,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "groet",
+     "pose": {
+      "vos": true,
+      "kijk": [
+       0.6,
+       -0.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "start": {
+    "zin": "z20",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      1.2,
+      6.6
+     ],
+     "kijk": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.4,
+      1.25,
+      6.2
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": [
+      0.8,
+      -0.12,
+      0.2
+     ],
+     "h": 2.7,
+     "titel": "los"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "badge",
+     "tekst": "SMART TRICK?",
+     "van": 0.1,
+     "top": 330,
+     "tot": 1.6
+    },
+    {
+     "type": "badge",
+     "tekst": "LUCKY?",
+     "van": 1.7,
+     "top": 330
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knipper",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "flits",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "fout",
+     "vol": 0.3,
+     "t": 1.8
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.7,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "start": {
+    "zin": "z21",
+    "woord": 0
+   },
+   "setting": {
+    "type": "normandie"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.05,
+      1.3,
+      5.4
+     ],
+     "kijk": [
+      0.05,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.15,
+      1.35,
+      5
+     ],
+     "kijk": [
+      0.15,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -5,
+      11,
+      -60
+     ],
+     "h": 9
+    },
+    {
+     "type": "strozak",
+     "pos": {
+      "van": [
+       0.8,
+       1.9,
+       -1.2
+      ],
+      "naar": [
+       0.8,
+       0.4,
+       -1.2
+      ]
+     },
+     "h": 1.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.42
+    },
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,214,120,.4)",
+     "o": 1
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "zeil",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "bel-kort",
+     "vol": 0.3,
+     "t": 1
+    }
+   ],
+   "cast": [
+    {
+     "wie": "sas",
+     "i": 0,
+     "pos": [
+      -0.3,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "thee",
+     "pose": {
+      "vos": true,
+      "ogen": 0.9
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -48,3 +48,6 @@ Ca. 35-40% kans op bovengemiddeld bereik (voor dit account: boven de ~2K kijkers
 - Instagram: opnieuw met omslag.png, nieuw queue-id b3f30f9c-9d0a-4281-908f-f106c3dc41b2 (11 dec 17:00, zelfde caption + eerste reactie). Oud 78cf084f geannuleerd.
 - YouTube: omslag.png als thumbnail op N0OU_U1VY7g (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
 - TikTok: opnieuw gepland met omslag.png als cover, 11 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.
+
+## VERVANGEN 10 dec (Wouter): door de Phoxy-versie 34-phoxy-piramide (go eigenaar)
+Oude ids, allemaal geannuleerd/verwijderd: IG b3f30f9c-9d0a-4281-908f-f106c3dc41b2 (geannuleerd), YouTube N0OU_U1VY7g (verwijderd), TikTok geplande post 11 dec 17:00 met mens-cover (verwijderd). Nieuw: zie 34-phoxy-piramide/posten.md.

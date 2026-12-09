@@ -46,3 +46,6 @@ Gasballon zonder brander (mand, net, zandzakken). Ballon La Ville d'Orléans lan
 - Instagram: opnieuw met omslag.png, nieuw queue-id c093d8f4-499d-4b07-9063-9b7328e71c71 (10 dec 17:00, zelfde caption + eerste reactie). Oud a0824770 geannuleerd.
 - YouTube: omslag.png als thumbnail op 2g7BlG9BTaU (Studio, opgeslagen, blijft Gepland 17:00). Geen nieuw id.
 - TikTok: opnieuw gepland met omslag.png als cover, 10 dec 17:00, zelfde caption; oude post verwijderd, 1 blijft over.
+
+## VERVANGEN 9 dec (Wouter): door 32-phoxy-postduif (Phoxy-versie, go eigenaar)
+Oude ids, allemaal geannuleerd/verwijderd: Instagram c093d8f4-499d-4b07-9063-9b7328e71c71 (geannuleerd; eerder a0824770, 60c3b04b); YouTube 2g7BlG9BTaU (verwijderd); TikTok oude geplande post (verwijderd). Nieuwe ids: zie 32-phoxy-postduif/posten.md.

@@ -3,7 +3,7 @@
  * Eigen ontwerp: warme huidkleur, knoopneus, blosjes, wantenhanden. Voeten op y = 0, omhoog is negatief.
  */
 export type Mond = 'gaap' | 'gil' | 'grijns' | 'recht' | 'oh' | 'lach';
-export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet' | 'stahl' | 'schirm';
+export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet' | 'stahl' | 'schirm' | 'doek';
 export type Pose = {
   hoed: Hoed;
   tuniek: string;
@@ -33,11 +33,15 @@ export type Pose = {
   /** voeten: laars (standaard), sok, bleek (koude voeten) of bloot */
   voet?: 'laars' | 'sok' | 'bleek' | 'bloot';
   /** voorwerp aan de rechterhand */
-  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi';
+  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi' | 'stro' | 'meetlint' | 'kaart' | 'verrekijker' | 'stokjes' | 'aansteker' | 'horloge' | 'thee' | 'plaat' | 'baret';
+  /** hoed af (Phoxy neemt zijn baret af) */
+  hoedAf?: boolean;
   propN?: number;
   propKleur?: string;
   /** Phoxy: de vos als dit personage (vossenkop, oren, snuit, bril, staart, blauwe sjaal); uniform en hoed blijven. */
   vos?: boolean;
+  /** Alleen Phoxy: schuif het figuur tegen de kanteling in, zodat het oor bij sterk voorover leunen niet door de rand van het doek wordt afgesneden (schakelaar; zonder = ongewijzigd). */
+  ruim?: boolean;
 };
 
 const INKT = '#2B1A1C';
@@ -145,6 +149,13 @@ const hoed = (c: C, p: Pose) => {
     c.fill(ovaal(0, -628, 18, 18));
     c.fillStyle = '#2F6FB0';
     c.fill(ovaal(0, -628, 9, 9));
+  } else if (p.hoed === 'doek') {
+    // Egyptische hoofddoek (Phoxy in Piramide): wit linnen, gouden band, blauwe strepen; hoog op de schedel, ogen vrij
+    vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#F4EDE0');
+    lijn(c, 'M-90 -560 Q-40 -604 20 -610', 7, '#2F7FB0');
+    lijn(c, 'M-110 -526 Q-50 -586 40 -604', 7, '#2F7FB0');
+    vlak(c, new Path2D('M-140 -470 Q0 -524 140 -470 L138 -500 Q0 -552 -138 -500Z'), '#D9A93B', { lijn: 8, dx: -16 });
+    vlak(c, ovaal(0, -520, 17, 15), '#2F7FB0', { lijn: 6, dx: -3 });
   } else if (p.hoed === 'pet') {
     // Britse soldaat 1915: zachte pet met klep, geen helm
     vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#8A8450');
@@ -275,7 +286,7 @@ const vosKop = (c: C, p: Pose) => {
   c.lineWidth = 10;
   c.stroke(kop);
   // hoed: hoog op de schedel, daarna oren erdoorheen
-  if (p.hoed !== 'bloot') {
+  if (p.hoed !== 'bloot' && !p.hoedAf) {
     c.save();
     c.translate(0, -84);
     hoed(c, p);
@@ -338,6 +349,7 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
   c.lineCap = 'round';
   c.lineJoin = 'round';
   c.translate(DOEK_W / 2, DOEK_H - 22);
+  if (p.ruim) c.translate(-(p.kantel ?? 0) * 200, 0);
   c.rotate(p.kantel ?? 0);
   const s = p.stap === undefined ? 0 : Math.sin(p.stap);
   if (p.mantel) vlak(c, new Path2D('M-74 -332 Q-176 -180 -160 -44 Q0 -8 160 -44 Q176 -180 74 -332Z'), p.mantel);
@@ -453,11 +465,90 @@ export const teken = (c: C, p: Pose, fijn = 1) => {
   }
 };
 
+/** Voorwerpen die IN de hand zitten (oorsprong = midden van de hand). Geeft true als p.prop er één is. */
+const handVoorwerp = (c: C, p: Pose, kl: string): boolean => {
+  c.translate(0, -22);
+  const w = p.prop;
+  if (w === 'stro') {
+    for (let i = -5; i <= 5; i++) lijn(c, `M0 -6 L${i * 15} ${-86 - (5 - Math.abs(i)) * 7}`, 9, '#B89430');
+    for (let i = -5; i <= 5; i++) lijn(c, `M0 -6 L${i * 15} ${-86 - (5 - Math.abs(i)) * 7}`, 5, '#EBCB5E');
+    lijn(c, 'M-26 -16 L26 -16', 16, '#8A5A33');
+  } else if (w === 'meetlint') {
+    lijn(c, 'M-20 8 L-150 22', 22, INKT);
+    lijn(c, 'M-20 8 L-150 22', 12, '#FFD044');
+    for (let i = 1; i < 5; i++) lijn(c, `M${-20 - i * 26} ${8 + i * 2.8} l-2 -9`, 4);
+    vlak(c, ovaal(0, 0, 40, 38), '#FFD044', { lijn: 9, dx: -8 });
+    vlak(c, ovaal(0, 0, 14, 13), '#8A5A33', { lijn: 6, dx: -2 });
+  } else if (w === 'kaart') {
+    c.save();
+    c.rotate(-0.07);
+    vlak(c, new Path2D('M-130 -200 L130 -200 L130 -6 L-130 -6Z'), '#F1E2B8', { lijn: 9 });
+    c.fillStyle = '#7DB3DE';
+    c.fillRect(-124, -194, 248, 74);
+    c.fillStyle = '#8FB36A';
+    c.fillRect(-124, -92, 248, 80);
+    lijn(c, 'M-124 -120 Q-80 -106 -40 -118 Q10 -132 60 -112 Q100 -102 124 -120', 9, '#C9A25A');
+    for (const x of [-70, 0, 70]) {
+      lijn(c, `M${x} -180 L${x} -112`, 11, '#D8342F');
+      vlak(c, new Path2D(`M${x - 20} -118 L${x} -92 L${x + 20} -118Z`), '#D8342F', { lijn: 6, dx: -2 });
+    }
+    c.restore();
+  } else if (w === 'verrekijker') {
+    for (const k of [-1, 1]) {
+      vlak(c, new Path2D(`M${k * 62 - 30} -52 L${k * 62 + 30} -52 L${k * 62 + 36} 50 L${k * 62 - 36} 50Z`), '#3C4338', { lijn: 9, dx: -8 });
+      vlak(c, ovaal(k * 62, 50, 38, 14), '#9DB9D4', { lijn: 7, dx: -4 });
+    }
+    vlak(c, new Path2D('M-36 -12 L36 -12 L36 14 L-36 14Z'), '#2B3027', { lijn: 8 });
+  } else if (w === 'stokjes') {
+    c.scale(1.3, 1.3);
+    for (const [dx, r] of [[-34, -0.3], [0, 0], [34, 0.3]] as [number, number][]) {
+      c.save();
+      c.translate(dx, -8);
+      c.rotate(r);
+      vlak(c, new Path2D('M-16 0 L16 0 L16 -112 L-16 -112Z'), '#D8342F', { lijn: 8, dx: -8 });
+      vlak(c, new Path2D('M-16 -40 L16 -40 L16 -62 L-16 -62Z'), '#F2D26B', { lijn: 6 });
+      lijn(c, 'M0 -112 Q14 -134 4 -150', 6);
+      c.restore();
+    }
+    lijn(c, 'M-44 -34 L44 -34', 10, '#8A5A33');
+  } else if (w === 'aansteker') {
+    vlak(c, new Path2D('M-24 -4 L24 -4 L24 -64 L-24 -64Z'), '#C9CED4', { lijn: 9, dx: -8 });
+    vlak(c, new Path2D('M-24 -64 L24 -64 L24 -80 L-24 -80Z'), '#8F959C', { lijn: 8 });
+    vlak(c, new Path2D('M0 -176 C34 -132 52 -112 44 -96 C38 -78 10 -78 0 -80 C-12 -78 -38 -78 -44 -96 C-52 -112 -26 -132 0 -176Z'), '#FF8A2B', { lijn: 8 });
+    vlak(c, new Path2D('M0 -130 C16 -108 22 -98 14 -88 C8 -82 -8 -82 -14 -88 C-22 -98 -16 -108 0 -130Z'), '#FFD044', { lijn: 5 });
+  } else if (w === 'horloge') {
+    lijn(c, 'M0 -34 Q-40 40 -30 120', 8, '#B8922F');
+    vlak(c, ovaal(0, -62, 56, 56), '#E8C458', { lijn: 10, dx: -10 });
+    vlak(c, ovaal(0, -62, 40, 40), '#FFF6DE', { lijn: 6, dx: -4 });
+    lijn(c, 'M0 -62 L0 -90', 7);
+    lijn(c, 'M0 -62 L22 -52', 7);
+    vlak(c, ovaal(0, -124, 12, 10), '#B8922F', { lijn: 6, dx: -2 });
+  } else if (w === 'thee') {
+    vlak(c, ovaal(0, -2, 78, 18), '#F4F0E6', { lijn: 8, dx: -8 });
+    lijn(c, 'M46 -64 Q92 -64 74 -28 Q64 -14 44 -22', 14);
+    lijn(c, 'M46 -64 Q92 -64 74 -28 Q64 -14 44 -22', 6, '#F4F0E6');
+    vlak(c, new Path2D('M-56 -86 L56 -86 L46 -20 Q0 -4 -46 -20Z'), '#F4F0E6', { lijn: 9, dx: -10 });
+    vlak(c, ovaal(0, -86, 56, 12), '#B86A33', { lijn: 6, dx: -4 });
+    if (p.propN !== 0) for (const [x, ph] of [[-16, 1], [14, -1]] as [number, number][]) lijn(c, `M${x} -108 Q${x + 18 * ph} -132 ${x} -154 Q${x - 16 * ph} -176 ${x + 6} -196`, 7, '#FFFFFF');
+  } else if (w === 'plaat') {
+    vlak(c, ovaal(0, -84, 84, 84), '#2E2A2C', { lijn: 9, dx: -10 });
+    for (const r of [70, 58, 46]) { c.strokeStyle = '#5A5458'; c.lineWidth = 3; c.stroke(ovaal(0, -84, r, r)); }
+    vlak(c, ovaal(0, -84, 30, 30), '#EE7A3E', { lijn: 7, dx: -4 });
+    c.fillStyle = INKT;
+    c.fill(ovaal(0, -84, 6, 6));
+  } else if (w === 'baret') {
+    vlak(c, new Path2D('M-62 -6 Q-70 -46 -26 -56 Q0 -66 30 -54 Q72 -44 66 -6 Q0 12 -62 -6Z'), '#C8B07C', { lijn: 9, dx: -10 });
+    vlak(c, ovaal(2, -60, 9, 7), '#C8B07C', { lijn: 6, dx: -2 });
+  } else return false;
+  return true;
+};
+
 /** Voorwerp dat aan de hand hangt (x, y = onderrand van de hand). */
 const voorwerp = (c: C, p: Pose, x: number, y: number) => {
   c.save();
   c.translate(x, y);
   const kl = p.propKleur ?? '#E8E0C4';
+  if (handVoorwerp(c, p, kl)) { c.restore(); return; }
   const sok = (dx: number, k: string, hoek: number) => {
     c.save();
     c.translate(dx, 0);

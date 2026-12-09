@@ -190,13 +190,14 @@ export const Pop = ({ pose, pos, h = 2.4, spiegel, fijn = 1.6, rol = 0 }: { pose
 };
 
 const bordGeo = new THREE.PlaneGeometry(1, 1).translate(0, 0.5, 0);
+const bordMid = new THREE.PlaneGeometry(1, 1);
 const borden = new Map<string, THREE.MeshBasicMaterial>();
 /** Los getekend bord (dier, vlag, kroon), één keer getekend per naam; h = hoogte, voet op pos. */
-export const Bord = ({ naam, w, hp, f, pos, h, rol = 0 }: { naam: string; w: number; hp: number; f: (c: CanvasRenderingContext2D) => void; pos: V3; h: number; rol?: number }) => {
+export const Bord = ({ naam, w, hp, f, pos, h, rol = 0, mid = false }: { naam: string; w: number; hp: number; f: (c: CanvasRenderingContext2D) => void; pos: V3; h: number; rol?: number; mid?: boolean }) => {
   const cam = useContext(CamPos);
   let m = borden.get(naam);
   if (!m) borden.set(naam, (m = new THREE.MeshBasicMaterial({ map: doek(w, hp, f), alphaTest: 0.5, side: THREE.DoubleSide })));
-  return <mesh geometry={bordGeo} material={m} position={pos} rotation={[0, naarCam(cam, pos), rol, 'YXZ']} scale={[(h * w) / hp, h, 1]} castShadow />;
+  return <mesh geometry={mid ? bordMid : bordGeo} material={m} position={pos} rotation={[0, naarCam(cam, pos), rol, 'YXZ']} scale={[(h * w) / hp, h, 1]} castShadow />;
 };
 
 const FASEN = 6;

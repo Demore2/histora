@@ -96,7 +96,58 @@ export const ACTIES: Record<string, ActieFn> = {
   naarBord: (f, _n, o) => ({ mond: 'lach', brauw: -0.2, kijk: [-0.7, 0], armL: [-210, -330 - (o.druk ? Math.sin(f * 0.6) * 20 : 0)], kantel: sw(f, 36, 0.02) }),
 };
 
-export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand'] as const;
+// ---------- D-Day (Phoxy): handelingen die bij de zin passen ----------
+const D = {
+  /** schouders ophalen: beide armen zijwaarts, handen open */
+  schouders: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ mond: 'oh', ogen: 1, brauw: 0.9, hoofd: 0.14 + sw(f, 40, 0.03), armL: [-218, -238 + sw(f, 30, 14, ph(o))], armR: [218, -238 + sw(f, 30, 14, ph(o) + 1)], kantel: sw(f, 36, 0.025) }),
+  /** handen op de oren, ogen dicht (knal) */
+  oren: (f: number): Uitkomst => ({ mond: 'recht', ogen: 0.3, brauw: 1.2, hoofd: sw(f, 3, 0.05), armL: [-152, -612], armR: [152, -612], kantel: sw(f, 3, 0.04) }),
+  /** sluipt gebukt vooruit (richting via spiegel en pos) */
+  sluip: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ stap: f * 0.32 + ph(o), kantel: 0.36 + sw(f, 20, 0.03), hoofd: -0.1, mond: 'recht', ogen: 0.9, brauw: 0.5, kijk: [0.9, 0.1], armL: [-70, -130], armR: [96, -118 + sw(f, 20, 10)] }),
+  /** salueert (hand aan de baret) */
+  groet: (f: number): Uitkomst => ({ mond: 'recht', ogen: 1, brauw: -0.2, armR: [92, -592], kantel: sw(f, 60, 0.012) }),
+  /** hand voor het gezicht (facepalm) */
+  facepalm: (f: number): Uitkomst => ({ mond: 'recht', ogen: 0.08, brauw: 0.6, armR: [22, -505 + sw(f, 26, 9)], hoofd: 0.1 + sw(f, 20, 0.06), kantel: sw(f, 30, 0.035) }),
+  /** hangt aan een parachute (handen aan de lijnen, benen bungelen) */
+  hangt: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ stap: Math.sin(f / 14 + ph(o)) * 0.5, kantel: sw(f, 52, 0.05, ph(o)), mond: o.mond ?? 'lach', ogen: 1, brauw: 0.2, kijk: [0, -0.5], armL: [-(o.dx ?? 190), -565], armR: [o.dx ?? 190, -565] }),
+  /** vangt iets dat naar beneden valt */
+  vang: (f: number): Uitkomst => ({ mond: 'oh', ogen: 1.25, brauw: 0.8, kijk: [0, -0.95], hoofd: -0.08, armL: [-150, -690 + sw(f, 10, 14)], armR: [150, -690 + sw(f, 10, 14, 1)], kantel: sw(f, 16, 0.03) }),
+  /** stopt een handvol stro in de zak */
+  vul: (f: number): Uitkomst => ({ prop: 'stro', mond: 'lach', ogen: 1, brauw: -0.2, kijk: [0.8, 0.3], armR: [210, -420 + Math.abs(sw(f, 24, 70))], kantel: sw(f, 30, 0.03) }),
+  /** wijst met de meetlint-haspel naar de maatlat */
+  meet: (f: number): Uitkomst => ({ prop: 'meetlint', mond: 'lach', ogen: 1, brauw: -0.5, kijk: [0.8, 0], armR: [150, -300 + sw(f, 36, 14)], kantel: sw(f, 44, 0.025) }),
+  /** kaart omhoog, andere arm wijst naar zee */
+  kaartlees: (f: number): Uitkomst => ({ prop: 'kaart', mond: 'recht', ogen: 1, brauw: 0.3, kijk: [-0.6, 0], armR: [84, -215], armL: [-196, -330 + sw(f, 26, 20)], kantel: sw(f, 44, 0.02) }),
+  /** kijkt door een verrekijker */
+  verrek: (f: number): Uitkomst => ({ prop: 'verrekijker', mond: 'recht', ogen: 1, brauw: 0.2, kijk: [-0.8, 0], armR: [26, -470], armL: [-26, -470], kantel: sw(f, 50, 0.02) }),
+  /** houdt een bundel knalstokjes omhoog */
+  stokjes: (f: number): Uitkomst => ({ prop: 'stokjes', mond: 'grijns', ogen: 1, brauw: -0.4, kijk: [0.7, 0.1], armR: [150, -235 + sw(f, 18, 12)], kantel: sw(f, 40, 0.025) }),
+  /** steekt iets aan met een aansteker (gebukt) */
+  vuur: (f: number): Uitkomst => ({ prop: 'aansteker', mond: 'grijns', ogen: 0.8, brauw: 0.3, kijk: [0.8, 0.7], armR: [150, -140], kantel: 0.14 + sw(f, 30, 0.02), hoofd: 0.08 }),
+  /** kijkt tevreden op een zakhorloge */
+  horloge: (f: number): Uitkomst => ({ prop: 'horloge', mond: 'lach', ogen: 0.7, brauw: -0.4, kijk: [0, 0.9], hoofd: 0.1, armR: [70, -250 + sw(f, 40, 6)], kantel: sw(f, 50, 0.015) }),
+  /** drinkt thee (even kijkend in de camera) */
+  thee: (f: number): Uitkomst => ({ prop: 'thee', mond: 'lach', ogen: 0.7, brauw: -0.3, armR: [60, -300 + sw(f, 40, 10)], kantel: sw(f, 50, 0.02) }),
+  /** toont een grammofoonplaat */
+  plaat: (f: number): Uitkomst => ({ prop: 'plaat', mond: 'lach', ogen: 1, brauw: -0.4, armR: [218, -205 + sw(f, 24, 10)], kantel: sw(f, 36, 0.025) }),
+  /** pet af, hoofd gebogen (respect) */
+  eerbied: (f: number): Uitkomst => ({ hoedAf: true, prop: 'baret', mond: 'recht', ogen: 0.5, brauw: 0.9, hoofd: 0.2, armR: [124, -215], kantel: sw(f, 70, 0.012) }),
+  /** zwaait */
+  zwaai: (f: number): Uitkomst => ({ mond: 'lach', ogen: 0.9, brauw: -0.3, armL: [-150 + sw(f, 14, 54), -450], kantel: sw(f, 40, 0.02) }),
+  /** vinger voor de mond: sst */
+  sst: (f: number): Uitkomst => ({ wijs: true, mond: 'grijns', ogen: 1, brauw: -0.5, kijk: [-0.9, 0], armR: [30, -348], kantel: sw(f, 46, 0.02) }),
+  /** handen als toeter voor de mond */
+  toeter: (f: number): Uitkomst => ({ mond: 'gil', ogen: 1, brauw: -0.8, armL: [-62, -395], armR: [62, -395], kantel: sw(f, 7, 0.03) }),
+  /** juicht: armen in een V omhoog (buiten de oren), mond open */
+  juich: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ mond: 'gil', ogen: 0.7, brauw: -0.9, armL: [-250, -520 + sw(f, 10, 22, ph(o))], armR: [250, -520 + sw(f, 10, 22, ph(o) + 1.5)], kantel: sw(f, 12, 0.05, ph(o)) }),
+  /** opgeheven armen, handpalmen omhoog, hoofd omhoog (ritueel), buiten de oren */
+  bidt: (f: number): Uitkomst => ({ mond: 'recht', ogen: 0.8, brauw: -0.2, hoofd: -0.1, armL: [-240, -420 + sw(f, 50, 14)], armR: [240, -420 + sw(f, 50, 14, 1)], kantel: sw(f, 70, 0.012) }),
+  /** zwaait breed met de linkerarm, hand onder en naast het oor */
+  zwaaiBreed: (f: number): Uitkomst => ({ mond: 'lach', ogen: 0.9, brauw: -0.3, armL: [-230 + sw(f, 14, 40), -400], kantel: sw(f, 40, 0.02) }),
+};
+Object.assign(ACTIES, D);
+
+export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand', 'maatlat'] as const;
 export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn', 'normandie', 'theems'] as const;
 export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje', 'kracht'] as const;
 export const ITEMS = ['tekst', 'stempel', 'voet', 'sok', 'laars', 'klok', 'brief', 'pakket', 'trein', 'kaart', 'grond'] as const;

@@ -37,3 +37,6 @@ zie posten.md
 - Instagram: gewone reel, queue-id ba3ad99d-66d4-40be-a316-f76138414b6d (gepland, 16:00 UTC), omslag.png, eerste reactie in de wachtrij. Vastzetten na live handmatig.
 - YouTube Short: gepland za 12 dec 17:00 openbaar, id ahciy-e_7HE (https://youtube.com/shorts/ahciy-e_7HE); omslag als thumbnail, Engels, geen vertalingen, niet voor kinderen, betaalde promotie Nee, AI-gebruik niet aangevinkt. Eigen reactie pas als live.
 - TikTok: gepland za 12 dec 17:00 (GMT+1 Amsterdam), iedereen, omslag als cover. Caption: "Why the Allies dropped straw dummies over Normandy before D-Day. Comment HISTORY and I'll send you the full story. #dday #ww2 #normandy #historytok". Bevestigd in Posts-lijst.
+
+## VERVANGEN (9 dec, Wouter): vervangen door de Phoxy-versie 33-phoxy-dday (go eigenaar)
+Oude ids, niet meer live/ingepland: IG queue ba3ad99d-66d4-40be-a316-f76138414b6d (geannuleerd), YouTube ahciy-e_7HE (verwijderd), TikTok-post 12 dec (verwijderd).

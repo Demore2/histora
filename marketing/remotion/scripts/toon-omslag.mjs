@@ -13,7 +13,9 @@ const werk = path.join(map, 'werk'), plan = JSON.parse(fs.readFileSync(path.join
 const vj = JSON.parse(fs.readFileSync(path.join(werk, 'video.json'), 'utf8')), o = vj.omslag ?? {};
 const id = opt('shot') ?? o.shot, regel1 = opt('r1') ?? o.regel1, regel2 = opt('r2') ?? o.regel2, t = parseFloat(opt('t') ?? o.t ?? 0.8);
 if (!id || !regel1 || !regel2) { console.log('geen omslag-blok (shot, regel1, regel2) in video.json: overgeslagen'); process.exit(0); }
-const s = plan.shots.find((x) => x.id === id);
+const s0 = plan.shots.find((x) => x.id === id);
+// optioneel (schakelaar): omslag.camera = { pos, kijk, fov } vervangt de shotcamera alleen voor het omslag
+const s = s0 && o.camera ? { ...s0, spec: { ...s0.spec, camera: { van: o.camera, naar: o.camera, stijl: 'hold' } } } : s0;
 if (!s) { console.error(`shot ${id} niet in plan.json`); process.exit(1); }
 const { bundle } = await import('@remotion/bundler');
 const { renderStill, selectComposition, openBrowser } = await import('@remotion/renderer');

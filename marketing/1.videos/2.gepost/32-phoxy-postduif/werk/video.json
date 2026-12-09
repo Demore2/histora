@@ -1,0 +1,1137 @@
+{
+ "naam": "phoxy-postduif",
+ "titel": "Why Paris Put Pigeons in Balloons",
+ "stem": {
+  "model": "eleven_v4",
+  "tempo": 1.13,
+  "maxpauze": 0.17,
+  "zinpauze": 0.15,
+  "importeer": {
+   "mp3": "G:/History App/marketing/1.videos/1.te-posten/26-toon-postduif/werk/stem.mp3",
+   "json": "G:/History App/marketing/1.videos/1.te-posten/26-toon-postduif/werk/stem.json"
+  }
+ },
+ "accent": "^(pigeons?|balloons?|paris|norway|zoo|delicious|film|home|history|enemy|letters|messages?|mail|reply|fly|hundreds?|thousands?|hungry|up|night|steer|trick|german)",
+ "zinnen": [
+  {
+   "id": "z1",
+   "tekst": "[excited] Paris, 1870. A man climbs into a balloon with a cage full of pigeons."
+  },
+  {
+   "id": "z2",
+   "tekst": "[deadpan] Pigeons. The ones that can already fly.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z3",
+   "tekst": "[serious] The German army has surrounded the city. No trains, no telegraph, no mail."
+  },
+  {
+   "id": "z4",
+   "tekst": "[worried] People are so hungry, they're eating the zoo. [deadpan] The pigeons try not to look delicious."
+  },
+  {
+   "id": "z5",
+   "tekst": "[excited] The only way out is up. So Paris sends its letters by balloon, right over the enemy!"
+  },
+  {
+   "id": "z6",
+   "tekst": "[mischievously] One small problem: you can't steer a balloon."
+  },
+  {
+   "id": "z7",
+   "tekst": "[excited] One crew takes off at night, and lands in NORWAY! [deadpan] They were not aiming for Norway."
+  },
+  {
+   "id": "z8",
+   "tekst": "[serious] So letters can get out. But no balloon can find its way back in."
+  },
+  {
+   "id": "z9",
+   "tekst": "[mischievously] And still, they keep packing pigeons. Hundreds of them."
+  },
+  {
+   "id": "z10",
+   "tekst": "Far outside the city, a photographer shrinks thousands of messages onto tiny strips of film."
+  },
+  {
+   "id": "z11",
+   "tekst": "They roll up the film, tie it to a pigeon, and let go."
+  },
+  {
+   "id": "z12",
+   "tekst": "[friendly] You see, a homing pigeon only knows one trick: it flies home. [mischievously] And these pigeons live in Paris."
+  },
+  {
+   "id": "z13",
+   "tekst": "[serious] Most never make it. A few dozen do, with over a hundred thousand messages."
+  },
+  {
+   "id": "z14",
+   "tekst": "[friendly] The balloons were the mail. The pigeons were the reply."
+  },
+  {
+   "id": "z15",
+   "tekst": "Comment HISTORY, and I'll send you the full story."
+  }
+ ],
+ "staart": 1.2,
+ "controle": {
+  "hookObject": "een man klimt met een kooi vol duiven in een ballon (zin 1, shot s01)",
+  "eindSlaatTerug": "laatste shot: de duif met kokertje, het antwoord op de kooi uit shot 1 (zelfde kooi, nu een duif die thuis aankomt)"
+ },
+ "posten": {
+  "app": "German Unification, hoofdstuk 4.",
+  "feiten": [
+   "Beleg van Parijs 1870-71: ballonpost en postduiven (Wikipedia, Siege of Paris).",
+   "Een ballon van Parijs landde in Noorwegen (La Ville d'Orleans, 25 nov 1870).",
+   "Duiven uit Parijs mee in ballonnen, vanaf Tours terug met microfilm (Dagron)."
+  ],
+  "slagingskans": "Phoxy-variant van de machineversie van 26-toon-postduif: zelfde tekst, stem en timing, Phoxy als ballonvaarder; omwisselen als de Phoxy-trial (31) aanslaat."
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "muziek": "parijs",
+   "setting": {
+    "type": "v1",
+    "scene": "Open",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "touw",
+     "t": 0.133,
+     "vol": 0.4
+    },
+    {
+     "naam": "plank",
+     "t": 0.2,
+     "vol": 0.3
+    },
+    {
+     "naam": "kooi",
+     "t": 0.333,
+     "vol": 0.5
+    },
+    {
+     "naam": "koer",
+     "t": 0.467,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": {
+    "zin": "z1",
+    "woord": 5
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Stijgen",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "touw",
+     "woord": "z1.5",
+     "t": 0.133,
+     "vol": 0.45
+    },
+    {
+     "naam": "gas",
+     "woord": "z1.5",
+     "t": 0.333,
+     "vol": 0.4
+    },
+    {
+     "naam": "w:menigte",
+     "woord": "z1.5",
+     "t": 0.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "w:whoosh",
+     "woord": "z1.10",
+     "t": -0.267,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": {
+    "zin": "z1",
+    "woord": 10
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "KooiShot",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "kooi",
+     "woord": "z1.10",
+     "t": 0.033,
+     "vol": 0.5
+    },
+    {
+     "naam": "koer",
+     "woord": "z1.10",
+     "t": 0.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": {
+    "zin": "z2",
+    "woord": 0
+   },
+   "muziek": "stil",
+   "setting": {
+    "type": "v1",
+    "scene": "DuifStaar",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "koer",
+     "woord": "z2.0",
+     "t": 0.1,
+     "vol": 0.4
+    },
+    {
+     "naam": "vleugel",
+     "woord": "z2.6",
+     "t": 0.0,
+     "vol": 0.6
+    },
+    {
+     "naam": "klap",
+     "woord": "z2.6",
+     "t": 0.267,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": {
+    "zin": "z3",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "v1",
+    "scene": "Omsingeld",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z3.0",
+     "t": 0.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "w:vuur",
+     "woord": "z3.0",
+     "t": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": {
+    "zin": "z3",
+    "woord": 7
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Knip",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "trein",
+     "woord": "z3.7",
+     "t": 0.1,
+     "vol": 0.35
+    },
+    {
+     "naam": "schaar",
+     "woord": "z3.9",
+     "t": 0.0,
+     "vol": 0.7
+    },
+    {
+     "naam": "w:wind",
+     "woord": "z3.7",
+     "t": 0.0,
+     "vol": 0.25
+    },
+    {
+     "naam": "fout",
+     "woord": "z3.11",
+     "t": 0.133,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": {
+    "zin": "z4",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Dierentuin",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "maag",
+     "woord": "z4.0",
+     "t": 0.133,
+     "vol": 0.6
+    },
+    {
+     "naam": "blik",
+     "woord": "z4.5",
+     "t": 0.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "gil",
+     "woord": "z4.5",
+     "t": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": {
+    "zin": "z4",
+    "woord": 8
+   },
+   "muziek": "stil",
+   "setting": {
+    "type": "v1",
+    "scene": "NietLekker",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "fluit",
+     "woord": "z4.8",
+     "t": 0.133,
+     "vol": 0.5
+    },
+    {
+     "naam": "kooi",
+     "woord": "z4.8",
+     "t": 0.6,
+     "vol": 0.35
+    },
+    {
+     "naam": "druppel",
+     "woord": "z4.8",
+     "t": 0.867,
+     "vol": 0.3
+    },
+    {
+     "naam": "koer",
+     "woord": "z4.8",
+     "t": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": {
+    "zin": "z5",
+    "woord": 0
+   },
+   "muziek": "ballon",
+   "setting": {
+    "type": "v1",
+    "scene": "Omhoog",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "gas",
+     "woord": "z5.0",
+     "t": 0.0,
+     "vol": 0.5
+    },
+    {
+     "naam": "touw",
+     "woord": "z5.0",
+     "t": 0.2,
+     "vol": 0.4
+    },
+    {
+     "naam": "w:whoosh",
+     "woord": "z5.0",
+     "t": 0.667,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": {
+    "zin": "z5",
+    "woord": 6
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Zakken",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "zand",
+     "woord": "z5.6",
+     "t": 0.667,
+     "vol": 0.5
+    },
+    {
+     "naam": "zand",
+     "woord": "z5.6",
+     "t": 1.267,
+     "vol": 0.5
+    },
+    {
+     "naam": "zand",
+     "woord": "z5.6",
+     "t": 1.867,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": {
+    "zin": "z5",
+    "woord": 13
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Vijand",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:vuur",
+     "woord": "z5.13",
+     "t": 0.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "popop",
+     "woord": "z5.13",
+     "t": 0.1,
+     "vol": 0.3
+    },
+    {
+     "naam": "gas",
+     "woord": "z5.13",
+     "t": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": {
+    "zin": "z6",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Roer",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "draai",
+     "woord": "z6.0",
+     "t": 0.067,
+     "vol": 0.5
+    },
+    {
+     "naam": "draai",
+     "woord": "z6.0",
+     "t": 0.467,
+     "vol": 0.5
+    },
+    {
+     "naam": "draai",
+     "woord": "z6.0",
+     "t": 0.867,
+     "vol": 0.5
+    },
+    {
+     "naam": "gil",
+     "woord": "z6.0",
+     "t": 0.267,
+     "vol": 0.3
+    },
+    {
+     "naam": "w:wind",
+     "woord": "z6.3",
+     "t": 0.0,
+     "vol": 0.5
+    },
+    {
+     "naam": "uitglij",
+     "woord": "z6.3",
+     "t": 0.2,
+     "vol": 0.4
+    },
+    {
+     "naam": "w:whoosh",
+     "woord": "z7.0",
+     "t": -0.067,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": {
+    "zin": "z7",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Nacht",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z7.0",
+     "t": 0.0,
+     "vol": 0.2
+    },
+    {
+     "naam": "touw",
+     "woord": "z7.0",
+     "t": 0.1,
+     "vol": 0.45
+    },
+    {
+     "naam": "gas",
+     "woord": "z7.0",
+     "t": 0.467,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": {
+    "zin": "z7",
+    "woord": 6
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Noorwegen",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "crash",
+     "woord": "z7.6",
+     "t": 0.2,
+     "vol": 0.4
+    },
+    {
+     "naam": "gil",
+     "woord": "z7.6",
+     "t": 0.133,
+     "vol": 0.35
+    },
+    {
+     "naam": "sneeuw",
+     "woord": "z7.6",
+     "t": 0.4,
+     "vol": 0.5
+    },
+    {
+     "naam": "gas",
+     "woord": "z7.6",
+     "t": 0.533,
+     "vol": 0.5
+    },
+    {
+     "naam": "poef",
+     "woord": "z7.6",
+     "t": 0.867,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": {
+    "zin": "z7",
+    "woord": 10
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "NietNoorwegen",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z7.10",
+     "t": 0.067,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": {
+    "zin": "z8",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "v1",
+    "scene": "EenRichting",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "knipper",
+     "woord": "z7.10",
+     "t": 0.867,
+     "vol": 0.3
+    },
+    {
+     "naam": "rooster",
+     "woord": "z8.5",
+     "t": 0.1,
+     "vol": 0.45
+    },
+    {
+     "naam": "rooster",
+     "woord": "z8.5",
+     "t": 0.4,
+     "vol": 0.4
+    },
+    {
+     "naam": "w:whoosh",
+     "woord": "z8.5",
+     "t": 0.067,
+     "vol": 0.3
+    },
+    {
+     "naam": "snuif",
+     "woord": "z8.5",
+     "t": 0.733,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": {
+    "zin": "z9",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Zolder",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "kooi",
+     "t": 0.3,
+     "vol": 0.4
+    },
+    {
+     "naam": "koer",
+     "t": 0.9,
+     "vol": 0.45
+    },
+    {
+     "naam": "koer",
+     "woord": "z9.4",
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "start": {
+    "zin": "z10",
+    "woord": 4
+   },
+   "muziek": "schepen",
+   "setting": {
+    "type": "v1",
+    "scene": "Lab",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "kaart",
+     "woord": "z10.4",
+     "t": 0.2,
+     "vol": 0.3
+    },
+    {
+     "naam": "flits",
+     "woord": "z10.6",
+     "t": 0.1,
+     "vol": 0.6
+    },
+    {
+     "naam": "tel",
+     "woord": "z10.6",
+     "t": 0.4,
+     "vol": 0.4
+    },
+    {
+     "naam": "knipper",
+     "woord": "z10.6",
+     "t": 1.133,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "start": {
+    "zin": "z11",
+    "woord": 0
+   },
+   "muziek": "ballon",
+   "setting": {
+    "type": "v1",
+    "scene": "Binden",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "woord": "z11.0",
+     "t": 0.033,
+     "vol": 0.4
+    },
+    {
+     "naam": "pakket",
+     "woord": "z11.5",
+     "t": 0.0,
+     "vol": 0.5
+    },
+    {
+     "naam": "knipper",
+     "woord": "z11.10",
+     "t": 0.0,
+     "vol": 0.4
+    },
+    {
+     "naam": "vleugel",
+     "woord": "z11.11",
+     "t": 0.0,
+     "vol": 0.7
+    },
+    {
+     "naam": "klap",
+     "woord": "z11.11",
+     "t": 0.267,
+     "vol": 0.4
+    },
+    {
+     "naam": "w:whoosh",
+     "woord": "z11.11",
+     "t": 0.267,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "start": {
+    "zin": "z12",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Podium",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "t:trom",
+     "woord": "z12.0",
+     "t": 0.067,
+     "vol": 0.5
+    },
+    {
+     "naam": "popop",
+     "woord": "z12.8",
+     "t": 0.0,
+     "vol": 0.5
+    },
+    {
+     "naam": "vleugel",
+     "woord": "z12.8",
+     "t": 0.067,
+     "vol": 0.5
+    },
+    {
+     "naam": "w:glans",
+     "woord": "z12.8",
+     "t": 0.1,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": {
+    "zin": "z12",
+    "woord": 9
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Vlucht",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z12.9",
+     "t": 0.0,
+     "vol": 0.35
+    },
+    {
+     "naam": "koer",
+     "woord": "z12.13",
+     "t": 0.0,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 0.133,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 0.6,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 1.067,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 1.533,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 2.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z12.9",
+     "t": 2.467,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": {
+    "zin": "z13",
+    "woord": 0
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "v1",
+    "scene": "Storm",
+    "opties": {
+     "phoxy": true
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z13.0",
+     "t": 0.0,
+     "vol": 0.7
+    },
+    {
+     "naam": "vleugel",
+     "woord": "z13.0",
+     "t": 0.133,
+     "vol": 0.3
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.0",
+     "t": 0.8,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "start": {
+    "zin": "z13",
+    "woord": 4
+   },
+   "muziek": "finale",
+   "setting": {
+    "type": "v1",
+    "scene": "Aankomst",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "popop",
+     "woord": "z13.4",
+     "t": 0.033,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.4",
+     "t": 0.067,
+     "vol": 0.35
+    },
+    {
+     "naam": "bel",
+     "woord": "z13.4",
+     "t": 0.8,
+     "vol": 0.5
+    },
+    {
+     "naam": "bel",
+     "woord": "z13.4",
+     "t": 2.133,
+     "vol": 0.45
+    },
+    {
+     "naam": "koer",
+     "woord": "z13.4",
+     "t": 1.0,
+     "vol": 0.4
+    },
+    {
+     "naam": "tel",
+     "woord": "z13.9",
+     "t": 0.0,
+     "vol": 0.5
+    },
+    {
+     "naam": "tel",
+     "woord": "z13.11",
+     "t": 0.0,
+     "vol": 0.4
+    },
+    {
+     "naam": "bel",
+     "woord": "z13.12",
+     "t": 0.2,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.4",
+     "t": 0.733,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.4",
+     "t": 1.267,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.4",
+     "t": 1.8,
+     "vol": 0.4
+    },
+    {
+     "naam": "klap",
+     "woord": "z13.4",
+     "t": 2.333,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": {
+    "zin": "z14",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Post",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "woord": "z14.0",
+     "t": 0.0,
+     "vol": 0.3
+    },
+    {
+     "naam": "gas",
+     "woord": "z14.0",
+     "t": 0.167,
+     "vol": 0.35
+    },
+    {
+     "naam": "touw",
+     "woord": "z14.0",
+     "t": 0.467,
+     "vol": 0.3
+    },
+    {
+     "naam": "koer",
+     "woord": "z14.5",
+     "t": 0.067,
+     "vol": 0.6
+    },
+    {
+     "naam": "klap",
+     "woord": "z14.5",
+     "t": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "start": {
+    "zin": "z15",
+    "woord": 0
+   },
+   "setting": {
+    "type": "v1",
+    "scene": "Einde",
+    "opties": {
+     "phoxy": true,
+     "v": 4
+    }
+   },
+   "sfx": [
+    {
+     "naam": "koer",
+     "woord": "z15.0",
+     "t": 0.1,
+     "vol": 0.5
+    },
+    {
+     "naam": "popop",
+     "woord": "z15.0",
+     "t": 0.4,
+     "vol": 0.4
+    },
+    {
+     "naam": "klok",
+     "woord": "z15.0",
+     "t": 0.2,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "omslag": {
+  "shot": "s01",
+  "t": 0.9,
+  "regel1": "PIGEONS IN",
+  "regel2": "A BALLOON"
+ }
+}

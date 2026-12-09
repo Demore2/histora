@@ -33,7 +33,13 @@ const hnd = (p: V3, h: number, a: [number, number], dz = 0.04): V3 => [p[0] + (a
 
 // ---------- personages ----------
 const SNOR = '#4A2C22';
-const HERO: Pose = { hoed: 'kepi', tuniek: '#2E4A86', accent: '#C9352E', huid: '#F2BE90', snor: SNOR };
+const PHX_OP = 1.15; // hoeveel hoger de ballon hangt in de Phoxy-variant
+let PHX_BALLON = false; // gezet door zetPhoxy: alleen de Phoxy-variant krijgt de hogere ballon
+const HERO_FRANS: Pose = { hoed: 'kepi', tuniek: '#2E4A86', accent: '#C9352E', huid: '#F2BE90', snor: SNOR };
+/** Phoxy-variant (32-phoxy-postduif): de vos als de ballonvaarder, bruine ballonvaarderjas, rode kepi hoog tussen de oren. */
+const HERO_PHOXY: Pose = { hoed: 'kepi', tuniek: '#7A4A2E', accent: '#C9352E', vos: true };
+export const HERO: Pose = { ...HERO_FRANS };
+export const zetPhoxy = (aan: boolean) => { PHX_BALLON = aan; for (const k of Object.keys(HERO)) delete (HERO as any)[k]; Object.assign(HERO, aan ? HERO_PHOXY : HERO_FRANS); };
 const MAKKER: Pose = { hoed: 'platpet', tuniek: '#6B4A8A', accent: '#5A6A4A', huid: '#E3AE80', snor: '#3A2018' };
 const PRUIS = (i: number): Pose => ({ hoed: 'pickel', tuniek: ['#27346E', '#2D3B78', '#222E62'][i % 3], accent: '#C9352E', huid: ['#F0BC90', '#E3AE80', '#D49C70'][i % 3], snor: i % 2 ? '#4A2C22' : '#7A5A3A' });
 const BURGER = (i: number): Pose => ({ hoed: i % 3 === 2 ? 'baret' : 'cilinder', tuniek: ['#6B4A3A', '#4A5A6A', '#7A4A5A', '#5A6A4A'][i % 4], accent: ['#C9352E', '#2F5A7A', '#E3A93B'][i % 3], huid: ['#F2BE90', '#E3AE80', '#D49C70', '#F0C8A0'][i % 4], snor: i % 2 ? SNOR : undefined });
@@ -153,7 +159,8 @@ const ballonTex = (v: number) =>
     c.fillStyle = '#2B1A1C';
     c.fillRect(0, 0, 1024, 16);
   });
-const touwPlekken = (): Plek[] => {
+/** op=0: de oorspronkelijke Franse ballon. op=1 (Phoxy-variant): ballon een stuk hoger en de ophanging breder, zodat geen touw door Phoxy's oren en kepi loopt. */
+const touwPlekken = (op = 0, as = false, achter = false): Plek[] => {
   const o: Plek[] = [], q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), e = new THREE.Euler();
   const lijn = (a: V3, b: V3, d = 0.018) => {
     const va = new THREE.Vector3(...a), vb = new THREE.Vector3(...b), dir = vb.clone().sub(va), len = dir.length();
@@ -161,23 +168,30 @@ const touwPlekken = (): Plek[] => {
     e.setFromQuaternion(q);
     o.push({ p: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2], r: [e.x, e.y, e.z], s: [d, len, d], k: '#6B4A2B' });
   };
+  const hg = op ? PHX_OP : 0, rr = op ? 1.0 : 0.55, rb = op ? 1.05 : 0.4;
   for (let i = 0; i < 12; i++) {
     const th = (i / 12) * Math.PI * 2;
-    lijn([Math.cos(th) * 1.97, 3.36, Math.sin(th) * 1.97], [Math.cos(th) * 0.55, 1.9, Math.sin(th) * 0.55]);
+    if (achter && Math.sin(th) > 0.2) continue; // alleen de touwen aan de achterkant (camera aan de voorkant, held valt uit de mand)
+    lijn([Math.cos(th) * 1.97, 3.36 + hg, Math.sin(th) * 1.97], [Math.cos(th) * rr, 1.9 + hg, Math.sin(th) * rr]);
   }
-  for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) lijn([sx * 0.4, 1.9, sz * 0.4], [sx * 0.64, 0.6, sz * 0.64], 0.022);
+  // as=true: vier touwen op de assen (midden van de wanden) i.p.v. de hoeken; voor een camerahoek waarin een hoektouw voor Phoxy's gezicht valt
+  for (const [sx, sz] of as ? [[1, 0], [-1, 0], [0, 1], [0, -1]] : [[1, 1], [-1, 1], [1, -1], [-1, -1]]) if (!(achter && sz > 0)) lijn([sx * rb * (as ? 1.0 : 1), 1.9 + hg, sz * rb * (as ? 1.0 : 1)], [sx * (as ? 0.66 : 0.68), 0.6, sz * (as ? 0.66 : 0.68)], 0.022);
   return o;
 };
 const TOUWEN = touwPlekken();
+const TOUWEN_PHX = touwPlekken(1);
+const TOUWEN_PHX_AS = touwPlekken(1, true);
+const TOUWEN_PHX_ACHTER = touwPlekken(1, false, true);
 /** Gasballon met net, mand en zandzakken (geen brander, geen vuur). Mand-vloer op pos. */
-export const Ballon = ({ pos, s = 1, v = 0, zakken = true, leeg = 0 }: { pos: V3; s?: number; v?: number; zakken?: boolean; leeg?: number }) => {
+export const Ballon = ({ pos, s = 1, v = 0, zakken = true, leeg = 0, as = false, achter = false }: { pos: V3; s?: number; v?: number; zakken?: boolean; leeg?: number; as?: boolean; achter?: boolean }) => {
   const tex = useMemo(() => ballonTex(v), [v]);
+  const up = PHX_BALLON ? PHX_OP : 0;
   return (
     <group position={pos} scale={s}>
-      <Vorm geo={ENV} map={tex} pos={[0, 4.9 - leeg * 1.5, 0]} schaal={[2.4 + leeg * 0.5, 2.7 - leeg * 1.6, 2.4 + leeg * 0.5]} dikte={0.03} />
-      <Vorm geo={KEGEL} kleur="#E8D9B0" pos={[0, 1.9 + 0.2, 0]} schaal={[0.5, 0.5, 0.5]} rot={[Math.PI, 0, 0]} dikte={0.03} />
-      <Vorm geo={TORUS} kleur="#6B4A2B" pos={[0, 1.9, 0]} dikte={0.02} />
-      <Vorm geo={EENPAAL} plekken={TOUWEN} dikte={0} />
+      <Vorm geo={ENV} map={tex} pos={[0, 4.9 + up - leeg * 1.5, 0]} schaal={[2.4 + leeg * 0.5, 2.7 - leeg * 1.6, 2.4 + leeg * 0.5]} dikte={0.03} />
+      <Vorm geo={KEGEL} kleur="#E8D9B0" pos={[0, 1.9 + up + 0.2, 0]} schaal={up ? [0.9, 0.5, 0.9] : [0.5, 0.5, 0.5]} rot={[Math.PI, 0, 0]} dikte={0.03} />
+      <Vorm geo={TORUS} kleur="#6B4A2B" pos={[0, 1.9 + up, 0]} schaal={up ? [1.82, 1, 1.82] : undefined} dikte={0.02} />
+      <Vorm geo={EENPAAL} plekken={up ? (achter ? TOUWEN_PHX_ACHTER : as ? TOUWEN_PHX_AS : TOUWEN_PHX) : TOUWEN} dikte={0} />
       <Vorm geo={DOOS} kleur="#B8834F" pos={[0, 0.06, 0]} schaal={[1.4, 0.12, 1.4]} dikte={0.03} />
       <Vorm geo={DOOS} kleur="#B8834F" pos={[0, 0.34, 0.66]} schaal={[1.4, 0.46, 0.08]} dikte={0.03} />
       <Vorm geo={DOOS} kleur="#B8834F" pos={[0, 0.34, -0.66]} schaal={[1.4, 0.46, 0.08]} dikte={0.03} />
@@ -303,7 +317,7 @@ const Omsingeld = () => {
         {[0, 1, 2, 3, 4].map((i) => <Bord key={i} naam="pd-vlam" w={200} hp={260} f={D.tekenVlam} pos={[Math.cos(i * 1.3) * 6, 0.1, Math.sin(i * 1.3) * 5 - 1]} h={0.55 + sw(f + i * 5, 9, 0.06)} />)}
       </Sc>
       <Tint kleur="#C9D6E6" o={0.45} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', fontFamily: DIK, fontSize: 130, lineHeight: 1, color: '#FFD044', WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `rotate(-3deg) scale(${0.6 + veer(f, 3) * 0.4})` }}>PARIS, 1870</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', fontFamily: DIK, fontSize: 130, lineHeight: 1, color: PHX_BALLON ? '#EE7A3E' : '#FFD044', WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `rotate(-3deg) scale(${0.6 + veer(f, 3) * 0.4})` }}>PARIS, 1870</div>
     </>
   );
 };
@@ -345,13 +359,13 @@ const Dierentuin = () => {
     <>
       <Sc cam={{ c: [[0.5, 1.7, 9.4], [0.5, 1.6, 8.8]], k: [[0.45, 1.5, 0], [0.5, 1.5, 0]], fov: [44, 44] }}>
         <Grond kleur="#D9D2C0" />
-        <Bord naam="pd-giraf" w={240} hp={680} f={D.tekenGiraf} pos={[1.3, 0.0, -0.9]} h={3.5 + sw(f, 40, 0.08)} rol={sw(f, 30, 0.03)} />
-        <Bord naam="pd-zoo" w={600} hp={540} f={D.tekenZoo} pos={[1.25, 0.0, -0.2]} h={2.1} />
+        <Bord naam="pd-giraf" w={240} hp={680} f={D.tekenGiraf} pos={[PHX_BALLON ? 2.25 : 1.3, 0.0, -0.9]} h={3.5 + sw(f, 40, 0.08)} rol={sw(f, 30, 0.03)} />
+        <Bord naam="pd-zoo" w={600} hp={540} f={D.tekenZoo} pos={[PHX_BALLON ? 0.5 : 1.25, 0.0, -0.2]} h={PHX_BALLON ? 1.9 : 2.1} />
         <Pop pose={{ ...BURGER(0), mond: arm ? 'grijns' : 'oh', ogen: 1.1, brauw: 0.5, kantel: sw(f, 24, 0.04) + 0.04, armL: [-150, -300], armR: [150, -300 + (arm ? sw(f, 8, 24) : 0)], stap: f * 0.3, kijk: [0.8, 0.3] }} pos={P} h={2.4} />
         <Bord naam="pd-servet" w={200} hp={170} f={D.tekenServet} pos={[P[0] - 0.03, 0.91, 0.46]} h={0.4} />
         <Bord naam="pd-vork" w={80} hp={240} f={D.tekenVork} pos={hnd(P, 2.4, [158, -318]) as V3} h={0.62} rol={-0.1} />
         <Bord naam="pd-mes" w={80} hp={240} f={D.tekenMes} pos={hnd(P, 2.4, [-158, -318]) as V3} h={0.62} rol={0.1} />
-        {[0, 1, 2].map((i) => <Bord key={i} naam="pd-druppel" w={64} hp={112} f={(c) => D.ink(c, new Path2D('M32 4 C50 40 60 54 60 76 C60 96 48 108 32 108 C16 108 4 96 4 76 C4 54 14 40 32 4Z'), '#8FD8F5', 6)} pos={[0.55 + i * 0.05, 3.2 - ((f * 0.04 + i * 0.3) % 1) * 0.6, -0.8]} h={0.2} />)}
+        {[0, 1, 2].map((i) => <Bord key={i} naam="pd-druppel" w={64} hp={112} f={(c) => D.ink(c, new Path2D('M32 4 C50 40 60 54 60 76 C60 96 48 108 32 108 C16 108 4 96 4 76 C4 54 14 40 32 4Z'), '#8FD8F5', 6)} pos={[(PHX_BALLON ? 1.55 : 0.55) + i * 0.05, 3.2 - ((f * 0.04 + i * 0.3) % 1) * 0.6, -0.8]} h={0.2} />)}
       </Sc>
       <Tint kleur="#CBD5E3" o={0.4} />
     </>
@@ -398,7 +412,7 @@ const Zakken = () => {
     <>
       <Sc cam={{ c: [[-3.6, 1.4, 5.8], [-2.6, 1.5, 5.0]], k: [[-0.2, 0.9, 0], [-0.3, 1.0, 0]], fov: [44, 42] }}>
         <Plein />
-        <Ballon pos={b} />
+        <Ballon pos={b} as />
         <Pop pose={{ ...HERO, mond: 'lach', ogen: 1.1, brauw: -0.3, armL: [-150, -330 + sw(f, 9, 30)], armR: [150, -330], kantel: sw(f, 40, 0.03) }} pos={inMand(b, 0.1)} h={2.5} />
         <Pop pose={{ ...BURGER(1), mond: 'lach', ogen: 1, brauw: -0.2, armR: [140, -300 + sw(f, 18, 20)], armL: [-130, -260], kantel: -0.08 + sw(f, 24, 0.03) }} pos={klerk} h={2.3} />
         {worp.map((a, i) => {
@@ -442,8 +456,8 @@ const Roer = () => {
         <Ballon pos={b} />
         <Vorm geo={PAAL(0.06, 1.3)} kleur="#6B4A2B" pos={[b[0] + 0.1, 0.8, 0.2]} dikte={0.02} />
         <Pop pose={{ ...HERO, mond: 'gil', ogen: 1.25, brauw: 1, zweet: true, armL: [-60, -230], armR: [100, -250 + sw(f, 6, 12)], kantel: sw(f, 6, 0.04) }} pos={inMand(b, -0.2)} h={2.5} />
-        <Bord naam="pd-roer" w={420} hp={420} f={D.tekenRoer} pos={[b[0] + 0.1, 0.5, 0.85]} h={0.85} rol={f * 0.45} />
-        {f > 30 && [0, 1].map((i) => <Bord key={i} naam="pd-pijl" w={520} hp={200} f={D.tekenPijl} pos={[-6 + ((f - 30 + i * 18) * 0.35) % 14, 3.6 - i * 1.7, -1]} h={0.9} rol={0.02} />)}
+        <Bord naam="pd-roer" w={420} hp={420} f={D.tekenRoer} pos={[b[0] + 0.1, 0.925, 0.85]} h={0.85} rol={f * 0.45} mid />
+        {f > 30 && [0, 1].map((i) => <Bord key={i} naam="pd-pijl" w={520} hp={200} f={D.tekenPijl} pos={[-6 + ((f - 30 + i * 18) * 0.35) % 14, (PHX_BALLON ? 4.5 + i * 1.6 : 3.6 - i * 1.7), -1]} h={0.9} rol={0.02} />)}
       </Sc>
       <Tint kleur="#EAF1FA" o={0.3} />
     </>
@@ -493,7 +507,7 @@ const Noorwegen = () => {
     <>
       <Sc cam={{ c: [[-3.2, 1.3, 6.2], [1.6, 1.5, 6.2]], k: [[-2.5, 1.2, 0], [1.4, 1.1, 0]], fov: [46, 46] }}>
         <Sneeuwland />
-        <Ballon pos={b} v={1} leeg={Math.min(1, f / 24)} zakken={false} />
+        <Ballon pos={b} v={1} leeg={Math.min(1, f / 24)} zakken={false} achter />
         <Pop pose={{ ...HERO, mond: 'gil', ogen: 1.3, brauw: 1, armL: [-130, -400], armR: [130, -400], kantel: -0.2 - uit * 1.2 }} pos={[b[0] - 0.4 - uit * 1.4, 0.2 + Math.sin(uit * Math.PI) * 1.0, 0.7]} h={2.2} />
         <Pop pose={{ ...MAKKER, mond: 'gil', ogen: 1.3, brauw: 1, armL: [-130, -400], armR: [130, -400], kantel: 0.2 + uit * 1.3 }} pos={[b[0] + 0.5 + uit * 1.0, 0.2 + Math.sin(uit * Math.PI) * 0.8, 0.7]} h={2.2} />
       </Sc>
@@ -692,7 +706,7 @@ const Aankomst = () => {
         <Bord naam="pd-bel" w={64} hp={64} f={(c) => D.ink(c, new Path2D('M8 50 Q8 10 32 10 Q56 10 56 50Z'), '#E3A93B', 6)} pos={[-0.1, 0.36, 0.5]} h={0.16} />
       </Sc>
       <Tint kleur="#FFD79A" o={0.3} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', fontFamily: DIK, fontSize: 168, lineHeight: 1, color: '#FFD044', WebkitTextStroke: '28px #2B1A1C', paintOrder: 'stroke fill', opacity: f >= start - 2 ? 1 : 0, transform: `rotate(-3deg) scale(${f >= start - 2 ? 0.7 + veer(f - start, 0) * 0.3 : 0.5})` }}>{getal >= 100000 ? '100,000+' : getal.toLocaleString('en-US')}</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', fontFamily: DIK, fontSize: 168, lineHeight: 1, color: PHX_BALLON ? '#EE7A3E' : '#FFD044', WebkitTextStroke: '28px #2B1A1C', paintOrder: 'stroke fill', opacity: f >= start - 2 ? 1 : 0, transform: `rotate(-3deg) scale(${f >= start - 2 ? 0.7 + veer(f - start, 0) * 0.3 : 0.5})` }}>{getal >= 100000 ? '100,000+' : getal.toLocaleString('en-US')}</div>
     </>
   );
 };
@@ -735,7 +749,7 @@ const Einde = () => {
       </div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: DIK, lineHeight: 0.95, transform: `scale(${0.6 + veer(f, 2) * 0.4}) rotate(2deg)` }}>
         <div style={{ fontSize: 150, color: '#fff', WebkitTextStroke: '30px #2B1A1C', paintOrder: 'stroke fill' }}>COMMENT</div>
-        <div style={{ fontSize: 215, color: '#FFD044', WebkitTextStroke: '34px #2B1A1C', paintOrder: 'stroke fill' }}>HISTORY</div>
+        <div style={{ fontSize: 215, color: PHX_BALLON ? '#EE7A3E' : '#FFD044', WebkitTextStroke: '34px #2B1A1C', paintOrder: 'stroke fill' }}>HISTORY</div>
       </div>
     </>
   );
