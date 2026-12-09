@@ -55,3 +55,6 @@ Brits, winter 1914-15; officier controleert dagelijks de voeten, sokken wisselen
 - YouTube: live (https://youtube.com/shorts/0LfC5SqQcR8), debatvraag geplaatst als @gethistora en vastgezet ("Vastgezet door @gethistora").
 - TikTok: live (9 dec 17:00, 16 views), vraag staat in de caption.
 - Map verplaatst naar 2.gepost.
+
+## Status 9 dec (Wouter): TikTok-reactie
+- TikTok: debatvraag geplaatst als @gethistora (Studio toont hem onder de video). Vastzetten (Pin) NIET gelukt: tiktok.com (web) en TikTok Studio tonen bij reacties geen Pin-optie (alleen Reply/Delete). Pinnen kan alleen in de TikTok-app (lang drukken op de reactie, Vastmaken) door de eigenaar.
