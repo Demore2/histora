@@ -32,3 +32,9 @@ zie posten.md
 **Waarschuwingen:**
 - woorden/s 2.94 valt buiten 3,3-3,8
 - 23.8 framewissels/min valt buiten 24-29
+
+## Status 9 dec (Wouter): ingepland voor zo 13 dec 2026 17:00 (Europe/Amsterdam), met omslag
+- Caption: `caption.txt`, vastgezette reactie: `reactie.txt` ("Was it the politicians that fixed London, or just the stench? Tell me below.").
+- Instagram: gewone reel, queue-id 4e2a361d-7057-42c9-b770-e4fea79899b1 (gepland, 16:00 UTC), omslag.png, eerste reactie in de wachtrij. Vastzetten na live handmatig.
+- YouTube Short: gepland zo 13 dec 17:00 (Studio: "Je video wordt als openbaar ingesteld op 13 december 2026 om 17:00"), id 2UeF-EluWcI (https://youtube.com/shorts/2UeF-EluWcI); omslag als thumbnail, Engels, geen vertalingen, niet voor kinderen, betaalde promotie Nee, AI-gebruik niet aangevinkt. Eigen reactie pas als live.
+- TikTok: gepland zo 13 dec 17:00 (GMT+1 Amsterdam), iedereen, omslag als cover. Caption: "Why Parliament reportedly soaked its curtains in lime during London's Great Stink of 1858. Comment HISTORY and I'll send you the full story. #greatstink #victorianlondon #londonhistory". Bevestigd in Posts-lijst.
