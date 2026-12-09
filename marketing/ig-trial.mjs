@@ -40,7 +40,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createClient } from '@supabase/supabase-js';
 
-const MAX_SEC = 58;
+const MAX_SEC = 81; // toon-shorts mogen ~90 s sinds 9 dec (eigenaar); machine max 81 s
 const TIJDZONE = 'Europe/Amsterdam';
 const hier = path.dirname(fileURLToPath(import.meta.url));
 

@@ -37,3 +37,9 @@ Ca. 35-40% kans op bovengemiddeld bereik (voor dit account: boven de ~2K kijkers
 | Bevroren beeld (freezedetect n=0.001:d=0.2) | 0 plekken |
 | Luidheid | -14 LUFS, piek -1.4 dBFS (doel -14 / max -1,5) |
 | ElevenLabs deze run | 0 tekens betaald |
+
+## Status
+- 9 dec (Wouter): goedgekeurd door de eigenaar, alles ingepland voor vr 11 dec 2026 17:00 (Europe/Amsterdam). Caption: `caption.txt`, vastgezette reactie: `reactie.txt`.
+- Instagram: gewone reel, queue-id 78cf084f-53d3-4d5c-95a1-40cb8efaf353 (status gepland, 16:00 UTC), eerste reactie (debatvraag) zit in de wachtrij. Vastgezet pinnen na live handmatig. ig-trial.mjs: MAX_SEC van 58 naar 90 gezet (toon-shorts ~90 s, eigenaar 9 dec).
+- YouTube Short: gepland vr 11 dec 17:00 openbaar, id N0OU_U1VY7g (https://youtube.com/shorts/N0OU_U1VY7g); Engels, geen vertalingen, niet voor kinderen, betaalde promotie Nee, AI-gebruik niet aangevinkt. Staat als Gepland in de Shorts-lijst. Eigen reactie pas als live.
+- TikTok: gepland vr 11 dec 17:00 (GMT+1 Amsterdam), iedereen, caption: "Why Egyptian pyramid builders poured water on the desert sand. Comment HISTORY and I'll send you the full story. #history #ancientegypt #pyramids #historytok". Bevestigd in Posts-lijst.
