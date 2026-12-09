@@ -3,7 +3,7 @@ import { Bord, DOOS, PAAL, Vorm, type V3 } from '../wereld';
 import { PROPS } from './catalogus';
 import { val } from './hulp';
 
-const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1 };
+const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1 };
 /** Voorwerpen als getekend bord in de 3D-wereld (uit Loopgraaf). Eén tekening per type + kleurvariant, gedeeld over alle frames. */
 const INKT = '#2B1A1C';
 const ink = (c: CanvasRenderingContext2D, p: Path2D, kl: string, w = 9) => { c.fillStyle = kl; c.fill(p); c.strokeStyle = INKT; c.lineWidth = w; c.lineJoin = 'round'; c.stroke(p); };
@@ -16,8 +16,8 @@ const TEKEN: Record<Exclude<(typeof PROPS)[number], 'doos' | 'paal' | keyof type
   sok: { w: 200, hp: 240, f: (c, o) => { c.translate(40, 20); ink(c, new Path2D('M0 0 L60 0 L62 110 Q130 114 134 162 Q130 200 56 200 Q-10 200 -6 140Z'), o.kleur ?? '#F4EEDA'); ink(c, new Path2D('M0 0 L60 0 L60 28 L0 28Z'), '#B8352F', 7); } },
   blik: { w: 280, hp: 260, f: (c) => { ink(c, new Path2D('M20 40 L260 40 L260 250 L20 250Z'), '#C9CED4', 10); ink(c, new Path2D('M20 90 L260 90 L260 210 L20 210Z'), '#2F6FB0', 8); ink(c, new Path2D('M60 160 C80 110 140 110 190 140 L230 120 L226 165 C200 190 120 200 60 160Z'), '#F4FBFF', 6); c.fillStyle = INKT; c.beginPath(); c.arc(92, 148, 6, 0, 7); c.fill(); } },
   deksel: { w: 260, hp: 70, f: (c) => ink(c, new Path2D('M10 30 Q130 -4 250 30 L250 56 Q130 24 10 56Z'), '#DDE2E8', 9) },
-  damp: { w: 240, hp: 220, f: (c) => { for (const [x, y, r] of [[70, 150, 46], [140, 150, 42], [105, 100, 52], [100, 170, 44]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = '#F4F7FA'; c.fill(); } } },
-  druppel: { w: 64, hp: 112, f: (c) => ink(c, new Path2D('M32 4 C50 40 60 54 60 76 C60 96 48 108 32 108 C16 108 4 96 4 76 C4 54 14 40 32 4Z'), '#8FD8F5', 6) },
+  damp: { w: 240, hp: 220, f: (c, o) => { for (const [x, y, r] of [[70, 150, 46], [140, 150, 42], [105, 100, 52], [100, 170, 44]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = o.kleur ?? '#F4F7FA'; c.fill(); } } },
+  druppel: { w: 64, hp: 112, f: (c, o) => ink(c, new Path2D('M32 4 C50 40 60 54 60 76 C60 96 48 108 32 108 C16 108 4 96 4 76 C4 54 14 40 32 4Z'), o.kleur ?? '#8FD8F5', 6) },
   ster: { w: 128, hp: 128, f: (c) => ink(c, new Path2D('M64 4 L80 46 L124 50 L90 78 L102 122 L64 98 L26 122 L38 78 L4 50 L48 46Z'), '#FFD044', 6) },
   zon: { w: 512, hp: 512, f: (c) => { for (let i = 0; i < 12; i++) { c.save(); c.translate(256, 256); c.rotate((i * Math.PI) / 6); ink(c, new Path2D('M-22 -150 L0 -240 L22 -150Z'), '#FFC93C', 8); c.restore(); } c.beginPath(); c.arc(256, 256, 130, 0, 7); c.fillStyle = '#FFE066'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 10; c.stroke(); } },
   wolk: { w: 256, hp: 256, f: (c, o) => wolk(o.kleur ?? '#8C8794', o.kleur2 ?? '#B0ACB8')(c) },
@@ -145,7 +145,7 @@ const zakFiguur = (c: CanvasRenderingContext2D, cx: number, top: number) => {
   for (const x of [-22, -8, 8, 22]) { c.beginPath(); c.moveTo(cx + x, top + 42 + Math.abs(x) * -0.1); c.lineTo(cx + x, top + 54 - Math.abs(x) * 0.15); c.stroke(); }
 };
 const SCHERM = '#EFE6CF', SCHERM2 = '#B9A878';
-const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip', Teken> = {
+const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip' | 'gordijn' | 'parlement' | 'pomp' | 'riool' | 'stank' | 'roeiboot' | 'raamwand', Teken> = {
   /** strozak aan een parachute (titel 'los' = zonder parachute, 'hoop' = alleen opgevouwen parachutedoek) */
   strozak: { w: 420, hp: 760, f: (c, o) => {
     if (o.titel === 'hoop') {
@@ -214,7 +214,83 @@ const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' 
     ink(c, new Path2D('M470 140 L540 140 L540 168 L470 168Z'), '#222B44', 7);
     ink(c, new Path2D('M60 144 L130 144 L130 168 L60 168Z'), '#222B44', 7);
   } },
+  /** raam met twee gordijnen en roede (titel 'nat' = donker en druipend van de kalk) */
+  gordijn: { w: 360, hp: 520, f: (c, o) => {
+    const nat = o.titel === 'nat', kl = nat ? '#5A1E2A' : '#9B2D3E', kl2 = nat ? '#3E121C' : '#7A1F30';
+    ink(c, new Path2D('M60 70 L300 70 L300 470 L60 470Z'), '#BFD8EE', 12);
+    c.strokeStyle = INKT; c.lineWidth = 8; c.beginPath(); c.moveTo(180, 70); c.lineTo(180, 470); c.moveTo(60, 250); c.lineTo(300, 250); c.stroke();
+    ink(c, new Path2D('M10 60 L350 60 L350 78 L10 78Z'), '#6B4A2B', 8);
+    ink(c, new Path2D('M24 78 L150 78 Q120 280 160 500 L24 500Z'), kl, 9);
+    ink(c, new Path2D('M336 78 L210 78 Q240 280 200 500 L336 500Z'), kl, 9);
+    c.strokeStyle = kl2; c.lineWidth = 8; for (const d of ['M60 80 Q50 280 66 498', 'M100 80 Q86 280 104 498', 'M300 80 Q310 280 294 498', 'M260 80 Q274 280 256 498']) c.stroke(new Path2D(d));
+    if (nat) { c.fillStyle = '#EFEFE6'; for (const [x, y] of [[44, 200], [96, 300], [128, 420], [316, 240], [270, 360], [232, 450]]) { c.beginPath(); c.ellipse(x, y, 9, 20, 0, 0, 7); c.fill(); } }
+  } },
+  /** gotisch parlementsgebouw aan de rivier (zonder klokkentoren: die was in 1858 nog in aanbouw) */
+  parlement: { w: 1400, hp: 360, f: (c) => {
+    const ST = '#CDBB8E', ST2 = '#B8A573', DAK = '#4A5A6A';
+    ink(c, new Path2D('M30 130 L1370 130 L1370 340 L30 340Z'), ST, 9);
+    ink(c, new Path2D('M30 120 L1370 120 L1370 140 L30 140Z'), ST2, 7);
+    for (const x of [90, 700, 1310]) { ink(c, new Path2D(`M${x - 70} 340 L${x - 70} 60 L${x + 70} 60 L${x + 70} 340Z`), ST, 9); ink(c, new Path2D(`M${x - 84} 60 L${x} 4 L${x + 84} 60Z`), DAK, 9); }
+    for (const x of [330, 520, 880, 1070]) { ink(c, new Path2D(`M${x - 24} 340 L${x - 24} 140 L${x + 24} 140 L${x + 24} 340Z`), ST2, 7); ink(c, new Path2D(`M${x - 28} 140 L${x} 96 L${x + 28} 140Z`), DAK, 7); }
+    c.fillStyle = '#34414E'; for (let x = 150; x < 1300; x += 48) { if (Math.abs(x - 700) < 90) continue; for (const y of [175, 255]) { c.beginPath(); c.moveTo(x, y + 48); c.lineTo(x, y + 14); c.quadraticCurveTo(x, y - 8, x + 12, y - 12); c.quadraticCurveTo(x + 24, y - 8, x + 24, y + 14); c.lineTo(x + 24, y + 48); c.fill(); } }
+  } },
+  /** stankdamp: zachte groene dampslierten met een krul bovenaan, halfdoorzichtig */
+  stank: { w: 260, hp: 340, f: (c, o) => {
+    const g = o.kleur ?? '#9DB35A';
+    c.lineCap = 'round'; c.lineJoin = 'round';
+    for (const [x, ph, top] of [[82, 1, 70], [178, -1, 40]] as [number, number, number][]) {
+      const p = new Path2D(`M${x} 326 C${x + 64 * ph} 282 ${x - 64 * ph} 236 ${x} 196 C${x + 56 * ph} 158 ${x - 48 * ph} 126 ${x + 8 * ph} ${top + 36} C${x + 50 * ph} ${top + 6} ${x + 22 * ph} ${top - 28} ${x - 12 * ph} ${top - 8}`);
+      c.strokeStyle = '#5E7A2A'; c.globalAlpha = 0.7; c.lineWidth = 56; c.stroke(p);
+      c.strokeStyle = g; c.globalAlpha = 0.6; c.lineWidth = 48; c.stroke(p);
+      c.strokeStyle = '#D6E6A0'; c.globalAlpha = 0.5; c.lineWidth = 12; c.save(); c.translate(-9, 0); c.stroke(p); c.restore();
+      c.globalAlpha = 1;
+    }
+  } },
+  /** roeiboot op het water (zijaanzicht) */
+  roeiboot: { w: 400, hp: 190, f: (c) => {
+    c.strokeStyle = INKT; c.lineWidth = 14; c.lineCap = 'round';
+    for (const [x1, y1, x2, y2] of [[130, 60, 40, 168], [250, 60, 340, 168]]) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); }
+    c.strokeStyle = '#B58A56'; c.lineWidth = 7;
+    for (const [x1, y1, x2, y2] of [[130, 60, 40, 168], [250, 60, 340, 168]]) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); }
+    ink(c, new Path2D('M10 70 L390 70 Q372 150 320 164 L84 164 Q30 150 10 70Z'), '#7A4F2E', 10);
+    ink(c, new Path2D('M18 70 L382 70 L378 90 L22 90Z'), '#E8D9B0', 7);
+    c.strokeStyle = 'rgba(43,26,28,.4)'; c.lineWidth = 4; c.beginPath(); c.moveTo(48, 120); c.lineTo(352, 120); c.moveTo(80, 146); c.lineTo(320, 146); c.stroke();
+  } },
+  /** stuk parlementsmuur (hoog) met een gotisch raam en gordijnen (titel 'nat' = donker en druipend) */
+  raamwand: { w: 480, hp: 800, f: (c, o) => {
+    const nat = o.titel === 'nat', kl = nat ? '#5A1E2A' : '#9B2D3E', kl2 = nat ? '#3E121C' : '#7A1F30';
+    ink(c, new Path2D('M20 794 L20 104 L460 104 L460 794Z'), '#CDBB8E', 10);
+    ink(c, new Path2D('M6 84 L474 84 L474 112 L6 112Z'), '#B8A573', 8);
+    c.save(); c.clip(new Path2D('M20 794 L20 104 L460 104 L460 794Z')); c.strokeStyle = 'rgba(43,26,28,.28)'; c.lineWidth = 3;
+    for (let y = 150; y < 794; y += 46) { c.beginPath(); c.moveTo(0, y); c.lineTo(480, y); c.stroke(); }
+    c.restore();
+    ink(c, new Path2D('M104 704 L104 452 Q104 340 240 326 Q376 340 376 452 L376 704Z'), '#B8D2E8', 11);
+    c.strokeStyle = INKT; c.lineWidth = 7; c.beginPath(); c.moveTo(240, 326); c.lineTo(240, 704); c.moveTo(104, 540); c.lineTo(376, 540); c.stroke();
+    ink(c, new Path2D('M84 368 L396 368 L396 386 L84 386Z'), '#6B4A2B', 7);
+    ink(c, new Path2D('M98 386 L232 386 Q206 540 244 702 L98 702Z'), kl, 8);
+    ink(c, new Path2D('M382 386 L248 386 Q274 540 236 702 L382 702Z'), kl, 8);
+    c.strokeStyle = kl2; c.lineWidth = 6; for (const d of ['M136 388 Q124 540 142 700', 'M344 388 Q356 540 338 700']) c.stroke(new Path2D(d));
+    ink(c, new Path2D('M84 704 L396 704 L396 736 L84 736Z'), '#B8A573', 8);
+    if (nat) { c.fillStyle = '#EFEFE6'; for (const [x, y] of [[118, 500], [150, 610], [336, 540], [356, 650]]) { c.beginPath(); c.ellipse(x, y, 8, 18, 0, 0, 7); c.fill(); } }
+  } },
+  /** ijzeren straatpomp met zwengel */
+  pomp: { w: 300, hp: 460, f: (c) => {
+    ink(c, new Path2D('M90 420 L90 380 L210 380 L210 420Z'), '#3F4A44', 9);
+    ink(c, new Path2D('M110 380 L120 120 L180 120 L190 380Z'), '#4F7A5C', 9);
+    ink(c, new Path2D('M100 120 L200 120 L190 80 L110 80Z'), '#3F6A4C', 9);
+    ink(c, new Path2D('M120 250 L40 270 L34 300 L124 296Z'), '#3F6A4C', 9);
+    c.strokeStyle = INKT; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(180, 100); c.lineTo(270, 30); c.stroke();
+    c.strokeStyle = '#8A8F96'; c.lineWidth = 8; c.beginPath(); c.moveTo(180, 100); c.lineTo(270, 30); c.stroke();
+  } },
+  /** gemetselde rioolbuis (baksteen) met donkere opening */
+  riool: { w: 560, hp: 440, f: (c) => {
+    ink(c, new Path2D('M20 430 L20 200 Q20 30 280 30 Q540 30 540 200 L540 430Z'), '#A8553A', 12);
+    c.save(); c.clip(new Path2D('M20 430 L20 200 Q20 30 280 30 Q540 30 540 200 L540 430Z')); c.strokeStyle = 'rgba(43,26,28,.45)'; c.lineWidth = 4; for (let y = 60; y < 440; y += 40) { c.beginPath(); c.moveTo(0, y); c.lineTo(560, y); c.stroke(); } c.restore();
+    ink(c, new Path2D('M110 430 L110 215 Q110 110 280 110 Q450 110 450 215 L450 430Z'), '#1E1A24', 10);
+    c.fillStyle = '#7C7A52'; c.fillRect(112, 380, 336, 48);
+  } },
 };
+
 for (const k of Object.keys(TEKEN3) as (keyof typeof TEKEN3)[]) (TEKEN as any)[k] = TEKEN3[k];
 
 export type PropSpec = {

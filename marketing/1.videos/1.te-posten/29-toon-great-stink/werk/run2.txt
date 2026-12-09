@@ -1,0 +1,51 @@
+
+> toon
+> node scripts/toon.mjs ../1.videos/1.te-posten/29-toon-great-stink
+
+2026-12-09 15:44:34  === toon-machine 29-toon-great-stink 
+2026-12-09 15:44:34  video.json ok: 17 zinnen, 32 shots
+2026-12-09 15:44:34  stem: alle zinnen hebben al audio (geen ElevenLabs-credits)
+2026-12-09 15:44:37  recept: 227 woorden, 2.94 woorden/s, 32 shots = 23.8 wissels/min, duur 78.3 s
+2026-12-09 15:44:37  WAARSCHUWING: woorden/s 2.94 valt buiten 3,3-3,8
+2026-12-09 15:44:37  WAARSCHUWING: 23.8 framewissels/min valt buiten 24-29
+2026-12-09 15:44:37  render: 0 shots uit cache, 32 opnieuw (s01 s02 s03 s04 s05 s09 s10 s11 s12 s13 s14 s15 s16 s17 s20 s21 s22 s23 s24 s25 s27 s28 s29 s30 s31 s32 s33 s34 s35 s36 s37 s38)
+2026-12-09 15:44:48  bundel klaar in 10 s
+2026-12-09 15:44:59    shot s01 (119 fr) klaar in 8.8 s
+2026-12-09 15:45:05    shot s02 (44 fr) klaar in 5.9 s
+2026-12-09 15:45:08    shot s03 (25 fr) klaar in 3.3 s
+2026-12-09 15:45:14    shot s04 (86 fr) klaar in 5.4 s
+2026-12-09 15:45:18    shot s05 (48 fr) klaar in 4.5 s
+2026-12-09 15:45:27    shot s09 (79 fr) klaar in 8.4 s
+2026-12-09 15:45:35    shot s10 (75 fr) klaar in 7.8 s
+2026-12-09 15:45:41    shot s11 (61 fr) klaar in 6.9 s
+2026-12-09 15:45:49    shot s12 (70 fr) klaar in 7.6 s
+2026-12-09 15:45:55    shot s13 (53 fr) klaar in 6.0 s
+2026-12-09 15:46:00    shot s14 (41 fr) klaar in 5.3 s
+2026-12-09 15:46:07    shot s15 (97 fr) klaar in 7.1 s
+2026-12-09 15:46:13    shot s16 (103 fr) klaar in 6.1 s
+2026-12-09 15:46:17    shot s17 (31 fr) klaar in 3.9 s
+2026-12-09 15:46:27    shot s20 (78 fr) klaar in 9.9 s
+2026-12-09 15:46:32    shot s21 (25 fr) klaar in 4.7 s
+2026-12-09 15:46:44    shot s22 (133 fr) klaar in 12.0 s
+2026-12-09 15:46:47    shot s23 (27 fr) klaar in 3.4 s
+2026-12-09 15:46:56    shot s24 (127 fr) klaar in 8.7 s
+2026-12-09 15:47:01    shot s25 (58 fr) klaar in 5.3 s
+2026-12-09 15:47:07    shot s27 (50 fr) klaar in 5.9 s
+2026-12-09 15:47:18    shot s28 (82 fr) klaar in 10.3 s
+2026-12-09 15:47:28    shot s29 (119 fr) klaar in 10.9 s
+2026-12-09 15:47:34    shot s30 (37 fr) klaar in 6.0 s
+2026-12-09 15:47:43    shot s31 (126 fr) klaar in 8.9 s
+2026-12-09 15:47:47    shot s32 (39 fr) klaar in 3.8 s
+2026-12-09 15:47:55    shot s33 (54 fr) klaar in 7.5 s
+2026-12-09 15:48:04    shot s34 (94 fr) klaar in 9.1 s
+2026-12-09 15:48:11    shot s35 (66 fr) klaar in 7.3 s
+2026-12-09 15:48:17    shot s36 (70 fr) klaar in 5.6 s
+2026-12-09 15:48:29    shot s37 (128 fr) klaar in 11.9 s
+2026-12-09 15:48:36    shot s38 (103 fr) klaar in 7.4 s
+2026-12-09 15:48:38  mix: SFX-piek begrensd op -10.6 dB (stem gemiddeld + 6); 7 cue(s) zachter gezet
+2026-12-09 15:51:17  luidheid -14 LUFS, piek -1.4 dBFS
+2026-12-09 15:51:20  freezedetect: 0 plekken 
+2026-12-09 15:51:41  OK  225/226 woorden gelijk, 1 afwijkend, tijdverschil mediaan 0.08s max 0.42s
+   - beeld 'Bazalgette' @56.55s  <>  stem 'Basiljet' @56.50s
+2026-12-09 15:51:53  omslag.png gemaakt
+2026-12-09 15:51:53  KLAAR: G:\History App\marketing\1.videos\1.te-posten\29-toon-great-stink\great-stink.mp4 (37.8 MB), ig 44.9 MB, yt 8.9 MB, 2 waarschuwing(en)

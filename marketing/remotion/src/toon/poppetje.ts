@@ -166,11 +166,12 @@ const hoed = (c: C, p: Pose) => {
     vlak(c, ovaal(0, -652, 20, 12), '#E3B13F', { lijn: 6, dx: -4 });
     c.restore();
   } else if (p.hoed === 'cilinder') {
-    vlak(c, new Path2D('M-88 -594 L-78 -774 Q0 -792 78 -774 L88 -594Z'), '#2A2A33');
-    vlak(c, new Path2D('M-92 -622 L92 -622 L90 -594 L-90 -594Z'), a, { lijn: 7, dx: -10 });
+    // pijp loopt door tot onder de rand (rand tekent erover), zodat de hoed op de schedel zit en niet zweeft (eigenaar 9 dec)
+    vlak(c, new Path2D('M-88 -556 L-78 -774 Q0 -792 78 -774 L88 -556Z'), '#2A2A33');
+    vlak(c, new Path2D('M-90 -606 L90 -606 L89 -566 L-89 -566Z'), a, { lijn: 7, dx: -10 });
     vlak(c, new Path2D('M-160 -552 Q0 -594 160 -552 Q80 -524 0 -524 Q-80 -524 -160 -552Z'), '#1F1F27', { lijn: 8, dx: -14 });
   } else if (p.hoed === 'platpet') {
-    vlak(c, new Path2D('M-134 -520 Q-110 -604 0 -600 Q112 -604 136 -522 Q0 -560 -134 -520Z'), a);
+    vlak(c, new Path2D('M-134 -520 Q-120 -592 -98 -598 L98 -598 Q120 -592 136 -522 Q0 -560 -134 -520Z'), a);
     vlak(c, ovaal(0, -598, 100, 18), a, { lijn: 8, dx: -10 });
     // klep weggelaten: hing over de ogen (eigenaar 9 dec)
   } else if (p.hoed === 'baret') {

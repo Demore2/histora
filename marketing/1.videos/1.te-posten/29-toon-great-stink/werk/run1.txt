@@ -1,0 +1,28 @@
+
+> toon
+> node scripts/toon.mjs ../1.videos/1.te-posten/29-toon-great-stink
+
+2026-12-09 15:43:34  === toon-machine 29-toon-great-stink 
+2026-12-09 15:43:35  video.json ok: 21 zinnen, 38 shots
+2026-12-09 15:43:37  stem z1: 2026-12-09 16:43:37	stem z1.mp3	{'character-cost': '43'}
+2026-12-09 15:43:39  stem z2: 2026-12-09 16:43:39	stem z2.mp3	{'character-cost': '29'}
+2026-12-09 15:43:40  stem z3: 2026-12-09 16:43:40	stem z3.mp3	{'character-cost': '17'}
+2026-12-09 15:43:42  stem z4: 2026-12-09 16:43:42	stem z4.mp3	{'character-cost': '39'}
+2026-12-09 15:43:44  stem z5: 2026-12-09 16:43:44	stem z5.mp3	{'character-cost': '38'}
+2026-12-09 15:43:46  stem z6: 2026-12-09 16:43:46	stem z6.mp3	{'character-cost': '44'}
+2026-12-09 15:43:47  stem z7: 2026-12-09 16:43:47	stem z7.mp3	{'character-cost': '6'}
+2026-12-09 15:43:49  stem z8: 2026-12-09 16:43:49	stem z8.mp3	{'character-cost': '46'}
+2026-12-09 15:43:50  stem z9: 2026-12-09 16:43:50	stem z9.mp3	{'character-cost': '29'}
+2026-12-09 15:43:52  stem z10: 2026-12-09 16:43:52	stem z10.mp3	{'character-cost': '24'}
+2026-12-09 15:43:54  stem z11: 2026-12-09 16:43:54	stem z11.mp3	{'character-cost': '35'}
+2026-12-09 15:43:56  stem z12: 2026-12-09 16:43:56	stem z12.mp3	{'character-cost': '40'}
+2026-12-09 15:43:57  stem z13: 2026-12-09 16:43:57	stem z13.mp3	{'character-cost': '19'}
+2026-12-09 15:43:59  stem z14: 2026-12-09 16:43:59	stem z14.mp3	{'character-cost': '33'}
+2026-12-09 15:44:01  stem z15: 2026-12-09 16:44:01	stem z15.mp3	{'character-cost': '36'}
+2026-12-09 15:44:03  stem z16: 2026-12-09 16:44:03	stem z16.mp3	{'character-cost': '39'}
+2026-12-09 15:44:04  stem z17: 2026-12-09 16:44:04	stem z17.mp3	{'character-cost': '11'}
+2026-12-09 15:44:05  stem z18: 2026-12-09 16:44:05	stem z18.mp3	{'character-cost': '31'}
+2026-12-09 15:44:07  stem z19: 2026-12-09 16:44:06	stem z19.mp3	{'character-cost': '15'}
+2026-12-09 15:44:08  stem z20: 2026-12-09 16:44:08	stem z20.mp3	{'character-cost': '29'}
+2026-12-09 15:44:09  stem z21: 2026-12-09 16:44:09	stem z21.mp3	{'character-cost': '20'}
+te lang: 92.7 s (max 81 s). Schrap tekst of verhoog stem.tempo.

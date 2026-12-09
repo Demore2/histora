@@ -57,7 +57,7 @@ const Greppel = ({ water = 0, z0 = -34, z1 = 16 }: { water?: number; z0?: number
 const Kamer = ({ kleur = '#E8D2A8' }: { kleur?: string }) => (
   <>
     <Vorm geo={DOOS} kleur="#B8834F" pos={[0, -0.1, 0]} schaal={[14, 0.2, 14]} dikte={0} />
-    <Vorm geo={DOOS} kleur={kleur} pos={[0, 2.5, -3.2]} schaal={[14, 5, 0.3]} dikte={0} />
+    <Vorm geo={DOOS} kleur={kleur} pos={[0, 5, -3.2]} schaal={[14, 10, 0.3]} dikte={0} />
     <Vorm geo={DOOS} kleur="#9B6F42" pos={[0, 0.5, -3.0]} schaal={[14, 1, 0.1]} dikte={0} />
   </>
 );
@@ -87,6 +87,21 @@ const Normandie = ({ grond = '#2C4636', zee = true }: { grond?: string; zee?: bo
         <Vorm geo={DOOS} kleur="#86AEE8" pos={[-14, -0.3, -100]} schaal={[3.4, 0.6, 110]} dikte={0} />
       </>
     )}
+  </>
+);
+
+/** Theems, Londen 1858: stenen oever voorin, bruingroene rivier, overkant met gras (waar het parlement als prop komt te staan). */
+const RIMPEL: [number, number, number][] = [[-5, -5, 3.2], [4, -7, 2.4], [-2, -10, 4], [6, -12, 3], [-7, -14, 2.6], [1, -16, 3.6], [-4, -19, 3], [7, -21, 2.4], [-1, -24, 4], [4, -27, 3], [-6, -29, 2.8]];
+const Theems = ({ water = '#857A3C' }: { water?: string }) => (
+  <>
+    <Vorm geo={DOOS} kleur="#A9A59A" pos={[0, -0.3, 6]} schaal={[160, 0.6, 16]} dikte={0} />
+    <Vorm geo={DOOS} kleur="#8F8A80" pos={[0, 0.25, -1.9]} schaal={[160, 0.8, 0.5]} dikte={0} />
+    <Vorm geo={DOOS} kleur={water} pos={[0, -0.34, -17]} schaal={[160, 0.6, 30]} dikte={0} />
+    {RIMPEL.map(([x, z, b], i) => (
+      <Vorm key={i} geo={DOOS} kleur={i % 3 === 0 ? '#E6DFA0' : '#B8B466'} pos={[x, -0.03, z]} schaal={[b * 1.6, 0.02, 0.3 + Math.abs(z) * 0.02]} dikte={0} />
+    ))}
+    <Vorm geo={DOOS} kleur="#8F8A80" pos={[0, 0.0, -32.5]} schaal={[160, 0.8, 0.8]} dikte={0} />
+    <Vorm geo={DOOS} kleur="#7F8F5E" pos={[0, -0.3, -42]} schaal={[160, 0.6, 18]} dikte={0} />
   </>
 );
 
@@ -137,6 +152,13 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
     return (
       <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={16} mist={[70, 420]} nacht>
         <Normandie grond={s.grond} zee={s.zee} />
+        {children}
+      </Toneel>
+    );
+  if (t === 'theems')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={18} mist={[50, 160]} avond={s.avond}>
+        <Theems water={s.water} />
         {children}
       </Toneel>
     );
