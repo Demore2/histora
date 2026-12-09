@@ -3,7 +3,7 @@ import { Bord, DOOS, PAAL, Vorm, type V3 } from '../wereld';
 import { PROPS } from './catalogus';
 import { val } from './hulp';
 
-const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1 };
+const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1 };
 /** Voorwerpen als getekend bord in de 3D-wereld (uit Loopgraaf). Eén tekening per type + kleurvariant, gedeeld over alle frames. */
 const INKT = '#2B1A1C';
 const ink = (c: CanvasRenderingContext2D, p: Path2D, kl: string, w = 9) => { c.fillStyle = kl; c.fill(p); c.strokeStyle = INKT; c.lineWidth = w; c.lineJoin = 'round'; c.stroke(p); };
@@ -119,6 +119,103 @@ const TEKEN2: Record<'slede' | 'beeld' | 'golf' | 'plons' | 'pyramide' | 'schild
   } },
 };
 for (const k of Object.keys(TEKEN2) as (keyof typeof TEKEN2)[]) (TEKEN as any)[k] = TEKEN2[k];
+
+// ---------- Normandië 1944 (D-Day-poppen) ----------
+const JUTE = '#C9A56B', JUTE2 = '#A8854E', STROO = '#E3C25C';
+const stro = (c: CanvasRenderingContext2D, x: number, y: number, n: number, rot: number) => {
+  c.save(); c.translate(x, y); c.rotate(rot);
+  for (let i = 0; i < n; i++) { ink(c, new Path2D(`M${(i - n / 2) * 12} 0 L${(i - n / 2) * 12 + 5} -${34 + (i % 3) * 8} L${(i - n / 2) * 12 + 10} 0Z`), STROO, 4); }
+  c.restore();
+};
+/** strozak met knoopogen en een genaaide glimlach; (cx, top) = bovenkant van het hoofd */
+const zakFiguur = (c: CanvasRenderingContext2D, cx: number, top: number) => {
+  ink(c, new Path2D(`M${cx - 92} ${top + 108} L${cx - 118} ${top + 230} L${cx - 94} ${top + 236} L${cx - 66} ${top + 150}Z`), JUTE2, 7);
+  ink(c, new Path2D(`M${cx + 92} ${top + 108} L${cx + 118} ${top + 230} L${cx + 94} ${top + 236} L${cx + 66} ${top + 150}Z`), JUTE2, 7);
+  ink(c, new Path2D(`M${cx - 62} ${top + 250} L${cx - 70} ${top + 372} L${cx - 14} ${top + 372} L${cx - 8} ${top + 250}Z`), JUTE2, 7);
+  ink(c, new Path2D(`M${cx + 62} ${top + 250} L${cx + 70} ${top + 372} L${cx + 14} ${top + 372} L${cx + 8} ${top + 250}Z`), JUTE2, 7);
+  stro(c, cx - 106, top + 236, 4, 0.25); stro(c, cx + 106, top + 236, 4, -0.25); stro(c, cx - 42, top + 374, 4, 0); stro(c, cx + 42, top + 374, 4, 0);
+  ink(c, new Path2D(`M${cx - 96} ${top + 100} Q${cx} ${top + 84} ${cx + 96} ${top + 100} L${cx + 84} ${top + 262} Q${cx} ${top + 280} ${cx - 84} ${top + 262}Z`), JUTE, 9);
+  c.strokeStyle = 'rgba(43,26,28,.55)'; c.lineWidth = 5; c.setLineDash([12, 9]);
+  c.beginPath(); c.moveTo(cx, top + 96); c.lineTo(cx, top + 268); c.moveTo(cx - 80, top + 180); c.lineTo(cx + 80, top + 180); c.stroke(); c.setLineDash([]);
+  ink(c, new Path2D(`M${cx - 54} ${top + 96} L${cx - 40} ${top + 60} L${cx + 40} ${top + 60} L${cx + 54} ${top + 96}Z`), JUTE2, 7);
+  stro(c, cx, top + 62, 5, 0);
+  ink(c, new Path2D(`M${cx - 70} ${top + 30} Q${cx - 70} ${top - 34} ${cx} ${top - 34} Q${cx + 70} ${top - 34} ${cx + 70} ${top + 30} Q${cx + 70} ${top + 74} ${cx} ${top + 74} Q${cx - 70} ${top + 74} ${cx - 70} ${top + 30}Z`), JUTE, 9);
+  for (const x of [-26, 26]) { c.beginPath(); c.arc(cx + x, top + 14, 13, 0, 7); c.fillStyle = '#F4EEDA'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 5; c.stroke(); c.beginPath(); c.arc(cx + x, top + 14, 6, 0, 7); c.fillStyle = INKT; c.fill(); }
+  c.strokeStyle = INKT; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(cx - 28, top + 42); c.quadraticCurveTo(cx, top + 62, cx + 28, top + 42); c.stroke();
+  for (const x of [-22, -8, 8, 22]) { c.beginPath(); c.moveTo(cx + x, top + 42 + Math.abs(x) * -0.1); c.lineTo(cx + x, top + 54 - Math.abs(x) * 0.15); c.stroke(); }
+};
+const SCHERM = '#EFE6CF', SCHERM2 = '#B9A878';
+const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip', Teken> = {
+  /** strozak aan een parachute (titel 'los' = zonder parachute, 'hoop' = alleen opgevouwen parachutedoek) */
+  strozak: { w: 420, hp: 760, f: (c, o) => {
+    if (o.titel === 'hoop') {
+      ink(c, new Path2D('M20 740 Q40 640 130 650 Q170 600 250 640 Q330 620 380 700 L400 740Z'), SCHERM, 9);
+      c.strokeStyle = 'rgba(43,26,28,.5)'; c.lineWidth = 5; for (const d of ['M90 735 Q130 680 170 650', 'M200 735 Q230 680 250 640', 'M300 735 Q330 690 345 660']) c.stroke(new Path2D(d));
+      return;
+    }
+    if (o.titel === 'los') { zakFiguur(c, 210, 280); return; }
+    ink(c, new Path2D('M16 250 Q20 30 210 22 Q400 30 404 250 Q370 218 335 250 Q300 218 262 250 Q236 218 210 250 Q184 218 158 250 Q120 218 85 250 Q50 218 16 250Z'), o.kleur ?? SCHERM, 10);
+    c.save(); c.clip(new Path2D('M16 250 Q20 30 210 22 Q400 30 404 250 Q370 218 335 250 Q300 218 262 250 Q236 218 210 250 Q184 218 158 250 Q120 218 85 250 Q50 218 16 250Z'));
+    c.fillStyle = SCHERM2; for (const x of [70, 196, 322]) { c.beginPath(); c.moveTo(x + 24, 20); c.quadraticCurveTo(x - 20, 140, x + 8, 260); c.lineTo(x + 60, 260); c.quadraticCurveTo(x + 40, 140, x + 70, 20); c.fill(); }
+    c.restore();
+    c.strokeStyle = INKT; c.lineWidth = 5;
+    for (const x of [40, 120, 210, 300, 380]) { c.beginPath(); c.moveTo(x, 246); c.lineTo(210, 330); c.stroke(); }
+    zakFiguur(c, 210, 330 - 40 + 40);
+  } },
+  /** Dakota-transportvliegtuig van opzij, neus rechts, bij nacht */
+  vliegtuig: { w: 640, hp: 230, f: (c) => {
+    ink(c, new Path2D('M40 108 Q70 76 150 74 L470 80 Q590 86 616 116 Q592 146 470 154 L150 158 Q70 154 40 108Z'), '#252E4A', 10);
+    ink(c, new Path2D('M44 100 L34 20 Q70 18 150 76Z'), '#252E4A', 9);
+    ink(c, new Path2D('M250 120 L330 118 L392 208 L296 212Z'), '#1B2238', 9);
+    c.fillStyle = '#FFE9A8'; for (let i = 0; i < 8; i++) c.fillRect(180 + i * 38, 100, 18, 16);
+    c.beginPath(); c.ellipse(604, 116, 14, 52, 0, 0, 7); c.fillStyle = 'rgba(220,230,255,.85)'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 6; c.stroke();
+    c.beginPath(); c.arc(330, 200, 9, 0, 7); c.fillStyle = '#FF8A2B'; c.fill();
+  } },
+  maan: { w: 512, hp: 512, f: (c) => {
+    c.beginPath(); c.arc(256, 256, 220, 0, 7); c.fillStyle = '#F2EFDA'; c.fill(); c.strokeStyle = 'rgba(43,26,28,.0)'; c.stroke();
+    c.fillStyle = '#D6D3BA'; for (const [x, y, r] of [[190, 190, 44], [320, 250, 56], [230, 330, 36], [330, 150, 24], [160, 290, 22]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
+  } },
+  /** knalflits: oranje ster met wit hart */
+  flits: { w: 256, hp: 256, f: (c) => {
+    const ster = (r1: number, r2: number, n: number) => { let d = ''; for (let i = 0; i < n * 2; i++) { const r = i % 2 ? r2 : r1, a = (i / (n * 2)) * Math.PI * 2; d += `${i ? 'L' : 'M'}${128 + Math.cos(a) * r} ${128 + Math.sin(a) * r} `; } return new Path2D(d + 'Z'); };
+    ink(c, ster(120, 52, 11), '#FF8A2B', 9); ink(c, ster(78, 34, 11), '#FFF1CE', 6);
+  } },
+  /** hoornluidspreker op een driepoot, geluidsgolven naar rechts */
+  luidspreker: { w: 440, hp: 400, f: (c) => {
+    c.strokeStyle = INKT; c.lineWidth = 14; c.lineCap = 'round'; for (const [x, y] of [[120, 392], [180, 396], [240, 392]]) { c.beginPath(); c.moveTo(180, 270); c.lineTo(x, y); c.stroke(); }
+    ink(c, new Path2D('M40 170 L120 170 L120 250 L40 250Z'), '#4C5A3E', 9);
+    ink(c, new Path2D('M120 176 L290 70 L290 340 L120 244Z'), '#6B7A5A', 10);
+    c.beginPath(); c.ellipse(290, 205, 30, 135, 0, 0, 7); c.fillStyle = '#2B2F26'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 9; c.stroke();
+    c.strokeStyle = INKT; c.lineWidth = 20; c.lineCap = 'round'; for (const [r, w] of [[60, 1], [110, 1], [160, 1]] as [number, number][]) { c.beginPath(); c.arc(300, 205, r + 30, -0.7 * w, 0.7 * w); c.stroke(); }
+    c.strokeStyle = '#F4EEDA'; c.lineWidth = 9; for (const r of [60, 110, 160]) { c.beginPath(); c.arc(300, 205, r + 30, -0.7, 0.7); c.stroke(); }
+  } },
+  /** zwarte draaischijftelefoon met bellende boogjes */
+  telefoon: { w: 320, hp: 270, f: (c) => {
+    ink(c, new Path2D('M40 160 L280 160 L256 250 L64 250Z'), '#33333B', 10);
+    ink(c, new Path2D('M60 130 Q160 62 260 130 L250 162 Q160 112 70 162Z'), '#44444E', 10);
+    c.beginPath(); c.arc(160, 206, 34, 0, 7); c.fillStyle = '#F4EEDA'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 7; c.stroke();
+    c.fillStyle = INKT; for (let i = 0; i < 8; i++) { const a = (i / 8) * Math.PI * 1.6 + 0.4; c.beginPath(); c.arc(160 + Math.cos(a) * 21, 206 + Math.sin(a) * 21, 5, 0, 7); c.fill(); }
+    c.strokeStyle = INKT; c.lineWidth = 20; c.lineCap = 'round'; for (const k of [0, 1]) for (const sgn of [-1, 1]) { c.beginPath(); c.arc(160 + sgn * 0, 120, 100 + k * 40, -Math.PI / 2 + sgn * 0.5, -Math.PI / 2 + sgn * 1.0, sgn < 0); c.stroke(); }
+    c.strokeStyle = '#FFE9C8'; c.lineWidth = 8; for (const k of [0, 1]) for (const sgn of [-1, 1]) { c.beginPath(); c.arc(160, 120, 100 + k * 40, -Math.PI / 2 + sgn * 0.5, -Math.PI / 2 + sgn * 1.0, sgn < 0); c.stroke(); }
+  } },
+  /** Duitse tank van opzij (grijs, zonder enig embleem), loop naar rechts */
+  tank: { w: 720, hp: 330, f: (c) => {
+    ink(c, new Path2D('M40 220 L100 150 L600 150 L668 220 L650 262 L60 262Z'), '#757B84', 10);
+    ink(c, new Path2D('M250 152 L292 92 L446 92 L482 152Z'), '#848A93', 10);
+    ink(c, new Path2D('M446 112 L700 122 L700 140 L446 140Z'), '#5E646C', 8);
+    ink(c, new Path2D('M30 258 Q30 232 70 232 L640 232 Q690 232 690 258 Q690 306 640 306 L80 306 Q30 306 30 258Z'), '#3A3F47', 10);
+    for (let i = 0; i < 7; i++) { c.beginPath(); c.arc(90 + i * 90, 270, 26, 0, 7); c.fillStyle = '#5A6068'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 7; c.stroke(); }
+  } },
+  /** schip in de verte als donker silhouet */
+  schip: { w: 600, hp: 240, f: (c) => {
+    ink(c, new Path2D('M10 168 L590 168 L540 222 L64 222Z'), '#26304C', 9);
+    ink(c, new Path2D('M190 104 L410 104 L432 168 L168 168Z'), '#2E3A5A', 9);
+    ink(c, new Path2D('M262 52 L330 52 L330 104 L262 104Z'), '#222B44', 8);
+    ink(c, new Path2D('M470 140 L540 140 L540 168 L470 168Z'), '#222B44', 7);
+    ink(c, new Path2D('M60 144 L130 144 L130 168 L60 168Z'), '#222B44', 7);
+  } },
+};
+for (const k of Object.keys(TEKEN3) as (keyof typeof TEKEN3)[]) (TEKEN as any)[k] = TEKEN3[k];
 
 export type PropSpec = {
   type: (typeof PROPS)[number];

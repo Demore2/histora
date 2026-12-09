@@ -444,6 +444,10 @@ async function main() {
   if (Math.abs(res.lu.lufs + 14) > 1.5 || res.lu.tp > -1.0) fouten.push(`luidheid ${res.lu.lufs} LUFS / piek ${res.lu.tp} dBFS buiten doel`);
   postenMd(v, zinT, plan, res);
   if (fouten.length) throw new Fout(50, 'controle mislukt:\n  - ' + fouten.join('\n  - '));
+  if (v.omslag && !vlag('droog')) { // omslagfoto (alleen een still): video.json "omslag": { shot, t, regel1, regel2 } -> <map>/omslag.png
+    const r = run('node', [path.join(ROOT, 'scripts/toon-omslag.mjs'), MAP]);
+    if (r.status !== 0) warn('omslag.png mislukt: ' + (r.stderr || r.stdout || '').slice(-300)); else log('omslag.png gemaakt');
+  }
   log(`KLAAR: ${eind} (${res.mb.master.toFixed(1)} MB), ig ${res.mb.ig.toFixed(1)} MB, yt ${res.mb.yt.toFixed(1)} MB, ${waarschuwingen.length} waarschuwing(en)`);
   return 0;
 }

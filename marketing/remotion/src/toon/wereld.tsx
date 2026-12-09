@@ -106,21 +106,22 @@ const Cam = ({ pos, kijk, fov, rol = 0 }: { pos: V3; kijk: V3; fov: number; rol?
   return null;
 };
 
-const Lucht = ({ avond }: { avond?: boolean }) => {
+const Lucht = ({ avond, nacht }: { avond?: boolean; nacht?: boolean }) => {
   const t = useMemo(
     () =>
       doek(2048, 1024, (c) => {
         const g = c.createLinearGradient(0, 0, 0, 1024);
-        g.addColorStop(0, avond ? '#3A2A5E' : '#2E86CF');
-        g.addColorStop(0.32, avond ? '#8E4470' : '#69BDEB');
-        g.addColorStop(0.43, avond ? '#E8734F' : '#B9E4F2');
-        g.addColorStop(0.5, avond ? '#FFC06A' : '#FFEBC8');
-        g.addColorStop(1, '#FFD49A');
+        g.addColorStop(0, nacht ? '#060A1E' : avond ? '#3A2A5E' : '#2E86CF');
+        g.addColorStop(0.32, nacht ? '#101C42' : avond ? '#8E4470' : '#69BDEB');
+        g.addColorStop(0.43, nacht ? '#1D2E62' : avond ? '#E8734F' : '#B9E4F2');
+        g.addColorStop(0.5, nacht ? '#34497E' : avond ? '#FFC06A' : '#FFEBC8');
+        g.addColorStop(1, nacht ? '#22305E' : '#FFD49A');
         c.fillStyle = g;
         c.fillRect(0, 0, 2048, 1024);
+        if (nacht) for (let i = 0; i < 220; i++) { c.fillStyle = `rgba(255,255,240,${0.35 + random(`na${i}`) * 0.6})`; c.beginPath(); c.arc(random(`nx${i}`) * 2048, random(`ny${i}`) * 420, 1 + random(`nr${i}`) * 2.6, 0, 7); c.fill(); }
         for (let i = 0; i < 34; i++) {
           const x = random(`wx${i}`) * 2048, y = 230 + random(`wy${i}`) * 215, s = 0.35 + random(`ws${i}`) * 0.8;
-          for (const [kl, dy] of (avond ? [['#5E3358', 9], ['#B4586A', 0]] : [['#E9C9B4', 9], ['#FFF9EC', 0]]) as [string, number][]) {
+          for (const [kl, dy] of (nacht ? [['#101A3A', 9], ['#26366A', 0]] : avond ? [['#5E3358', 9], ['#B4586A', 0]] : [['#E9C9B4', 9], ['#FFF9EC', 0]]) as [string, number][]) {
             c.fillStyle = kl;
             for (let j = 0; j < 8; j++) {
               c.beginPath();
@@ -130,7 +131,7 @@ const Lucht = ({ avond }: { avond?: boolean }) => {
           }
         }
       }),
-    [avond],
+    [avond, nacht],
   );
   return (
     <mesh>
@@ -140,7 +141,7 @@ const Lucht = ({ avond }: { avond?: boolean }) => {
   );
 };
 
-export const Toneel = ({ children, pos, kijk, fov = 40, rol, zon = [-26, 34, 26], midden = [0, 0, 0], bereik = 34, mist = [60, 230], avond }: { avond?: boolean; children: ReactNode; pos: V3; kijk: V3; fov?: number; rol?: number; zon?: V3; midden?: V3; bereik?: number; mist?: [number, number] }) => {
+export const Toneel = ({ children, pos, kijk, fov = 40, rol, zon = [-26, 34, 26], midden = [0, 0, 0], bereik = 34, mist = [60, 230], avond, nacht }: { avond?: boolean; nacht?: boolean; children: ReactNode; pos: V3; kijk: V3; fov?: number; rol?: number; zon?: V3; midden?: V3; bereik?: number; mist?: [number, number] }) => {
   const { width, height } = useVideoConfig();
   const [mx, my, mz] = midden;
   const doel = useMemo(() => {
@@ -152,11 +153,11 @@ export const Toneel = ({ children, pos, kijk, fov = 40, rol, zon = [-26, 34, 26]
     <ThreeCanvas width={width} height={height} shadows="soft" flat gl={{ antialias: true }} camera={{ fov, near: 0.2, far: 600 }}>
       <CamPos.Provider value={pos}>
         <Cam pos={pos} kijk={kijk} fov={fov} rol={rol} />
-        <fog attach="fog" args={[avond ? '#E88A5A' : '#FBE0BC', ...mist]} />
-        <Lucht avond={avond} />
-        <hemisphereLight args={avond ? ['#E0A0C0', '#7A5060', 1.35] : ['#CFE8FF', '#B79A6A', 1.5]} />
+        <fog attach="fog" args={[nacht ? '#17214A' : avond ? '#E88A5A' : '#FBE0BC', ...mist]} />
+        <Lucht avond={avond} nacht={nacht} />
+        <hemisphereLight args={nacht ? ['#9DB0E4', '#26324E', 1.15] : avond ? ['#E0A0C0', '#7A5060', 1.35] : ['#CFE8FF', '#B79A6A', 1.5]} />
         <primitive object={doel} />
-        <directionalLight target={doel} position={[mx + zon[0], my + zon[1], mz + zon[2]]} intensity={avond ? 1.9 : 2.5} color={avond ? '#FFB070' : '#FFEBC6'} castShadow shadow-mapSize={[4096, 4096]} shadow-bias={-0.0006} shadow-normalBias={0.05}
+        <directionalLight target={doel} position={[mx + zon[0], my + zon[1], mz + zon[2]]} intensity={nacht ? 1.5 : avond ? 1.9 : 2.5} color={nacht ? '#BFD0FF' : avond ? '#FFB070' : '#FFEBC6'} castShadow shadow-mapSize={[4096, 4096]} shadow-bias={-0.0006} shadow-normalBias={0.05}
           shadow-camera-left={-bereik} shadow-camera-right={bereik} shadow-camera-top={bereik} shadow-camera-bottom={-bereik} shadow-camera-far={130} />
         {children}
       </CamPos.Provider>

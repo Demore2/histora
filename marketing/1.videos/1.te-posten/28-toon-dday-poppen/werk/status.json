@@ -1,0 +1,11 @@
+{
+ "bezig": false,
+ "start": "2026-12-09T15:26:16.268Z",
+ "stap": "klaar",
+ "exitcode": 0,
+ "fout": null,
+ "bijgewerkt": "2026-12-09 15:28:33",
+ "waarschuwingen": [
+  "woorden/s 3.19 valt buiten 3,3-3,8"
+ ]
+}

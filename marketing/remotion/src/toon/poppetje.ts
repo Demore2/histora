@@ -3,7 +3,7 @@
  * Eigen ontwerp: warme huidkleur, knoopneus, blosjes, wantenhanden. Voeten op y = 0, omhoog is negatief.
  */
 export type Mond = 'gaap' | 'gil' | 'grijns' | 'recht' | 'oh' | 'lach';
-export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet';
+export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet' | 'stahl' | 'schirm';
 export type Pose = {
   hoed: Hoed;
   tuniek: string;
@@ -147,7 +147,7 @@ const hoed = (c: C, p: Pose) => {
     // Britse soldaat 1915: zachte pet met klep, geen helm
     vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#8A8450');
     vlak(c, new Path2D('M-140 -470 Q0 -524 140 -470 L138 -500 Q0 -552 -138 -500Z'), a, { lijn: 8, dx: -16 });
-    vlak(c, new Path2D('M-98 -474 Q0 -456 98 -474 Q0 -498 -98 -474Z'), '#4A3A28', { lijn: 7, dx: -4 });
+    // klep weggelaten: hing over de ogen (eigenaar 9 dec)
     vlak(c, ovaal(0, -520, 17, 15), '#E3A93B', { lijn: 6, dx: -3 });
     vlak(c, ovaal(0, -632, 9, 7), '#6E6A3E', { lijn: 6, dx: 0 });
   } else if (p.hoed === 'kepi') {
@@ -155,7 +155,7 @@ const hoed = (c: C, p: Pose) => {
     vlak(c, new Path2D('M-126 -536 L-118 -606 Q0 -632 118 -600 L130 -536 Q0 -568 -126 -536Z'), '#C9352E');
     vlak(c, ovaal(2, -606, 112, 20, -0.06), '#D9564C', { lijn: 8, dx: -12, dy: -2 });
     vlak(c, new Path2D('M-130 -528 Q0 -560 132 -528 L128 -556 Q0 -588 -126 -556Z'), '#27407A', { lijn: 8, dx: -16 });
-    vlak(c, new Path2D('M-132 -548 Q0 -524 140 -548 L130 -536 Q0 -512 -122 -536Z'), '#2A1E1C', { lijn: 7, dx: -6 });
+    // klep weggelaten: hing over de ogen (eigenaar 9 dec)
     vlak(c, ovaal(0, -552, 13, 10), '#E3A93B', { lijn: 5, dx: -2 });
   } else if (p.hoed === 'pickel') {
     // Pruisische pickelhaube: zwart leer, gouden plaat, band en punt
@@ -172,7 +172,7 @@ const hoed = (c: C, p: Pose) => {
   } else if (p.hoed === 'platpet') {
     vlak(c, new Path2D('M-134 -520 Q-110 -604 0 -600 Q112 -604 136 -522 Q0 -560 -134 -520Z'), a);
     vlak(c, ovaal(0, -598, 100, 18), a, { lijn: 8, dx: -10 });
-    vlak(c, new Path2D('M30 -540 Q100 -532 150 -552 L140 -562 Q90 -566 30 -556Z'), '#2A1E1C', { lijn: 7, dx: -4 });
+    // klep weggelaten: hing over de ogen (eigenaar 9 dec)
   } else if (p.hoed === 'baret') {
     vlak(c, ovaal(-14, -566, 150, 52, -0.08), a, { lijn: 9, dx: -14 });
     vlak(c, ovaal(0, -616, 12, 14), a, { lijn: 6, dx: -2 });
@@ -189,6 +189,17 @@ const hoed = (c: C, p: Pose) => {
     vlak(c, new Path2D('M-126 -520 C-120 -626 -62 -650 0 -650 C62 -650 120 -626 126 -520Z'), '#8A8A52');
     vlak(c, new Path2D('M-202 -488 Q-190 -534 -120 -546 Q0 -562 120 -546 Q190 -534 202 -488 Q0 -534 -202 -488Z'), '#7C7C48', { dy: -6 });
     lijn(c, 'M-78 -586 Q-56 -618 -18 -628', 10, '#B9B97E');
+  } else if (p.hoed === 'stahl') {
+    // Duitse stalen helm 1944: grijs, ronde koepel, uitlopende rand, geen embleem
+    vlak(c, new Path2D('M-132 -500 C-130 -616 -62 -658 0 -658 C62 -658 130 -616 132 -500Z'), '#6C737C');
+    vlak(c, new Path2D('M-176 -468 Q-170 -516 -128 -528 Q0 -556 128 -528 Q170 -516 176 -468 Q0 -520 -176 -468Z'), '#5E656E', { dy: -6 });
+    lijn(c, 'M-84 -590 Q-60 -628 -20 -640', 10, '#9AA2AB');
+  } else if (p.hoed === 'schirm') {
+    // officierspet 1944: grijze pet met donkere band en zwarte klep, geen embleem
+    vlak(c, new Path2D('M-136 -500 C-150 -590 -92 -622 0 -616 C92 -622 150 -590 136 -500 Q0 -544 -136 -500Z'), '#7A8070');
+    vlak(c, new Path2D('M-138 -496 Q0 -546 138 -496 L136 -524 Q0 -572 -136 -524Z'), '#2E322E', { lijn: 8, dx: -14 });
+    // klep weggelaten: hing over de ogen (eigenaar 9 dec)
+    vlak(c, ovaal(0, -548, 11, 10), '#B9B9AE', { lijn: 5, dx: -2 });
   } else if (p.hoed === 'kroon' || p.hoed === 'bloot') {
     vlak(c, new Path2D('M-134 -470 C-140 -600 -70 -622 0 -620 C70 -622 140 -600 134 -470 C110 -520 60 -536 0 -532 C-60 -536 -110 -520 -134 -470Z'), '#7A5238');
     if (p.hoed === 'kroon') kroon(c, 0, -560);

@@ -29,6 +29,7 @@ Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 81 s) · `20` ste
   "accent": "^(boots|trench|...)",        // regex: belangrijke woorden in Histora-oranje (ONDERTITEL_ACCENT) in de witte ondertitel; nergens geel
   "zinnen": [ { "id": "z1", "tekst": "[shocked] You're in a trench ...", "pauzeVoor": 0.55 } ],  // emotietag mag; pauzeVoor = stilte vóór de punchline
   "controle": { "hookObject": "...", "eindSlaatTerug": "..." },   // de machine eist dat dit is ingevuld
+  "omslag": { "shot": "s06", "t": 0.8, "regel1": "ARMY OF", "regel2": "STRAW MEN" },   // omslagfoto (IG-raster): <map>/omslag.png; regel1 wit, regel2 Histora-oranje; titel herhaalt de videotitel niet
   "posten": { "app": "...", "feiten": ["..."], "slagingskans": "..." },
   "shots": [ { "id": "s01", "start": { "zin": "z1", "woord": 6 }, "muziek": "komisch",
       "setting": { "type": "greppel", "water": { "van": 0.02, "naar": 0.6 } },
@@ -84,3 +85,7 @@ Een tweede run terwijl de eerste loopt stopt met exit 60 (`status.json` heeft `b
 * Zinnen met een wisseling van acteur midden in een shot (twee soldaten die van rol wisselen) moeten als twee shots.
 * De machine plant of post niets en uploadt niet (stap 2: YouTube-uploader).
 * De proef (`marketing/1.videos/0.machine-proef/toon-loopgraaf/`) is gebouwd uit de bibliotheek, niet pixel-identiek aan 25-toon-loopgraaf.
+
+## Omslagfoto
+
+`omslag` in video.json (shot, t = seconde in de shot, regel1, regel2) geeft na een run `omslag.png` (1080x1920, titel binnen het middelste 3:4-vlak, geen ondertitel/badges/sterren). Los: `node scripts/toon-omslag.mjs <map> [--shot= --t= --r1= --r2= --fs= --top= --uit=]` (alleen een still, leest werk/plan.json).

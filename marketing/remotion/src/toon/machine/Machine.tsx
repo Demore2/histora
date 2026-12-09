@@ -143,4 +143,22 @@ export const ToonMachine = ({ plan }: { plan: Plan }) => (
   </AbsoluteFill>
 );
 
+/** Omslagfoto (IG/TikTok-raster): één shot op een gekozen moment, zonder ondertitel en badges, met 2 regels titel bovenaan binnen het middelste 3:4-vlak (y 240-1680). */
+export type OmslagProps = { spec: ShotSpec; n: number; regel1: string; regel2: string; top?: number; fs?: number; timing?: any[] };
+export const ToonOmslag = ({ spec, n, regel1, regel2, top = 300, fs = 168, timing }: OmslagProps) => {
+  const kaal: ShotSpec = { ...spec, overlay: (spec.overlay ?? []).filter((o) => o.type !== 'badge' && o.type !== 'kracht'), props: (spec.props ?? []).filter((p) => p.type !== 'ster') };
+  const stijl = (kleur: string) => ({ fontFamily: DIK, fontSize: fs, lineHeight: 0.98, textAlign: 'center' as const, textTransform: 'uppercase' as const, color: kleur, WebkitTextStroke: '30px #2B1A1C', paintOrder: 'stroke fill' as const, filter: 'drop-shadow(0 10px 0 rgba(43,26,28,.6))' });
+  return (
+    <AbsoluteFill style={{ background: '#69BDEB' }}>
+      <Sequence from={0} durationInFrames={n}><ShotEl s={kaal} timing={timing} /></Sequence>
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 46%, transparent 58%, rgba(40,25,10,.3) 100%)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(20,12,8,.38) 0%, rgba(20,12,8,0) 36%)' }} />
+      <div style={{ position: 'absolute', left: 60, right: 60, top }}>
+        <div style={stijl('#FFF6DE')}>{regel1}</div>
+        <div style={stijl(ONDERTITEL_ACCENT)}>{regel2}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const LEGE_PLAN: Plan = { duur: 30, shots: [{ id: 's0', van: 0, dur: 30, spec: { setting: { type: 'greppel' }, camera: { van: { pos: [0.5, 1.3, 4], kijk: [0, 1, 0] } }, cast: [{ wie: 'soldaat', pos: [0, 0.3] }] } }], blokken: [{ t: 'HELLO', a: 0, k: false }] };

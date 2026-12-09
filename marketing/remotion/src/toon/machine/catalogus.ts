@@ -37,6 +37,10 @@ export const PERSONAGES: Record<string, PersoonFn> = {
   egyptenaar: (i) => ({ hoed: 'kap', tuniek: '#F4EDE0', accent: '#D9A93B', huid: ['#C98F62', '#B87F54', '#D49C70'][i % 3] }),
   werker: (i) => ({ hoed: 'bloot', tuniek: ['#EFE3C8', '#E8DCC0', '#F4EDE0'][i % 3], accent: '#C9A25A', huid: ['#C98F62', '#B87F54', '#D49C70', '#C28858'][i % 4], mond: 'recht' }),
   onderzoeker: (i) => ({ hoed: 'bloot', tuniek: '#F4F8FA', accent: '#2F7FB0', huid: ['#F2BE90', '#E3AE80'][i % 2], snor: i % 2 ? '#4A2C22' : undefined }),
+  // Normandië 1944 (D-Day-poppen): Duitse soldaten zonder enig embleem, Britse SAS met zandkleurige baret
+  duitser: (i) => ({ hoed: 'stahl', tuniek: ['#6D7468', '#646B60', '#737A6E'][i % 3], accent: '#4A4F48', huid: ['#F0BC90', '#E3AE80', '#F2C6A0'][i % 3], snor: i % 2 ? '#5A4030' : undefined }),
+  duitsofficier: () => ({ hoed: 'schirm', tuniek: '#7B8070', accent: '#2E322E', huid: '#F0BC90', snor: '#3A2A22' }),
+  sas: (i) => ({ hoed: 'baret', tuniek: '#566244', accent: '#C8B07C', huid: ['#F2BE90', '#E3AE80', '#D49C70'][i % 3], snor: i % 2 ? '#4A2C22' : undefined }),
   // Constantinopel 1453 (Schepen)
   wacht: () => ({ hoed: 'helm', tuniek: '#7A3E8E', accent: '#C43A31' }),
   kapitein: () => ({ hoed: 'tulband', tuniek: '#2F8C82', accent: '#C43A31', snor: '#2A1A18', huid: '#E9B486' }),
@@ -86,8 +90,8 @@ export const ACTIES: Record<string, ActieFn> = {
   naarBord: (f, _n, o) => ({ mond: 'lach', brauw: -0.2, kijk: [-0.7, 0], armL: [-210, -330 - (o.druk ? Math.sin(f * 0.6) * 20 : 0)], kantel: sw(f, 36, 0.02) }),
 };
 
-export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak'] as const;
-export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn'] as const;
+export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip'] as const;
+export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn', 'normandie'] as const;
 export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje', 'kracht'] as const;
 export const ITEMS = ['tekst', 'stempel', 'voet', 'sok', 'laars', 'klok', 'brief', 'pakket', 'trein', 'kaart', 'grond'] as const;
 export const MUZIEK: Record<string, { bestand: string; vol: number }> = {

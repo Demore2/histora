@@ -74,6 +74,22 @@ const Woestijn = ({ grond = '#EBCB8A' }: { grond?: string }) => (
   </>
 );
 
+/** Normandië bij nacht: donker veld met heggen, in de verte strand en zee (zee: false = alleen veld). Maanlicht en sterren komen uit Toneel (nacht). */
+const HEGGEN: Plek[] = [[-9, -8, 7, 1.0], [8, -14, 9, 1.2], [-15, -22, 10, 1.1], [14, -30, 12, 1.3], [-4, -40, 14, 1.1]].map(([x, z, b, h], i) => ({ p: [x, h / 2 - 0.1, z] as V3, s: [b, h, 0.9] as V3, k: i % 2 ? '#1B3426' : '#203C2C' }));
+const Normandie = ({ grond = '#2C4636', zee = true }: { grond?: string; zee?: boolean }) => (
+  <>
+    <Vorm geo={DOOS} kleur={grond} pos={[0, -0.3, 0]} schaal={[160, 0.6, 80]} dikte={0} />
+    <Vorm geo={BOL} plekken={HEGGEN} dikte={0} />
+    {zee && (
+      <>
+        <Vorm geo={DOOS} kleur="#A29E84" pos={[0, -0.3, -43]} schaal={[160, 0.6, 6]} dikte={0} />
+        <Vorm geo={DOOS} kleur="#2D5A9E" pos={[0, -0.34, -181]} schaal={[400, 0.6, 270]} dikte={0} />
+        <Vorm geo={DOOS} kleur="#86AEE8" pos={[-14, -0.3, -100]} schaal={[3.4, 0.6, 110]} dikte={0} />
+      </>
+    )}
+  </>
+);
+
 export type SettingSpec = { type: string; [k: string]: any };
 
 /** Alles wat een setting nodig heeft om het Toneel (camera, licht, schaduwbereik) in te stellen. */
@@ -114,6 +130,13 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
     return (
       <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={16} mist={[26, 70]} avond={s.avond}>
         <Woestijn grond={s.grond} />
+        {children}
+      </Toneel>
+    );
+  if (t === 'normandie')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={16} mist={[70, 420]} nacht>
+        <Normandie grond={s.grond} zee={s.zee} />
         {children}
       </Toneel>
     );

@@ -3,7 +3,7 @@ import { StoryAankondiging, StoryAndroid, StoryIphone } from './watals/StoriesLi
 import { CoverApp, CoverLegends, CoverVolgende, CoverVoorbeeld } from './watals/HighlightCovers';
 import { SCHEPEN_DUUR, SchepenProef } from './toon/SchepenProef';
 import { ToonBanner } from './toon/Banner';
-import { LEGE_PLAN, ToonMachine } from './toon/machine/Machine';
+import { LEGE_PLAN, ToonMachine, ToonOmslag } from './toon/machine/Machine';
 import { SCHEPEN_V2_DUUR, SchepenV2 } from './toon/SchepenV2';
 import { Loopgraaf, LOOPGRAAF_DUUR } from './toon/Loopgraaf';
 import { Postduif, POSTDUIF_DUUR } from './toon/Postduif';
@@ -89,6 +89,7 @@ export const Root = () => (
     <Composition id="watals-saladin" component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} />
     <Composition id="watals-saladin-amour" component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ amour: true }} />
     <Composition id="watals-saladin-muziek"component={WatAlsSaladin} durationInFrames={SALADIN_KORT_DUUR} fps={FPS} width={W} height={H} defaultProps={{ muziek: true }} />
+    <Composition id="toon-omslag" component={ToonOmslag as any} durationInFrames={30} fps={FPS} width={W} height={H} defaultProps={{ spec: LEGE_PLAN.shots[0].spec, n: 30, regel1: 'LINE ONE', regel2: 'LINE TWO' }} calculateMetadata={({ props }: any) => ({ durationInFrames: Math.max(1, props.n) })} />
     <Composition id="toon-machine" component={ToonMachine} durationInFrames={LEGE_PLAN.duur} fps={FPS} width={W} height={H} defaultProps={{ plan: LEGE_PLAN }} calculateMetadata={({ props }) => ({ durationInFrames: props.plan.duur })} />
     <Still id="highlight-app" component={CoverApp} width={W} height={H} />
     <Still id="highlight-legends" component={CoverLegends} width={W} height={H} />
