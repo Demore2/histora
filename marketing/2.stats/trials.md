@@ -42,3 +42,5 @@ verschil puur door toeval. Een trial "wint" pas bij een duidelijk groter verschi
 ## Wat we per hooktype leren
 
 (na de eerste week invullen: welk type wint het vaakst, en op welke metriek)
+
+## 10 dec (Youp): Phoxy-trench trial 9 dec 20:19: 1.935 views / 28 s / 1 follow vs mensversie 17:01: 1.414 / 27 s / 0 follows.

@@ -34,3 +34,8 @@ Vervangt de duivenversie van 26-toon-postduif. Caption/reactie/titel/beschrijvin
 - Instagram: gewone reel, queue-id 8cf87ea3-df2b-4de7-8cdf-0784de82dee0 (gepland 10 dec 17:00, caption + eerste reactie uit 26/werk). Oude c093d8f4 geannuleerd.
 - YouTube Short: nieuw id vQV4m77yc6A (https://youtube.com/shorts/vQV4m77yc6A), openbaar gepland 10 dec 17:00, niet voor kinderen, omslag.png als thumbnail. Oude 2g7BlG9BTaU definitief verwijderd. Vastgezette reactie pas als live.
 - TikTok: gepland 10 dec 17:00 (GMT+1 Amsterdam), iedereen, caption: "Why Paris Put Pigeons in Balloons during the siege of 1870. Comment HISTORY and I'll send you the full story. #history #historytok #pigeons #1870", cover = omslag.png. Oude geplande post verwijderd, 1 duivenpost over (vos-thumbnail).
+
+## Status 10 dec ~19:00 (Wouter): LIVE op alle drie, reacties geplaatst
+- YouTube vQV4m77yc6A: openbaar en live; reactie geplaatst als @gethistora en VASTGEZET (gecontroleerd: "Vastgezet door @gethistora").
+- Instagram reel DgxiIP_SdKF (queue 8cf87ea3): eerste reactie stond er al, met vastgezet-icoon zichtbaar op instagram.com; niets dubbel geplaatst.
+- TikTok (video 7717403116815043862): live; caption bevat "Comment HISTORY" maar niet de debatvraag (die staat alleen in de reactie); reactie geplaatst (1 reactie). Vastzetten: eigenaar in de app.

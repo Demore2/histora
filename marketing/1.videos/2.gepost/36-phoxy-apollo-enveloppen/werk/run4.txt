@@ -1,0 +1,19 @@
+
+> toon
+> node scripts/toon.mjs ../1.videos/1.te-posten/36-phoxy-apollo-enveloppen
+
+2026-12-10 13:34:09  === toon-machine 36-phoxy-apollo-enveloppen 
+2026-12-10 13:34:10  video.json ok: 20 zinnen, 36 shots
+2026-12-10 13:34:10  stem: alle zinnen hebben al audio (geen ElevenLabs-credits)
+2026-12-10 13:34:13  recept: 237 woorden, 3.18 woorden/s, 36 shots = 27.8 wissels/min, duur 75.6 s
+2026-12-10 13:34:13  WAARSCHUWING: woorden/s 3.18 valt buiten 3,3-3,8
+2026-12-10 13:34:13  render: 35 shots uit cache, 1 opnieuw (s36)
+2026-12-10 13:34:21  bundel klaar in 7 s
+2026-12-10 13:34:32    shot s36 (98 fr) klaar in 9.5 s
+2026-12-10 13:34:35  mix: SFX-piek begrensd op -11.1 dB (stem gemiddeld + 6); 13 cue(s) zachter gezet
+2026-12-10 13:37:19  luidheid -14 LUFS, piek -1.3 dBFS
+2026-12-10 13:37:22  freezedetect: 0 plekken 
+2026-12-10 13:37:41  OK  235/236 woorden gelijk, 1 afwijkend, tijdverschil mediaan 0.11s max 0.43s
+   - beeld 'sixteenth' @43.49s  <>  stem '16th' @43.38s
+2026-12-10 13:37:52  omslag.png gemaakt
+2026-12-10 13:37:52  KLAAR: G:\History App\marketing\1.videos\1.te-posten\36-phoxy-apollo-enveloppen\phoxy-apollo-enveloppen.mp4 (42.5 MB), ig 43.6 MB, yt 8.6 MB, 1 waarschuwing(en)

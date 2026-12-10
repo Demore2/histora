@@ -214,3 +214,55 @@ de versies erna waren bij het installeren een of twee dagen oud). Android-only, 
 - Instellingen → Weergave → "Add the widget" (`requestPinWidget`); een launcher die dat niet kan
   krijgt uitleg in plaats van een knop die niets doet.
 - Nog niet: de ijsblok-fase (`fase-8-ijs.png` ligt klaar) wacht op de streakbevriezingen.
+
+### Streak-widget iOS (1.5.5, gebouwd 10 dec 2026, **nog nooit gebouwd of getest**)
+
+WidgetKit-extensie in Swift, via **`@bacons/apple-targets` 5.0.0** (config plugin, werkt met EAS Build;
+Android en web raakt het niet). Bewust geen losse release: meeliften met de volgende versie (1.5.5),
+geen OTA mogelijk (native). Versie is nog niet opgehoogd.
+
+- **Bestanden**: `targets/widget/expo-target.config.js` (type `widget`, bundle-id
+  `com.chronicles.historyapp.widget`, iOS 17, vossen uit `assets/images/vos/widget/` als `fox_<fase>`),
+  `targets/widget/StreakWidget.swift` (alles in één bestand), `src/widget/ios-widget.ts` (JS-kant),
+  `app.json` (plugin + `ios.entitlements` App Group). `ios-widget.ts` wordt aangeroepen vanuit
+  `vernieuwStreakWidget()`, dus op precies dezelfde momenten als Android (streak, taal, bevriezers, app
+  naar achtergrond). Platform-guard: `Platform.OS !== 'ios'` geeft meteen `null`, en in een iOS-build
+  zonder de extensie is de module een stille no-op (try/catch, nooit gooien).
+- **App Group**: `group.com.chronicles.historyapp`. Staat op drie plekken en moet overal gelijk zijn:
+  `app.json` (`ios.entitlements`), `targets/widget/expo-target.config.js`, `IOS_APP_GROUP` in `ios-widget.ts`
+  (en `appGroup` in de Swift).
+- **Swift rekent niets uit.** iOS laat een widget niet op elk fasewissel-moment draaien, wel een tijdlijn met
+  vooraf geplande ingangen. `ios-widget.ts` laat `bepaalStreakStand` los op nu plus elk omslagmoment
+  (00:00, 12:00, 18:00, 22:00) in de komende 48 uur en schrijft één JSON (`streakWidget`, `v: 1`) naar de
+  gedeelde UserDefaults, met fase, dagen, week, de al vertaalde zin (`widget.zinnen`) en de kleuren
+  (`FASE_KLEUR`). Eén bron van waarheid voor fases, kleuren en vier talen. Wijzig je het JSON-formaat:
+  ophogen `v` en Swift meepassen. Schrijven wacht op hydratie van de stores (anders staat er na een koude
+  start een slapende vos).
+- **Indelingen**: klein (vos + getal + zin) en middel (getal, zin, weekbalk links, vos rechts). Tik opent de
+  app (`historyapp://`). Galerijtekst Engels, Nederlands als het toestel op NL staat; de rest van de talen
+  zit in de JSON.
+- **Wat EAS automatisch regelt**: de config plugin zet het extra Xcode-target erbij en registreert de
+  extensie in `extra.eas.build.experimental.ios.appExtensions`; EAS maakt zelf het App ID
+  `com.chronicles.historyapp.widget`, zet de App Groups-capability aan en maakt de provisioning profiles
+  voor app en extensie (bij een interactieve `eas build` of met de Apple-login die EAS al heeft).
+- **Wat de eigenaar moet doen (Apple Developer-portaal / EAS)**, vóór de 1.5.5-build:
+  1. Team ID opzoeken (developer.apple.com, Membership) en in `app.json` zetten als `ios.appleTeamId`.
+     Zonder die waarschuwt de plugin bij elke config (`ios.appleTeamId` ontbreekt) en kan de build falen.
+  2. Controleren dat EAS de nieuwe ID en App Group mag aanmaken: bij de eerste iOS-build zal EAS vragen
+     om in te loggen bij Apple; akkoord geven. Gaat dat mis: handmatig in Certificates, Identifiers &
+     Profiles een App Group `group.com.chronicles.historyapp` maken, en bij **beide** App ID's
+     (`com.chronicles.historyapp` en `com.chronicles.historyapp.widget`) de capability App Groups aanzetten
+     met die groep. Daarna `eas credentials` (iOS, production) laat de profielen vernieuwen.
+  3. App Store Connect: niets apart; de extensie zit in dezelfde app. Wel de releasenotes/screenshots
+     van 1.5.5 aanvullen als de widget wordt genoemd (Engels).
+- **Nog te testen in TestFlight** (niets hiervan is uitgeprobeerd; Windows heeft geen Xcode):
+  1. Bouwt de extensie (Swift-fouten zijn waarschijnlijk, het bestand is blind geschreven).
+  2. Widget staat in de galerij, klein en middel, met de juiste vos en kleur.
+  3. Na het lezen van een hoofdstuk en naar de achtergrond gaan: vos wordt `gevierd`.
+  4. Taalwissel in Instellingen: zin verandert.
+  5. Fasewissel zonder de app te openen (12:00, 18:00, 22:00, middernacht): de tijdlijn klopt.
+  6. Koude start: geen slapende vos met streak 0 voor een lezer met een streak.
+  7. Weekbalk (vinkje, ijsvlokje), tik opent de app, donkere modus.
+  8. Android-widget en de web-build gedragen zich als voorheen (JS-wijziging is alleen een guard).
+- Gebruik van `ExtensionStorage.reloadWidget` is door iOS begrensd (budget van ververs-momenten);
+  we schrijven alleen bij streak/taal/bevriezer-wissel en bij naar-achtergrond, dat zit er ruim onder.

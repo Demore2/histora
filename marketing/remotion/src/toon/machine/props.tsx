@@ -3,7 +3,7 @@ import { Bord, DOOS, PAAL, Vorm, type V3 } from '../wereld';
 import { PROPS } from './catalogus';
 import { val } from './hulp';
 
-const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1, maatlat: 1 };
+const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1, maatlat: 1, stankwolk: 1, brug: 1, lantaarn: 1, kade: 1, raket: 1, lanceerplatform: 1, uitlaat: 1, envelop: 1, stapel: 1, poststempel: 1, afstempel: 1, kalender: 1, capsule: 1, vliegdekschip: 1, vitrine: 1, rekening: 1 };
 /** Voorwerpen als getekend bord in de 3D-wereld (uit Loopgraaf). Eén tekening per type + kleurvariant, gedeeld over alle frames. */
 const INKT = '#2B1A1C';
 const ink = (c: CanvasRenderingContext2D, p: Path2D, kl: string, w = 9) => { c.fillStyle = kl; c.fill(p); c.strokeStyle = INKT; c.lineWidth = w; c.lineJoin = 'round'; c.stroke(p); };
@@ -145,7 +145,7 @@ const zakFiguur = (c: CanvasRenderingContext2D, cx: number, top: number) => {
   for (const x of [-22, -8, 8, 22]) { c.beginPath(); c.moveTo(cx + x, top + 42 + Math.abs(x) * -0.1); c.lineTo(cx + x, top + 54 - Math.abs(x) * 0.15); c.stroke(); }
 };
 const SCHERM = '#EFE6CF', SCHERM2 = '#B9A878';
-const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip' | 'gordijn' | 'parlement' | 'pomp' | 'riool' | 'stank' | 'roeiboot' | 'raamwand' | 'maatlat', Teken> = {
+const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' | 'telefoon' | 'tank' | 'schip' | 'gordijn' | 'parlement' | 'pomp' | 'riool' | 'stank' | 'roeiboot' | 'raamwand' | 'maatlat' | 'stankwolk' | 'brug' | 'lantaarn' | 'kade', Teken> = {
   /** gele maatlat/meetlint, rechtop, met streepjes */
   maatlat: { w: 120, hp: 760, f: (c) => {
     ink(c, new Path2D('M30 10 L90 10 L90 750 L30 750Z'), '#FFD044', 10);
@@ -272,22 +272,34 @@ const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' 
     ink(c, new Path2D('M18 70 L382 70 L378 90 L22 90Z'), '#E8D9B0', 7);
     c.strokeStyle = 'rgba(43,26,28,.4)'; c.lineWidth = 4; c.beginPath(); c.moveTo(48, 120); c.lineTo(352, 120); c.moveTo(80, 146); c.lineTo(320, 146); c.stroke();
   } },
-  /** stuk parlementsmuur (hoog) met een gotisch raam en gordijnen (titel 'nat' = donker en druipend) */
+  /** stuk parlementsmuur (hoog) met een gotisch raam; de gordijnen hangen BINNEN (achter het glas en het kozijn, nooit buiten de gevel). Titel 'nat' = donker en druipend van de kalk. */
   raamwand: { w: 480, hp: 800, f: (c, o) => {
     const nat = o.titel === 'nat', kl = nat ? '#5A1E2A' : '#9B2D3E', kl2 = nat ? '#3E121C' : '#7A1F30';
+    const OP = 'M104 704 L104 452 Q104 340 240 326 Q376 340 376 452 L376 704Z';
     ink(c, new Path2D('M20 794 L20 104 L460 104 L460 794Z'), '#CDBB8E', 10);
     ink(c, new Path2D('M6 84 L474 84 L474 112 L6 112Z'), '#B8A573', 8);
     c.save(); c.clip(new Path2D('M20 794 L20 104 L460 104 L460 794Z')); c.strokeStyle = 'rgba(43,26,28,.28)'; c.lineWidth = 3;
     for (let y = 150; y < 794; y += 46) { c.beginPath(); c.moveTo(0, y); c.lineTo(480, y); c.stroke(); }
     c.restore();
-    ink(c, new Path2D('M104 704 L104 452 Q104 340 240 326 Q376 340 376 452 L376 704Z'), '#B8D2E8', 11);
-    c.strokeStyle = INKT; c.lineWidth = 7; c.beginPath(); c.moveTo(240, 326); c.lineTo(240, 704); c.moveTo(104, 540); c.lineTo(376, 540); c.stroke();
-    ink(c, new Path2D('M84 368 L396 368 L396 386 L84 386Z'), '#6B4A2B', 7);
-    ink(c, new Path2D('M98 386 L232 386 Q206 540 244 702 L98 702Z'), kl, 8);
-    ink(c, new Path2D('M382 386 L248 386 Q274 540 236 702 L382 702Z'), kl, 8);
-    c.strokeStyle = kl2; c.lineWidth = 6; for (const d of ['M136 388 Q124 540 142 700', 'M344 388 Q356 540 338 700']) c.stroke(new Path2D(d));
+    // de kamer achter het glas: warm lamplicht, daarin de gordijnen aan een roede binnen de opening
+    c.save(); c.clip(new Path2D(OP));
+    c.fillStyle = '#D9C48E'; c.fillRect(100, 320, 280, 390);
+    c.fillStyle = '#B89A62'; c.fillRect(100, 600, 280, 110);
+    c.strokeStyle = '#6B4A2B'; c.lineWidth = 9; c.beginPath(); c.moveTo(104, 392); c.lineTo(376, 392); c.stroke();
+    ink(c, new Path2D('M104 396 L224 396 Q204 540 232 704 L104 704Z'), kl, 8);
+    ink(c, new Path2D('M376 396 L256 396 Q276 540 248 704 L376 704Z'), kl, 8);
+    c.strokeStyle = kl2; c.lineWidth = 6; for (const d of ['M136 398 Q124 540 142 702', 'M184 398 Q176 540 190 702', 'M344 398 Q356 540 338 702', 'M296 398 Q304 540 290 702']) c.stroke(new Path2D(d));
+    if (nat) { c.fillStyle = '#EFEFE6'; for (const [x, y] of [[126, 500], [158, 610], [336, 540], [316, 650], [190, 470]]) { c.beginPath(); c.ellipse(x, y, 8, 18, 0, 0, 7); c.fill(); } }
+    // glas ervoor: lichte blauwe sluier en twee weerschijnstrepen
+    c.fillStyle = 'rgba(184,210,232,.30)'; c.fillRect(100, 320, 280, 390);
+    c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 12; c.beginPath(); c.moveTo(130, 650); c.lineTo(200, 470); c.moveTo(160, 690); c.lineTo(190, 612); c.stroke();
+    c.restore();
+    // kozijn bovenop de gordijnen: de gordijnen zitten dus achter het raam
+    c.strokeStyle = INKT; c.lineWidth = 30; c.lineJoin = 'round'; c.stroke(new Path2D(OP));
+    c.strokeStyle = '#F1EAD8'; c.lineWidth = 17; c.stroke(new Path2D(OP));
+    c.strokeStyle = INKT; c.lineWidth = 22; c.beginPath(); c.moveTo(240, 332); c.lineTo(240, 704); c.moveTo(104, 540); c.lineTo(376, 540); c.stroke();
+    c.strokeStyle = '#F1EAD8'; c.lineWidth = 10; c.beginPath(); c.moveTo(240, 332); c.lineTo(240, 704); c.moveTo(104, 540); c.lineTo(376, 540); c.stroke();
     ink(c, new Path2D('M84 704 L396 704 L396 736 L84 736Z'), '#B8A573', 8);
-    if (nat) { c.fillStyle = '#EFEFE6'; for (const [x, y] of [[118, 500], [150, 610], [336, 540], [356, 650]]) { c.beginPath(); c.ellipse(x, y, 8, 18, 0, 0, 7); c.fill(); } }
   } },
   /** ijzeren straatpomp met zwengel */
   pomp: { w: 300, hp: 460, f: (c) => {
@@ -305,16 +317,195 @@ const TEKEN3: Record<'strozak' | 'vliegtuig' | 'maan' | 'flits' | 'luidspreker' 
     ink(c, new Path2D('M110 430 L110 215 Q110 110 280 110 Q450 110 450 215 L450 430Z'), '#1E1A24', 10);
     c.fillStyle = '#7C7A52'; c.fillRect(112, 380, 336, 48);
   } },
+  /** horizontale stankwolk (binnen, bovenin de kamer): brede groene banden, halfdoorzichtig; drijft langzaam (anim 'drijf') */
+  stankwolk: { w: 760, hp: 200, f: (c) => {
+    c.lineCap = 'round';
+    const band = (y: number, x0: number, x1: number, dik: number, a: number) => {
+      const p = new Path2D(`M${x0} ${y} C${x0 + (x1 - x0) * 0.25} ${y - dik * 0.9} ${x0 + (x1 - x0) * 0.5} ${y + dik * 0.9} ${x0 + (x1 - x0) * 0.75} ${y - dik * 0.5} S${x1 - 20} ${y + 6} ${x1} ${y}`);
+      c.globalAlpha = a * 0.75; c.strokeStyle = '#5E7A2A'; c.lineWidth = dik + 12; c.stroke(p);
+      c.globalAlpha = a; c.strokeStyle = '#9DB35A'; c.lineWidth = dik; c.stroke(p);
+      c.globalAlpha = a * 0.7; c.strokeStyle = '#D6E6A0'; c.lineWidth = dik * 0.22; c.save(); c.translate(0, -dik * 0.22); c.stroke(p); c.restore();
+    };
+    band(64, 40, 720, 46, 0.55); band(112, 120, 700, 40, 0.5); band(150, 20, 560, 34, 0.45);
+    for (const [x, y, r] of [[160, 70, 34], [330, 96, 40], [520, 76, 36], [640, 118, 28]] as [number, number, number][]) { c.globalAlpha = 0.45; c.fillStyle = '#9DB35A'; c.beginPath(); c.ellipse(x, y, r * 1.6, r * 0.8, 0, 0, 7); c.fill(); }
+    c.globalAlpha = 1;
+  } },
+  /** stenen bogenbrug (zijaanzicht, ver weg) met leuning en lantaarns */
+  brug: { w: 1400, hp: 300, f: (c) => {
+    const ST = '#B9B7A8', ST2 = '#9C9A8E';
+    ink(c, new Path2D('M0 120 L1400 120 L1400 160 L0 160Z'), ST2, 9);
+    for (let x = 60; x < 1400; x += 120) { ink(c, new Path2D(`M${x - 8} 90 L${x + 8} 90 L${x + 8} 120 L${x - 8} 120Z`), ST2, 5); }
+    ink(c, new Path2D('M0 160 L1400 160 L1400 290 L0 290Z'), ST, 9);
+    c.fillStyle = '#4A5A6A'; for (let k = 0; k < 6; k++) { const x0 = 40 + k * 226; c.beginPath(); c.moveTo(x0, 290); c.lineTo(x0, 232); c.quadraticCurveTo(x0 + 80, 150, x0 + 160, 232); c.lineTo(x0 + 160, 290); c.fill(); c.strokeStyle = INKT; c.lineWidth = 7; c.stroke(); }
+    for (const x of [200, 700, 1200]) { c.fillStyle = INKT; c.fillRect(x - 5, 30, 10, 92); c.fillStyle = '#F2D890'; c.beginPath(); c.arc(x, 28, 18, 0, 7); c.fill(); c.strokeStyle = INKT; c.lineWidth = 6; c.stroke(); }
+  } },
+  /** Victoriaanse straatlantaarn (gietijzer) */
+  lantaarn: { w: 140, hp: 460, f: (c) => {
+    ink(c, new Path2D('M40 450 L100 450 L90 410 L50 410Z'), '#2F3A36', 8);
+    ink(c, new Path2D('M62 410 L78 410 L74 120 L66 120Z'), '#2F3A36', 8);
+    ink(c, new Path2D('M30 120 L110 120 L98 40 L42 40Z'), '#F2D890', 9);
+    ink(c, new Path2D('M24 40 L116 40 L70 6Z'), '#2F3A36', 8);
+  } },
+  /** stenen kademuur met afdeksteen (voorin langs het water) */
+  kade: { w: 1400, hp: 200, f: (c) => {
+    ink(c, new Path2D('M0 60 L1400 60 L1400 190 L0 190Z'), '#A9A59A', 9);
+    ink(c, new Path2D('M0 30 L1400 30 L1400 66 L0 66Z'), '#C4BFB0', 9);
+    c.strokeStyle = 'rgba(43,26,28,.35)'; c.lineWidth = 4;
+    for (let y = 100; y < 190; y += 45) { c.beginPath(); c.moveTo(0, y); c.lineTo(1400, y); c.stroke(); }
+    for (let x = 0; x < 1400; x += 160) { c.beginPath(); c.moveTo(x, 66); c.lineTo(x, 190); c.stroke(); }
+  } },
 };
 
 for (const k of Object.keys(TEKEN3) as (keyof typeof TEKEN3)[]) (TEKEN as any)[k] = TEKEN3[k];
+
+// ---------- Apollo 11 (enveloppen) ----------
+const WIT = '#F6F6F0', ZWART = '#2B1A1C';
+/** Saturn V van voren; x = middenlijn, bodem = y van de voet, s = schaal */
+const saturn = (c: CanvasRenderingContext2D, x: number, bodem: number, s: number) => {
+  c.save(); c.translate(x, bodem); c.scale(s, s);
+  for (const k of [-1, 1]) ink(c, new Path2D(`M${k * 44} -150 L${k * 96} -4 L${k * 44} -40Z`), ZWART, 7);
+  ink(c, new Path2D('M-44 -150 L44 -150 L44 -520 L-44 -520Z'), WIT, 8);
+  ink(c, new Path2D('M-44 -520 L44 -520 L44 -700 L-44 -700Z'), WIT, 8);
+  c.fillStyle = ZWART; for (const [y0, y1] of [[-150, -230], [-300, -360], [-440, -520], [-620, -660]]) c.fillRect(-42, y1, 84, y0 - y1);
+  c.strokeStyle = ZWART; c.lineWidth = 6; for (const y of [-150, -300, -520, -700]) { c.beginPath(); c.moveTo(-44, y); c.lineTo(44, y); c.stroke(); }
+  c.fillStyle = ZWART; for (let i = 0; i < 3; i++) c.fillRect(-9, -396 + i * 20, 18, 12);
+  c.fillStyle = '#C43A31'; c.fillRect(-26, -490, 22, 12); c.fillStyle = '#2F5AA8'; c.fillRect(-26, -502, 22, 12);
+  for (const k of [-1, 0, 1]) ink(c, new Path2D(`M${k * 26 - 14} -150 L${k * 26 + 14} -150 L${k * 26 + 22} -112 L${k * 26 - 22} -112Z`), '#59606A', 6);
+  ink(c, new Path2D('M-44 -700 L44 -700 L44 -770 L-44 -770Z'), '#E4E4DC', 8);
+  ink(c, new Path2D('M-44 -770 L44 -770 L12 -846 L-12 -846Z'), WIT, 8);
+  c.strokeStyle = ZWART; c.lineWidth = 8; c.beginPath(); c.moveTo(0, -846); c.lineTo(0, -932); c.stroke();
+  ink(c, new Path2D('M-9 -846 L9 -846 L9 -890 L-9 -890Z'), '#D8342F', 6);
+  c.restore();
+};
+const TEKEN4: Record<'raket' | 'lanceerplatform' | 'uitlaat' | 'envelop' | 'stapel' | 'poststempel' | 'afstempel' | 'kalender' | 'capsule' | 'vliegdekschip' | 'vitrine' | 'rekening', Teken> = {
+  /** Saturn V, rechtop */
+  raket: { w: 260, hp: 960, f: (c) => saturn(c, 130, 952, 1) },
+  /** lanceerplatform: betonnen voet, rode toren met armen, raket ernaast */
+  lanceerplatform: { w: 560, hp: 980, f: (c) => {
+    ink(c, new Path2D('M20 972 L540 972 L520 928 L40 928Z'), '#8F939A', 9);
+    ink(c, new Path2D('M60 928 L480 928 L460 900 L80 900Z'), '#A8ACB3', 8);
+    ink(c, new Path2D('M60 900 L60 120 L170 120 L170 900Z'), '#D8584A', 9);
+    c.strokeStyle = INKT; c.lineWidth = 7;
+    for (let y = 120; y < 900; y += 110) { c.beginPath(); c.moveTo(60, y); c.lineTo(170, y + 110); c.moveTo(170, y); c.lineTo(60, y + 110); c.stroke(); }
+    ink(c, new Path2D('M50 120 L180 120 L180 96 L50 96Z'), '#B8352F', 8);
+    for (const y of [300, 470, 640]) ink(c, new Path2D(`M170 ${y} L330 ${y + 8} L330 ${y + 28} L170 ${y + 22}Z`), '#C9CED4', 6);
+    saturn(c, 360, 924, 0.96);
+  } },
+  /** uitlaat: grote vlam met rook, naar beneden; bovenkant = onder de raket */
+  uitlaat: { w: 520, hp: 620, f: (c) => {
+    for (const [x, y, r] of [[120, 520, 90], [400, 520, 96], [260, 560, 110], [60, 450, 60], [460, 440, 64]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = '#E9E6DE'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 8; c.stroke(); }
+    ink(c, new Path2D('M170 0 L350 0 L400 220 L330 460 L260 590 L190 460 L120 220Z'), '#FF8A2B', 10);
+    ink(c, new Path2D('M205 20 L315 20 L345 210 L290 400 L260 470 L230 400 L175 210Z'), '#FFD044', 8);
+    ink(c, new Path2D('M235 40 L285 40 L295 190 L260 330 L225 190Z'), '#FFF4C8', 6);
+  } },
+  /** envelop; titel 'leeg' = nog geen handtekening, 'stempel' = met poststempel (kleur = datum) */
+  envelop: { w: 560, hp: 380, f: (c, o) => {
+    ink(c, new Path2D('M20 30 L540 30 L540 350 L20 350Z'), '#F6EBCB', 12);
+    c.save(); c.clip(new Path2D('M20 30 L540 30 L540 350 L20 350Z'));
+    for (let i = -12; i < 40; i++) { c.fillStyle = i % 2 ? '#C43A31' : '#2F5AA8'; c.beginPath(); c.moveTo(i * 28, 30); c.lineTo(i * 28 + 14, 30); c.lineTo(i * 28 + 2, 44); c.lineTo(i * 28 - 12, 44); c.fill(); c.beginPath(); c.moveTo(i * 28, 336); c.lineTo(i * 28 + 14, 336); c.lineTo(i * 28 + 2, 350); c.lineTo(i * 28 - 12, 350); c.fill(); }
+    c.restore();
+    c.strokeStyle = INKT; c.lineWidth = 9; c.strokeRect(20, 30, 520, 320);
+    ink(c, new Path2D('M430 56 L508 56 L508 132 L430 132Z'), '#EE7A3E', 7);
+    c.fillStyle = '#FFF4DC'; c.beginPath(); c.arc(469, 94, 20, 0, 7); c.fill();
+    c.strokeStyle = '#8E7F78'; c.lineWidth = 8; for (const y of [250, 284, 316]) { c.beginPath(); c.moveTo(250, y); c.lineTo(250 + (y === 316 ? 120 : 220), y); c.stroke(); }
+    if (o.titel !== 'leeg') {
+      c.strokeStyle = '#2F6FB0'; c.lineWidth = 9; c.lineCap = 'round';
+      for (const [x, y, w] of [[50, 110, 150], [60, 160, 190], [50, 210, 130]] as [number, number, number][]) { c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x + w * 0.2, y - 40, x + w * 0.35, y + 34, x + w * 0.5, y - 10); c.bezierCurveTo(x + w * 0.65, y - 38, x + w * 0.8, y + 28, x + w, y - 6); c.stroke(); }
+    }
+    if (o.titel === 'stempel') {
+      c.strokeStyle = '#2A3F8F'; c.lineWidth = 8; c.beginPath(); c.arc(360, 140, 64, 0, 7); c.stroke(); c.beginPath(); c.arc(360, 140, 50, 0, 7); c.stroke();
+      c.fillStyle = '#2A3F8F'; c.font = `34px ${DIK}`; c.textAlign = 'center'; c.fillText(o.kleur ?? 'JUL 16', 360, 140); c.fillText('1969', 360, 174);
+    }
+  } },
+  /** stapel enveloppen (n = hoeveel zichtbaar, max 9) */
+  stapel: { w: 600, hp: 360, f: (c, o) => {
+    const n = Math.max(1, Math.min(9, o.n ?? 9));
+    for (let i = 0; i < n; i++) {
+      const y = 330 - i * 26, rot = (((i * 7) % 5) - 2) * 0.03;
+      c.save(); c.translate(300, y); c.rotate(rot);
+      ink(c, new Path2D('M-250 -60 L250 -60 L250 20 L-250 20Z'), i % 2 ? '#F6EBCB' : '#F0E2BC', 9);
+      c.strokeStyle = '#8E7F78'; c.lineWidth = 5; c.beginPath(); c.moveTo(-250, -60); c.lineTo(0, 0); c.lineTo(250, -60); c.stroke();
+      if (i === n - 1) { c.strokeStyle = '#2F6FB0'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(-170, -12); c.bezierCurveTo(-130, -50, -100, 30, -60, -14); c.bezierCurveTo(-30, -40, 0, 22, 40, -6); c.stroke(); }
+      c.restore();
+    }
+  } },
+  /** ronde poststempel met golflijnen: kleur = datum ('JUL 16'), titel = bovenboog */
+  poststempel: { w: 760, hp: 400, f: (c, o) => {
+    const blauw = '#2A3F8F', datum = o.kleur ?? 'JUL 16', boog = o.titel ?? 'KENNEDY SPACE CENTER';
+    c.lineCap = 'round'; c.strokeStyle = blauw; c.fillStyle = blauw;
+    c.lineWidth = 14; c.beginPath(); c.arc(200, 200, 176, 0, 7); c.stroke();
+    c.lineWidth = 8; c.beginPath(); c.arc(200, 200, 112, 0, 7); c.stroke();
+    c.font = `40px ${DIK}`; c.textAlign = 'center'; c.textBaseline = 'middle';
+    const R = 142, n = boog.length;
+    for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + (i - (n - 1) / 2) * 0.185; c.save(); c.translate(200 + Math.cos(a) * R, 200 + Math.sin(a) * R); c.rotate(a + Math.PI / 2); c.fillText(boog[i], 0, 0); c.restore(); }
+    c.font = `58px ${DIK}`; c.fillText(datum, 200, 178); c.fillText('1969', 200, 236);
+    c.font = `30px ${DIK}`; c.fillText('FLA', 200, 292);
+    c.lineWidth = 12; for (const y of [120, 170, 220, 270]) { c.beginPath(); c.moveTo(390, y); c.bezierCurveTo(470, y - 30, 520, y + 30, 590, y); c.bezierCurveTo(640, y - 26, 690, y + 26, 740, y); c.stroke(); }
+  } },
+  /** rood rechthoekig stempel: titel = tekst */
+  afstempel: { w: 620, hp: 240, f: (c, o) => {
+    c.translate(310, 120); c.rotate(-0.1);
+    const kl = o.kleur ?? '#C43A31';
+    c.strokeStyle = kl; c.lineWidth = 16; c.strokeRect(-280, -88, 560, 176); c.lineWidth = 6; c.strokeRect(-262, -70, 524, 140);
+    c.fillStyle = kl; c.font = `104px ${DIK}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(o.titel ?? 'DENIED', 0, 6);
+  } },
+  /** kalenderblad: kleur = maand, titel = dag */
+  kalender: { w: 380, hp: 440, f: (c, o) => {
+    ink(c, new Path2D('M30 30 L350 30 L350 420 L30 420Z'), '#FFFBEF', 12);
+    ink(c, new Path2D('M30 30 L350 30 L350 120 L30 120Z'), '#C43A31', 12);
+    c.fillStyle = '#FFF'; c.font = `70px ${DIK}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(o.kleur ?? 'JULY', 190, 78);
+    c.fillStyle = INKT; c.font = `190px ${DIK}`; c.fillText(o.titel ?? '16', 190, 290);
+  } },
+  /** Apollo-capsule met drie parachutes (titel 'water' = alleen de capsule) */
+  capsule: { w: 640, hp: 860, f: (c, o) => {
+    const cap = (cx: number, top: number) => {
+      ink(c, new Path2D(`M${cx - 36} ${top} L${cx + 36} ${top} L${cx + 96} ${top + 130} L${cx - 96} ${top + 130}Z`), '#D8DCE2', 9);
+      ink(c, new Path2D(`M${cx - 98} ${top + 130} L${cx + 98} ${top + 130} Q${cx + 80} ${top + 176} ${cx} ${top + 178} Q${cx - 80} ${top + 176} ${cx - 98} ${top + 130}Z`), '#5A4A42', 9);
+      ink(c, new Path2D(`M${cx - 14} ${top + 50} L${cx + 14} ${top + 50} L${cx + 14} ${top + 80} L${cx - 14} ${top + 80}Z`), '#2F5AA8', 5);
+    };
+    if (o.titel === 'water') { cap(320, 60); return; }
+    for (const [x, y, r] of [[120, 150, 110], [320, 90, 120], [520, 150, 110]] as [number, number, number][]) {
+      c.save(); c.beginPath(); c.arc(x, y + 20, r, Math.PI, 0); c.quadraticCurveTo(x, y + 60, x - r, y + 20); c.closePath(); c.fillStyle = '#FFF6DE'; c.fill(); c.clip();
+      c.fillStyle = '#EE7A3E'; for (const k of [-2, 0, 2]) c.fillRect(x + k * r * 0.33 - r * 0.17, y - r, r * 0.34, r + 80);
+      c.restore(); c.beginPath(); c.arc(x, y + 20, r, Math.PI, 0); c.quadraticCurveTo(x, y + 60, x - r, y + 20); c.strokeStyle = INKT; c.lineWidth = 10; c.stroke();
+    }
+    c.strokeStyle = INKT; c.lineWidth = 5; for (const [x, y0, tx] of [[40, 170, 250], [200, 150, 290], [320, 110, 320], [440, 150, 350], [600, 170, 390], [140, 190, 270], [500, 190, 370]] as [number, number, number][]) { c.beginPath(); c.moveTo(x, y0); c.lineTo(tx, 470); c.stroke(); }
+    cap(320, 470);
+  } },
+  /** vliegdekschip van opzij (grijs), neus rechts */
+  vliegdekschip: { w: 1300, hp: 320, f: (c) => {
+    ink(c, new Path2D('M20 150 L1270 150 L1230 250 Q1180 290 1100 290 L170 290 Q60 280 20 150Z'), '#7E8892', 10);
+    ink(c, new Path2D('M10 124 L1290 124 L1270 156 L20 156Z'), '#5E6670', 9);
+    ink(c, new Path2D('M720 124 L720 60 L900 60 L900 124Z'), '#9AA3AD', 9);
+    ink(c, new Path2D('M760 60 L760 24 L870 24 L870 60Z'), '#AEB6BF', 8);
+    c.fillStyle = '#FFE9A8'; for (let i = 0; i < 6; i++) c.fillRect(778 + i * 18, 80, 10, 14);
+    c.fillStyle = '#F4F4EE'; c.font = `56px ${DIK}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('12', 250, 214);
+    c.strokeStyle = '#F4F4EE'; c.lineWidth = 6; c.setLineDash([36, 28]); c.beginPath(); c.moveTo(60, 140); c.lineTo(1250, 140); c.stroke(); c.setLineDash([]);
+  } },
+  /** vitrine: glazen kap op een houten voet met een envelop erin */
+  vitrine: { w: 460, hp: 600, f: (c) => {
+    ink(c, new Path2D('M60 560 L400 560 L380 300 L80 300Z'), '#8A5A33', 11);
+    ink(c, new Path2D('M60 300 L400 300 L400 280 L60 280Z'), '#A87040', 9);
+    c.save(); c.rotate(-0.06); ink(c, new Path2D('M110 170 L350 190 L344 266 L104 246Z'), '#F6EBCB', 8); c.strokeStyle = '#2F6FB0'; c.lineWidth = 6; c.beginPath(); c.moveTo(130, 210); c.bezierCurveTo(160, 190, 180, 236, 214, 210); c.stroke(); c.restore();
+    ink(c, new Path2D('M60 280 L60 70 L400 70 L400 280Z'), 'rgba(190,230,255,.28)', 12);
+    c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 12; c.beginPath(); c.moveTo(100, 250); c.lineTo(150, 100); c.stroke();
+  } },
+  /** stapeltje rekeningen met rode kop */
+  rekening: { w: 360, hp: 300, f: (c) => {
+    for (let i = 0; i < 3; i++) { c.save(); c.translate(180, 250 - i * 14); c.rotate((i - 1) * 0.1); ink(c, new Path2D('M-110 -190 L110 -190 L110 0 L-110 0Z'), '#FFFBEF', 9); ink(c, new Path2D('M-110 -190 L110 -190 L110 -146 L-110 -146Z'), '#C43A31', 9); c.restore(); }
+    c.fillStyle = '#FFF'; c.font = `46px ${DIK}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('BILLS', 180, 100);
+    c.strokeStyle = '#8E7F78'; c.lineWidth = 7; for (const y of [150, 184, 218]) { c.beginPath(); c.moveTo(100, y); c.lineTo(260, y); c.stroke(); }
+  } },
+};
+for (const k of Object.keys(TEKEN4) as (keyof typeof TEKEN4)[]) (TEKEN as any)[k] = TEKEN4[k];
+
 
 export type PropSpec = {
   type: (typeof PROPS)[number];
   pos: any; h?: any; rol?: any; kleur?: string; kleur2?: string; schaal?: any; lijnen?: string[]; titel?: string; onthul?: any;
   /** herhaal n keer met faseverschil (alleen bij anim stijg/cirkel/fonkel) */
   herhaal?: number;
-  anim?: 'stijg' | 'val' | 'zweef' | 'cirkel' | 'fonkel' | 'puls' | 'draai';
+  anim?: 'stijg' | 'val' | 'zweef' | 'cirkel' | 'fonkel' | 'puls' | 'draai' | 'drijf';
   /** stijg/val: afstand; cirkel: straal; zweef: amplitude */
   sterkte?: number;
   van?: number; tot?: number;
@@ -335,7 +526,7 @@ export const Prop3D = ({ p, f, n, sleutel }: { p: PropSpec; f: number; n: number
   if (p.type === 'paal') return <Vorm key={sleutel} geo={PAAL(0.06, 1)} kleur={p.kleur ?? '#6B4A2B'} pos={pos} />;
   const k = p.herhaal ?? 1;
   if (!p.anim || k === 1 && !['stijg', 'val', 'cirkel', 'fonkel'].includes(p.anim))
-    return bordMet(p, f, n, p.anim === 'zweef' ? [pos[0] + Math.sin(f * 0.07) * (p.sterkte ?? 0.1), pos[1], pos[2]] : pos, p.anim === 'puls' ? h * (1 + Math.sin(f * 0.4) * 0.08) : h, p.anim === 'draai' ? rol + f * 0.1 : p.anim === 'zweef' ? rol + Math.sin(f * 0.1) * 0.15 : rol, sleutel);
+    return bordMet(p, f, n, p.anim === 'zweef' ? [pos[0] + Math.sin(f * 0.07) * (p.sterkte ?? 0.1), pos[1], pos[2]] : p.anim === 'drijf' ? [pos[0] + f * (p.sterkte ?? 0.012), pos[1] + Math.sin(f * 0.05) * 0.04, pos[2]] : pos, p.anim === 'puls' ? h * (1 + Math.sin(f * 0.4) * 0.08) : h, p.anim === 'draai' ? rol + f * 0.1 : p.anim === 'zweef' ? rol + Math.sin(f * 0.1) * 0.15 : rol, sleutel);
   return (
     <>
       {Array.from({ length: k }, (_, i) => {

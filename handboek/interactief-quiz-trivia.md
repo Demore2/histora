@@ -57,6 +57,11 @@ server komt** — de verhalen zelf zitten in de bundel en werken offline, deze n
 
 #### 1.4: één quizvraag per hoofdstuk, in vier talen, met Phoxy
 
+- **Vaste regel voor quizvragen bij (nieuwe) events** (eigenaar, 2026-12-10): minstens de helft zijn
+  waarom-, oorzaak- of gevolgvragen ("waarom…", "wat was het gevolg van…"), hooguit ~20% wie-vragen,
+  de rest "wat". Geldt voor zowel de hoofdstukvragen (recept "een verhaal toevoegen") als voor nieuwe
+  trivia-rondes. De trivia-rondes `<tijdperk>-3.json` (15 per tijdperk, 90 totaal, 2026-12-10) zijn zo
+  gemaakt; toegepast pas na akkoord van de eigenaar (`npm run trivia:apply`, eerst `-- --controleer`).
 - **Elk hoofdstuk heeft precies één quizvraag (160) en het paneel toont alléén die.** Peilingen en
   keuzepunten staan nog in de database én in de RPC `hoofdstuk_interactie`, omdat app-versies
   t/m 1.3.1 ze verwachten; haal ze daar pas weg als die versies uitgestorven zijn. De reader opent
@@ -112,8 +117,8 @@ eigenaar (2026-10-26): **kroontjes en score, geen Dukaten**, en **levens** voor 
   `trivia_antwoord` zoekt in beide tabellen.
 - **Kroonmeter, in beide standen**: goed vult hem, fout laat hem staan, een kroonvraag (goed of
   fout) zet hem op nul. Solo 3, duel 2 (`KROON_REEKS` / `DUEL_KROON_REEKS`), doel 6 kroontjes.
-- **"vs Robot"** (`lib/robot.ts`, `robot-beurt.tsx`): `speelRobotBeurt` is zuiver (60% goed, 50%
-  op een kroonvraag), rekent de hele beurt in één keer uit en `RobotBeurt` onthult de stappen.
+- **"vs Robot"** (`lib/robot.ts`, `robot-beurt.tsx`): `speelRobotBeurt` is zuiver (sinds 2026-12-10: 75% goed, 65%
+  op een kroonvraag, plus 3 procentpunt per gewonnen kroontje van de robot, plafond 88% / 80%; was vast 60/50), rekent de hele beurt in één keer uit en `RobotBeurt` onthult de stappen.
   Een fout van de speler geeft de beurt aan de robot. Geen levens voor de robot, wél voor jou.
 - **`KroontjesBlok` op Progress** (boven "By Era") toont `kroonTotaal` per tijdperk — alle ooit
   gewonnen kroontjes, niet die van het lopende spel.

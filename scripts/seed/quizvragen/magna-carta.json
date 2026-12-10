@@ -1,0 +1,225 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did the barons rise against King John in 1215?",
+      "options": [
+        "He had taxed and fined them heavily to pay for a failed war in France",
+        "He had changed his religion",
+        "He had given their land to the Church",
+        "He had refused to fight at all"
+      ],
+      "explanation": "After losing Normandy in 1204 and his allies at Bouvines in 1214, John squeezed his barons for money, and many decided he had to be forced to change.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom kwamen de baronnen in 1215 in opstand tegen koning John?",
+          "options": [
+            "Hij had hen zwaar belast en beboet om een mislukte oorlog in Frankrijk te betalen",
+            "Hij was van geloof veranderd",
+            "Hij had hun land aan de kerk gegeven",
+            "Hij weigerde helemaal te vechten"
+          ],
+          "explanation": "Na het verlies van Normandië in 1204 en van zijn bondgenoten bij Bouvines in 1214 perste John zijn baronnen uit voor geld, en velen besloten dat hij gedwongen moest worden te veranderen."
+        },
+        "fr": {
+          "question": "Pourquoi les barons se sont-ils soulevés contre le roi Jean en 1215 ?",
+          "options": [
+            "Il les avait lourdement taxés et frappés d'amendes pour payer une guerre ratée en France",
+            "Il avait changé de religion",
+            "Il avait donné leurs terres à l'Église",
+            "Il avait refusé de se battre"
+          ],
+          "explanation": "Après avoir perdu la Normandie en 1204 puis ses alliés à Bouvines en 1214, Jean pressura ses barons pour obtenir de l'argent, et beaucoup décidèrent qu'il fallait le contraindre à changer."
+        },
+        "de": {
+          "question": "Warum erhoben sich die Barone 1215 gegen König Johann?",
+          "options": [
+            "Er hatte sie hoch besteuert und mit Strafen belegt, um einen gescheiterten Krieg in Frankreich zu bezahlen",
+            "Er hatte seine Religion gewechselt",
+            "Er hatte ihr Land der Kirche geschenkt",
+            "Er weigerte sich, überhaupt zu kämpfen"
+          ],
+          "explanation": "Nach dem Verlust der Normandie 1204 und seiner Verbündeten bei Bouvines 1214 presste Johann seine Barone aus, und viele beschlossen, dass er zum Wandel gezwungen werden musste."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What gave the rebels the upper hand in May 1215?",
+      "options": [
+        "They had won the Battle of Bouvines",
+        "They held the king's sons hostage",
+        "They had taken London",
+        "They had the pope's support"
+      ],
+      "explanation": "The rebels entered London on 17 May. With the richest city in enemy hands and few troops he could trust, John had to negotiate.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gaf de rebellen in mei 1215 de overhand?",
+          "options": [
+            "Ze hadden de slag bij Bouvines gewonnen",
+            "Ze hielden de zonen van de koning gegijzeld",
+            "Ze hadden Londen ingenomen",
+            "Ze hadden de steun van de paus"
+          ],
+          "explanation": "De rebellen trokken op 17 mei Londen binnen. Met de rijkste stad in vijandelijke handen en weinig troepen die hij kon vertrouwen moest John onderhandelen."
+        },
+        "fr": {
+          "question": "Qu'est-ce qui donna l'avantage aux rebelles en mai 1215 ?",
+          "options": [
+            "Ils avaient gagné la bataille de Bouvines",
+            "Ils retenaient les fils du roi en otage",
+            "Ils avaient pris Londres",
+            "Ils avaient le soutien du pape"
+          ],
+          "explanation": "Les rebelles entrèrent dans Londres le 17 mai. Avec la ville la plus riche aux mains de l'ennemi et peu de troupes sûres, Jean dut négocier."
+        },
+        "de": {
+          "question": "Was verschaffte den Rebellen im Mai 1215 die Oberhand?",
+          "options": [
+            "Sie hatten die Schlacht von Bouvines gewonnen",
+            "Sie hielten die Söhne des Königs als Geiseln",
+            "Sie hatten London eingenommen",
+            "Sie hatten die Unterstützung des Papstes"
+          ],
+          "explanation": "Die Rebellen zogen am 17. Mai in London ein. Mit der reichsten Stadt in Feindeshand und kaum verlässlichen Truppen musste Johann verhandeln."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "How did King John confirm the charter at Runnymede?",
+      "options": [
+        "By signing it with his own hand",
+        "By reading it aloud to the crowd",
+        "By pressing his great seal into wax",
+        "By burning a copy in front of the barons"
+      ],
+      "explanation": "Kings did not sign their names in those days. The royal seal pressed into hot wax made a document official.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Hoe bevestigde koning John het handvest bij Runnymede?",
+          "options": [
+            "Door het met zijn eigen hand te ondertekenen",
+            "Door het aan de menigte voor te lezen",
+            "Door zijn grote zegel in was te drukken",
+            "Door een kopie voor de baronnen te verbranden"
+          ],
+          "explanation": "Koningen zetten in die tijd geen handtekening. Het koninklijke zegel in hete was maakte een document officieel."
+        },
+        "fr": {
+          "question": "Comment le roi Jean confirma-t-il la charte à Runnymede ?",
+          "options": [
+            "En la signant de sa main",
+            "En la lisant à voix haute à la foule",
+            "En y apposant son grand sceau dans la cire",
+            "En brûlant une copie devant les barons"
+          ],
+          "explanation": "À cette époque, les rois ne signaient pas de leur nom. Le sceau royal pressé dans la cire chaude rendait un document officiel."
+        },
+        "de": {
+          "question": "Wie bestätigte König Johann die Charta bei Runnymede?",
+          "options": [
+            "Indem er sie eigenhändig unterschrieb",
+            "Indem er sie der Menge laut vorlas",
+            "Indem er sein großes Siegel in Wachs drückte",
+            "Indem er vor den Baronen eine Abschrift verbrannte"
+          ],
+          "explanation": "Könige unterschrieben damals nicht mit ihrem Namen. Das in heißes Wachs gedrückte königliche Siegel machte ein Dokument gültig."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "Why did the charter do little for most ordinary people at the time?",
+      "options": [
+        "It was written only for the king's family",
+        "Its promises were mainly for the few free men, while many peasants were unfree",
+        "It only applied inside London",
+        "It was kept secret and never copied"
+      ],
+      "explanation": "Most promises were meant for the barons and other free men. A large part of the population were unfree peasants tied to their lord's land.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom deed het handvest destijds weinig voor de meeste gewone mensen?",
+          "options": [
+            "Het was alleen voor de familie van de koning geschreven",
+            "De beloften golden vooral voor de weinige vrije mannen, terwijl veel boeren onvrij waren",
+            "Het gold alleen binnen Londen",
+            "Het werd geheimgehouden en nooit gekopieerd"
+          ],
+          "explanation": "De meeste beloften waren bedoeld voor de baronnen en andere vrije mannen. Een groot deel van de bevolking bestond uit onvrije boeren die aan het land van hun heer gebonden waren."
+        },
+        "fr": {
+          "question": "Pourquoi la charte changea-t-elle peu de choses pour la plupart des gens ordinaires à l'époque ?",
+          "options": [
+            "Elle n'était écrite que pour la famille du roi",
+            "Ses promesses visaient surtout les rares hommes libres, alors que beaucoup de paysans n'étaient pas libres",
+            "Elle ne s'appliquait qu'à Londres",
+            "Elle fut gardée secrète et jamais copiée"
+          ],
+          "explanation": "La plupart des promesses visaient les barons et les autres hommes libres. Une grande partie de la population était composée de paysans non libres, attachés à la terre de leur seigneur."
+        },
+        "de": {
+          "question": "Warum brachte die Charta den meisten einfachen Menschen damals wenig?",
+          "options": [
+            "Sie war nur für die Familie des Königs geschrieben",
+            "Ihre Versprechen galten vor allem den wenigen freien Männern, während viele Bauern unfrei waren",
+            "Sie galt nur innerhalb Londons",
+            "Sie wurde geheim gehalten und nie abgeschrieben"
+          ],
+          "explanation": "Die meisten Versprechen galten den Baronen und anderen freien Männern. Ein großer Teil der Bevölkerung waren unfreie Bauern, die an das Land ihres Herrn gebunden waren."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Why did Magna Carta survive although John had never meant to keep it?",
+      "options": [
+        "The pope approved it after John died",
+        "The French king insisted on it",
+        "It was carved in stone at Runnymede",
+        "The regents of young Henry III reissued it to win back the barons"
+      ],
+      "explanation": "After John's death in 1216 the men ruling for nine-year-old Henry III reissued a shorter charter, and later kings kept reissuing it.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom overleefde de Magna Carta, hoewel John nooit van plan was haar na te leven?",
+          "options": [
+            "De paus keurde haar goed nadat John was gestorven",
+            "De Franse koning stond erop",
+            "Ze werd bij Runnymede in steen gehouwen",
+            "De regenten van de jonge Hendrik III gaven haar opnieuw uit om de baronnen terug te winnen"
+          ],
+          "explanation": "Na Johns dood in 1216 gaven de mannen die voor de negenjarige Hendrik III regeerden een korter handvest opnieuw uit, en latere koningen bleven haar opnieuw uitgeven."
+        },
+        "fr": {
+          "question": "Pourquoi la Magna Carta survécut-elle alors que Jean n'avait jamais voulu la respecter ?",
+          "options": [
+            "Le pape l'approuva après la mort de Jean",
+            "Le roi de France l'exigea",
+            "Elle fut gravée dans la pierre à Runnymede",
+            "Les régents du jeune Henri III la republièrent pour regagner les barons"
+          ],
+          "explanation": "Après la mort de Jean en 1216, les hommes qui gouvernaient pour Henri III, âgé de neuf ans, publièrent à nouveau une charte plus courte, et les rois suivants continuèrent de la rééditer."
+        },
+        "de": {
+          "question": "Warum überlebte die Magna Carta, obwohl Johann sie nie einhalten wollte?",
+          "options": [
+            "Der Papst billigte sie nach Johanns Tod",
+            "Der französische König bestand darauf",
+            "Sie wurde bei Runnymede in Stein gemeißelt",
+            "Die Regenten des jungen Heinrich III. erneuerten sie, um die Barone zurückzugewinnen"
+          ],
+          "explanation": "Nach Johanns Tod 1216 gaben die Männer, die für den neunjährigen Heinrich III. regierten, eine kürzere Charta erneut heraus, und spätere Könige erneuerten sie immer wieder."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

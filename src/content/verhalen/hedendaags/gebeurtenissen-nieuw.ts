@@ -253,7 +253,7 @@ export const birthOfTheInternet: Verhaal = {
   volgorde: 52,
   tijdperkId: 'hedendaags',
   themas: ['internet', 'computers', 'netwerk', 'technologie', 'communicatie'],
-  leestijdMinuten: 6,
+  leestijdMinuten: 5,
   // Een event heeft geen personage; het veld is verplicht en draagt de titel.
   personage: { naam: 'The Birth of the Internet' },
   chapters: [
@@ -807,4 +807,180 @@ export const covid19Pandemic: Verhaal = {
   ],
 };
 
-export const hedendaagsEvents: Verhaal[] = [fightForThePlanet, huntForBlackHoles, birthOfTheInternet, computerInYourPocket, warInAfghanistan, financialCrisis2008, covid19Pandemic];
+export const arabSpring: Verhaal = {
+  id: 'arab-spring',
+  beginJaar: 2010,
+  toegevoegdOp: '2026-12-10',
+  titel: { en: 'The Arab Spring' },
+  ondertitel: { en: 'How one street seller\'s protest set the Arab world in motion' },
+  teaser: { en: 'In December 2010 a fruit seller in a poor Tunisian town set himself on fire. Within weeks one ruler had fled, and within two months another, who had held power for thirty years, had resigned. This event follows the wave of uprisings across the Arab world from Tunis to Cairo to Damascus: the hope, the wars that followed, and the question of why so few of these revolutions ended the way people wanted.' },
+  jaar: 2012,
+  periodeLabel: '2010 - 2012',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['arab-spring'],
+  portretKleur: '#B0693A',
+  uitgelicht: false,
+  volgorde: 58,
+  tijdperkId: 'hedendaags',
+  themas: ['protest', 'revolutie', 'sociale media', 'Midden-Oosten', 'democratie'],
+  leestijdMinuten: 5,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'The Arab Spring' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'A Cart in Sidi Bouzid' },
+      afbeelding: SCENE_IMAGES['arab-spring-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['arab-spring-1'], alt: { en: 'A young man in a worn coat pushes a wooden fruit cart piled high with oranges across a dusty square of a small North African town in the morning, past a plain whitewashed wall with two dark wooden doors.' }, bijschrift: { en: 'Sidi Bouzid, Tunisia, December 2010: a street seller\'s last working day.' } },
+        { type: 'tekst', inhoud: { en: 'Sidi Bouzid is a poor town in central Tunisia. On 17 December 2010 a 26-year-old street vendor, Mohamed Bouazizi, was selling fruit and vegetables from a cart, as he had done for years to support his family. Local officials confiscated his goods and his scales, saying he had no permit. He went to the governor\'s office to complain and was turned away.' } },
+        { type: 'tekst', inhoud: { en: 'In front of the building he set himself on fire. He died in hospital on 4 January 2011. Friends, neighbours and relatives marched on the day itself, then the next day, and the protests spread through the country. They were about jobs, prices and corruption, and about a police state in which, many said, ordinary people had no say.' } },
+        { type: 'kop', tekst: { en: 'A Government That Could Not Hide' } },
+        { type: 'tekst', inhoud: { en: 'Tunisia had been ruled for 23 years by President Zine El Abidine Ben Ali, with a powerful police force and a controlled press. Many young people, even with university degrees, could not find work. Videos of the protests, filmed on phones, were shared on Facebook and shown by satellite channels such as Al Jazeera, and Ben Ali\'s censors could not stop them. On 14 January 2011, after four weeks of protest, he fled the country.' } },
+        { type: 'sleutelmoment', jaar: 2011, tekst: { en: 'On 14 January Ben Ali flees Tunisia after 23 years in power.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Eighteen Days in Tahrir Square' },
+      afbeelding: SCENE_IMAGES['arab-spring-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['arab-spring-2'], alt: { en: 'A vast crowd of ordinary men and women, young and old, fills a large round city square in Cairo at dusk, with tents, blankets and a few plain blank cardboard signs, minarets and apartment blocks around the square and a warm orange sky.' }, bijschrift: { en: 'Cairo, February 2011: Tahrir Square becomes a city within the city.' } },
+        { type: 'tekst', inhoud: { en: 'Egypt watched Tunisia. On 25 January 2011, a national holiday called Police Day, tens of thousands of Egyptians gathered in Cairo and other cities. They were angry about police brutality, poverty, rigged elections and the rule of President Hosni Mubarak, who had been in power for nearly thirty years. A Facebook page in memory of Khaled Said, a young man beaten to death by police in 2010, had helped to spread the call.' } },
+        { type: 'tekst', inhoud: { en: 'Protesters camped in Tahrir Square (\'Liberation Square\') in the centre of Cairo. On 28 January the government cut off the internet and mobile phone networks for days, but this only brought more people into the streets. Clashes with police and with Mubarak\'s supporters left hundreds dead across the country in these weeks.' } },
+        { type: 'kop', tekst: { en: 'A City Within a City' } },
+        { type: 'tekst', inhoud: { en: 'In the square, people of all ages, religions and classes shared food and blankets and organised their own medical tents and security. Christians stood guard while Muslims prayed. On 11 February 2011, after 18 days, Vice President Omar Suleiman announced that Mubarak had resigned and handed power to the army.' } },
+        { type: 'sleutelmoment', jaar: 2011, tekst: { en: 'On 11 February Mubarak resigns after 18 days of protest.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'The Fire Spreads' },
+      afbeelding: SCENE_IMAGES['arab-spring-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['arab-spring-3'], alt: { en: 'A city street at night in the Middle East full of protesters, men and women together, a young man holding up a mobile phone to film, torches and street lamps glowing, smoke rising in the distance.' }, bijschrift: { en: 'Early 2011: protests rise in one country after another.' } },
+        { type: 'tekst', inhoud: { en: 'Within weeks the protests had spread across the Arab world. In Yemen, thousands demanded the end of President Ali Abdullah Saleh\'s 33 years in power; he finally gave up office in February 2012 under a deal brokered by neighbouring states. In Bahrain, mostly Shia protesters demanded more rights from the Sunni royal family, and in March 2011 troops from Saudi Arabia and other Gulf states helped to crush the movement.' } },
+        { type: 'tekst', inhoud: { en: 'In Libya, protests in February turned into an armed uprising against Muammar Gaddafi, who had ruled for 42 years. When his forces moved on the city of Benghazi, the United Nations authorised the use of force to protect civilians, and NATO planes joined the war. Gaddafi was captured and killed on 20 October 2011.' } },
+        { type: 'kop', tekst: { en: 'Kings and Presidents Respond' } },
+        { type: 'tekst', inhoud: { en: 'Rulers answered in different ways. Some, like the king of Morocco, promised reforms and changed the constitution. Wealthy Gulf states handed out money. Others used force. In March 2011 children in the Syrian town of Daraa were arrested for writing anti-government graffiti. Protests grew there, and the security forces fired on them.' } },
+        { type: 'sleutelmoment', jaar: 2011, tekst: { en: 'In 2011 the unrest reaches Libya, Yemen, Bahrain and Syria.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'The Hard Winter' },
+      afbeelding: SCENE_IMAGES['arab-spring-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['arab-spring-4'], alt: { en: 'A bombed apartment street in a Syrian city with half-collapsed buildings and grey dust, a woman and two children carrying bundles walking away along a rubble-strewn road at dusk, a lone dog, no vehicles.' }, bijschrift: { en: 'Syria, after 2011: a protest movement turns into a long civil war.' } },
+        { type: 'tekst', inhoud: { en: 'In Syria, President Bashar al-Assad answered the protests with tanks and prison. Defecting soldiers and civilians took up arms, foreign countries and groups joined in, and by 2012 the country was in a civil war. It killed hundreds of thousands of people and drove millions from their homes. Many fled to neighbouring Lebanon, Jordan and Turkey, and in 2015 many made the dangerous journey to Europe.' } },
+        { type: 'tekst', inhoud: { en: 'Libya fell apart after Gaddafi, with rival governments and armed groups. Yemen slid into civil war in 2014 and 2015. In Egypt, Mohamed Morsi of the Muslim Brotherhood won the first free presidential election in June 2012, but after mass protests against him the army removed him in July 2013. Army chief Abdel Fattah el-Sisi became president in 2014, and the state again cracked down on protest.' } },
+        { type: 'kop', tekst: { en: 'One Success Story' } },
+        { type: 'tekst', inhoud: { en: 'Only Tunisia moved towards a lasting new system. In 2014 it adopted a new constitution and held free elections. But in July 2021 President Kais Saied suspended parliament and took wide powers, and many Tunisians now fear that the gains are being lost.' } },
+        { type: 'sleutelmoment', jaar: 2013, tekst: { en: 'In July 2013 the Egyptian army removes the elected president, Morsi.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'Why It Happened, and What Stayed' },
+      afbeelding: SCENE_IMAGES['arab-spring-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['arab-spring-5'], alt: { en: 'A young woman in a headscarf and a young man sit together on a rooftop at dusk in a North African city, looking at a phone screen, with satellite dishes and apartment blocks around them and the sunset over the rooftops.' }, bijschrift: { en: 'A generation connected by phones and satellite dishes.' } },
+        { type: 'tekst', inhoud: { en: 'Several causes met in 2011. The Arab world had a very young population, with many educated young people but few jobs. Food prices were high, and in many countries the same ruler or family had held power for decades, with little room for criticism and a lot of corruption. Bouazizi\'s death showed people elsewhere that a regime could be challenged, and the pictures were on every screen within hours.' } },
+        { type: 'tekst', inhoud: { en: 'Phones, Facebook, Twitter and satellite television did not cause the uprisings, but they helped them to spread and to organise. The name \'Arab Spring\' was coined by Western commentators, and many people in the region find it too hopeful. Tunisians speak of their revolution of freedom and dignity.' } },
+        { type: 'kop', tekst: { en: 'Old Questions, New Waves' } },
+        { type: 'tekst', inhoud: { en: 'More than a decade later the results are mixed: four long-serving rulers were gone, but the region saw wars, refugees and new strongmen. Yet the demand did not disappear. In 2019 mass protests, sometimes called a second Arab Spring, toppled the presidents of Algeria and Sudan, and also shook Lebanon and Iraq.' } },
+        { type: 'sleutelmoment', jaar: 2012, tekst: { en: 'By early 2012 four long-ruling leaders have fallen: Ben Ali, Mubarak, Gaddafi and Saleh.' } },
+      ],
+    },
+  ],
+};
+
+export const humanGenome: Verhaal = {
+  id: 'human-genome',
+  beginJaar: 1990,
+  toegevoegdOp: '2026-12-10',
+  titel: { en: 'Decoding the Human Genome' },
+  ondertitel: { en: 'How scientists read all three billion letters of human DNA, and what they found' },
+  teaser: { en: 'In 1990 scientists set out to read the entire instruction book of a human being, three billion letters long. A private company challenged them to a race, and in 2003 the work was declared complete. This event follows the Human Genome Project from its slow beginning to its surprises, such as how few genes we have, and shows how it changed medicine and raised new questions about who may read and change our DNA.' },
+  jaar: 2003,
+  periodeLabel: '1990 - 2003',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['human-genome'],
+  portretKleur: '#2F7A6B',
+  uitgelicht: false,
+  volgorde: 59,
+  tijdperkId: 'hedendaags',
+  themas: ['genetica', 'dna', 'wetenschap', 'geneeskunde', 'biotechnologie'],
+  leestijdMinuten: 5,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'Decoding the Human Genome' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'Reading the Book of Life' },
+      afbeelding: SCENE_IMAGES['human-genome-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['human-genome-1'], alt: { en: 'A young scientist in a white lab coat and glasses holds a long glass plate with dark banded lines up to the light in a 1980s laboratory, beside a model of the DNA double helix made of coloured balls and sticks on the bench.' }, bijschrift: { en: 'Decades of work lay between knowing what DNA is and being able to read it.' } },
+        { type: 'tekst', inhoud: { en: 'Every cell in your body contains DNA, a long molecule that carries the instructions for building a human being. In 1953 James Watson and Francis Crick worked out its shape, a double helix, using X-ray pictures taken by Rosalind Franklin. The code is written in just four chemical \'letters\', called A, T, C and G. But reading it was another matter.' } },
+        { type: 'tekst', inhoud: { en: 'In 1977 the British biochemist Frederick Sanger and his colleagues invented a method to read the order of those letters, work for which he won his second Nobel Prize. By the 1980s scientists could read genes of a few thousand letters. The human genome has about three billion. Reading it with the machines of the time looked impossible, but a few scientists argued that it was worth trying.' } },
+        { type: 'kop', tekst: { en: 'A Plan Takes Shape' } },
+        { type: 'tekst', inhoud: { en: 'The Human Genome Project began officially on 1 October 1990, with money from the US government and later also from Britain\'s Wellcome Trust, and with labs in the US, the UK, Japan, France, Germany and China. It was planned to take 15 years and cost about three billion dollars. James Watson was its first leader, and Francis Collins took over in 1993.' } },
+        { type: 'sleutelmoment', jaar: 1990, tekst: { en: 'On 1 October the Human Genome Project begins.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'Slow, Careful Work' },
+      afbeelding: SCENE_IMAGES['human-genome-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['human-genome-2'], alt: { en: 'A long bright laboratory hall with rows of tall gleaming sequencing machines, technicians in white coats working at benches with racks of tiny tubes, and a trolley stacked with printouts of coloured peaks.' }, bijschrift: { en: 'Sequencing centres ran their machines day and night.' } },
+        { type: 'tekst', inhoud: { en: 'The method was to break the genome into large pieces, copy each piece many times inside bacteria, and then read each piece in smaller fragments. Computers then had to put the fragments back in the right order, like reassembling a book that has been through a shredder. The public project insisted on great accuracy: every letter had to be read several times.' } },
+        { type: 'tekst', inhoud: { en: 'For the first years progress was slow, and by 1998 only a small part of the genome had been read. The scientists did set one rule that made the project special. In 1996, at a meeting in Bermuda, the leaders agreed that every result would be made public within 24 hours, so that anyone in the world could use it for free.' } },
+        { type: 'kop', tekst: { en: 'Many Hands' } },
+        { type: 'tekst', inhoud: { en: 'The work was spread across about twenty labs in six countries. Most of the sequencing was done by five big centres, including the Sanger Centre near Cambridge, named after the inventor of the method, which read about a third of the genome.' } },
+        { type: 'sleutelmoment', jaar: 1996, tekst: { en: 'At a meeting in Bermuda, the project agrees to publish its data openly within a day.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'A Race with a Maverick' },
+      afbeelding: SCENE_IMAGES['human-genome-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['human-genome-3'], alt: { en: 'A tall confident man in a dark jacket stands in front of rows of identical sequencing machines in a gleaming private laboratory, while through a glass wall behind him a crowd of researchers in a university lab gather around a table of printouts.' }, bijschrift: { en: '1998: a private company enters the race.' } },
+        { type: 'tekst', inhoud: { en: 'In May 1998 a scientist named Craig Venter announced that he would read the human genome in three years, for a fraction of the cost, in a new private company, Celera Genomics. He planned to use a quicker \'shotgun\' method: shred the whole genome into small fragments, read them all at once with new, faster machines and let supercomputers put them together.' } },
+        { type: 'tekst', inhoud: { en: 'The public project was shaken. Many scientists feared that a company would patent human genes and charge for access. The public labs sped up, got more money and changed their plan: instead of waiting for a perfect finished version, they would first publish a rough draft. For two years the two sides raced, and relations between the camps were bitter.' } },
+        { type: 'kop', tekst: { en: 'A Draw at the White House' } },
+        { type: 'tekst', inhoud: { en: 'On 26 June 2000 US President Bill Clinton, with Francis Collins and Craig Venter at his side and British prime minister Tony Blair joining by satellite link, announced that both teams had produced a working draft of the human genome. It was presented as a tie. The detailed results of both teams were published in February 2001, in the journals Nature and Science.' } },
+        { type: 'sleutelmoment', jaar: 2000, tekst: { en: 'On 26 June the public project and Celera announce a working draft of the genome together.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'Fewer Genes Than Expected' },
+      afbeelding: SCENE_IMAGES['human-genome-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['human-genome-4'], alt: { en: 'A researcher in a lab coat stands before a huge wall-sized printout of a long continuous strip of coloured bands that stretches along a laboratory corridor, studying one section closely with a magnifying glass, a computer bench behind.' }, bijschrift: { en: 'Humans turned out to have far fewer genes than expected.' } },
+        { type: 'tekst', inhoud: { en: 'On 14 April 2003, two years ahead of plan, the international consortium announced that the project was complete. The date was chosen to be close to the 50th anniversary of the paper in which Watson and Crick described the structure of DNA. The sequence covered about 92 per cent of the genome; stretches that were too repetitive to read with the methods of the time were left as gaps.' } },
+        { type: 'tekst', inhoud: { en: 'The results brought surprises. Before the project, many scientists thought humans would need around 100,000 genes. The real number turned out to be only about 20,000, about the same as a mouse and not many more than a tiny worm. Only around 1.5 per cent of our DNA codes for proteins. Much of the rest is not \'junk\', as people first said: a large part of it helps to switch genes on and off.' } },
+        { type: 'kop', tekst: { en: 'One Human Family' } },
+        { type: 'tekst', inhoud: { en: 'The project also showed that any two people share about 99.9 per cent of their DNA. The small differences are spread across all populations, and there is more variation within any large group than between groups, which gave scientists strong evidence that the old idea of separate biological \'races\' does not match the facts. The first sequence was a blend from a few anonymous volunteers, and the last gaps were filled only in 2022.' } },
+        { type: 'sleutelmoment', jaar: 2003, tekst: { en: 'On 14 April the Human Genome Project announces that the sequence is complete.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'What It Changed' },
+      afbeelding: SCENE_IMAGES['human-genome-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['human-genome-5'], alt: { en: 'A doctor and a young patient look together at a tablet showing a colourful abstract chart in a bright clinic room, while through a glass door in the background a technician loads a small desk-sized sequencing machine.' }, bijschrift: { en: 'Reading a whole genome now takes about a day and costs well under a thousand dollars.' } },
+        { type: 'tekst', inhoud: { en: 'The first genome cost about three billion dollars and took 13 years. Today a person\'s genome can be read in about a day for well under a thousand dollars, because the project pushed companies to build much faster machines. The cost fell faster than almost anything in computing.' } },
+        { type: 'tekst', inhoud: { en: 'Doctors now use genome sequencing to find the cause of rare diseases in children who were never diagnosed, and to choose cancer treatments based on the mutations in a tumour. Some medicines work well only for people with certain genes, so a test can tell who should take them. New tools grew from this knowledge, above all CRISPR, which lets scientists edit DNA. In 2023 the first medicine based on it was approved, for sickle cell disease.' } },
+        { type: 'kop', tekst: { en: 'Who Owns Your DNA?' } },
+        { type: 'tekst', inhoud: { en: 'It also raised hard questions. Who may see a person\'s genetic data, and could an employer or insurer use it against them? A US law from 2008 bans genetic discrimination in jobs and health insurance, but other countries have different rules. In 2018 a Chinese scientist, He Jiankui, announced that he had edited the genes of two babies, a step that was condemned worldwide and led to a prison sentence.' } },
+        { type: 'sleutelmoment', jaar: 2023, tekst: { en: 'The first CRISPR-based medicine is approved, for sickle cell disease.' } },
+      ],
+    },
+  ],
+};
+
+export const hedendaagsEvents: Verhaal[] = [fightForThePlanet, huntForBlackHoles, birthOfTheInternet, computerInYourPocket, warInAfghanistan, financialCrisis2008, covid19Pandemic, arabSpring, humanGenome];

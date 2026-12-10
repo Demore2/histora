@@ -83,3 +83,9 @@ Bron: IG @verpaxen (4,7 mln Napoleon, 555K Diogenes), @clipology07 (186K Netaji)
 19. **Fanbase draagt het formaat**: clipology 100K+ alleen bij Indiase helden, Hitler/Israel-Palestina 1-2K. Borninlore zakte van 8,1 mln naar 55K en post sinds 27 nov niet meer: een formaat zonder nieuwe truc loopt af.
 20. **Caption met feit + "Write X / who next?"** (clipology Tukaram: 80 reacties, 144K). Views per volger ligt bij alle drie rond 100-190, dus stuur op reacties/1K views en VS-aandeel, niet op views.
 21. Test: één 85 s-versie van een bekende held (clipology haalt 100K+ met 85-87 s); 58 s blijft de standaard.
+
+## Toon-shorts (Youp, 10 dec 2026; bewijs: 2.stats/stats-2026-12-10.md)
+- Zet het vreemde detail vóór seconde 4: Ships v2 verliest 42% in de eerste ~4 s, daarna houdt 58% vast (YT 70,8% gem. bekeken).
+- Jij-vorm + kort bevel in de eerste zin werkt: trench "You're in a trench... 'Boots off!'" = 64% YT, beste toon-views op IG.
+- Toon-explainer (64-71% gem. bekeken) houdt beter vast dan What-if-mensvideo (29-57%), maar elke YT-short strandt op ~1,1-1,6K views: retentie alleen ontgrendelt de volgende batch niet; er is een deel-/reactiesignaal nodig.
+- Bekende, polariserende persoon wint op IG (Churchill 5,1K) boven een obscure anekdote (trench 1,4-1,9K).

@@ -1,0 +1,225 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did the protests that began in Sidi Bouzid spread so fast across Tunisia?",
+      "options": [
+        "The government itself organised them",
+        "A national election was being held",
+        "Many people shared the same anger over jobs, prices and corruption, and videos spread online",
+        "Foreign troops had entered the country"
+      ],
+      "explanation": "Young people without work, rising prices and a police state made many Tunisians angry. Phone videos shared on Facebook and shown on satellite TV carried the protests onward.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom verspreidden de protesten uit Sidi Bouzid zich zo snel door Tunesië?",
+          "options": [
+            "De regering organiseerde ze zelf",
+            "Er werden nationale verkiezingen gehouden",
+            "Veel mensen deelden dezelfde woede over werk, prijzen en corruptie, en filmpjes verspreidden zich online",
+            "Buitenlandse troepen waren het land binnengekomen"
+          ],
+          "explanation": "Jongeren zonder werk, stijgende prijzen en een politiestaat maakten veel Tunesiërs boos. Telefoonfilmpjes, gedeeld op Facebook en getoond op satelliettelevisie, droegen de protesten verder."
+        },
+        "fr": {
+          "question": "Pourquoi les manifestations parties de Sidi Bouzid se sont-elles propagées si vite en Tunisie ?",
+          "options": [
+            "Le gouvernement les organisait lui-même",
+            "Une élection nationale avait lieu",
+            "Beaucoup de gens partageaient la même colère contre le chômage, les prix et la corruption, et les vidéos circulaient en ligne",
+            "Des troupes étrangères étaient entrées dans le pays"
+          ],
+          "explanation": "Des jeunes sans emploi, la hausse des prix et un État policier mettaient beaucoup de Tunisiens en colère. Les vidéos filmées au téléphone, partagées sur Facebook et diffusées par les chaînes satellitaires, ont porté les manifestations."
+        },
+        "de": {
+          "question": "Warum breiteten sich die Proteste aus Sidi Bouzid so schnell in Tunesien aus?",
+          "options": [
+            "Die Regierung organisierte sie selbst",
+            "Es fanden gerade Wahlen statt",
+            "Viele Menschen teilten die Wut über Arbeitslosigkeit, Preise und Korruption, und Videos verbreiteten sich online",
+            "Ausländische Truppen waren ins Land gekommen"
+          ],
+          "explanation": "Junge Menschen ohne Arbeit, steigende Preise und ein Polizeistaat machten viele Tunesier wütend. Handyvideos, die auf Facebook geteilt und im Satellitenfernsehen gezeigt wurden, trugen die Proteste weiter."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "What was the effect of cutting the internet and mobile networks in Egypt on 28 January 2011?",
+      "options": [
+        "It ended the protests within hours",
+        "It brought even more people into the streets",
+        "It started a civil war the next day",
+        "It made Mubarak popular again"
+      ],
+      "explanation": "The shutdown did not silence the protests. It pushed even more people into the streets, and Mubarak resigned on 11 February.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat was het gevolg van het afsluiten van internet en mobiele netwerken in Egypte op 28 januari 2011?",
+          "options": [
+            "De protesten eindigden binnen enkele uren",
+            "Er kwamen nog meer mensen de straat op",
+            "De volgende dag brak er een burgeroorlog uit",
+            "Mubarak werd weer populair"
+          ],
+          "explanation": "De afsluiting bracht de protesten niet tot zwijgen. Ze joeg nog meer mensen de straat op, en Mubarak trad op 11 februari af."
+        },
+        "fr": {
+          "question": "Quel fut l'effet de la coupure d'Internet et des réseaux mobiles en Égypte le 28 janvier 2011 ?",
+          "options": [
+            "Elle mit fin aux manifestations en quelques heures",
+            "Elle fit descendre encore plus de gens dans la rue",
+            "Elle déclencha une guerre civile le lendemain",
+            "Elle rendit Moubarak à nouveau populaire"
+          ],
+          "explanation": "La coupure n'a pas fait taire les manifestations. Elle a poussé encore plus de gens dans la rue, et Moubarak a démissionné le 11 février."
+        },
+        "de": {
+          "question": "Welche Wirkung hatte die Abschaltung von Internet und Mobilfunk in Ägypten am 28. Januar 2011?",
+          "options": [
+            "Sie beendete die Proteste innerhalb weniger Stunden",
+            "Sie brachte noch mehr Menschen auf die Straße",
+            "Sie löste am nächsten Tag einen Bürgerkrieg aus",
+            "Sie machte Mubarak wieder beliebt"
+          ],
+          "explanation": "Die Abschaltung brachte die Proteste nicht zum Schweigen. Sie trieb noch mehr Menschen auf die Straße, und Mubarak trat am 11. Februar zurück."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Why did NATO planes join the war in Libya in 2011?",
+      "options": [
+        "Libya had attacked a NATO member",
+        "Egypt had asked NATO to enter",
+        "The United Nations authorised force to protect civilians from Gaddafi's forces",
+        "NATO wanted to take over the oil fields"
+      ],
+      "explanation": "When Gaddafi's forces moved on Benghazi, the UN authorised the use of force to protect civilians, and NATO carried it out from the air.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom voegden NAVO-vliegtuigen zich in 2011 bij de oorlog in Libië?",
+          "options": [
+            "Libië had een NAVO-lidstaat aangevallen",
+            "Egypte had de NAVO om hulp gevraagd",
+            "De Verenigde Naties gaven toestemming voor geweld om burgers tegen de troepen van Kadhafi te beschermen",
+            "De NAVO wilde de olievelden overnemen"
+          ],
+          "explanation": "Toen de troepen van Kadhafi naar Benghazi optrokken, gaf de VN toestemming voor geweld ter bescherming van burgers, en de NAVO voerde dat vanuit de lucht uit."
+        },
+        "fr": {
+          "question": "Pourquoi des avions de l'OTAN sont-ils entrés dans la guerre en Libye en 2011 ?",
+          "options": [
+            "La Libye avait attaqué un membre de l'OTAN",
+            "L'Égypte avait demandé l'intervention de l'OTAN",
+            "L'ONU avait autorisé le recours à la force pour protéger les civils des forces de Kadhafi",
+            "L'OTAN voulait s'emparer des champs pétroliers"
+          ],
+          "explanation": "Quand les forces de Kadhafi se sont approchées de Benghazi, l'ONU a autorisé le recours à la force pour protéger les civils, et l'OTAN l'a mis en œuvre par les airs."
+        },
+        "de": {
+          "question": "Warum griffen NATO-Flugzeuge 2011 in den Krieg in Libyen ein?",
+          "options": [
+            "Libyen hatte ein NATO-Mitglied angegriffen",
+            "Ägypten hatte die NATO um Hilfe gebeten",
+            "Die Vereinten Nationen erlaubten Gewalt, um Zivilisten vor Gaddafis Truppen zu schützen",
+            "Die NATO wollte die Ölfelder übernehmen"
+          ],
+          "explanation": "Als Gaddafis Truppen auf Bengasi vorrückten, erlaubte die UNO den Einsatz von Gewalt zum Schutz der Zivilbevölkerung, und die NATO führte ihn aus der Luft aus."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What happened in Syria after President Assad answered the protests with force?",
+      "options": [
+        "The protests ended within a month",
+        "The army joined the protesters at once",
+        "Assad resigned and held elections",
+        "Armed groups and foreign powers joined in, and it grew into a civil war"
+      ],
+      "explanation": "Assad used tanks and prison, soldiers defected, outside countries and groups joined in, and by 2012 Syria was at war. Millions of people fled their homes.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat gebeurde er in Syrië nadat president Assad de protesten met geweld beantwoordde?",
+          "options": [
+            "De protesten eindigden binnen een maand",
+            "Het leger voegde zich meteen bij de demonstranten",
+            "Assad trad af en hield verkiezingen",
+            "Gewapende groepen en buitenlandse machten mengden zich erin en het groeide uit tot een burgeroorlog"
+          ],
+          "explanation": "Assad zette tanks en gevangenissen in, soldaten liepen over, andere landen en groepen mengden zich erin en in 2012 was Syrië in oorlog. Miljoenen mensen ontvluchtten hun huizen."
+        },
+        "fr": {
+          "question": "Que s'est-il passé en Syrie après que le président Assad a répondu aux manifestations par la force ?",
+          "options": [
+            "Les manifestations ont cessé en un mois",
+            "L'armée a immédiatement rejoint les manifestants",
+            "Assad a démissionné et organisé des élections",
+            "Des groupes armés et des puissances étrangères sont intervenus, et cela s'est transformé en guerre civile"
+          ],
+          "explanation": "Assad a employé les chars et la prison, des soldats ont déserté, des pays et des groupes étrangers sont intervenus, et en 2012 la Syrie était en guerre. Des millions de personnes ont fui leur foyer."
+        },
+        "de": {
+          "question": "Was geschah in Syrien, nachdem Präsident Assad die Proteste mit Gewalt beantwortet hatte?",
+          "options": [
+            "Die Proteste endeten innerhalb eines Monats",
+            "Die Armee schloss sich sofort den Demonstranten an",
+            "Assad trat zurück und ließ wählen",
+            "Bewaffnete Gruppen und fremde Mächte mischten sich ein, und es wurde ein Bürgerkrieg"
+          ],
+          "explanation": "Assad setzte Panzer und Gefängnisse ein, Soldaten liefen über, andere Länder und Gruppen mischten sich ein, und 2012 herrschte in Syrien Krieg. Millionen Menschen flohen aus ihren Häusern."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "What helped the uprisings spread and organise, even though it did not cause them?",
+      "options": [
+        "Phones, social media and satellite television",
+        "Newspapers printed in Europe",
+        "Radio stations run by the army",
+        "A single international organisation"
+      ],
+      "explanation": "Phones, Facebook, Twitter and satellite TV did not cause the uprisings, but they helped people share pictures and plan protests.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat hielp de opstanden zich te verspreiden en te organiseren, ook al veroorzaakte het ze niet?",
+          "options": [
+            "Telefoons, sociale media en satelliettelevisie",
+            "Kranten die in Europa werden gedrukt",
+            "Radiozenders van het leger",
+            "Eén internationale organisatie"
+          ],
+          "explanation": "Telefoons, Facebook, Twitter en satelliettelevisie veroorzaakten de opstanden niet, maar ze hielpen mensen beelden te delen en protesten te plannen."
+        },
+        "fr": {
+          "question": "Qu'est-ce qui a aidé les soulèvements à se propager et à s'organiser, sans pour autant les causer ?",
+          "options": [
+            "Les téléphones, les réseaux sociaux et la télévision par satellite",
+            "Des journaux imprimés en Europe",
+            "Des radios gérées par l'armée",
+            "Une seule organisation internationale"
+          ],
+          "explanation": "Les téléphones, Facebook, Twitter et la télévision par satellite n'ont pas causé les soulèvements, mais ils ont aidé à partager des images et à organiser les manifestations."
+        },
+        "de": {
+          "question": "Was half den Aufständen, sich auszubreiten und zu organisieren, auch wenn es sie nicht auslöste?",
+          "options": [
+            "Handys, soziale Medien und Satellitenfernsehen",
+            "In Europa gedruckte Zeitungen",
+            "Vom Militär betriebene Radiosender",
+            "Eine einzige internationale Organisation"
+          ],
+          "explanation": "Handys, Facebook, Twitter und Satellitenfernsehen lösten die Aufstände nicht aus, halfen aber dabei, Bilder zu teilen und Proteste zu planen."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

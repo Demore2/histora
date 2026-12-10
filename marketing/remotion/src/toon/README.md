@@ -84,7 +84,7 @@ Een tweede run terwijl de eerste loopt stopt met exit 60 (`status.json` heeft `b
 * Geen nieuwe 3D-modellen of poppetjesontwerpen: alleen wat in de bibliotheek staat; echt nieuwe decors/props zijn een klein stuk code erbij.
 * Zinnen met een wisseling van acteur midden in een shot (twee soldaten die van rol wisselen) moeten als twee shots.
 * De machine plant of post niets en uploadt niet (stap 2: YouTube-uploader).
-* De proef (`marketing/1.videos/0.machine-proef/toon-loopgraaf/`) is gebouwd uit de bibliotheek, niet pixel-identiek aan 25-toon-loopgraaf.
+* De proef (`marketing/1.videos/2.gepost/archief/machine-proef/toon-loopgraaf/`, mag weg) is gebouwd uit de bibliotheek, niet pixel-identiek aan 25-toon-loopgraaf.
 
 ## Omslagfoto
 

@@ -1,0 +1,3698 @@
+{
+ "naam": "phoxy-great-stink",
+ "titel": "Why Parliament Soaked Its Curtains in Lime",
+ "stem": {
+  "model": "eleven_v4",
+  "tempo": 1.15,
+  "maxpauze": 0.17,
+  "zinpauze": 0.15
+ },
+ "accent": "^(curtains|stench|stink|stygian|miasma|terrified|panic|eighteen|cholera|funny|wrong|windows|chloride|lime|reportedly|saved|toilet|cooked|handkerchiefs|snow|bazalgette|sewers|nope)",
+ "omslag": {
+  "shot": "s11",
+  "t": 1.2,
+  "regel1": "CURTAINS VS",
+  "regel2": "THE STINK"
+ },
+ "zinnen": [
+  {
+   "id": "z1",
+   "tekst": "In the summer of 1858, the most powerful men in Britain fought the smell of the River Thames with curtains."
+  },
+  {
+   "id": "z2",
+   "tekst": "It was a boiling hot July, and the Thames was not really a river anymore."
+  },
+  {
+   "id": "z5",
+   "tekst": "The Houses of Parliament sit right on the bank, so the politicians could not escape the stench."
+  },
+  {
+   "id": "z6",
+   "tekst": "Reportedly, they soaked the curtains in chloride of lime, a bleaching chemical, and hung them over the windows."
+  },
+  {
+   "id": "z7",
+   "tekst": "It did not work.",
+   "pauzeVoor": 0.5
+  },
+  {
+   "id": "z8",
+   "tekst": "Benjamin Disraeli, a leading MP, called the river a \"Stygian pool, reeking with ineffable and intolerable horrors.\""
+  },
+  {
+   "id": "z10",
+   "tekst": "You see, they were not just disgusted. They were terrified.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z11",
+   "tekst": "Back then, most doctors believed disease travelled in bad air, which they called miasma."
+  },
+  {
+   "id": "z12",
+   "tekst": "Four years earlier, a doctor named John Snow had shown that cholera came from dirty water, not air."
+  },
+  {
+   "id": "z14",
+   "tekst": "Here is the funny part. They were wrong about the reason, but the fear was enough.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z15",
+   "tekst": "Parliament, which normally argues for years, passed the sewer bill in about eighteen days."
+  },
+  {
+   "id": "z16",
+   "tekst": "Engineer Joseph Bazalgette then built roughly eighteen hundred kilometres of sewers under London."
+  },
+  {
+   "id": "z17",
+   "tekst": "And it ended cholera there."
+  },
+  {
+   "id": "z18",
+   "tekst": "London was saved, not by the right idea, but by the smell that made MPs panic."
+  },
+  {
+   "id": "z19",
+   "tekst": "And by the curtains that did not work.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z20",
+   "tekst": "Was it politicians that fixed London, or just the stench? Tell me below."
+  },
+  {
+   "id": "z21",
+   "tekst": "Comment HISTORY, and I'll send you the full story."
+  }
+ ],
+ "staart": 1.0,
+ "controle": {
+  "hookObject": "een politicus met hoge hoed zet een groot gordijnraam tegen de stinkende, groene Theems met het parlement erachter (zin 1, shot s01)",
+  "eindSlaatTerug": "s36 (zin 19, \"the curtains that did not work\") en s38 (CTA): zelfde camera, gordijnraam en politicus als s01"
+ },
+ "posten": {
+  "app": "Victorian Age, hoofdstuk 3 \"Smoke, Cholera and the Poor\" (Great Stink, gordijnen, Disraeli-citaat, 18 dagen, Bazalgette).",
+  "feiten": [
+   "Hete zomer 1858: onbehandeld afval in de Theems, het Parlement staat aan de rivier. Gordijnen met chloride of lime: 'reportedly' (History UK / Historic UK; een veel herhaalde anekdote, daarom nooit als vaststaand feit).",
+   "Disraeli (juli 1858): 'a Stygian pool, reeking with ineffable and intolerable horrors' (History UK). Zakdoeken voor de neus: Historic UK. Rioolwet in ca. 18 dagen aangenomen, 2 augustus (Mental Floss, History UK). Naam van de wet niet genoemd.",
+   "Miasma-theorie; John Snow 1854 (water, niet lucht); Bazalgette ca. 1.800 km riool (app, Museum of London), 'it ended cholera there' (app-zin). Geen doden-aantallen, geen lijken in beeld. Big Ben-toren weggelaten (in 1858 nog in aanbouw)."
+  ],
+  "slagingskans": "zie posten.md"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "muziek": "komisch",
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      12.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      3.0,
+      11.9
+     ],
+     "kijk": [
+      0.1,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.9,
+     "actie": {
+      "naam": "toon",
+      "per": 26,
+      "amp": 18
+     },
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      -8.0,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      6.6,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "raamwand",
+     "pos": [
+      -0.7,
+      0,
+      -0.4
+     ],
+     "h": 5.0
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -1.2,
+      0.3,
+      -6
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      1.0,
+      0.2,
+      -9
+     ],
+     "h": 2.8600000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.05
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": {
+    "zin": "z1",
+    "woord": 13
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      3.0,
+      7.0
+     ],
+     "kijk": [
+      -0.3,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.04999999999999999,
+      3.0,
+      6.5
+     ],
+     "kijk": [
+      -0.15,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      -0.9,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      0.9,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "roeiboot",
+     "pos": [
+      0.4,
+      -0.137,
+      -11
+     ],
+     "h": 1.0
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.0,
+      0.2,
+      -5
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -1.5,
+      0.10000000000000003,
+      -9
+     ],
+     "h": 2.6,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "maag",
+     "vol": 0.3,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": {
+    "zin": "z1",
+    "woord": 19
+   },
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      12.1
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      3.0,
+      11.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.9,
+     "actie": {
+      "naam": "toon",
+      "per": 20,
+      "amp": 20
+     },
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      -8.0,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      6.6,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "raamwand",
+     "pos": [
+      -0.7,
+      0,
+      -0.4
+     ],
+     "h": 5.0
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": {
+    "zin": "z2",
+    "woord": 0
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      2.8,
+      8.0
+     ],
+     "kijk": [
+      0.3,
+      1.0,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      -0.3,
+      2.8,
+      8.0
+     ],
+     "kijk": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "roeiboot",
+     "pos": [
+      -3.0,
+      -0.15070000000000003,
+      -14
+     ],
+     "h": 1.1
+    },
+    {
+     "type": "zon",
+     "pos": [
+      1.5,
+      7.0,
+      -44
+     ],
+     "h": 3.75
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -0.8,
+      0.0,
+      -6
+     ],
+     "h": 2.6,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      1.2,
+      0.0,
+      -10
+     ],
+     "h": 2.8600000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.2,
+      0.0,
+      -14
+     ],
+     "h": 3.12,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#F0C850",
+     "o": 0.3
+    },
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klodder",
+     "vol": 0.35,
+     "t": 0.2
+    },
+    {
+     "naam": "natsok",
+     "vol": 0.3,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": {
+    "zin": "z2",
+    "woord": 10
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      2.9000000000000004,
+      6.6
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      2.9000000000000004,
+      6.1
+     ],
+     "kijk": [
+      0.15,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      -0.2,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.9,
+      0.0,
+      -3
+     ],
+     "h": 2.08,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "stank",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": {
+    "zin": "z5",
+    "woord": 0
+   },
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      9.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      3.0,
+      9.0
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -0.9,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "bezorgd",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      0.8,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "staan"
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 5.861016949152543
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "badge",
+     "tekst": "PARLIAMENT",
+     "top": 330,
+     "vanOp": "z5.1"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": {
+    "zin": "z5",
+    "woord": 11
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      2.9000000000000004,
+      6.8
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      2.9000000000000004,
+      6.3
+     ],
+     "kijk": [
+      0.15,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      -0.9,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      0.9,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.0,
+      0.10000000000000003,
+      -4
+     ],
+     "h": 2.08,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "maag",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": {
+    "zin": "z6",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      9.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      8.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      -1.0,
+      0.7
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "giet",
+      "per": 14
+     },
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 24,
+      "amp": 16
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4,
+     "titel": "nat"
+    },
+    {
+     "type": "druppel",
+     "pos": [
+      -0.5,
+      1.4,
+      -1.0
+     ],
+     "h": 0.3,
+     "anim": "val",
+     "herhaal": 3,
+     "sterkte": 1.2,
+     "kleur": "#EFEFE6"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "REPORTEDLY",
+     "top": 330,
+     "vanOp": "z6.0"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "wring",
+     "vol": 0.4,
+     "t": 0.2
+    },
+    {
+     "naam": "natsok",
+     "vol": 0.35,
+     "t": 1.0
+    },
+    {
+     "naam": "druppel",
+     "vol": 0.3,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": {
+    "zin": "z6",
+    "woord": 6
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.58,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 18,
+      "amp": 14
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.7
+     ],
+     "h": 2.3,
+     "actie": "giet",
+     "spiegel": true,
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.2,
+     "titel": "nat"
+    },
+    {
+     "type": "druppel",
+     "pos": [
+      0.9,
+      1.6,
+      0.2
+     ],
+     "h": 0.28,
+     "anim": "val",
+     "herhaal": 3,
+     "sterkte": 1.0,
+     "kleur": "#EFEFE6"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "CHLORIDE OF LIME",
+     "top": 330,
+     "vanOp": "z6.6"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "natsok",
+     "vol": 0.4,
+     "t": 0.2
+    },
+    {
+     "naam": "klodder",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": {
+    "zin": "z6",
+    "woord": 13
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      9.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      8.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      -1.0,
+      0.8
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 14,
+      "amp": 20
+     },
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      1.0,
+      0.8
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 20,
+      "amp": 18
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      -0.1,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [],
+   "sfx": [
+    {
+     "naam": "vlag",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": {
+    "zin": "z7",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      7.8
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      -1.0,
+      0.7
+     ],
+     "h": 2.3,
+     "actie": "facepalm",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.7
+     ],
+     "h": 2.3,
+     "actie": "walg",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.3
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -1.5,
+      3.0,
+      -1.6
+     ],
+     "h": 1.2,
+     "anim": "drijf",
+     "sterkte": 0.016
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -2.4,
+      2.3,
+      -2.4
+     ],
+     "h": 1.0,
+     "anim": "drijf",
+     "sterkte": 0.011
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "fout",
+     "vol": 0.35,
+     "t": 0.2
+    },
+    {
+     "naam": "maag",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": {
+    "zin": "z8",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.9
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      0.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "wijs"
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      -1.1,
+      0.9,
+      -2.9
+     ],
+     "h": 2.0
+    },
+    {
+     "type": "gordijn",
+     "pos": [
+      1.1,
+      0.9,
+      -2.9
+     ],
+     "h": 2.0
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "DISRAELI",
+     "top": 330,
+     "vanOp": "z8.0"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": {
+    "zin": "z8",
+    "woord": 9
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      2.7,
+      8.0
+     ],
+     "kijk": [
+      0.3,
+      0.9,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      -0.3,
+      2.7,
+      8.0
+     ],
+     "kijk": [
+      -0.3,
+      0.9,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "roeiboot",
+     "pos": [
+      2.6,
+      -0.15070000000000003,
+      -15
+     ],
+     "h": 1.1
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -1.0,
+      0.0,
+      -5
+     ],
+     "h": 2.6,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      1.0,
+      0.0,
+      -8
+     ],
+     "h": 2.8600000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.0,
+      0.0,
+      -12
+     ],
+     "h": 3.12,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klodder",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "stank",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": {
+    "zin": "z8",
+    "woord": 16
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      2.8,
+      7.0
+     ],
+     "kijk": [
+      0.0,
+      1.0,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      2.8,
+      6.5
+     ],
+     "kijk": [
+      0.15,
+      1.0,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      0.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "schrik"
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -0.8,
+      0.0,
+      -4
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.9,
+      0.0,
+      -5
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "plons",
+     "vol": 0.25,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "start": {
+    "zin": "z10",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.9
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "bezorgd"
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.05,
+     "actie": "bezorgd",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "bezorgd",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [],
+   "sfx": [
+    {
+     "naam": "knipper",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "gaap",
+     "vol": 0.25,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": {
+    "zin": "z10",
+    "woord": 9
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "schrik"
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.05,
+     "actie": "schrik",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "schrik",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "TERRIFIED",
+     "top": 330,
+     "vanOp": "z10.9"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "fout",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": {
+    "zin": "z11",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "arts",
+     "i": 0,
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "wijs"
+    },
+    {
+     "wie": "arts",
+     "i": 1,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "staan",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.3
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -1.5,
+      3.0,
+      -1.6
+     ],
+     "h": 1.2,
+     "anim": "drijf",
+     "sterkte": 0.016
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -2.4,
+      2.3,
+      -2.4
+     ],
+     "h": 1.0,
+     "anim": "drijf",
+     "sterkte": 0.011
+    }
+   ],
+   "overlay": [],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.25,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "start": {
+    "zin": "z11",
+    "woord": 13
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.4,
+      7.8
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "arts",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      -1.15,
+      0.9,
+      -2.9
+     ],
+     "h": 2.0
+    },
+    {
+     "type": "gordijn",
+     "pos": [
+      1.15,
+      0.9,
+      -2.9
+     ],
+     "h": 2.0
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -1.5,
+      3.0,
+      -1.6
+     ],
+     "h": 1.2,
+     "anim": "drijf",
+     "sterkte": 0.016
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -2.4,
+      2.3,
+      -2.4
+     ],
+     "h": 1.0,
+     "anim": "drijf",
+     "sterkte": 0.011
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    },
+    {
+     "type": "badge",
+     "tekst": "MIASMA",
+     "top": 330,
+     "vanOp": "z11.13"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "stank",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.25,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": {
+    "zin": "z12",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      3.0,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "arts",
+     "i": 0,
+     "pos": [
+      -1.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 18,
+      "amp": 14
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "pomp",
+     "pos": [
+      1.0,
+      0,
+      0.0
+     ],
+     "h": 1.9
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 5.552542372881356
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "badge",
+     "tekst": "1854",
+     "top": 330,
+     "vanOp": "z12.0"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.25,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "start": {
+    "zin": "z12",
+    "woord": 14
+   },
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      3.0,
+      6.2
+     ],
+     "kijk": [
+      0.3,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      -0.1,
+      3.0,
+      5.8
+     ],
+     "kijk": [
+      -0.1,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "arts",
+     "i": 0,
+     "pos": [
+      0.8,
+      0.8
+     ],
+     "h": 2.3,
+     "actie": "wijs",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "pomp",
+     "pos": [
+      -0.5,
+      0,
+      0.0
+     ],
+     "h": 2.0
+    },
+    {
+     "type": "druppel",
+     "pos": [
+      -1.6,
+      0.8,
+      0.2
+     ],
+     "h": 0.3,
+     "anim": "val",
+     "herhaal": 3,
+     "sterkte": 0.8,
+     "kleur": "#6B5230"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "badge",
+     "tekst": "DIRTY WATER",
+     "top": 330,
+     "vanOp": "z12.14"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "druppel",
+     "vol": 0.4,
+     "t": 0.2
+    },
+    {
+     "naam": "plons",
+     "vol": 0.25,
+     "t": 0.8
+    },
+    {
+     "naam": "druppel",
+     "vol": 0.3,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "start": {
+    "zin": "z14",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.699999999999999
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "lach",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4,
+     "titel": "nat"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "THE FUNNY PART",
+     "top": 330,
+     "vanOp": "z14.3"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "giechel",
+     "vol": 0.25,
+     "t": 0.1
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "start": {
+    "zin": "z14",
+    "woord": 7
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      7.8
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.3
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "schrik"
+    },
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.05,
+     "actie": "bezorgd",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": "schrik",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.3
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -1.5,
+      3.0,
+      -1.6
+     ],
+     "h": 1.2,
+     "anim": "drijf",
+     "sterkte": 0.016
+    },
+    {
+     "type": "stankwolk",
+     "pos": [
+      -2.4,
+      2.3,
+      -2.4
+     ],
+     "h": 1.0,
+     "anim": "drijf",
+     "sterkte": 0.011
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "start": {
+    "zin": "z15",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.9
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "brul",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "brul",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.7
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "start": {
+    "zin": "z15",
+    "woord": 12
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 2,
+     "pos": [
+      -0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": {
+      "naam": "toon",
+      "per": 14,
+      "amp": 22
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 3,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.05,
+     "actie": {
+      "naam": "toon",
+      "per": 12,
+      "amp": 22
+     },
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      0.95,
+      0.6
+     ],
+     "h": 2.05,
+     "actie": {
+      "naam": "toon",
+      "per": 16,
+      "amp": 22
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "18 DAYS",
+     "top": 330,
+     "vanOp": "z15.12"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "popop",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.7
+    },
+    {
+     "naam": "knipper",
+     "vol": 0.25,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "start": {
+    "zin": "z16",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      3.0,
+      7.5
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "ingenieur",
+     "i": 0,
+     "pos": [
+      -0.9,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": {
+      "naam": "toon",
+      "per": 22,
+      "amp": 16
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "riool",
+     "pos": [
+      0.8,
+      0,
+      -0.2
+     ],
+     "h": 1.3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "badge",
+     "tekst": "BAZALGETTE",
+     "top": 330,
+     "vanOp": "z16.1"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "start": {
+    "zin": "z16",
+    "woord": 10
+   },
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      2.9000000000000004,
+      7.5
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      2.9000000000000004,
+      7.0
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "props": [
+    {
+     "type": "riool",
+     "pos": [
+      -0.85,
+      0,
+      0.0
+     ],
+     "h": 1.05
+    },
+    {
+     "type": "riool",
+     "pos": [
+      0.85,
+      0,
+      -0.6
+     ],
+     "h": 1.05
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -30
+     ],
+     "h": 5.0
+    },
+    {
+     "type": "brug",
+     "pos": [
+      -7.5,
+      0,
+      -26
+     ],
+     "h": 2.6
+    },
+    {
+     "type": "schip",
+     "pos": [
+      3.2,
+      0,
+      -20
+     ],
+     "h": 1.2
+    },
+    {
+     "type": "roeiboot",
+     "pos": [
+      -1.5,
+      -0.05,
+      -11
+     ],
+     "h": 0.5
+    },
+    {
+     "type": "kade",
+     "pos": [
+      0,
+      0,
+      -1.7
+     ],
+     "h": 0.75
+    },
+    {
+     "type": "lantaarn",
+     "pos": [
+      -1.7,
+      0,
+      -1.9
+     ],
+     "h": 1.9
+    },
+    {
+     "type": "lantaarn",
+     "pos": [
+      1.7,
+      0,
+      -1.9
+     ],
+     "h": 1.9
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "badge",
+     "tekst": "1,800 KM",
+     "top": 330,
+     "vanOp": "z16.6"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klok-kort",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.3,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "start": {
+    "zin": "z17",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "theems",
+    "water": "#4F86B8"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      8.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      3.0,
+      8.0
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "burger",
+     "i": 0,
+     "pos": [
+      -0.95,
+      0.5
+     ],
+     "h": 2.05,
+     "actie": "lach"
+    },
+    {
+     "wie": "burger",
+     "i": 1,
+     "pos": [
+      0.2,
+      0.7
+     ],
+     "h": 2.05,
+     "actie": "juich",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "burger",
+     "i": 2,
+     "pos": [
+      0.95,
+      0.4
+     ],
+     "h": 2.05,
+     "actie": "lach",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "zon",
+     "pos": [
+      1.8,
+      7.0,
+      -44
+     ],
+     "h": 3.75
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FFE9A0",
+     "o": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "munt",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "giechel",
+     "vol": 0.2,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "start": {
+    "zin": "z18",
+    "woord": 0
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#4F86B8"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      9.0
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      3.0,
+      8.4
+     ],
+     "kijk": [
+      0.1,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "burger",
+     "i": 3,
+     "pos": [
+      -1.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "zwaai",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "burger",
+     "i": 2,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "staan",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "zon",
+     "pos": [
+      -1.8,
+      7.0,
+      -44
+     ],
+     "h": 3.75
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FFE9A0",
+     "o": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "munt",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "start": {
+    "zin": "z18",
+    "woord": 11
+   },
+   "setting": {
+    "type": "theems",
+    "water": "#6F7A30"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      2.9000000000000004,
+      6.8
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      2.9000000000000004,
+      6.3
+     ],
+     "kijk": [
+      0.15,
+      1.1,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -0.9,
+      0.4
+     ],
+     "h": 2.3,
+     "actie": "schrik",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      0.9,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "schrik",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      0,
+      0,
+      -38
+     ],
+     "h": 4.484057971014493
+    },
+    {
+     "type": "stank",
+     "pos": [
+      0.0,
+      0.0,
+      -4
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "start": {
+    "zin": "z19",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      12.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      3.0,
+      11.9
+     ],
+     "kijk": [
+      0.1,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.9,
+     "actie": "facepalm",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      -8.0,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      6.6,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "raamwand",
+     "pos": [
+      -0.7,
+      0,
+      -0.4
+     ],
+     "h": 5.0
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -1.2,
+      0.3,
+      -6
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.35,
+     "t": 0.05
+    },
+    {
+     "naam": "fout",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "start": {
+    "zin": "z20",
+    "woord": 0
+   },
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B59A6E"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.35,
+      1.48,
+      7.699999999999999
+     ],
+     "kijk": [
+      0.15,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "wijs",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      1.0,
+      0.6
+     ],
+     "h": 2.3,
+     "actie": "lach",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "gordijn",
+     "pos": [
+      0.0,
+      0.9,
+      -2.9
+     ],
+     "h": 3.4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "POLITICIANS?",
+     "top": 330,
+     "vanOp": "z20.2",
+     "totOp": "z20.6"
+    },
+    {
+     "type": "badge",
+     "tekst": "THE STENCH?",
+     "top": 330,
+     "vanOp": "z20.9"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "knipper",
+     "vol": 0.3,
+     "t": 0.1
+    },
+    {
+     "naam": "maag",
+     "vol": 0.25,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "start": {
+    "zin": "z21",
+    "woord": 0
+   },
+   "muziek": "finale",
+   "setting": {
+    "type": "theems"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      3.0,
+      12.5
+     ],
+     "kijk": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      3.0,
+      11.9
+     ],
+     "kijk": [
+      0.1,
+      1.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.9,
+     "actie": {
+      "naam": "toon",
+      "per": 26,
+      "amp": 18
+     },
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "parlement",
+     "pos": [
+      -8.0,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "parlement",
+     "pos": [
+      6.6,
+      0,
+      -0.5
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "raamwand",
+     "pos": [
+      -0.7,
+      0,
+      -0.4
+     ],
+     "h": 5.0
+    },
+    {
+     "type": "stank",
+     "pos": [
+      -1.2,
+      0.3,
+      -6
+     ],
+     "h": 2.3400000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    },
+    {
+     "type": "stank",
+     "pos": [
+      1.0,
+      0.2,
+      -9
+     ],
+     "h": 2.8600000000000003,
+     "anim": "zweef",
+     "sterkte": 0.12,
+     "kleur": "#9DB35A"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8D86A",
+     "o": 0.16
+    },
+    {
+     "type": "tint",
+     "kleur": "#9DB35A",
+     "o": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.05
+    },
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.9
+    }
+   ]
+  }
+ ]
+}

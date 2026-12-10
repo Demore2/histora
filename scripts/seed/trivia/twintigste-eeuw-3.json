@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 2,
+    "question": "Why did a quarrel between Austria-Hungary and Serbia turn into a war involving all the great powers?",
+    "options": ["Every country had been ordered to join by the League of Nations","Serbia had the largest army in Europe","The alliances meant that a quarrel between two countries could drag in all the others","The great powers had signed a treaty to fight together"],
+    "correct_answer": 2,
+    "explanation": "Germany stood behind Austria-Hungary, Russia protected Serbia, France was allied with Russia, and Germany's fastest route into France ran through neutral Belgium, which brought Britain in.",
+    "bron": "First World War event, ch. 1-3: alliances and the July crisis of 1914.",
+    "vertalingen": {
+      "nl": { "question": "Waarom groeide een ruzie tussen Oostenrijk-Hongarije en Servië uit tot een oorlog met alle grote mogendheden?", "options": ["Elk land was door de Volkenbond bevolen mee te doen","Servië had het grootste leger van Europa","Door de bondgenootschappen kon een ruzie tussen twee landen alle anderen meesleuren","De grote mogendheden hadden een verdrag getekend om samen te vechten"], "explanation": "Duitsland stond achter Oostenrijk-Hongarije, Rusland beschermde Servië, Frankrijk was met Rusland verbonden, en Duitslands snelste weg naar Frankrijk liep door het neutrale België, waardoor Groot-Brittannië meedeed." },
+      "fr": { "question": "Pourquoi une querelle entre l'Autriche-Hongrie et la Serbie devint-elle une guerre impliquant toutes les grandes puissances ?", "options": ["La Société des Nations avait ordonné à chaque pays d'y participer","La Serbie avait la plus grande armée d'Europe","Les alliances permettaient à une querelle entre deux pays d'entraîner tous les autres","Les grandes puissances avaient signé un traité pour combattre ensemble"], "explanation": "L'Allemagne soutenait l'Autriche-Hongrie, la Russie protégeait la Serbie, la France était alliée à la Russie, et la route la plus rapide de l'Allemagne vers la France passait par la Belgique neutre, ce qui fit entrer la Grande-Bretagne en guerre." },
+      "de": { "question": "Warum wurde aus einem Streit zwischen Österreich-Ungarn und Serbien ein Krieg aller Großmächte?", "options": ["Der Völkerbund hatte jedem Land die Teilnahme befohlen","Serbien hatte das größte Heer Europas","Durch die Bündnisse konnte ein Streit zwischen zwei Ländern alle anderen mitreißen","Die Großmächte hatten einen Vertrag unterzeichnet, gemeinsam zu kämpfen"], "explanation": "Deutschland stand hinter Österreich-Ungarn, Russland schützte Serbien, Frankreich war mit Russland verbündet, und Deutschlands schnellster Weg nach Frankreich führte durch das neutrale Belgien, wodurch Großbritannien in den Krieg trat." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Britain declare war on Germany on 4 August 1914?",
+    "options": ["German troops crossed into Belgium, whose neutrality Britain had promised to protect in 1839","Germany had attacked British ships in the Atlantic","Britain was bound to Austria-Hungary by treaty","Germany had invaded Britain itself"],
+    "correct_answer": 0,
+    "explanation": "The German chancellor was furious that Britain would go to war over \"a scrap of paper\". Germany's war plan was to knock France out quickly before turning east.",
+    "bron": "First World War event, ch. 3: Britain and the invasion of Belgium, 4 August 1914.",
+    "vertalingen": {
+      "nl": { "question": "Waarom verklaarde Groot-Brittannië op 4 augustus 1914 de oorlog aan Duitsland?", "options": ["Duitse troepen trokken België binnen, wiens neutraliteit Groot-Brittannië in 1839 had beloofd te beschermen","Duitsland had Britse schepen op de Atlantische Oceaan aangevallen","Groot-Brittannië was bij verdrag aan Oostenrijk-Hongarije gebonden","Duitsland was Groot-Brittannië zelf binnengevallen"], "explanation": "De Duitse rijkskanselier was woedend dat Groot-Brittannië om \"een stuk papier\" oorlog zou voeren. Duitslands oorlogsplan was Frankrijk snel uit te schakelen voordat het zich naar het oosten keerde." },
+      "fr": { "question": "Pourquoi la Grande-Bretagne déclara-t-elle la guerre à l'Allemagne le 4 août 1914 ?", "options": ["Des troupes allemandes avaient franchi la frontière belge, dont la Grande-Bretagne avait promis de protéger la neutralité en 1839","L'Allemagne avait attaqué des navires britanniques dans l'Atlantique","La Grande-Bretagne était liée par traité à l'Autriche-Hongrie","L'Allemagne avait envahi la Grande-Bretagne elle-même"], "explanation": "Le chancelier allemand fut furieux que la Grande-Bretagne entre en guerre pour « un chiffon de papier ». Le plan de guerre allemand était d'écraser vite la France avant de se tourner vers l'est." },
+      "de": { "question": "Warum erklärte Großbritannien am 4. August 1914 Deutschland den Krieg?", "options": ["Deutsche Truppen überschritten die Grenze zu Belgien, dessen Neutralität Großbritannien 1839 zu schützen versprochen hatte","Deutschland hatte britische Schiffe im Atlantik angegriffen","Großbritannien war durch einen Vertrag an Österreich-Ungarn gebunden","Deutschland war in Großbritannien selbst eingefallen"], "explanation": "Der deutsche Kanzler war wütend, dass Großbritannien wegen „eines Fetzens Papier\" in den Krieg zog. Deutschlands Kriegsplan war, Frankreich schnell auszuschalten, bevor es sich nach Osten wandte." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the Western Front barely move for most of four years?",
+    "options": ["Both sides had agreed to a truce","The armies had run out of soldiers","The weather made all roads impassable","Machine guns and artillery made defence far stronger than attack"],
+    "correct_answer": 3,
+    "explanation": "Within months a line of trenches stretched about 700 kilometres from the Belgian coast to the Swiss border. On the first day of the Somme, 1 July 1916, the British army suffered more than 57,000 casualties.",
+    "bron": "First World War event, ch. 4: the trenches.",
+    "vertalingen": {
+      "nl": { "question": "Waarom bewoog het westelijk front bijna vier jaar lang nauwelijks?", "options": ["Beide kanten hadden een bestand gesloten","De legers hadden geen soldaten meer","Door het weer waren alle wegen onbegaanbaar","Machinegeweren en artillerie maakten verdediging veel sterker dan aanval"], "explanation": "Binnen maanden liep een lijn van loopgraven zo'n 700 kilometer van de Belgische kust tot de Zwitserse grens. Op de eerste dag van de Somme, 1 juli 1916, leed het Britse leger meer dan 57.000 slachtoffers." },
+      "fr": { "question": "Pourquoi le front occidental bougea-t-il à peine pendant presque quatre ans ?", "options": ["Les deux camps avaient conclu une trêve","Les armées n'avaient plus de soldats","Le mauvais temps rendait toutes les routes impraticables","Les mitrailleuses et l'artillerie rendaient la défense bien plus forte que l'attaque"], "explanation": "En quelques mois, une ligne de tranchées s'étendit sur environ 700 kilomètres, de la côte belge à la frontière suisse. Le premier jour de la Somme, le 1er juillet 1916, l'armée britannique subit plus de 57 000 pertes." },
+      "de": { "question": "Warum bewegte sich die Westfront fast vier Jahre lang kaum?", "options": ["Beide Seiten hatten einen Waffenstillstand vereinbart","Den Armeen gingen die Soldaten aus","Das Wetter machte alle Straßen unpassierbar","Maschinengewehre und Artillerie machten die Verteidigung viel stärker als den Angriff"], "explanation": "Binnen Monaten zog sich eine Grabenlinie über etwa 700 Kilometer von der belgischen Küste bis zur Schweizer Grenze. Am ersten Tag der Somme, dem 1. Juli 1916, erlitt die britische Armee mehr als 57.000 Verluste." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "How did the Treaty of Versailles help set the stage for the next war?",
+    "options": ["It gave Germany all of Poland","It blamed Germany and made it pay huge reparations, leaving many Germans feeling humiliated and betrayed","It split Germany into four zones","It allowed Germany to keep its army"],
+    "correct_answer": 1,
+    "explanation": "Adolf Hitler, a former corporal, would build his rise to power on that anger. Twenty years after the \"war to end all wars\", Europe was at war again.",
+    "bron": "First World War event, ch. 5: the Treaty of Versailles, 28 June 1919.",
+    "vertalingen": {
+      "nl": { "question": "Hoe droeg het Verdrag van Versailles bij aan de aanloop naar de volgende oorlog?", "options": ["Het gaf Duitsland heel Polen","Het gaf Duitsland de schuld en liet het enorme herstelbetalingen doen, waardoor veel Duitsers zich vernederd en verraden voelden","Het verdeelde Duitsland in vier zones","Het stond Duitsland toe zijn leger te houden"], "explanation": "Adolf Hitler, een voormalige korporaal, zou zijn machtsgreep op die woede bouwen. Twintig jaar na de \"oorlog om alle oorlogen te beëindigen\" was Europa weer in oorlog." },
+      "fr": { "question": "Comment le traité de Versailles contribua-t-il à préparer la guerre suivante ?", "options": ["Il donna toute la Pologne à l'Allemagne","Il rendit l'Allemagne responsable et lui imposa d'énormes réparations, laissant beaucoup d'Allemands humiliés et trahis","Il divisa l'Allemagne en quatre zones","Il permit à l'Allemagne de garder son armée"], "explanation": "Adolf Hitler, ancien caporal, bâtit son ascension sur cette colère. Vingt ans après la « der des ders », l'Europe était de nouveau en guerre." },
+      "de": { "question": "Wie trug der Vertrag von Versailles zum Weg in den nächsten Krieg bei?", "options": ["Er gab Deutschland ganz Polen","Er gab Deutschland die Schuld und ließ es riesige Reparationen zahlen, sodass sich viele Deutsche gedemütigt und verraten fühlten","Er teilte Deutschland in vier Zonen","Er erlaubte Deutschland, sein Heer zu behalten"], "explanation": "Adolf Hitler, ein ehemaliger Gefreiter, baute seinen Aufstieg auf dieser Wut auf. Zwanzig Jahre nach dem „Krieg, der alle Kriege beenden sollte\", war Europa wieder im Krieg." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Tsar Nicholas II have to give up the throne in March 1917?",
+    "options": ["The Duma voted him out by a large majority","Whole regiments refused to fire on the crowds and joined the people, and his generals told him he had lost the army","The Bolsheviks stormed his palace","He was captured by the Germans"],
+    "correct_answer": 1,
+    "explanation": "Petrograd was running out of food and fuel, and on International Women's Day thousands of women textile workers marched for bread. On 15 March 1917 he abdicated.",
+    "bron": "Russian Revolution event, ch. 2: the February Revolution, 1917.",
+    "vertalingen": {
+      "nl": { "question": "Waarom moest tsaar Nicolaas II in maart 1917 de troon opgeven?", "options": ["De Doema zette hem met grote meerderheid af","Hele regimenten weigerden op de menigte te schieten en sloten zich bij het volk aan, en zijn generaals zeiden hem dat hij het leger kwijt was","De bolsjewieken bestormden zijn paleis","Hij werd door de Duitsers gevangengenomen"], "explanation": "Petrograd raakte zonder eten en brandstof, en op Internationale Vrouwendag liepen duizenden vrouwelijke textielarbeiders mee voor brood. Op 15 maart 1917 deed hij afstand van de troon." },
+      "fr": { "question": "Pourquoi le tsar Nicolas II dut-il abdiquer en mars 1917 ?", "options": ["La Douma le destitua à une large majorité","Des régiments entiers refusèrent de tirer sur la foule et rejoignirent le peuple, et ses généraux lui dirent qu'il avait perdu l'armée","Les bolcheviks prirent d'assaut son palais","Il fut capturé par les Allemands"], "explanation": "Petrograd manquait de nourriture et de combustible, et le jour de la Journée internationale des femmes, des milliers d'ouvrières du textile marchèrent pour du pain. Le 15 mars 1917, il abdiqua." },
+      "de": { "question": "Warum musste Zar Nikolaus II. im März 1917 den Thron aufgeben?", "options": ["Die Duma setzte ihn mit großer Mehrheit ab","Ganze Regimenter weigerten sich, auf die Menge zu schießen, und schlossen sich dem Volk an, und seine Generäle sagten ihm, er habe die Armee verloren","Die Bolschewiki stürmten seinen Palast","Er wurde von den Deutschen gefangen genommen"], "explanation": "Petrograd ging das Essen und der Brennstoff aus, und am Internationalen Frauentag marschierten Tausende Textilarbeiterinnen für Brot. Am 15. März 1917 dankte er ab." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Lenin have the Constituent Assembly closed after a single day in January 1918?",
+    "options": ["The Assembly voted to end the war","The Assembly tried to arrest Lenin","There was no room to meet in the palace","The Bolsheviks had won only about a quarter of the votes"],
+    "correct_answer": 3,
+    "explanation": "The Bolsheviks had held the promised elections. From then on Russia would be ruled by one party, and by 1921 the Reds had won the civil war against the Whites.",
+    "bron": "Russian Revolution event, ch. 4: the Constituent Assembly, January 1918.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet Lenin de Grondwetgevende Vergadering in januari 1918 na één dag sluiten?", "options": ["De Vergadering stemde voor het beëindigen van de oorlog","De Vergadering probeerde Lenin te arresteren","Er was geen plaats om in het paleis te vergaderen","De bolsjewieken hadden maar ongeveer een kwart van de stemmen gehaald"], "explanation": "De bolsjewieken hadden de beloofde verkiezingen gehouden. Vanaf toen werd Rusland door één partij bestuurd, en in 1921 hadden de Rooden de burgeroorlog tegen de Witten gewonnen." },
+      "fr": { "question": "Pourquoi Lénine fit-il fermer l'Assemblée constituante après une seule journée en janvier 1918 ?", "options": ["L'Assemblée avait voté la fin de la guerre","L'Assemblée avait tenté d'arrêter Lénine","Il n'y avait pas de place pour siéger dans le palais","Les bolcheviks n'avaient obtenu qu'environ un quart des voix"], "explanation": "Les bolcheviks avaient tenu les élections promises. Dès lors, la Russie fut dirigée par un seul parti, et en 1921 les Rouges avaient gagné la guerre civile contre les Blancs." },
+      "de": { "question": "Warum ließ Lenin die Konstituierende Versammlung im Januar 1918 nach nur einem Tag schließen?", "options": ["Die Versammlung stimmte für das Kriegsende","Die Versammlung versuchte, Lenin zu verhaften","Im Palast gab es keinen Platz zum Tagen","Die Bolschewiki hatten nur etwa ein Viertel der Stimmen gewonnen"], "explanation": "Die Bolschewiki hatten die versprochenen Wahlen abgehalten. Von da an wurde Russland von einer Partei regiert, und 1921 hatten die Roten den Bürgerkrieg gegen die Weißen gewonnen." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Khrushchev secretly put Soviet missiles in Cuba in 1962?",
+    "options": ["To protect Castro and shift the nuclear balance, since the US had missiles in Italy and Turkey","To attack Florida at once","Because Castro had paid for them","To test them on a friendly island"],
+    "correct_answer": 0,
+    "explanation": "The Soviets shipped in missiles, warheads and more than forty thousand troops under the code name Operation Anadyr, saying publicly that they were only sending defensive weapons.",
+    "bron": "Cuban Missile Crisis event, ch. 1: Operation Anadyr.",
+    "vertalingen": {
+      "nl": { "question": "Waarom plaatste Chroesjtsjov in 1962 in het geheim Sovjetraketten op Cuba?", "options": ["Om Castro te beschermen en de nucleaire balans te verschuiven, omdat de VS raketten in Italië en Turkije had","Om Florida meteen aan te vallen","Omdat Castro ervoor had betaald","Om ze op een bevriend eiland te testen"], "explanation": "De Sovjets voerden onder de codenaam Operatie Anadyr raketten, kernkoppen en meer dan veertigduizend troepen aan, en zeiden openlijk dat ze alleen defensieve wapens stuurden." },
+      "fr": { "question": "Pourquoi Khrouchtchev installa-t-il secrètement des missiles soviétiques à Cuba en 1962 ?", "options": ["Pour protéger Castro et déplacer l'équilibre nucléaire, puisque les États-Unis avaient des missiles en Italie et en Turquie","Pour attaquer aussitôt la Floride","Parce que Castro les avait payés","Pour les tester sur une île amie"], "explanation": "Les Soviétiques acheminèrent missiles, ogives et plus de quarante mille hommes sous le nom de code opération Anadyr, en déclarant publiquement n'envoyer que des armes défensives." },
+      "de": { "question": "Warum stationierte Chruschtschow 1962 heimlich sowjetische Raketen auf Kuba?", "options": ["Um Castro zu schützen und das nukleare Gleichgewicht zu verschieben, da die USA Raketen in Italien und der Türkei hatten","Um Florida sofort anzugreifen","Weil Castro sie bezahlt hatte","Um sie auf einer befreundeten Insel zu testen"], "explanation": "Die Sowjets brachten unter dem Decknamen Operation Anadyr Raketen, Sprengköpfe und mehr als vierzigtausend Soldaten hin und erklärten öffentlich, nur Verteidigungswaffen zu schicken." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Kennedy choose a naval \"quarantine\" instead of an air strike and invasion?",
+    "options": ["The generals had refused to fight","The US had no planes able to reach Cuba","He feared an attack could bring the Soviets to attack Berlin or use nuclear weapons","Congress had banned air strikes"],
+    "correct_answer": 2,
+    "explanation": "He called it a quarantine because a blockade is an act of war under international law. On 22 October he told the American people on television and demanded that the missiles be removed.",
+    "bron": "Cuban Missile Crisis event, ch. 2: the quarantine, October 1962.",
+    "vertalingen": {
+      "nl": { "question": "Waarom koos Kennedy voor een zeeblokkade, een \"quarantaine\", in plaats van een luchtaanval en invasie?", "options": ["De generaals hadden geweigerd te vechten","De VS had geen vliegtuigen die Cuba konden bereiken","Hij vreesde dat een aanval de Sovjets kon brengen tot een aanval op Berlijn of het gebruik van kernwapens","Het Congres had luchtaanvallen verboden"], "explanation": "Hij noemde het een quarantaine omdat een blokkade volgens het internationaal recht een oorlogsdaad is. Op 22 oktober sprak hij de Amerikanen via de televisie toe en eiste dat de raketten werden verwijderd." },
+      "fr": { "question": "Pourquoi Kennedy choisit-il une « quarantaine » navale plutôt qu'une frappe aérienne suivie d'une invasion ?", "options": ["Les généraux avaient refusé de se battre","Les États-Unis n'avaient aucun avion capable d'atteindre Cuba","Il craignait qu'une attaque pousse les Soviétiques à attaquer Berlin ou à employer l'arme nucléaire","Le Congrès avait interdit les frappes aériennes"], "explanation": "Il parla de quarantaine car un blocus est un acte de guerre en droit international. Le 22 octobre, il s'adressa aux Américains à la télévision et exigea le retrait des missiles." },
+      "de": { "question": "Warum wählte Kennedy eine Seeblockade, eine „Quarantäne\", statt eines Luftschlags mit Invasion?", "options": ["Die Generäle hatten sich geweigert zu kämpfen","Die USA hatten keine Flugzeuge mit Reichweite bis Kuba","Er fürchtete, ein Angriff könne die Sowjets zu einem Angriff auf Berlin oder zum Einsatz von Atomwaffen bringen","Der Kongress hatte Luftangriffe verboten"], "explanation": "Er nannte es Quarantäne, weil eine Blockade nach Völkerrecht ein Kriegsakt ist. Am 22. Oktober sprach er im Fernsehen zum amerikanischen Volk und forderte den Abzug der Raketen." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "What secret part of the deal helped end the Cuban Missile Crisis?",
+    "options": ["The Soviets were given the island of Cuba","The US paid the Soviet Union in gold","Castro agreed to resign","The United States promised its Jupiter missiles in Turkey would be removed within a few months"],
+    "correct_answer": 3,
+    "explanation": "Robert Kennedy told the Soviet ambassador Dobrynin that the US would not invade Cuba, and that the Turkish missiles would go, as long as nobody was ever told. They left in April 1963.",
+    "bron": "Cuban Missile Crisis event, ch. 3: the secret deal on the Jupiter missiles.",
+    "vertalingen": {
+      "nl": { "question": "Welk geheim onderdeel van de overeenkomst hielp de Cubacrisis te beëindigen?", "options": ["De Sovjets kregen het eiland Cuba","De VS betaalde de Sovjet-Unie in goud","Castro stemde in met aftreden","De Verenigde Staten beloofden dat hun Jupiter-raketten in Turkije binnen enkele maanden zouden worden verwijderd"], "explanation": "Robert Kennedy zei tegen de Sovjetambassadeur Dobrynin dat de VS Cuba niet zou binnenvallen en dat de Turkse raketten zouden verdwijnen, mits niemand het ooit te horen kreeg. Ze vertrokken in april 1963." },
+      "fr": { "question": "Quel volet secret de l'accord contribua à mettre fin à la crise des missiles de Cuba ?", "options": ["Les Soviétiques reçurent l'île de Cuba","Les États-Unis payèrent l'Union soviétique en or","Castro accepta de démissionner","Les États-Unis promirent de retirer leurs missiles Jupiter de Turquie dans les mois suivants"], "explanation": "Robert Kennedy dit à l'ambassadeur soviétique Dobrynine que les États-Unis n'envahiraient pas Cuba et que les missiles de Turquie partiraient, à condition que personne ne le sache jamais. Ils partirent en avril 1963." },
+      "de": { "question": "Welcher geheime Teil des Abkommens half, die Kubakrise zu beenden?", "options": ["Die Sowjets erhielten die Insel Kuba","Die USA bezahlten die Sowjetunion in Gold","Castro willigte in seinen Rücktritt ein","Die USA versprachen, ihre Jupiter-Raketen in der Türkei binnen weniger Monate abzuziehen"], "explanation": "Robert Kennedy sagte dem sowjetischen Botschafter Dobrynin, die USA würden Kuba nicht angreifen und die Raketen in der Türkei würden abgezogen, solange niemand je davon erfuhr. Sie verließen die Türkei im April 1963." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did many white business leaders in South Africa begin to say apartheid had to end in the 1980s?",
+    "options": ["The army had refused to obey orders","Sanctions and boycotts hurt the economy, and foreign banks refused to roll over loans","Mandela had taken over the banks","The Olympic Games had been cancelled"],
+    "correct_answer": 1,
+    "explanation": "In 1986 the US Congress passed sanctions over President Reagan's veto, and students and unions pressed universities and pension funds to sell shares. Some business leaders secretly talked with the exiled ANC.",
+    "bron": "End of Apartheid event, ch. 4: the world says no, sanctions in the 1980s.",
+    "vertalingen": {
+      "nl": { "question": "Waarom begonnen veel blanke Zuid-Afrikaanse zakenlieden in de jaren 1980 te zeggen dat apartheid moest eindigen?", "options": ["Het leger had bevelen geweigerd","Sancties en boycots schaadden de economie, en buitenlandse banken weigerden leningen te verlengen","Mandela had de banken overgenomen","De Olympische Spelen waren afgelast"], "explanation": "In 1986 nam het Amerikaanse Congres sancties aan ondanks het veto van president Reagan, en studenten en vakbonden zetten universiteiten en pensioenfondsen onder druk aandelen te verkopen. Sommige zakenlieden spraken in het geheim met het ANC in ballingschap." },
+      "fr": { "question": "Pourquoi de nombreux chefs d'entreprise blancs d'Afrique du Sud commencèrent-ils à dire dans les années 1980 que l'apartheid devait finir ?", "options": ["L'armée avait refusé d'obéir","Les sanctions et les boycotts nuisaient à l'économie, et les banques étrangères refusaient de reconduire les prêts","Mandela avait pris le contrôle des banques","Les Jeux olympiques avaient été annulés"], "explanation": "En 1986, le Congrès américain adopta des sanctions malgré le veto du président Reagan, et étudiants et syndicats poussèrent universités et fonds de pension à vendre leurs actions. Certains patrons discutèrent en secret avec l'ANC en exil." },
+      "de": { "question": "Warum sagten in den 1980er-Jahren viele weiße Wirtschaftsführer in Südafrika, die Apartheid müsse enden?", "options": ["Die Armee hatte Befehle verweigert","Sanktionen und Boykotte schadeten der Wirtschaft, und ausländische Banken verlängerten Kredite nicht","Mandela hatte die Banken übernommen","Die Olympischen Spiele waren abgesagt worden"], "explanation": "1986 verabschiedete der US-Kongress Sanktionen gegen das Veto von Präsident Reagan, und Studenten und Gewerkschaften drängten Universitäten und Pensionsfonds zum Aktienverkauf. Manche Unternehmer sprachen heimlich mit dem ANC im Exil." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the Bolsheviks still have weapons after General Kornilov's failed coup in September 1917?",
+    "options": ["The tsar had left them an arsenal","Germany had delivered rifles","Kerensky had armed the workers to defend Petrograd, and many of them were Bolsheviks","Kornilov had given them to the Bolsheviks"],
+    "correct_answer": 2,
+    "explanation": "The coup failed, and the Bolsheviks kept their weapons. By autumn they controlled the soviets of Petrograd and Moscow, and on 6-7 November Red Guards took over the city's bridges, stations and bank.",
+    "bron": "Russian Revolution event, ch. 3: the Kornilov affair, September 1917.",
+    "vertalingen": {
+      "nl": { "question": "Waarom hadden de bolsjewieken na de mislukte staatsgreep van generaal Kornilov in september 1917 nog wapens?", "options": ["De tsaar had hun een arsenaal nagelaten","Duitsland had geweren geleverd","Kerenski had de arbeiders bewapend om Petrograd te verdedigen, en velen van hen waren bolsjewieken","Kornilov had ze aan de bolsjewieken gegeven"], "explanation": "De staatsgreep mislukte en de bolsjewieken hielden hun wapens. In de herfst beheersten ze de sovjets van Petrograd en Moskou, en op 6-7 november namen Rode Garden de bruggen, stations en bank van de stad in." },
+      "fr": { "question": "Pourquoi les bolcheviks avaient-ils encore des armes après le putsch manqué du général Kornilov en septembre 1917 ?", "options": ["Le tsar leur avait laissé un arsenal","L'Allemagne avait livré des fusils","Kerenski avait armé les ouvriers pour défendre Petrograd, et beaucoup étaient bolcheviks","Kornilov les leur avait donnés"], "explanation": "Le putsch échoua et les bolcheviks gardèrent leurs armes. À l'automne, ils contrôlaient les soviets de Petrograd et de Moscou, et les 6-7 novembre, des gardes rouges prirent les ponts, les gares et la banque de la ville." },
+      "de": { "question": "Warum hatten die Bolschewiki nach General Kornilows gescheitertem Putsch im September 1917 noch Waffen?", "options": ["Der Zar hatte ihnen ein Arsenal hinterlassen","Deutschland hatte Gewehre geliefert","Kerenski hatte die Arbeiter zur Verteidigung Petrograds bewaffnet, und viele von ihnen waren Bolschewiki","Kornilow hatte sie den Bolschewiki gegeben"], "explanation": "Der Putsch scheiterte, und die Bolschewiki behielten ihre Waffen. Im Herbst beherrschten sie die Sowjets von Petrograd und Moskau, und am 6./7. November besetzten Rotgardisten Brücken, Bahnhöfe und Bank der Stadt." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why was the pass law the most hated rule of apartheid?",
+    "options": ["Every Black person aged 16 and over had to carry a pass and show it to the police at any time, or risk arrest","It forbade Black people to own any money","It forced everyone to learn Afrikaans","It banned all trade unions"],
+    "correct_answer": 0,
+    "explanation": "Without a pass, or without permission to be in a white area, people could be arrested, fined or sent to the countryside. Hundreds of thousands were arrested every year for pass offences.",
+    "bron": "End of Apartheid event, ch. 1: the pass laws.",
+    "vertalingen": {
+      "nl": { "question": "Waarom was de passenwet de meest gehate regel van de apartheid?", "options": ["Elke zwarte persoon vanaf 16 jaar moest een pas bij zich dragen en die op elk moment aan de politie tonen, op straffe van arrestatie","Ze verbood zwarte mensen enig geld te bezitten","Ze dwong iedereen Afrikaans te leren","Ze verbood alle vakbonden"], "explanation": "Zonder pas, of zonder toestemming in een blank gebied te zijn, konden mensen worden gearresteerd, beboet of naar het platteland gestuurd. Elk jaar werden honderdduizenden mensen gearresteerd voor overtredingen van de passenwet." },
+      "fr": { "question": "Pourquoi la loi sur les laissez-passer était-elle la règle la plus détestée de l'apartheid ?", "options": ["Chaque Noir de 16 ans et plus devait porter un laissez-passer et le montrer à la police à tout moment, sous peine d'arrestation","Elle interdisait aux Noirs de posséder de l'argent","Elle obligeait chacun à apprendre l'afrikaans","Elle interdisait tous les syndicats"], "explanation": "Sans laissez-passer ou sans autorisation d'être dans une zone blanche, on pouvait être arrêté, mis à l'amende ou renvoyé à la campagne. Des centaines de milliers de personnes étaient arrêtées chaque année pour infractions aux lois sur les laissez-passer." },
+      "de": { "question": "Warum war das Passgesetz die meistgehasste Regel der Apartheid?", "options": ["Jeder Schwarze ab 16 Jahren musste einen Pass bei sich tragen und ihn jederzeit der Polizei zeigen, sonst drohte die Festnahme","Es verbot Schwarzen, Geld zu besitzen","Es zwang alle, Afrikaans zu lernen","Es verbot alle Gewerkschaften"], "explanation": "Ohne Pass oder ohne Erlaubnis, sich in einem weißen Gebiet aufzuhalten, konnte man verhaftet, bestraft oder aufs Land geschickt werden. Jedes Jahr wurden Hunderttausende wegen Passvergehen verhaftet." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "What changed in South Africa after de Klerk's speech to parliament on 2 February 1990?",
+    "options": ["The ANC and other banned groups became legal, political prisoners were freed, and Mandela walked out of prison on 11 February","Apartheid was ended in a single day","Mandela became president at once","The ANC was banned for good"],
+    "correct_answer": 0,
+    "explanation": "The next four years were dangerous, with violence and the 1993 murder of ANC leader Chris Hani. On 27 April 1994 South Africans of all races voted in the same election for the first time.",
+    "bron": "End of Apartheid event, ch. 5: de Klerk's speech of 2 February 1990.",
+    "vertalingen": {
+      "nl": { "question": "Wat veranderde er in Zuid-Afrika na de toespraak van De Klerk in het parlement op 2 februari 1990?", "options": ["Het ANC en andere verboden groepen werden legaal, politieke gevangenen kwamen vrij, en Mandela liep op 11 februari de gevangenis uit","Apartheid werd op één dag afgeschaft","Mandela werd meteen president","Het ANC werd voorgoed verboden"], "explanation": "De volgende vier jaar waren gevaarlijk, met geweld en in 1993 de moord op ANC-leider Chris Hani. Op 27 april 1994 stemden Zuid-Afrikanen van alle rassen voor het eerst in dezelfde verkiezing." },
+      "fr": { "question": "Qu'est-ce qui changea en Afrique du Sud après le discours de de Klerk au Parlement le 2 février 1990 ?", "options": ["L'ANC et d'autres groupes interdits redevinrent légaux, les prisonniers politiques furent libérés et Mandela sortit de prison le 11 février","L'apartheid fut aboli en un seul jour","Mandela devint aussitôt président","L'ANC fut interdit à jamais"], "explanation": "Les quatre années suivantes furent dangereuses, avec des violences et l'assassinat en 1993 du dirigeant de l'ANC Chris Hani. Le 27 avril 1994, les Sud-Africains de toutes les origines votèrent pour la première fois à la même élection." },
+      "de": { "question": "Was änderte sich in Südafrika nach de Klerks Rede im Parlament am 2. Februar 1990?", "options": ["Der ANC und andere verbotene Gruppen wurden legal, politische Gefangene kamen frei, und Mandela verließ am 11. Februar das Gefängnis","Die Apartheid wurde an einem Tag beendet","Mandela wurde sofort Präsident","Der ANC wurde für immer verboten"], "explanation": "Die nächsten vier Jahre waren gefährlich, mit Gewalt und 1993 dem Mord an ANC-Führer Chris Hani. Am 27. April 1994 wählten Südafrikaner aller Hautfarben erstmals in derselben Wahl." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the night shift end up running the Chernobyl safety test?",
+    "options": ["The day shift had refused to do it","The test had been scheduled for midnight from the start","The test was delayed by about ten hours because the grid in Kyiv still needed the electricity","The reactor had been shut down all day"],
+    "correct_answer": 2,
+    "explanation": "During the preparations the power fell too low, and the operators pulled out almost all the control rods, breaking several safety rules under pressure to finish the test.",
+    "bron": "Chernobyl event, ch. 1: why the safety test fell to the night shift.",
+    "vertalingen": {
+      "nl": { "question": "Waarom kwam de veiligheidstest in Tsjernobyl terecht bij de nachtploeg?", "options": ["De dagploeg had geweigerd hem uit te voeren","De test was vanaf het begin voor middernacht gepland","De test werd ongeveer tien uur uitgesteld omdat het net in Kiev de stroom nog nodig had","De reactor had de hele dag stilgelegen"], "explanation": "Tijdens de voorbereiding zakte het vermogen te ver, en de operators trokken bijna alle regelstaven eruit, waarbij ze onder druk om de test af te maken meerdere veiligheidsregels braken." },
+      "fr": { "question": "Pourquoi l'équipe de nuit se retrouva-t-elle chargée de l'essai de sécurité de Tchernobyl ?", "options": ["L'équipe de jour avait refusé de le faire","L'essai était prévu à minuit dès le départ","L'essai fut retardé d'une dizaine d'heures parce que le réseau de Kiev avait encore besoin d'électricité","Le réacteur était arrêté toute la journée"], "explanation": "Pendant les préparatifs, la puissance tomba trop bas, et les opérateurs retirèrent presque toutes les barres de contrôle, enfreignant plusieurs règles de sécurité sous la pression de finir l'essai." },
+      "de": { "question": "Warum landete der Sicherheitstest in Tschernobyl bei der Nachtschicht?", "options": ["Die Tagschicht hatte sich geweigert","Der Test war von Anfang an für Mitternacht angesetzt","Der Test verzögerte sich um etwa zehn Stunden, weil das Netz in Kiew den Strom noch brauchte","Der Reaktor war den ganzen Tag abgeschaltet"], "explanation": "Bei den Vorbereitungen sank die Leistung zu tief, und die Bediener zogen fast alle Steuerstäbe heraus und verletzten unter dem Druck, den Test zu beenden, mehrere Sicherheitsregeln." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why were the first firefighters at Chernobyl so badly exposed to radiation?",
+    "options": ["They refused to wear protective clothing","Nobody told them about the radiation, and they wore ordinary uniforms","The fire was too far from the plant to see","They arrived a week late"],
+    "correct_answer": 1,
+    "explanation": "They climbed onto the roofs and fought the fires for hours to stop the flames spreading to reactor 3. Twenty-eight plant staff and firefighters died of acute radiation sickness in the months that followed.",
+    "bron": "Chernobyl event, ch. 2: the firefighters.",
+    "vertalingen": {
+      "nl": { "question": "Waarom werden de eerste brandweerlieden bij Tsjernobyl zo zwaar aan straling blootgesteld?", "options": ["Ze weigerden beschermende kleding te dragen","Niemand vertelde hun iets over de straling, en ze droegen gewone uniformen","Het vuur was te ver van de centrale om te zien","Ze kwamen een week te laat"], "explanation": "Ze klommen op de daken en bestreden urenlang de branden om te voorkomen dat de vlammen zich naar reactor 3 verspreidden. Achtentwintig medewerkers en brandweerlieden stierven in de maanden daarna aan acute stralingsziekte." },
+      "fr": { "question": "Pourquoi les premiers pompiers de Tchernobyl furent-ils si fortement exposés aux radiations ?", "options": ["Ils refusèrent de porter des vêtements de protection","Personne ne les avait prévenus des radiations, et ils portaient des uniformes ordinaires","L'incendie était trop loin de la centrale pour être vu","Ils arrivèrent une semaine en retard"], "explanation": "Ils grimpèrent sur les toits et combattirent le feu pendant des heures pour l'empêcher de gagner le réacteur 3. Vingt-huit employés et pompiers moururent du syndrome d'irradiation aiguë dans les mois suivants." },
+      "de": { "question": "Warum waren die ersten Feuerwehrleute in Tschernobyl der Strahlung so stark ausgesetzt?", "options": ["Sie weigerten sich, Schutzkleidung zu tragen","Niemand hatte ihnen von der Strahlung erzählt, und sie trugen gewöhnliche Uniformen","Das Feuer war zu weit vom Werk entfernt, um gesehen zu werden","Sie kamen eine Woche zu spät"], "explanation": "Sie kletterten auf die Dächer und bekämpften die Brände stundenlang, damit die Flammen nicht auf Reaktor 3 übergriffen. Achtundzwanzig Beschäftigte und Feuerwehrleute starben in den folgenden Monaten an akuter Strahlenkrankheit." }
+    }
+  }
+]

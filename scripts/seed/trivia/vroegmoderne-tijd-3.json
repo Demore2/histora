@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Luther's Ninety-Five Theses spread across Germany within weeks?",
+    "options": ["The emperor ordered them to be read in every church","Luther sent a messenger to every town","Someone translated them into German and printers copied them","They were carved on the doors of all German cathedrals"],
+    "correct_answer": 2,
+    "explanation": "The printing press, then about sixty years old, turned a Latin university debate into a movement. Luther's shorter pamphlets in everyday language sold in huge numbers.",
+    "bron": "Reformation event, ch. 2: the Ninety-Five Theses and the printing press.",
+    "vertalingen": {
+      "nl": { "question": "Waarom verspreidden Luthers vijfennegentig stellingen zich binnen weken door Duitsland?", "options": ["De keizer beval ze in elke kerk voor te lezen","Luther stuurde een bode naar elke stad","Iemand vertaalde ze in het Duits en drukkers kopieerden ze","Ze werden in de deuren van alle Duitse kathedralen gebeiteld"], "explanation": "De drukpers, toen zo'n zestig jaar oud, maakte van een Latijns universiteitsdebat een beweging. Luthers kortere pamfletten in alledaagse taal werden in grote aantallen verkocht." },
+      "fr": { "question": "Pourquoi les quatre-vingt-quinze thèses de Luther se répandirent-elles en quelques semaines dans toute l'Allemagne ?", "options": ["L'empereur ordonna de les lire dans chaque église","Luther envoya un messager dans chaque ville","Quelqu'un les traduisit en allemand et des imprimeurs les copièrent","Elles furent gravées sur les portes de toutes les cathédrales allemandes"], "explanation": "L'imprimerie, vieille d'environ soixante ans, transforma un débat universitaire en latin en un mouvement. Les pamphlets plus courts de Luther, en langue courante, se vendirent en masse." },
+      "de": { "question": "Warum verbreiteten sich Luthers 95 Thesen binnen Wochen in ganz Deutschland?", "options": ["Der Kaiser befahl, sie in jeder Kirche zu verlesen","Luther schickte einen Boten in jede Stadt","Jemand übersetzte sie ins Deutsche, und Drucker vervielfältigten sie","Sie wurden in die Türen aller deutschen Kathedralen gemeißelt"], "explanation": "Der Buchdruck, damals etwa sechzig Jahre alt, machte aus einer lateinischen Universitätsdebatte eine Bewegung. Luthers kürzere Flugschriften in Alltagssprache verkauften sich massenhaft." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the sale of indulgences make Luther feel he had to speak out?",
+    "options": ["He had concluded that people are saved by faith in God's mercy, not by buying forgiveness","He thought the Church should keep all the money in Rome","He wanted to become pope himself","He had never heard of purgatory"],
+    "correct_answer": 0,
+    "explanation": "Pope Leo X had announced an indulgence in 1515 to help pay for St Peter's Basilica. Church teachers said it needed true regret, but many ordinary people understood it as a purchase of forgiveness.",
+    "bron": "Reformation event, ch. 1-2: indulgences and justification by faith.",
+    "vertalingen": {
+      "nl": { "question": "Waarom vond Luther dat hij zijn stem moest verheffen tegen de verkoop van aflaten?", "options": ["Hij was tot de slotsom gekomen dat mensen gered worden door geloof in Gods genade, niet door vergeving te kopen","Hij vond dat de Kerk al het geld in Rome moest houden","Hij wilde zelf paus worden","Hij had nooit van het vagevuur gehoord"], "explanation": "Paus Leo X had in 1515 een aflaat uitgeschreven om de Sint-Pietersbasiliek te helpen betalen. Kerkleraren zeiden dat echte spijt nodig was, maar veel gewone mensen zagen het als het kopen van vergeving." },
+      "fr": { "question": "Pourquoi la vente des indulgences poussa-t-elle Luther à parler ?", "options": ["Il en était venu à penser qu'on est sauvé par la foi en la miséricorde de Dieu, et non en achetant le pardon","Il pensait que l'Église devait garder tout l'argent à Rome","Il voulait devenir pape lui-même","Il n'avait jamais entendu parler du purgatoire"], "explanation": "En 1515, le pape Léon X avait annoncé une indulgence pour aider à payer la basilique Saint-Pierre. Les théologiens disaient qu'un vrai repentir était nécessaire, mais beaucoup de gens ordinaires y voyaient un achat du pardon." },
+      "de": { "question": "Warum fühlte sich Luther durch den Ablasshandel gezwungen, das Wort zu ergreifen?", "options": ["Er war zu dem Schluss gekommen, dass man durch den Glauben an Gottes Gnade gerettet wird und nicht durch gekaufte Vergebung","Er meinte, die Kirche solle alles Geld in Rom behalten","Er wollte selbst Papst werden","Er hatte nie vom Fegefeuer gehört"], "explanation": "Papst Leo X. hatte 1515 einen Ablass ausgerufen, um den Petersdom mitzufinanzieren. Kirchenlehrer sagten, es brauche echte Reue, doch viele einfache Menschen verstanden ihn als Kauf der Vergebung." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did many German princes and city councils support the Reformation?",
+    "options": ["Because the pope had paid them to","Because Luther was their relative","Because they wanted to abolish all taxes","Partly out of belief, partly because it gave them control over church property and courts"],
+    "correct_answer": 3,
+    "explanation": "In 1529 several of them \"protested\" against an order to stop the changes, which is where the name Protestants comes from.",
+    "bron": "Reformation event, ch. 4: Many Reformations, Peace of Augsburg.",
+    "vertalingen": {
+      "nl": { "question": "Waarom steunden veel Duitse vorsten en stadsbesturen de Reformatie?", "options": ["Omdat de paus hen daarvoor had betaald","Omdat Luther hun familie was","Omdat ze alle belastingen wilden afschaffen","Deels uit overtuiging, deels omdat het hun controle gaf over kerkelijk bezit en kerkelijke rechtbanken"], "explanation": "In 1529 \"protesteerden\" verscheidene van hen tegen een bevel om de veranderingen te stoppen, en daar komt de naam protestanten vandaan." },
+      "fr": { "question": "Pourquoi de nombreux princes et conseils municipaux allemands soutinrent-ils la Réforme ?", "options": ["Parce que le pape les avait payés pour cela","Parce que Luther était de leur famille","Parce qu'ils voulaient abolir tous les impôts","En partie par conviction, en partie parce qu'elle leur donnait le contrôle des biens et des tribunaux de l'Église"], "explanation": "En 1529, plusieurs d'entre eux « protestèrent » contre l'ordre d'arrêter les changements, d'où le nom de protestants." },
+      "de": { "question": "Warum unterstützten viele deutsche Fürsten und Stadträte die Reformation?", "options": ["Weil der Papst sie dafür bezahlt hatte","Weil Luther mit ihnen verwandt war","Weil sie alle Steuern abschaffen wollten","Teils aus Glauben, teils weil sie ihnen die Kontrolle über Kirchengut und Kirchengerichte gab"], "explanation": "1529 „protestierten\" mehrere von ihnen gegen den Befehl, die Neuerungen zu stoppen, daher der Name Protestanten." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why was Luther \"kidnapped\" and hidden in Wartburg Castle after the Diet of Worms?",
+    "options": ["He had been sentenced to prison by the pope","The emperor had declared him an outlaw, and his protector Frederick the Wise wanted to keep him safe","He wanted to hide from his own students","He needed a quiet place to preach to the peasants"],
+    "correct_answer": 1,
+    "explanation": "Hidden as \"Junker Jörg\", Luther spent about ten months at the Wartburg and translated the New Testament into German in just a few weeks. It came out in September 1522.",
+    "bron": "Reformation event, ch. 3: Worms 1521, Wartburg.",
+    "vertalingen": {
+      "nl": { "question": "Waarom werd Luther na de Rijksdag van Worms \"ontvoerd\" en op de Wartburg verborgen?", "options": ["De paus had hem tot gevangenisstraf veroordeeld","De keizer had hem vogelvrij verklaard en zijn beschermer Frederik de Wijze wilde hem veilig houden","Hij wilde zich voor zijn eigen studenten verbergen","Hij had een rustige plek nodig om voor de boeren te prediken"], "explanation": "Verborgen als \"Junker Jörg\" bleef Luther zo'n tien maanden op de Wartburg en vertaalde hij in slechts enkele weken het Nieuwe Testament in het Duits. Het verscheen in september 1522." },
+      "fr": { "question": "Pourquoi Luther fut-il « enlevé » et caché à la Wartbourg après la diète de Worms ?", "options": ["Le pape l'avait condamné à la prison","L'empereur l'avait mis au ban de l'empire, et son protecteur Frédéric le Sage voulait le mettre en sécurité","Il voulait se cacher de ses propres étudiants","Il avait besoin d'un endroit calme pour prêcher aux paysans"], "explanation": "Déguisé en « Junker Jörg », Luther passa une dizaine de mois à la Wartbourg et y traduisit le Nouveau Testament en allemand en quelques semaines seulement. Il parut en septembre 1522." },
+      "de": { "question": "Warum wurde Luther nach dem Reichstag zu Worms „entführt\" und auf der Wartburg versteckt?", "options": ["Der Papst hatte ihn zu Gefängnis verurteilt","Der Kaiser hatte ihn für vogelfrei erklärt, und sein Beschützer Friedrich der Weise wollte ihn in Sicherheit bringen","Er wollte sich vor seinen eigenen Studenten verstecken","Er brauchte einen ruhigen Ort, um den Bauern zu predigen"], "explanation": "Als „Junker Jörg\" verkleidet blieb Luther etwa zehn Monate auf der Wartburg und übersetzte in nur wenigen Wochen das Neue Testament ins Deutsche. Es erschien im September 1522." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why was the Spanish plan to invade England flawed even before the fleet sailed?",
+    "options": ["The Armada had no cannon on board","It depended on meeting Parma's army at sea, but Parma had no safe ships and there was no deep-water port in Flanders","Nobody in Spain knew where England was","The Armada was too small to carry a single soldier"],
+    "correct_answer": 1,
+    "explanation": "Dutch ships blocked Parma's coast, and the Spanish also lacked the right ammunition. Their ships were heavy and built to carry troops, not to fight at a distance.",
+    "bron": "Spanish Armada event, ch. 2: the Enterprise of England and its weaknesses.",
+    "vertalingen": {
+      "nl": { "question": "Waarom had het Spaanse plan om Engeland binnen te vallen al een fout voordat de vloot uitvoer?", "options": ["De Armada had geen kanonnen aan boord","Het hing af van een ontmoeting met het leger van Parma op zee, maar Parma had geen veilige schepen en Vlaanderen had geen diepwaterhaven","Niemand in Spanje wist waar Engeland lag","De Armada was te klein om ook maar één soldaat te vervoeren"], "explanation": "Nederlandse schepen blokkeerden Parma's kust, en de Spanjaarden misten ook de juiste munitie. Hun schepen waren zwaar en gebouwd om troepen te vervoeren, niet om op afstand te vechten." },
+      "fr": { "question": "Pourquoi le plan espagnol d'invasion de l'Angleterre était-il défaillant avant même le départ de la flotte ?", "options": ["L'Armada n'avait aucun canon à bord","Il dépendait d'une jonction en mer avec l'armée de Parme, mais Parme n'avait pas de navires sûrs et la Flandre n'avait pas de port en eau profonde","Personne en Espagne ne savait où se trouvait l'Angleterre","L'Armada était trop petite pour transporter un seul soldat"], "explanation": "Des navires hollandais bloquaient la côte de Parme, et les Espagnols manquaient aussi des bonnes munitions. Leurs navires étaient lourds et conçus pour transporter des troupes, non pour combattre à distance." },
+      "de": { "question": "Warum war der spanische Invasionsplan gegen England schon vor dem Auslaufen der Flotte fehlerhaft?", "options": ["Die Armada hatte keine Kanonen an Bord","Er hing von einem Treffen mit Parmas Heer auf See ab, doch Parma hatte keine sicheren Schiffe und Flandern keinen Tiefwasserhafen","Niemand in Spanien wusste, wo England lag","Die Armada war zu klein, um auch nur einen Soldaten zu tragen"], "explanation": "Niederländische Schiffe sperrten Parmas Küste, und den Spaniern fehlte auch die richtige Munition. Ihre Schiffe waren schwer und gebaut, um Truppen zu tragen, nicht um aus der Ferne zu kämpfen." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Spanish settlers bring Africans across the Atlantic to the Caribbean?",
+    "options": ["Because Africans had asked to emigrate","Because the pope ordered it in 1492","Because there was no work for Europeans in the Caribbean","To replace the native people, whose numbers collapsed through disease and brutal labour"],
+    "correct_answer": 3,
+    "explanation": "From about 1501 Africans were brought by way of Spain and Portugal, and from the 1520s straight from Africa. The great change came in Brazil, where the Portuguese built sugar mills from the 1530s.",
+    "bron": "Atlantic slave trade event, ch. 1: sugar and the Caribbean.",
+    "vertalingen": {
+      "nl": { "question": "Waarom brachten Spaanse kolonisten Afrikanen over de Atlantische Oceaan naar het Caribisch gebied?", "options": ["Omdat Afrikanen hadden gevraagd te mogen emigreren","Omdat de paus het in 1492 had bevolen","Omdat er in het Caribisch gebied geen werk was voor Europeanen","Om de oorspronkelijke bevolking te vervangen, wier aantal instortte door ziekte en brute arbeid"], "explanation": "Vanaf ongeveer 1501 werden Afrikanen via Spanje en Portugal gebracht, en vanaf de jaren 1520 rechtstreeks uit Afrika. De grote omslag kwam in Brazilië, waar de Portugezen vanaf de jaren 1530 suikermolens bouwden." },
+      "fr": { "question": "Pourquoi les colons espagnols firent-ils venir des Africains dans les Caraïbes, de l'autre côté de l'Atlantique ?", "options": ["Parce que des Africains avaient demandé à émigrer","Parce que le pape l'avait ordonné en 1492","Parce qu'il n'y avait pas de travail pour les Européens aux Caraïbes","Pour remplacer les peuples autochtones, dont le nombre s'effondra à cause des maladies et du travail brutal"], "explanation": "À partir d'environ 1501, des Africains furent amenés via l'Espagne et le Portugal, puis dès les années 1520 directement d'Afrique. Le grand tournant eut lieu au Brésil, où les Portugais construisirent des moulins à sucre dès les années 1530." },
+      "de": { "question": "Warum brachten spanische Siedler Afrikaner über den Atlantik in die Karibik?", "options": ["Weil Afrikaner um Auswanderung gebeten hatten","Weil der Papst es 1492 befohlen hatte","Weil es in der Karibik keine Arbeit für Europäer gab","Um die Ureinwohner zu ersetzen, deren Zahl durch Krankheiten und brutale Arbeit zusammenbrach"], "explanation": "Ab etwa 1501 wurden Afrikaner über Spanien und Portugal gebracht, ab den 1520er-Jahren direkt aus Afrika. Der große Wandel kam in Brasilien, wo die Portugiesen ab den 1530er-Jahren Zuckermühlen bauten." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did European traders mostly stay at forts on the African coast instead of going inland?",
+    "options": ["Diseases like malaria and yellow fever killed many of them, and African states decided where and how trade took place","The Sahara blocked their way","They were afraid of lions","The pope had forbidden them to travel inland"],
+    "correct_answer": 0,
+    "explanation": "Ships called at forts and trading posts such as Elmina, and the captives were brought to them from the interior. Many African rulers and merchants took part and grew rich, and the guns they bought fed more wars.",
+    "bron": "Atlantic slave trade event, ch. 2: Taken in Africa.",
+    "vertalingen": {
+      "nl": { "question": "Waarom bleven Europese handelaren meestal in forten aan de Afrikaanse kust in plaats van landinwaarts te trekken?", "options": ["Ziekten als malaria en gele koorts doodden velen van hen, en Afrikaanse staten bepaalden waar en hoe er gehandeld werd","De Sahara versperde hun weg","Ze waren bang voor leeuwen","De paus had hun verboden landinwaarts te reizen"], "explanation": "Schepen deden forten en handelsposten aan, zoals Elmina, en de gevangenen werden uit het binnenland naartoe gebracht. Veel Afrikaanse vorsten en kooplieden deden mee en werden rijk, en de geweren die ze kochten voedden meer oorlogen." },
+      "fr": { "question": "Pourquoi les marchands européens restaient-ils surtout dans des forts de la côte africaine au lieu de s'enfoncer dans les terres ?", "options": ["Des maladies comme le paludisme et la fièvre jaune en tuaient beaucoup, et les États africains décidaient où et comment le commerce avait lieu","Le Sahara leur barrait la route","Ils avaient peur des lions","Le pape leur avait interdit de voyager dans l'intérieur"], "explanation": "Les navires faisaient escale dans des forts et comptoirs comme Elmina, où les captifs étaient amenés de l'intérieur. De nombreux souverains et marchands africains y participèrent et s'enrichirent, et les fusils qu'ils achetaient nourrirent d'autres guerres." },
+      "de": { "question": "Warum blieben europäische Händler meist in Forts an der afrikanischen Küste, statt ins Landesinnere zu ziehen?", "options": ["Krankheiten wie Malaria und Gelbfieber töteten viele von ihnen, und afrikanische Staaten bestimmten, wo und wie gehandelt wurde","Die Sahara versperrte ihnen den Weg","Sie hatten Angst vor Löwen","Der Papst hatte ihnen Reisen ins Landesinnere verboten"], "explanation": "Die Schiffe liefen Forts und Handelsposten wie Elmina an, und die Gefangenen wurden aus dem Landesinneren dorthin gebracht. Viele afrikanische Herrscher und Händler beteiligten sich und wurden reich, und die gekauften Gewehre nährten weitere Kriege." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why could the Haitian revolutionaries defeat Napoleon's army sent in 1802?",
+    "options": ["The French army refused to fight","Britain sent a fleet to help France","Their generals, such as Dessalines, beat it, and it was also struck by yellow fever","The army never landed on the island"],
+    "correct_answer": 2,
+    "explanation": "On 1 January 1804 they declared independence under the old name Haiti. In 1825 France demanded a large payment in return for recognition, which burdened the country for generations.",
+    "bron": "Atlantic slave trade event, ch. 4: Haiti, 1791-1804.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden de Haïtiaanse revolutionairen het in 1802 gestuurde leger van Napoleon verslaan?", "options": ["Het Franse leger weigerde te vechten","Groot-Brittannië stuurde een vloot om Frankrijk te helpen","Hun generaals, zoals Dessalines, versloegen het, en het werd ook getroffen door gele koorts","Het leger landde nooit op het eiland"], "explanation": "Op 1 januari 1804 verklaarden ze zich onafhankelijk onder de oude naam Haïti. In 1825 eiste Frankrijk een grote betaling in ruil voor erkenning, wat het land generaties lang belastte." },
+      "fr": { "question": "Pourquoi les révolutionnaires haïtiens purent-ils vaincre l'armée envoyée par Napoléon en 1802 ?", "options": ["L'armée française refusa de se battre","La Grande-Bretagne envoya une flotte pour aider la France","Leurs généraux, comme Dessalines, la battirent, et elle fut aussi frappée par la fièvre jaune","L'armée ne débarqua jamais sur l'île"], "explanation": "Le 1er janvier 1804, ils déclarèrent l'indépendance sous l'ancien nom d'Haïti. En 1825, la France exigea un lourd paiement en échange de sa reconnaissance, ce qui pesa sur le pays pendant des générations." },
+      "de": { "question": "Warum konnten die haitianischen Revolutionäre das 1802 entsandte Heer Napoleons besiegen?", "options": ["Das französische Heer weigerte sich zu kämpfen","Großbritannien schickte eine Flotte, um Frankreich zu helfen","Ihre Generäle, etwa Dessalines, schlugen es, und es wurde zudem vom Gelbfieber getroffen","Das Heer landete nie auf der Insel"], "explanation": "Am 1. Januar 1804 erklärten sie die Unabhängigkeit unter dem alten Namen Haiti. 1825 forderte Frankreich eine hohe Zahlung für die Anerkennung, die das Land über Generationen belastete." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did smallpox hit the Aztec capital so hard in late 1520?",
+    "options": ["The Spaniards poisoned the lake water","The disease only affected the nobility","The Aztecs refused all medicine","The Aztecs had no immunity, and many people died or were too sick to fight"],
+    "correct_answer": 3,
+    "explanation": "Cuitláhuac, the new ruler, himself died of the disease. It was brought to Mexico by a member of the Spanish force, and it spread to Tlaxcala and other peoples too.",
+    "bron": "Fall of the Aztec Empire event, ch. 4: smallpox in Tenochtitlan, 1520.",
+    "vertalingen": {
+      "nl": { "question": "Waarom trof de pokken de Azteekse hoofdstad eind 1520 zo hard?", "options": ["De Spanjaarden vergiftigden het water van het meer","De ziekte trof alleen de adel","De Azteken weigerden alle medicijnen","De Azteken hadden geen immuniteit, en veel mensen stierven of waren te ziek om te vechten"], "explanation": "Cuitláhuac, de nieuwe heerser, stierf zelf aan de ziekte. Ze werd naar Mexico gebracht door een lid van de Spaanse troepenmacht en verspreidde zich ook naar Tlaxcala en andere volken." },
+      "fr": { "question": "Pourquoi la variole frappa-t-elle si durement la capitale aztèque fin 1520 ?", "options": ["Les Espagnols empoisonnèrent l'eau du lac","La maladie ne touchait que la noblesse","Les Aztèques refusaient tout remède","Les Aztèques n'avaient aucune immunité, et beaucoup moururent ou étaient trop malades pour combattre"], "explanation": "Cuitláhuac, le nouveau souverain, mourut lui-même de la maladie. Elle avait été apportée au Mexique par un membre de la troupe espagnole et se propagea aussi à Tlaxcala et chez d'autres peuples." },
+      "de": { "question": "Warum traf die Pocken die aztekische Hauptstadt Ende 1520 so hart?", "options": ["Die Spanier vergifteten das Wasser des Sees","Die Krankheit traf nur den Adel","Die Azteken lehnten jede Medizin ab","Die Azteken hatten keine Immunität, und viele starben oder waren zu krank zum Kämpfen"], "explanation": "Cuitláhuac, der neue Herrscher, starb selbst an der Krankheit. Sie wurde von einem Mitglied der spanischen Truppe nach Mexiko gebracht und breitete sich auch in Tlaxcala und bei anderen Völkern aus." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the Dutch merge their rival trading companies into the VOC in 1602?",
+    "options": ["The Spanish king ordered it","They competed with each other, pushing spice prices up in Asia and down at home","They had no ships left","They wanted to stop paying taxes"],
+    "correct_answer": 1,
+    "explanation": "Johan van Oldenbarnevelt persuaded them to merge. The States General gave the new company a 21-year monopoly on all trade east of the Cape of Good Hope.",
+    "bron": "Dutch East India Company event, ch. 1: the merger of 1602.",
+    "vertalingen": {
+      "nl": { "question": "Waarom voegden de Nederlanders hun concurrerende handelscompagnieën in 1602 samen tot de VOC?", "options": ["De Spaanse koning had het bevolen","Ze beconcurreerden elkaar, wat de kruidenprijzen in Azië opdreef en thuis omlaag dreef","Ze hadden geen schepen meer","Ze wilden geen belasting meer betalen"], "explanation": "Johan van Oldenbarnevelt haalde hen over te fuseren. De Staten-Generaal gaf de nieuwe compagnie een monopolie van 21 jaar op alle handel ten oosten van de Kaap de Goede Hoop." },
+      "fr": { "question": "Pourquoi les Néerlandais fusionnèrent-ils leurs compagnies rivales en la VOC en 1602 ?", "options": ["Le roi d'Espagne l'avait ordonné","Elles se faisaient concurrence, ce qui faisait monter le prix des épices en Asie et baisser leur prix au pays","Elles n'avaient plus de navires","Elles voulaient cesser de payer des impôts"], "explanation": "Johan van Oldenbarnevelt les persuada de fusionner. Les États généraux accordèrent à la nouvelle compagnie un monopole de 21 ans sur tout le commerce à l'est du cap de Bonne-Espérance." },
+      "de": { "question": "Warum fusionierten die Niederländer ihre rivalisierenden Handelsgesellschaften 1602 zur VOC?", "options": ["Der spanische König hatte es befohlen","Sie konkurrierten miteinander, was die Gewürzpreise in Asien hoch- und zu Hause herabtrieb","Sie hatten keine Schiffe mehr","Sie wollten keine Steuern mehr zahlen"], "explanation": "Johan van Oldenbarnevelt überredete sie zur Fusion. Die Generalstaaten gaben der neuen Gesellschaft ein 21-jähriges Monopol auf allen Handel östlich des Kaps der Guten Hoffnung." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "How did the Catholic Church respond to the Reformation?",
+    "options": ["It abolished the papacy","It banned all printing","It founded the Jesuit order and held the Council of Trent, which clarified its teaching and demanded better-trained priests","It joined the Lutheran churches"],
+    "correct_answer": 2,
+    "explanation": "The Jesuits, approved in 1540, trained teachers and missionaries. The Council of Trent met on and off from 1545 to 1563 and ended some of the worst abuses. Europe, however, stayed divided, and religious wars followed.",
+    "bron": "Reformation event, ch. 5: the Counter-Reformation, Jesuits and the Council of Trent.",
+    "vertalingen": {
+      "nl": { "question": "Hoe reageerde de katholieke Kerk op de Reformatie?", "options": ["Ze schafte het pausdom af","Ze verbood alle drukwerk","Ze stichtte de jezuïetenorde en hield het Concilie van Trente, dat haar leer verduidelijkte en beter opgeleide priesters eiste","Ze sloot zich aan bij de lutherse kerken"], "explanation": "De jezuïeten, in 1540 goedgekeurd, leidden leraren en missionarissen op. Het Concilie van Trente kwam met tussenpozen bijeen van 1545 tot 1563 en maakte een einde aan enkele van de ergste misstanden. Europa bleef echter verdeeld en er volgden godsdienstoorlogen." },
+      "fr": { "question": "Comment l'Église catholique répondit-elle à la Réforme ?", "options": ["Elle abolit la papauté","Elle interdit toute impression","Elle fonda l'ordre des jésuites et tint le concile de Trente, qui précisa sa doctrine et exigea des prêtres mieux formés","Elle rejoignit les Églises luthériennes"], "explanation": "Les jésuites, approuvés en 1540, formèrent enseignants et missionnaires. Le concile de Trente se réunit par intermittence de 1545 à 1563 et mit fin à certains des pires abus. L'Europe resta pourtant divisée, et des guerres de religion suivirent." },
+      "de": { "question": "Wie antwortete die katholische Kirche auf die Reformation?", "options": ["Sie schaffte das Papsttum ab","Sie verbot jeglichen Buchdruck","Sie gründete den Jesuitenorden und hielt das Konzil von Trient ab, das ihre Lehre klärte und besser ausgebildete Priester forderte","Sie schloss sich den lutherischen Kirchen an"], "explanation": "Die Jesuiten, 1540 bestätigt, bildeten Lehrer und Missionare aus. Das Konzil von Trient tagte mit Unterbrechungen von 1545 bis 1563 und beendete einige der schlimmsten Missstände. Europa blieb jedoch gespalten, und Religionskriege folgten." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Francis Drake sail into Cadiz in April 1587?",
+    "options": ["To burn or sink dozens of ships being prepared for an invasion of England","To deliver a peace treaty","To rescue Mary, Queen of Scots","To trade English wool for Spanish silver"],
+    "correct_answer": 0,
+    "explanation": "Drake is said to have called it \"singeing the King of Spain's beard\". Spain called such attacks piracy, and England called it war at sea.",
+    "bron": "Spanish Armada event, ch. 1: Drake at Cadiz, April 1587.",
+    "vertalingen": {
+      "nl": { "question": "Waarom voer Francis Drake in april 1587 de haven van Cádiz binnen?", "options": ["Om tientallen schepen te verbranden of te laten zinken die werden klaargemaakt voor een invasie van Engeland","Om een vredesverdrag af te leveren","Om Maria Stuart te redden","Om Engelse wol voor Spaans zilver te ruilen"], "explanation": "Drake zou het \"het schroeien van de baard van de koning van Spanje\" hebben genoemd. Spanje noemde zulke aanvallen piraterij en Engeland noemde het oorlog ter zee." },
+      "fr": { "question": "Pourquoi Francis Drake entra-t-il dans le port de Cadix en avril 1587 ?", "options": ["Pour brûler ou couler des dizaines de navires préparés en vue d'une invasion de l'Angleterre","Pour apporter un traité de paix","Pour sauver Marie Stuart","Pour échanger de la laine anglaise contre de l'argent espagnol"], "explanation": "Drake aurait appelé cela « roussir la barbe du roi d'Espagne ». L'Espagne parlait de piraterie, l'Angleterre de guerre sur mer." },
+      "de": { "question": "Warum lief Francis Drake im April 1587 in den Hafen von Cádiz ein?", "options": ["Um Dutzende für eine Invasion Englands vorbereitete Schiffe zu verbrennen oder zu versenken","Um einen Friedensvertrag zu überbringen","Um Maria Stuart zu retten","Um englische Wolle gegen spanisches Silber zu tauschen"], "explanation": "Drake soll es „das Versengen des Bartes des spanischen Königs\" genannt haben. Spanien nannte solche Angriffe Piraterie, England nannte es Seekrieg." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did a week of fighting up the Channel do surprisingly little damage?",
+    "options": ["Spanish ships had thick timbers, and English guns were often fired from too far away to punch through","Both fleets had run out of cannonballs on day one","The fighting only took place at night","The Spanish ships were made of iron"],
+    "correct_answer": 0,
+    "explanation": "The English followed the Armada and used up most of their gunpowder and shot. By 6 August the Spanish fleet anchored off Calais, hoping to link up with Parma's army.",
+    "bron": "Spanish Armada event, ch. 3: the running fight up the Channel.",
+    "vertalingen": {
+      "nl": { "question": "Waarom richtte een week vechten in het Kanaal verrassend weinig schade aan?", "options": ["Spaanse schepen hadden dikke planken, en Engelse kanonnen werden vaak van te ver geschoten om erdoorheen te slaan","Beide vloten hadden al op de eerste dag geen kanonskogels meer","Er werd alleen 's nachts gevochten","De Spaanse schepen waren van ijzer"], "explanation": "De Engelsen volgden de Armada en gebruikten het grootste deel van hun buskruit en kogels op. Op 6 augustus ankerde de Spaanse vloot voor Calais in de hoop zich bij het leger van Parma te voegen." },
+      "fr": { "question": "Pourquoi une semaine de combats dans la Manche fit-elle étonnamment peu de dégâts ?", "options": ["Les navires espagnols avaient de grosses membrures, et les canons anglais tiraient souvent de trop loin pour les percer","Les deux flottes n'avaient plus de boulets dès le premier jour","Les combats n'avaient lieu que la nuit","Les navires espagnols étaient en fer"], "explanation": "Les Anglais suivirent l'Armada et épuisèrent presque toute leur poudre et leurs boulets. Le 6 août, la flotte espagnole mouilla devant Calais, espérant rejoindre l'armée de Parme." },
+      "de": { "question": "Warum richtete eine Woche Kampf im Ärmelkanal erstaunlich wenig Schaden an?", "options": ["Die spanischen Schiffe hatten dicke Planken, und englische Kanonen wurden oft aus zu großer Entfernung abgefeuert, um sie zu durchschlagen","Beiden Flotten gingen schon am ersten Tag die Kugeln aus","Es wurde nur nachts gekämpft","Die spanischen Schiffe waren aus Eisen"], "explanation": "Die Engländer folgten der Armada und verbrauchten den größten Teil ihres Pulvers und ihrer Kugeln. Am 6. August ankerte die spanische Flotte vor Calais in der Hoffnung, sich mit Parmas Heer zu vereinen." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Medina Sidonia decide to sail home around the north of Scotland and Ireland?",
+    "options": ["The king had ordered him to explore the North Atlantic","He wanted to attack Scotland","He could not get back through the Channel against the English fleet and the wind","The Channel had been closed by a chain"],
+    "correct_answer": 2,
+    "explanation": "The wind had pushed the Armada north towards the shallow sandbanks off the Dutch coast. By 9 August the invasion plan was over.",
+    "bron": "Spanish Armada event, ch. 4: the decision to sail home around Scotland.",
+    "vertalingen": {
+      "nl": { "question": "Waarom besloot Medina Sidonia via het noorden van Schotland en Ierland naar huis te varen?", "options": ["De koning had hem bevolen de Noord-Atlantische Oceaan te verkennen","Hij wilde Schotland aanvallen","Hij kon niet terug door het Kanaal tegen de Engelse vloot en de wind in","Het Kanaal was met een ketting afgesloten"], "explanation": "De wind had de Armada naar het noorden gedreven, richting de ondiepe zandbanken voor de Nederlandse kust. Op 9 augustus was het invasieplan voorbij." },
+      "fr": { "question": "Pourquoi Medina Sidonia décida-t-il de rentrer en contournant le nord de l'Écosse et de l'Irlande ?", "options": ["Le roi lui avait ordonné d'explorer l'Atlantique Nord","Il voulait attaquer l'Écosse","Il ne pouvait pas repasser par la Manche face à la flotte anglaise et au vent","La Manche avait été fermée par une chaîne"], "explanation": "Le vent avait poussé l'Armada vers le nord, vers les bancs de sable peu profonds au large des côtes néerlandaises. Le 9 août, le plan d'invasion était fini." },
+      "de": { "question": "Warum beschloss Medina Sidonia, um den Norden Schottlands und Irlands heimzusegeln?", "options": ["Der König hatte ihm befohlen, den Nordatlantik zu erkunden","Er wollte Schottland angreifen","Er konnte gegen die englische Flotte und den Wind nicht zurück durch den Kanal","Der Kanal war durch eine Kette gesperrt"], "explanation": "Der Wind hatte die Armada nach Norden auf die flachen Sandbänke vor der niederländischen Küste getrieben. Am 9. August war der Invasionsplan gescheitert." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Cortés have thirteen small sailing boats built in pieces and carried to Lake Texcoco?",
+    "options": ["To escape from Mexico by sea","To control the lake and cut Tenochtitlan off from food and fresh water","To carry gold to Cuba","To cross to the other side of the lake in peace"],
+    "correct_answer": 1,
+    "explanation": "The siege began in May 1521 and the Aztecs, led by Cuauhtémoc, fought for every street and bridge. The city fell on 13 August 1521, when Cuauhtémoc was captured trying to escape by canoe.",
+    "bron": "Fall of the Aztec Empire event, ch. 5: the brigantines and the siege of 1521.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet Cortés dertien kleine zeilboten in stukken bouwen en naar het meer van Texcoco dragen?", "options": ["Om over zee uit Mexico te ontsnappen","Om het meer te beheersen en Tenochtitlan van voedsel en vers water af te snijden","Om goud naar Cuba te brengen","Om in vrede naar de overkant van het meer te varen"], "explanation": "Het beleg begon in mei 1521 en de Azteken onder Cuauhtémoc vochten om elke straat en brug. De stad viel op 13 augustus 1521, toen Cuauhtémoc werd gevangengenomen terwijl hij per kano probeerde te ontkomen." },
+      "fr": { "question": "Pourquoi Cortés fit-il construire treize petits voiliers en pièces détachées et les fit-il porter jusqu'au lac Texcoco ?", "options": ["Pour s'enfuir du Mexique par la mer","Pour contrôler le lac et couper Tenochtitlan de la nourriture et de l'eau douce","Pour transporter de l'or vers Cuba","Pour traverser le lac en paix"], "explanation": "Le siège commença en mai 1521, et les Aztèques, menés par Cuauhtémoc, se battirent pour chaque rue et chaque pont. La ville tomba le 13 août 1521, lorsque Cuauhtémoc fut capturé en tentant de fuir en pirogue." },
+      "de": { "question": "Warum ließ Cortés dreizehn kleine Segelboote in Einzelteilen bauen und zum Texcoco-See tragen?", "options": ["Um über das Meer aus Mexiko zu fliehen","Um den See zu beherrschen und Tenochtitlan von Nahrung und Frischwasser abzuschneiden","Um Gold nach Kuba zu bringen","Um friedlich ans andere Seeufer zu gelangen"], "explanation": "Die Belagerung begann im Mai 1521, und die Azteken unter Cuauhtémoc kämpften um jede Straße und Brücke. Die Stadt fiel am 13. August 1521, als Cuauhtémoc bei einem Fluchtversuch im Kanu gefangen genommen wurde." }
+    }
+  }
+]

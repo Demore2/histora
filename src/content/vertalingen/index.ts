@@ -122,6 +122,9 @@ import computerInYourPocketNl from './nl/computer-in-your-pocket';
 import warInAfghanistanNl from './nl/war-in-afghanistan';
 import financialCrisis2008Nl from './nl/financial-crisis-2008';
 import covid19PandemicNl from './nl/covid-19-pandemic';
+import magnaCartaNl from './nl/magna-carta';
+import arabSpringNl from './nl/arab-spring';
+import humanGenomeNl from './nl/human-genome';
 import endOfApartheidNl from './nl/end-of-apartheid';
 import endOfTheBritishEmpireNl from './nl/end-of-the-british-empire';
 import babylonHammurabiNl from './nl/babylon-hammurabi';
@@ -260,6 +263,9 @@ const NL: Record<string, Vertaaltabel> = {
   'war-in-afghanistan': warInAfghanistanNl,
   'financial-crisis-2008': financialCrisis2008Nl,
   'covid-19-pandemic': covid19PandemicNl,
+  'magna-carta': magnaCartaNl,
+  'arab-spring': arabSpringNl,
+  'human-genome': humanGenomeNl,
   'end-of-apartheid': endOfApartheidNl,
   'end-of-the-british-empire': endOfTheBritishEmpireNl,
   'babylon-hammurabi': babylonHammurabiNl,

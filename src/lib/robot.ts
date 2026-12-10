@@ -1,8 +1,16 @@
 import type { TijdperkId } from '@/lib/trivia';
 
-/** Kans dat de robot een gewone vraag goed heeft; een kroonvraag is moeilijker. */
-export const ROBOT_KANS = 0.6;
-export const ROBOT_KROON_KANS = 0.5;
+/**
+ * Kans dat de robot een gewone vraag goed heeft; een kroonvraag is moeilijker. Sinds 2026-12-10
+ * sterker (was vast 0.60 / 0.50: spelers vonden Phoxy "een domme bot") en licht oplopend per
+ * gewonnen kroontje, zodat hij naar het eind toe scherper wordt maar niet onverslaanbaar.
+ * Gewoon: 0.75 + 0.03 per kroontje (max 0.88). Kroonvraag: 0.65 + 0.03 per kroontje (max 0.80).
+ */
+export const ROBOT_KANS = 0.75;
+export const ROBOT_KROON_KANS = 0.65;
+const ROBOT_BONUS_PER_KROON = 0.03;
+const ROBOT_KANS_MAX = 0.88;
+const ROBOT_KROON_KANS_MAX = 0.8;
 /** Hoeveel vragen de robot hoogstens achter elkaar speelt, zodat een beurt nooit eindeloos duurt. */
 const MAX_STAPPEN = 8;
 
@@ -17,7 +25,7 @@ export type RobotBeurt = {
 };
 
 /**
- * Speelt één beurt van de robot, met dezelfde regels als de lezer: draaien, ~60% goed, elke drie
+ * Speelt één beurt van de robot, met dezelfde regels als de lezer: draaien, ~75% goed (loopt op per kroontje), elke drie
  * goede antwoorden geven een kroonvraag uit een tijdperk dat hij nog mist, en een fout beëindigt
  * de beurt. **De kroonmeter blijft bij een fout staan** (zoals in Trivia Crack); alleen een
  * kroonvraag, goed of fout, zet hem terug op nul. Zonder die regel duurt een potje tegen de robot
@@ -42,7 +50,7 @@ export function speelRobotBeurt(
     if (mijnReeks >= kroonReeks) {
       const open = tijdperken.filter((t) => !mijnKroontjes.includes(t));
       const tijdperk = open[Math.floor(toeval() * open.length)];
-      const goed = toeval() < ROBOT_KROON_KANS;
+      const goed = toeval() < Math.min(ROBOT_KROON_KANS + ROBOT_BONUS_PER_KROON * mijnKroontjes.length, ROBOT_KROON_KANS_MAX);
       stappen.push({ soort: 'kroon', tijdperk, goed });
       mijnReeks = 0;
       if (!goed) break;
@@ -50,7 +58,7 @@ export function speelRobotBeurt(
       continue;
     }
     const tijdperk = tijdperken[Math.floor(toeval() * tijdperken.length)];
-    const goed = toeval() < ROBOT_KANS;
+    const goed = toeval() < Math.min(ROBOT_KANS + ROBOT_BONUS_PER_KROON * mijnKroontjes.length, ROBOT_KANS_MAX);
     stappen.push({ soort: 'vraag', tijdperk, goed });
     // Een fout beëindigt de beurt, maar de kroonmeter blijft staan — zelfde regel als bij de lezer.
     if (!goed) break;

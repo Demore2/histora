@@ -155,6 +155,9 @@ questions are in four languages.
 4. **Quiz**: `scripts/seed/quizvragen/<id>.json` with all 8 under `"nieuw"` (one per chapter, four
    options, answers spread over A–D, nl/fr/de in `vertalingen`, never the word "chapter" — then
    they also join the trivia wheel). Don't duplicate a question already in `scripts/seed/trivia`.
+   **Fixed rule (owner, 2026-12-10): at least half of the questions for a new event are why / cause /
+   consequence questions ("why did…", "what was the effect of…"), at most ~20% who-questions** (the
+   rest "what"). Draw them from the chapter text, wrong options also from the text.
    `npm run generate:quizvragen -- --controleer --only <id>` writes the `.md`; then
    `npm run sync:verhaalcatalogus` **before** `npm run generate:quizvragen -- --apply --only <id>`.
 5. **Test** in the emulator: journey card / roadmap position, "New" label, all 8 chapters with

@@ -47,6 +47,12 @@ export const PERSONAGES: Record<string, PersoonFn> = {
   politicus: (i) => ({ hoed: 'cilinder', tuniek: ['#2F2F3A', '#3A3A44', '#2A3140', '#3B2F2F'][i % 4], accent: ['#8E2433', '#B8A050', '#5A6A4A', '#7A5A3A'][i % 4], huid: ['#F2BE90', '#E3AE80', '#F0C8A0', '#D49C70'][i % 4], snor: i % 2 ? '#5A4030' : undefined }),
   arts: () => ({ hoed: 'bloot', tuniek: '#6B4F3A', accent: '#E8E0D0', huid: '#F2BE90' }),
   ingenieur: () => ({ hoed: 'cilinder', tuniek: '#4A5A6A', accent: '#C9A25A', huid: '#E3AE80', snor: '#3A2A22' }),
+  // Florida/Houston 1969 (Apollo-enveloppen): astronauten in witte pakken met communicatiekap, gezin, verzekeraar, postbeambte, veilingmeester
+  astronaut: (i) => ({ hoed: 'snoopy', tuniek: '#F4F8FA', accent: '#C8A878', huid: ['#F2BE90', '#E3AE80', '#F0C8A0'][i % 3] }),
+  vrouw: (i) => ({ hoed: 'bloot', tuniek: ['#C4658A', '#5C8FB8', '#8A6AB0'][i % 3], accent: '#F2E6C8', huid: ['#F2BE90', '#F0C8A0'][i % 2] }),
+  verzekeraar: () => ({ hoed: 'bloot', tuniek: '#4A5260', accent: '#8E2433', huid: '#F0BC90', snor: '#3A2A22' }),
+  postbeambte: () => ({ hoed: 'platpet', tuniek: '#3F5C8A', accent: '#2F4A78', huid: '#E3AE80', snor: '#4A2C22' }),
+  veilingmeester: () => ({ hoed: 'bloot', tuniek: '#6B3A3A', accent: '#E3B13F', huid: '#F2BE90', snor: '#5A4030' }),
   // Constantinopel 1453 (Schepen)
   wacht: () => ({ hoed: 'helm', tuniek: '#7A3E8E', accent: '#C43A31' }),
   kapitein: () => ({ hoed: 'tulband', tuniek: '#2F8C82', accent: '#C43A31', snor: '#2A1A18', huid: '#E9B486' }),
@@ -147,7 +153,24 @@ const D = {
 };
 Object.assign(ACTIES, D);
 
-export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand', 'maatlat'] as const;
+// ---------- Apollo-enveloppen (Phoxy): schrijven, stempelen, hameren ----------
+const E = {
+  /** zet een handtekening met een vulpen (hoofd gebogen, pen schrijft heen en weer) */
+  teken: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ prop: 'pen', mond: 'recht', ogen: 0.7, brauw: 0.2, hoofd: 0.12, kijk: [0.5, 0.7], armR: [124 + sw(f, o.per ?? 7, 16), -205 + sw(f, o.per ?? 7, 10, 1)], kantel: 0.06 + sw(f, 40, 0.01) }),
+  /** houdt een getekende envelop omhoog */
+  enveloptoon: (f: number): Uitkomst => ({ prop: 'envelop', mond: 'lach', ogen: 1, brauw: -0.3, armR: [132, -250 + sw(f, 36, 10)], kantel: sw(f, 40, 0.02) }),
+  /** drukt een stempel op papier (op en neer) */
+  stempelt: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ prop: 'stempel', mond: 'grijns', ogen: 1, brauw: -0.3, hoofd: 0.08, armR: [140, -250 + Math.abs(sw(f, o.per ?? 36, 70))], kantel: sw(f, 60, 0.012) }),
+  /** slaat met een hamer (veiling) */
+  hamert: (f: number): Uitkomst => ({ prop: 'hamer', mond: 'gil', ogen: 1, brauw: -0.8, armR: [215, -400 + Math.abs(sw(f, 40, 100))], kantel: sw(f, 30, 0.03) }),
+  /** wijst nee met een zwaaiende vinger en fronst */
+  nee: (f: number): Uitkomst => ({ wijs: true, mond: 'recht', ogen: 0.9, brauw: -1, hoofd: sw(f, 10, 0.05), armR: [96 + sw(f, 10, 34), -430], kantel: sw(f, 12, 0.03) }),
+  /** kijkt omhoog naar iets groots (raket) */
+  omhoog: (f: number): Uitkomst => ({ mond: 'oh', ogen: 1.1, brauw: 0.4, kijk: [0, -0.95], hoofd: -0.1, kantel: sw(f, 44, 0.015) }),
+};
+Object.assign(ACTIES, E);
+
+export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand', 'maatlat', 'stankwolk', 'brug', 'lantaarn', 'kade', 'raket', 'lanceerplatform', 'uitlaat', 'envelop', 'stapel', 'poststempel', 'afstempel', 'kalender', 'capsule', 'vliegdekschip', 'vitrine', 'rekening'] as const;
 export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn', 'normandie', 'theems'] as const;
 export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje', 'kracht'] as const;
 export const ITEMS = ['tekst', 'stempel', 'voet', 'sok', 'laars', 'klok', 'brief', 'pakket', 'trein', 'kaart', 'grond'] as const;

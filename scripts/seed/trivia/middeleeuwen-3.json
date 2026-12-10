@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 3,
+    "question": "Why was Harold's army in the north of England when William landed at Pevensey in 1066?",
+    "options": ["He was on a pilgrimage to York","He was fighting a revolt in Wales","He had marched north to crush a Norwegian invasion at Stamford Bridge","He was waiting for William to attack the north"],
+    "correct_answer": 2,
+    "explanation": "Harold had disbanded his fleet on 8 September because of bad weather and food shortages. Two days after his victory at Stamford Bridge the wind turned and William landed unopposed.",
+    "bron": "Battle of Hastings event, ch. 2: the two invasions of 1066 (Fulford, Stamford Bridge, Pevensey).",
+    "vertalingen": {
+      "nl": { "question": "Waarom was het leger van Harold in het noorden van Engeland toen Willem in 1066 bij Pevensey landde?", "options": ["Hij was op bedevaart naar York","Hij voerde oorlog tegen een opstand in Wales","Hij was naar het noorden getrokken om een Noorse invasie bij Stamford Bridge te verpletteren","Hij wachtte erop dat Willem het noorden zou aanvallen"], "explanation": "Harold had zijn vloot op 8 september ontbonden wegens slecht weer en voedseltekort. Twee dagen na zijn overwinning bij Stamford Bridge draaide de wind en landde Willem ongehinderd." },
+      "fr": { "question": "Pourquoi l'armée d'Harold était-elle dans le nord de l'Angleterre quand Guillaume débarqua à Pevensey en 1066 ?", "options": ["Il était en pèlerinage à York","Il combattait une révolte au pays de Galles","Il était monté au nord pour écraser une invasion norvégienne à Stamford Bridge","Il attendait que Guillaume attaque le nord"], "explanation": "Harold avait dissous sa flotte le 8 septembre à cause du mauvais temps et du manque de vivres. Deux jours après sa victoire à Stamford Bridge, le vent tourna et Guillaume débarqua sans opposition." },
+      "de": { "question": "Warum stand Harolds Heer im Norden Englands, als Wilhelm 1066 bei Pevensey landete?", "options": ["Er war auf Pilgerfahrt nach York","Er bekämpfte einen Aufstand in Wales","Er war nach Norden marschiert, um eine norwegische Invasion bei Stamford Bridge zu zerschlagen","Er wartete darauf, dass Wilhelm den Norden angriff"], "explanation": "Harold hatte seine Flotte am 8. September wegen schlechten Wetters und Nahrungsmangels aufgelöst. Zwei Tage nach seinem Sieg bei Stamford Bridge drehte der Wind, und Wilhelm landete unbehelligt." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did William let his men plunder the countryside after landing at Pevensey?",
+    "options": ["To draw Harold out into a battle","To pay the sailors who had brought them","Because the pope had ordered it","To feed the horses on the hills"],
+    "correct_answer": 0,
+    "explanation": "It worked. Harold marched south after only a few days in London, with an army that was tired and not complete, and took position on a ridge about ten kilometres from Hastings.",
+    "bron": "Battle of Hastings event, ch. 3: William at Hastings.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet Willem zijn mannen het platteland plunderen na de landing bij Pevensey?", "options": ["Om Harold uit zijn tent te lokken en tot een slag te dwingen","Om de zeelieden te betalen die hen hadden overgebracht","Omdat de paus het had bevolen","Om de paarden op de heuvels te voeden"], "explanation": "Het werkte. Harold trok na slechts enkele dagen in Londen naar het zuiden, met een leger dat moe en niet compleet was, en nam stelling op een heuvelrug ongeveer tien kilometer van Hastings." },
+      "fr": { "question": "Pourquoi Guillaume laissa-t-il ses hommes piller la campagne après le débarquement à Pevensey ?", "options": ["Pour attirer Harold dans une bataille","Pour payer les marins qui les avaient transportés","Parce que le pape l'avait ordonné","Pour nourrir les chevaux sur les collines"], "explanation": "Cela fonctionna. Harold marcha vers le sud après quelques jours seulement à Londres, avec une armée fatiguée et incomplète, et prit position sur une crête à une dizaine de kilomètres de Hastings." },
+      "de": { "question": "Warum ließ Wilhelm seine Männer nach der Landung bei Pevensey das Land plündern?", "options": ["Um Harold zu einer Schlacht herauszulocken","Um die Seeleute zu bezahlen, die sie übergesetzt hatten","Weil der Papst es befohlen hatte","Um die Pferde auf den Hügeln zu füttern"], "explanation": "Es funktionierte. Harold zog nach nur wenigen Tagen in London nach Süden, mit einem müden und unvollständigen Heer, und bezog Stellung auf einem Höhenrücken etwa zehn Kilometer von Hastings." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "What happened to the old English nobility after the Norman Conquest?",
+    "options": ["They kept their land and ruled beside William","They all moved to Normandy","They were made kings of Wales","They lost almost all their land to Normans, Bretons and Flemings who had fought for William"],
+    "correct_answer": 3,
+    "explanation": "The new landholders had to supply knights for William's army. By the end of his reign only a handful of great landholders were English, and the language of court, law and Church became Norman French.",
+    "bron": "Battle of Hastings event, ch. 5: the Conqueror's England.",
+    "vertalingen": {
+      "nl": { "question": "Wat gebeurde er met de oude Engelse adel na de Normandische verovering?", "options": ["Ze behielden hun land en regeerden naast Willem","Ze verhuisden allemaal naar Normandië","Ze werden koningen van Wales","Ze verloren bijna al hun land aan Normandiërs, Bretons en Vlamingen die voor Willem hadden gevochten"], "explanation": "De nieuwe landheren moesten ridders leveren voor Willems leger. Aan het eind van zijn regering waren nog maar een handvol grote grondbezitters Engels, en de taal van hof, recht en Kerk werd Normandisch Frans." },
+      "fr": { "question": "Qu'advint-il de l'ancienne noblesse anglaise après la conquête normande ?", "options": ["Elle garda ses terres et gouverna aux côtés de Guillaume","Elle partit tout entière en Normandie","Elle devint souveraine du pays de Galles","Elle perdit presque toutes ses terres au profit de Normands, de Bretons et de Flamands qui avaient combattu pour Guillaume"], "explanation": "Les nouveaux propriétaires devaient fournir des chevaliers à l'armée de Guillaume. À la fin de son règne, seule une poignée de grands propriétaires étaient anglais, et la langue de la cour, du droit et de l'Église devint le français normand." },
+      "de": { "question": "Was geschah nach der normannischen Eroberung mit dem alten englischen Adel?", "options": ["Er behielt sein Land und herrschte neben Wilhelm","Er zog geschlossen in die Normandie","Er wurde zu Königen von Wales gemacht","Er verlor fast sein ganzes Land an Normannen, Bretonen und Flamen, die für Wilhelm gekämpft hatten"], "explanation": "Die neuen Grundherren mussten Ritter für Wilhelms Heer stellen. Am Ende seiner Herrschaft waren nur noch wenige große Grundbesitzer Engländer, und die Sprache von Hof, Recht und Kirche wurde das normannische Französisch." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did so many people take the cross after Pope Urban II spoke at Clermont in 1095?",
+    "options": ["He promised every crusader a castle in the East","He promised that the journey itself would count as penance for sins","He ordered all knights to leave Europe","He offered free ships to everyone who joined"],
+    "correct_answer": 1,
+    "explanation": "It was a new idea: a pilgrimage under arms. Thousands took a vow and sewed a cross on their clothes, among them many poor people driven by faith, hunger or hope.",
+    "bron": "The Crusades event, ch. 1: the call at Clermont, 1095.",
+    "vertalingen": {
+      "nl": { "question": "Waarom namen zoveel mensen het kruis op nadat paus Urbanus II in 1095 in Clermont had gesproken?", "options": ["Hij beloofde elke kruisvaarder een kasteel in het Oosten","Hij beloofde dat de reis zelf als boetedoening voor zonden zou gelden","Hij beval alle ridders Europa te verlaten","Hij bood iedereen die meeging gratis schepen aan"], "explanation": "Het was een nieuw idee: een bedevaart onder de wapenen. Duizenden legden een gelofte af en naaiden een kruis op hun kleren, onder wie veel armen die werden gedreven door geloof, honger of hoop." },
+      "fr": { "question": "Pourquoi tant de gens prirent-ils la croix après le discours du pape Urbain II à Clermont en 1095 ?", "options": ["Il promit à chaque croisé un château en Orient","Il promit que le voyage lui-même compterait comme pénitence pour les péchés","Il ordonna à tous les chevaliers de quitter l'Europe","Il offrit des navires gratuits à tous ceux qui partaient"], "explanation": "C'était une idée nouvelle : un pèlerinage en armes. Des milliers firent le vœu et cousirent une croix sur leurs vêtements, dont beaucoup de pauvres poussés par la foi, la faim ou l'espoir." },
+      "de": { "question": "Warum nahmen so viele Menschen das Kreuz, nachdem Papst Urban II. 1095 in Clermont gesprochen hatte?", "options": ["Er versprach jedem Kreuzfahrer eine Burg im Osten","Er versprach, dass die Reise selbst als Buße für Sünden zählen würde","Er befahl allen Rittern, Europa zu verlassen","Er bot allen Teilnehmern kostenlose Schiffe an"], "explanation": "Es war eine neue Idee: eine Pilgerfahrt unter Waffen. Tausende legten ein Gelübde ab und nähten sich ein Kreuz auf die Kleidung, darunter viele Arme, getrieben von Glauben, Hunger oder Hoffnung." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why could the First Crusade succeed even though the crusaders had only a few thousand fighting men at Jerusalem?",
+    "options": ["The Muslim rulers had invited them in","The Muslim world was divided between rival rulers, and none united against the invaders","Jerusalem had no walls","The Byzantine army did all the fighting"],
+    "correct_answer": 1,
+    "explanation": "The crusaders still suffered terribly on the march and starved at Antioch. After five weeks, with siege towers built from timber brought by Genoese ships, they broke into Jerusalem on 15 July 1099.",
+    "bron": "The Crusades event, ch. 2: Jerusalem, 1099.",
+    "vertalingen": {
+      "nl": { "question": "Waarom kon de Eerste Kruistocht slagen, ook al hadden de kruisvaarders bij Jeruzalem maar een paar duizend strijders?", "options": ["De moslimheersers hadden hen uitgenodigd","De moslimwereld was verdeeld onder rivaliserende heersers, en niemand verenigde zich tegen de indringers","Jeruzalem had geen muren","Het Byzantijnse leger deed al het vechten"], "explanation": "De kruisvaarders leden toch vreselijk onderweg en verhongerden bij Antiochië. Na vijf weken braken ze, met belegeringstorens van hout dat Genuese schepen hadden aangevoerd, op 15 juli 1099 Jeruzalem binnen." },
+      "fr": { "question": "Pourquoi la première croisade put-elle réussir alors que les croisés n'avaient que quelques milliers de combattants devant Jérusalem ?", "options": ["Les souverains musulmans les avaient invités","Le monde musulman était divisé entre des souverains rivaux, et aucun ne s'unit contre les envahisseurs","Jérusalem n'avait pas de remparts","L'armée byzantine fit tout le combat"], "explanation": "Les croisés souffrirent pourtant terriblement en route et moururent de faim à Antioche. Après cinq semaines, avec des tours de siège faites de bois apporté par des navires génois, ils entrèrent dans Jérusalem le 15 juillet 1099." },
+      "de": { "question": "Warum konnte der Erste Kreuzzug gelingen, obwohl die Kreuzfahrer vor Jerusalem nur einige tausend Kämpfer hatten?", "options": ["Die muslimischen Herrscher hatten sie eingeladen","Die muslimische Welt war unter rivalisierenden Herrschern zerstritten, und keiner einte sich gegen die Eindringlinge","Jerusalem hatte keine Mauern","Das byzantinische Heer erledigte den ganzen Kampf"], "explanation": "Die Kreuzfahrer litten dennoch schwer auf dem Marsch und hungerten bei Antiochia. Nach fünf Wochen drangen sie mit Belagerungstürmen aus Holz, das genuesische Schiffe gebracht hatten, am 15. Juli 1099 in Jerusalem ein." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did driving the plague ships out of the harbour of Messina only spread the disease?",
+    "options": ["The sailors threw the sick into the sea near the coast","The ships were burned and the smoke carried the plague","The ships returned the next day with more passengers","The ships sailed on and brought the plague to the next ports"],
+    "correct_answer": 3,
+    "explanation": "Genoese galleys had put in at Messina in October 1347 with sailors carrying \"a sickness clinging to their very bones\". By the end of the year the plague had reached Constantinople, Alexandria and Marseille.",
+    "bron": "Black Death event, ch. 1: Messina, October 1347.",
+    "vertalingen": {
+      "nl": { "question": "Waarom verspreidde het wegjagen van de pestschepen uit de haven van Messina de ziekte alleen maar verder?", "options": ["De zeelieden gooiden de zieken bij de kust in zee","De schepen werden verbrand en de rook voerde de pest mee","De schepen kwamen de volgende dag terug met meer passagiers","De schepen voeren door en brachten de pest naar de volgende havens"], "explanation": "Genuese galeien meerden in oktober 1347 in Messina aan met zeelieden die \"een ziekte tot in hun botten\" droegen. Aan het eind van het jaar had de pest Constantinopel, Alexandrië en Marseille bereikt." },
+      "fr": { "question": "Pourquoi chasser les navires de la peste du port de Messine ne fit-il que propager la maladie ?", "options": ["Les marins jetèrent les malades à la mer près de la côte","Les navires furent brûlés et la fumée emporta la peste","Les navires revinrent le lendemain avec d'autres passagers","Les navires poursuivirent leur route et portèrent la peste vers les ports suivants"], "explanation": "Des galères génoises avaient accosté à Messine en octobre 1347, avec des marins porteurs d'un « mal collé à leurs os ». À la fin de l'année, la peste avait atteint Constantinople, Alexandrie et Marseille." },
+      "de": { "question": "Warum verbreitete das Vertreiben der Pestschiffe aus dem Hafen von Messina die Krankheit nur weiter?", "options": ["Die Seeleute warfen die Kranken nahe der Küste ins Meer","Die Schiffe wurden verbrannt, und der Rauch trug die Pest davon","Die Schiffe kamen am nächsten Tag mit weiteren Passagieren zurück","Die Schiffe fuhren weiter und brachten die Pest in die nächsten Häfen"], "explanation": "Genuesische Galeeren liefen im Oktober 1347 in Messina ein, mit Matrosen, die „eine Krankheit bis in die Knochen\" trugen. Bis zum Jahresende hatte die Pest Konstantinopel, Alexandria und Marseille erreicht." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why could peasants and labourers demand higher wages after the Black Death?",
+    "options": ["So many people had died that there was more land than hands to work it","Kings had ordered all wages to be doubled","Machines had replaced the farm workers","The Church had cancelled all taxes"],
+    "correct_answer": 0,
+    "explanation": "Lords and governments tried to stop them. The English Statute of Labourers of 1351 tried to freeze wages at their old level, and resentment of such laws fed into the Peasants' Revolt of 1381.",
+    "bron": "Black Death event, ch. 5: the world after (Statute of Labourers 1351, Peasants' Revolt 1381).",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden boeren en arbeiders na de Zwarte Dood hogere lonen eisen?", "options": ["Er waren zoveel mensen gestorven dat er meer land was dan handen om het te bewerken","Koningen hadden bevolen alle lonen te verdubbelen","Machines hadden de landarbeiders vervangen","De Kerk had alle belastingen afgeschaft"], "explanation": "Heren en overheden probeerden dat tegen te houden. De Engelse Statute of Labourers van 1351 wilde de lonen op het oude niveau bevriezen, en de wrok over zulke wetten voedde de Boerenopstand van 1381." },
+      "fr": { "question": "Pourquoi les paysans et les ouvriers purent-ils exiger de meilleurs salaires après la Peste noire ?", "options": ["Tant de gens étaient morts qu'il y avait plus de terres que de bras pour les cultiver","Les rois avaient ordonné de doubler tous les salaires","Des machines avaient remplacé les ouvriers agricoles","L'Église avait supprimé tous les impôts"], "explanation": "Seigneurs et gouvernements tentèrent de les en empêcher. Le Statut des travailleurs anglais de 1351 voulut figer les salaires à leur ancien niveau, et le ressentiment contre de telles lois nourrit la révolte des paysans de 1381." },
+      "de": { "question": "Warum konnten Bauern und Arbeiter nach dem Schwarzen Tod höhere Löhne fordern?", "options": ["So viele Menschen waren gestorben, dass es mehr Land als Hände zur Bearbeitung gab","Könige hatten befohlen, alle Löhne zu verdoppeln","Maschinen hatten die Landarbeiter ersetzt","Die Kirche hatte alle Steuern abgeschafft"], "explanation": "Grundherren und Regierungen versuchten, das zu verhindern. Das englische Arbeiterstatut von 1351 wollte die Löhne auf altem Niveau einfrieren, und der Groll über solche Gesetze trug zum Bauernaufstand von 1381 bei." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "What false rumour led to massacres of Jewish communities in 1348 and 1349?",
+    "options": ["That Jews had brought the rats on their ships","That Jews had refused to pay the plague tax","That Jews had poisoned the wells","That Jews had caused the eclipse of the moon"],
+    "correct_answer": 2,
+    "explanation": "Confessions were extracted under torture and copied from town to town. In Strasbourg, in February 1349, hundreds of Jews were burned before the plague had even reached the city.",
+    "bron": "Black Death event, ch. 3: blaming the Jews, Strasbourg 1349.",
+    "vertalingen": {
+      "nl": { "question": "Welk valse gerucht leidde in 1348 en 1349 tot bloedbaden onder joodse gemeenschappen?", "options": ["Dat joden de ratten op hun schepen hadden meegebracht","Dat joden weigerden de pestbelasting te betalen","Dat joden de putten hadden vergiftigd","Dat joden de maansverduistering hadden veroorzaakt"], "explanation": "Onder marteling werden bekentenissen afgedwongen die van stad tot stad werden overgeschreven. In Straatsburg werden in februari 1349 honderden joden verbrand, voordat de pest de stad zelfs maar had bereikt." },
+      "fr": { "question": "Quelle fausse rumeur conduisit à des massacres de communautés juives en 1348 et 1349 ?", "options": ["Que les Juifs avaient apporté les rats sur leurs navires","Que les Juifs refusaient de payer l'impôt de la peste","Que les Juifs avaient empoisonné les puits","Que les Juifs avaient provoqué l'éclipse de lune"], "explanation": "Des aveux furent arrachés sous la torture et recopiés de ville en ville. À Strasbourg, en février 1349, des centaines de Juifs furent brûlés avant même que la peste n'atteigne la ville." },
+      "de": { "question": "Welches falsche Gerücht führte 1348 und 1349 zu Massakern an jüdischen Gemeinden?", "options": ["Dass Juden die Ratten auf ihren Schiffen mitgebracht hätten","Dass Juden die Peststeuer verweigert hätten","Dass Juden die Brunnen vergiftet hätten","Dass Juden die Mondfinsternis verursacht hätten"], "explanation": "Unter Folter wurden Geständnisse erzwungen und von Stadt zu Stadt abgeschrieben. In Straßburg wurden im Februar 1349 Hunderte Juden verbrannt, noch bevor die Pest die Stadt überhaupt erreicht hatte." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "How did the capture of Mainz in 1462 help printing spread across Europe?",
+    "options": ["It destroyed all the presses, so new ones had to be invented elsewhere","It forced the archbishop to import printers from China","It made Mainz the only city allowed to print","It scattered the printers who worked there, and they carried the skill with them"],
+    "correct_answer": 3,
+    "explanation": "By 1465 there was a press in Italy, Venice got one in 1469, Paris in 1470, and by 1500 about 250 towns had presses. Printers made roughly 30,000 editions in the 15th century.",
+    "bron": "Printing press event, ch. 4: Mainz 1462 and the spread of printing.",
+    "vertalingen": {
+      "nl": { "question": "Hoe hielp de inname van Mainz in 1462 de boekdrukkunst zich over Europa te verspreiden?", "options": ["Alle persen werden vernield, dus elders moesten nieuwe worden uitgevonden","De aartsbisschop moest drukkers uit China laten komen","Mainz werd de enige stad die mocht drukken","De drukkers die er werkten werden verspreid en namen hun kunst mee"], "explanation": "In 1465 was er een pers in Italië, Venetië kreeg er een in 1469, Parijs in 1470, en rond 1500 hadden zo'n 250 steden drukpersen. In de 15e eeuw maakten drukkers ongeveer 30.000 uitgaven." },
+      "fr": { "question": "Comment la prise de Mayence en 1462 aida-t-elle l'imprimerie à se répandre en Europe ?", "options": ["Elle détruisit toutes les presses, si bien qu'il fallut en inventer ailleurs","Elle obligea l'archevêque à faire venir des imprimeurs de Chine","Elle fit de Mayence la seule ville autorisée à imprimer","Elle dispersa les imprimeurs qui y travaillaient, et ils emportèrent leur savoir-faire avec eux"], "explanation": "En 1465, il y avait une presse en Italie, Venise en reçut une en 1469, Paris en 1470, et vers 1500 quelque 250 villes avaient des presses. Les imprimeurs du XVe siècle réalisèrent environ 30 000 éditions." },
+      "de": { "question": "Wie half die Eroberung von Mainz 1462 dem Buchdruck, sich in Europa zu verbreiten?", "options": ["Sie zerstörte alle Pressen, sodass anderswo neue erfunden werden mussten","Sie zwang den Erzbischof, Drucker aus China zu holen","Sie machte Mainz zur einzigen Stadt, die drucken durfte","Sie zerstreute die dort arbeitenden Drucker, die ihr Können mitnahmen"], "explanation": "1465 gab es eine Presse in Italien, Venedig bekam 1469 eine, Paris 1470, und um 1500 hatten etwa 250 Städte Druckpressen. Die Drucker des 15. Jahrhunderts schufen rund 30.000 Ausgaben." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Mehmed have his ships dragged over a hill into the Golden Horn?",
+    "options": ["The Bosphorus was frozen over","A great iron chain across the harbour mouth kept his fleet out","The Venetian fleet blocked the straits","He wanted to hide his ships from the cannons"],
+    "correct_answer": 1,
+    "explanation": "On 22 April 1453 about seventy ships slid down the slope behind Galata on greased logs. The harbour walls now had to be manned too, and the defenders were stretched thinner still.",
+    "bron": "Fall of Constantinople event, ch. 3: the Golden Horn chain, 22 April 1453.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet Mehmed zijn schepen over een heuvel de Gouden Hoorn in slepen?", "options": ["De Bosporus was dichtgevroren","Een grote ijzeren ketting over de haveningang hield zijn vloot buiten","De Venetiaanse vloot blokkeerde de zeestraat","Hij wilde zijn schepen voor de kanonnen verbergen"], "explanation": "Op 22 april 1453 gleden zo'n zeventig schepen op ingevette houten rollen van de helling achter Galata. Nu moesten ook de havenmuren bemand worden, en de verdedigers werden nog dunner uitgerekt." },
+      "fr": { "question": "Pourquoi Mehmed fit-il traîner ses navires par-dessus une colline jusqu'à la Corne d'Or ?", "options": ["Le Bosphore était gelé","Une grande chaîne de fer en travers de l'entrée du port empêchait sa flotte d'entrer","La flotte vénitienne bloquait le détroit","Il voulait cacher ses navires aux canons"], "explanation": "Le 22 avril 1453, environ soixante-dix navires glissèrent sur des rondins graissés derrière Galata. Il fallut alors garnir aussi les murs du port, et les défenseurs furent encore plus dispersés." },
+      "de": { "question": "Warum ließ Mehmed seine Schiffe über einen Hügel ins Goldene Horn ziehen?", "options": ["Der Bosporus war zugefroren","Eine große Eisenkette vor der Hafeneinfahrt hielt seine Flotte draußen","Die venezianische Flotte sperrte die Meerenge","Er wollte seine Schiffe vor den Kanonen verstecken"], "explanation": "Am 22. April 1453 glitten etwa siebzig Schiffe auf gefetteten Holzbalken den Hang hinter Galata hinunter. Nun mussten auch die Hafenmauern besetzt werden, und die Verteidiger waren noch dünner verteilt." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "What gave Mehmed a weapon that no earlier besieger of Constantinople had?",
+    "options": ["A secret fire that burned on water","A fleet of ironclad ships","A giant bronze bombard cast by the founder Orban, who first offered his services to the emperor","A tunnel dug under the sea"],
+    "correct_answer": 2,
+    "explanation": "Orban's bombard was about eight metres long and fired stone balls of more than half a tonne, but it could only fire a few times a day. The bombardment began on 6 April and crumbled the ancient walls section by section.",
+    "bron": "Fall of Constantinople event, ch. 2: Orban's bombard and the Theodosian Walls.",
+    "vertalingen": {
+      "nl": { "question": "Wat gaf Mehmed een wapen dat geen eerdere belegeraar van Constantinopel had gehad?", "options": ["Een geheim vuur dat op water brandde","Een vloot van gepantserde schepen","Een reusachtige bronzen bombarde, gegoten door Orban, die eerst de keizer zijn diensten had aangeboden","Een tunnel onder de zee"], "explanation": "Orbans bombarde was ongeveer acht meter lang en schoot stenen kogels van meer dan een halve ton, maar kon maar een paar keer per dag vuren. Het bombardement begon op 6 april en liet de eeuwenoude muren stuk voor stuk afbrokkelen." },
+      "fr": { "question": "Qu'est-ce qui donna à Mehmed une arme qu'aucun assiégeant de Constantinople n'avait eue avant lui ?", "options": ["Un feu secret qui brûlait sur l'eau","Une flotte de navires cuirassés","Une gigantesque bombarde de bronze fondue par Orban, qui avait d'abord proposé ses services à l'empereur","Un tunnel creusé sous la mer"], "explanation": "La bombarde d'Orban mesurait environ huit mètres et tirait des boulets de pierre de plus d'une demi-tonne, mais ne pouvait tirer que quelques fois par jour. Le bombardement commença le 6 avril et fit s'effriter les murs antiques section par section." },
+      "de": { "question": "Was gab Mehmed eine Waffe, die kein früherer Belagerer Konstantinopels gehabt hatte?", "options": ["Ein Geheimfeuer, das auf Wasser brannte","Eine Flotte gepanzerter Schiffe","Eine riesige Bronzebombarde, gegossen vom Geschützgießer Orban, der zuerst dem Kaiser seine Dienste angeboten hatte","Ein Tunnel unter dem Meer"], "explanation": "Orbans Bombarde war etwa acht Meter lang und schoss Steinkugeln von mehr als einer halben Tonne, konnte aber nur wenige Male am Tag feuern. Die Beschießung begann am 6. April und ließ die alten Mauern Abschnitt für Abschnitt bröckeln." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Saladin go to war against the Kingdom of Jerusalem in 1187?",
+    "options": ["A crusader lord, Reynald of Châtillon, attacked a Muslim caravan in breach of a truce","The king of Jerusalem had refused to pay tribute","He wanted to avenge the loss of Edessa","The pope had declared war on Egypt"],
+    "correct_answer": 0,
+    "explanation": "Saladin had by then brought Egypt, Damascus and much of Syria under his rule and surrounded the kingdom. He used the attack as a reason for war, and on 4 July 1187 destroyed the crusader army at Hattin.",
+    "bron": "The Crusades event, ch. 3: Reynald of Chatillon and the truce of 1187.",
+    "vertalingen": {
+      "nl": { "question": "Waarom ging Saladin in 1187 oorlog voeren tegen het Koninkrijk Jeruzalem?", "options": ["Een kruisvaardersheer, Reynald van Châtillon, viel in strijd met een bestand een moslimkaravaan aan","De koning van Jeruzalem had geweigerd schatting te betalen","Hij wilde het verlies van Edessa wreken","De paus had Egypte de oorlog verklaard"], "explanation": "Saladin had Egypte, Damascus en een groot deel van Syrië inmiddels onder zijn gezag gebracht en omsingelde het koninkrijk. Hij gebruikte de aanval als reden voor oorlog en vernietigde op 4 juli 1187 het kruisvaardersleger bij Hattin." },
+      "fr": { "question": "Pourquoi Saladin entra-t-il en guerre contre le royaume de Jérusalem en 1187 ?", "options": ["Un seigneur croisé, Renaud de Châtillon, attaqua une caravane musulmane en violation d'une trêve","Le roi de Jérusalem avait refusé de payer un tribut","Il voulait venger la perte d'Édesse","Le pape avait déclaré la guerre à l'Égypte"], "explanation": "Saladin avait alors soumis l'Égypte, Damas et une grande partie de la Syrie et encerclait le royaume. Il prit l'attaque comme prétexte, et le 4 juillet 1187 il détruisit l'armée croisée à Hattin." },
+      "de": { "question": "Warum zog Saladin 1187 gegen das Königreich Jerusalem in den Krieg?", "options": ["Ein Kreuzfahrerherr, Rainald von Châtillon, überfiel unter Bruch eines Waffenstillstands eine muslimische Karawane","Der König von Jerusalem hatte den Tribut verweigert","Er wollte den Verlust von Edessa rächen","Der Papst hatte Ägypten den Krieg erklärt"], "explanation": "Saladin hatte Ägypten, Damaskus und große Teile Syriens unter seine Herrschaft gebracht und umgab das Königreich. Er nahm den Überfall als Kriegsgrund und vernichtete am 4. Juli 1187 das Kreuzfahrerheer bei Hattin." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did bands of flagellants march from town to town whipping themselves in 1348 and 1349?",
+    "options": ["They believed the plague was God's punishment, and hoped penance could stop it","They were paid by the cities to entertain crowds","They were testing a cure invented by Paris doctors","They were soldiers training for the crusades"],
+    "correct_answer": 0,
+    "explanation": "The movement was strongest in Germany and the Low Countries. Within a year the pope condemned it. The doctors of Paris blamed a conjunction of Saturn, Jupiter and Mars that had corrupted the air.",
+    "bron": "Black Death event, ch. 3: the flagellants.",
+    "vertalingen": {
+      "nl": { "question": "Waarom trokken groepen geselaars in 1348 en 1349 van stad naar stad en geselden zichzelf?", "options": ["Ze geloofden dat de pest Gods straf was en hoopten dat boetedoening haar kon stoppen","Ze werden door steden betaald om menigten te vermaken","Ze testten een door Parijse artsen bedacht geneesmiddel","Het waren soldaten die zich op kruistochten voorbereidden"], "explanation": "De beweging was het sterkst in Duitsland en de Lage Landen. Binnen een jaar veroordeelde de paus haar. De artsen van Parijs gaven de schuld aan een samenstand van Saturnus, Jupiter en Mars die de lucht had bedorven." },
+      "fr": { "question": "Pourquoi des bandes de flagellants allaient-elles de ville en ville en se fouettant en 1348 et 1349 ?", "options": ["Ils croyaient la peste être un châtiment de Dieu et espéraient que la pénitence l'arrêterait","Les villes les payaient pour divertir les foules","Ils testaient un remède inventé par les médecins de Paris","C'étaient des soldats qui s'entraînaient pour les croisades"], "explanation": "Le mouvement fut le plus fort en Allemagne et dans les Pays-Bas. En un an, le pape le condamna. Les médecins de Paris accusaient une conjonction de Saturne, Jupiter et Mars qui avait corrompu l'air." },
+      "de": { "question": "Warum zogen 1348 und 1349 Geißlerzüge von Stadt zu Stadt und peitschten sich selbst?", "options": ["Sie glaubten, die Pest sei Gottes Strafe, und hofften, Buße könne sie aufhalten","Die Städte bezahlten sie, um Menschenmengen zu unterhalten","Sie erprobten ein von Pariser Ärzten erfundenes Heilmittel","Es waren Soldaten, die für die Kreuzzüge übten"], "explanation": "Die Bewegung war in Deutschland und den Niederlanden am stärksten. Binnen eines Jahres verurteilte der Papst sie. Die Pariser Ärzte machten eine Konstellation von Saturn, Jupiter und Mars verantwortlich, die die Luft verdorben habe." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why could merchants, lawyers, doctors and craftsmen suddenly afford books after printing arrived?",
+    "options": ["The Church gave books away for free","Paper was suddenly free in Europe","A printed book cost only a fraction of a handwritten manuscript","Gutenberg paid readers to buy them"],
+    "correct_answer": 2,
+    "explanation": "Before printing, a copy of a long book such as the Bible could cost as much as a house. By 1500 about 250 towns had printing presses, and printers sold Bibles, schoolbooks, calendars and cheap pamphlets.",
+    "bron": "Printing press event, ch. 4: the cost of a printed book.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden kooplieden, advocaten, artsen en ambachtslieden na de komst van de drukkunst ineens boeken betalen?", "options": ["De Kerk gaf boeken gratis weg","Papier was in Europa plotseling gratis","Een gedrukt boek kostte maar een fractie van een handgeschreven manuscript","Gutenberg betaalde lezers om ze te kopen"], "explanation": "Vóór de boekdrukkunst kon een exemplaar van een lang boek als de Bijbel zoveel kosten als een huis. Rond 1500 hadden zo'n 250 steden drukpersen, en drukkers verkochten bijbels, schoolboeken, kalenders en goedkope pamfletten." },
+      "fr": { "question": "Pourquoi marchands, juristes, médecins et artisans purent-ils soudain s'offrir des livres après l'arrivée de l'imprimerie ?", "options": ["L'Église distribuait les livres gratuitement","Le papier était soudain gratuit en Europe","Un livre imprimé ne coûtait qu'une fraction d'un manuscrit copié à la main","Gutenberg payait les lecteurs pour les acheter"], "explanation": "Avant l'imprimerie, un exemplaire d'un long livre comme la Bible pouvait coûter autant qu'une maison. Vers 1500, quelque 250 villes avaient des presses, et les imprimeurs vendaient bibles, manuels scolaires, calendriers et pamphlets bon marché." },
+      "de": { "question": "Warum konnten sich Kaufleute, Juristen, Ärzte und Handwerker nach dem Aufkommen des Buchdrucks plötzlich Bücher leisten?", "options": ["Die Kirche verschenkte Bücher","Papier war in Europa plötzlich kostenlos","Ein gedrucktes Buch kostete nur einen Bruchteil einer handgeschriebenen Handschrift","Gutenberg bezahlte Leser fürs Kaufen"], "explanation": "Vor dem Buchdruck konnte ein Exemplar eines langen Buches wie der Bibel so viel kosten wie ein Haus. Um 1500 hatten etwa 250 Städte Druckpressen, und Drucker verkauften Bibeln, Schulbücher, Kalender und billige Flugschriften." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Richard the Lionheart conquer Cyprus on the way to the crusade in 1191?",
+    "options": ["Saladin had hidden his treasure there","Its ruler had mistreated shipwrecked crews, and it became an important supply base","The pope ordered it","The island was the birthplace of his mother"],
+    "correct_answer": 1,
+    "explanation": "He is said to have taken the island almost by accident. It stayed in crusader hands for centuries. Richard spent only about six months of his reign in England.",
+    "bron": "The Crusades event, Richard profile: Cyprus, 1191.",
+    "vertalingen": {
+      "nl": { "question": "Waarom veroverde Richard Leeuwenhart in 1191 op weg naar de kruistocht Cyprus?", "options": ["Saladin had er zijn schatten verborgen","De heerser van het eiland had schipbreukelingen mishandeld, en het werd een belangrijke bevoorradingsbasis","De paus had het bevolen","Het eiland was de geboorteplaats van zijn moeder"], "explanation": "Hij zou het eiland bijna per ongeluk hebben veroverd. Het bleef eeuwenlang in handen van de kruisvaarders. Richard bracht als koning maar zo'n zes maanden in Engeland door." },
+      "fr": { "question": "Pourquoi Richard Cœur de Lion conquit-il Chypre en route vers la croisade en 1191 ?", "options": ["Saladin y avait caché son trésor","Son souverain avait maltraité des équipages naufragés, et l'île devint une importante base de ravitaillement","Le pape l'avait ordonné","L'île était le lieu de naissance de sa mère"], "explanation": "Il aurait pris l'île presque par accident. Elle resta aux mains des croisés pendant des siècles. Richard ne passa qu'environ six mois de son règne en Angleterre." },
+      "de": { "question": "Warum eroberte Richard Löwenherz 1191 auf dem Weg zum Kreuzzug Zypern?", "options": ["Saladin hatte dort seinen Schatz versteckt","Sein Herrscher hatte schiffbrüchige Besatzungen misshandelt, und die Insel wurde ein wichtiger Versorgungsstützpunkt","Der Papst hatte es befohlen","Die Insel war der Geburtsort seiner Mutter"], "explanation": "Er soll die Insel fast zufällig erobert haben. Sie blieb jahrhundertelang in der Hand der Kreuzfahrer. Richard verbrachte nur etwa sechs Monate seiner Regierungszeit in England." }
+    }
+  }
+]

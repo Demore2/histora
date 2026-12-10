@@ -11,7 +11,8 @@
       "mcp__claude-in-chrome__computer",
       "ClaudeInChromeDomain(admob.google.com)",
       "ClaudeInChromeDomain(bit.ly)",
-      "ClaudeInChromeDomain(apple.co)"
+      "ClaudeInChromeDomain(apple.co)",
+      "ClaudeInChromeDomain(apps.apple.com)"
     ],
     "fileOperations": {
       "canRead": true,

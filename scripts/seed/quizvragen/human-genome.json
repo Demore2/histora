@@ -1,0 +1,225 @@
+{
+  "nieuw": [
+    {
+      "chapter_index": 1,
+      "question": "Why did reading the human genome look almost impossible in the 1980s?",
+      "options": [
+        "DNA could not be taken out of cells",
+        "It has about three billion letters, and scientists could read only a few thousand at a time",
+        "The genome changes every day",
+        "Nobody knew yet that DNA carries the code of life"
+      ],
+      "explanation": "By the 1980s scientists could read genes of a few thousand letters, while the human genome has about three billion, so it looked out of reach with the machines of the time.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom leek het lezen van het menselijk genoom in de jaren tachtig bijna onmogelijk?",
+          "options": [
+            "Dna kon niet uit cellen worden gehaald",
+            "Het telt ongeveer drie miljard letters en wetenschappers konden er maar enkele duizenden tegelijk lezen",
+            "Het genoom verandert elke dag",
+            "Niemand wist nog dat dna de code van het leven draagt"
+          ],
+          "explanation": "In de jaren tachtig konden wetenschappers genen van enkele duizenden letters lezen, terwijl het menselijk genoom er ongeveer drie miljard telt, dus met de machines van toen leek het buiten bereik."
+        },
+        "fr": {
+          "question": "Pourquoi la lecture du génome humain paraissait-elle presque impossible dans les années 1980 ?",
+          "options": [
+            "L'ADN ne pouvait pas être extrait des cellules",
+            "Il compte environ trois milliards de lettres, et on n'en lisait que quelques milliers à la fois",
+            "Le génome change chaque jour",
+            "Personne ne savait encore que l'ADN porte le code du vivant"
+          ],
+          "explanation": "Dans les années 1980, on savait lire des gènes de quelques milliers de lettres, alors que le génome humain en compte environ trois milliards ; avec les machines de l'époque, c'était hors de portée."
+        },
+        "de": {
+          "question": "Warum schien das Lesen des menschlichen Genoms in den 1980er-Jahren fast unmöglich?",
+          "options": [
+            "DNA ließ sich nicht aus Zellen gewinnen",
+            "Es hat etwa drei Milliarden Buchstaben, und man konnte nur einige Tausend auf einmal lesen",
+            "Das Genom verändert sich jeden Tag",
+            "Niemand wusste, dass DNA den Code des Lebens trägt"
+          ],
+          "explanation": "In den 1980er-Jahren konnte man Gene von einigen Tausend Buchstaben lesen, das menschliche Genom hat aber etwa drei Milliarden, daher schien es mit den damaligen Maschinen unerreichbar."
+        }
+      }
+    },
+    {
+      "chapter_index": 2,
+      "question": "Why did the Bermuda agreement of 1996 matter?",
+      "options": [
+        "It let companies patent the first genes",
+        "It moved the whole project to one country",
+        "Every result had to be made public within 24 hours, so anyone could use it freely",
+        "It cut the budget in half"
+      ],
+      "explanation": "The project leaders agreed to publish results within 24 hours, which kept the human genome open to scientists everywhere.",
+      "correct_answer": 2,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom was de afspraak van Bermuda in 1996 belangrijk?",
+          "options": [
+            "Bedrijven mochten patent nemen op de eerste genen",
+            "Het hele project verhuisde naar één land",
+            "Elk resultaat moest binnen 24 uur openbaar worden, zodat iedereen het gratis kon gebruiken",
+            "Het budget werd gehalveerd"
+          ],
+          "explanation": "De projectleiders spraken af resultaten binnen 24 uur te publiceren, waardoor het menselijk genoom voor wetenschappers overal toegankelijk bleef."
+        },
+        "fr": {
+          "question": "Pourquoi l'accord des Bermudes de 1996 a-t-il compté ?",
+          "options": [
+            "Il permettait aux entreprises de breveter les premiers gènes",
+            "Il déplaçait tout le projet dans un seul pays",
+            "Chaque résultat devait être rendu public sous 24 heures, pour que tous puissent l'utiliser librement",
+            "Il réduisait le budget de moitié"
+          ],
+          "explanation": "Les responsables du projet ont convenu de publier les résultats sous 24 heures, ce qui a laissé le génome humain accessible aux chercheurs du monde entier."
+        },
+        "de": {
+          "question": "Warum war die Vereinbarung von Bermuda 1996 wichtig?",
+          "options": [
+            "Firmen durften die ersten Gene patentieren",
+            "Das ganze Projekt zog in ein einziges Land um",
+            "Jedes Ergebnis musste binnen 24 Stunden veröffentlicht werden, damit jeder es frei nutzen konnte",
+            "Das Budget wurde halbiert"
+          ],
+          "explanation": "Die Projektleiter vereinbarten, Ergebnisse binnen 24 Stunden zu veröffentlichen, wodurch das menschliche Genom für Forscher überall offen blieb."
+        }
+      }
+    },
+    {
+      "chapter_index": 3,
+      "question": "Why did the public labs speed up after Celera Genomics appeared?",
+      "options": [
+        "They feared a company would patent human genes and lock up access",
+        "Their machines had broken down",
+        "Their funding was about to end",
+        "The government ordered them to finish before an election"
+      ],
+      "explanation": "Many scientists feared that a company would patent genes and charge for access, so the public project got more money, sped up and first published a rough draft.",
+      "correct_answer": 0,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom versnelden de publieke laboratoria nadat Celera Genomics op het toneel verscheen?",
+          "options": [
+            "Ze vreesden dat een bedrijf patent zou nemen op menselijke genen en de toegang zou afsluiten",
+            "Hun machines waren kapotgegaan",
+            "Hun financiering stond op het punt te eindigen",
+            "De regering had bevolen vóór de verkiezingen klaar te zijn"
+          ],
+          "explanation": "Veel wetenschappers vreesden dat een bedrijf patent zou nemen op genen en geld zou vragen voor toegang, dus kreeg het publieke project meer geld, versnelde het en publiceerde het eerst een ruwe versie."
+        },
+        "fr": {
+          "question": "Pourquoi les laboratoires publics ont-ils accéléré après l'apparition de Celera Genomics ?",
+          "options": [
+            "Ils craignaient qu'une entreprise brevette les gènes humains et en verrouille l'accès",
+            "Leurs machines étaient tombées en panne",
+            "Leur financement allait s'arrêter",
+            "Le gouvernement leur avait ordonné de finir avant une élection"
+          ],
+          "explanation": "Beaucoup de chercheurs craignaient qu'une entreprise brevette des gènes et fasse payer l'accès ; le projet public a donc reçu plus d'argent, accéléré et publié d'abord une version brute."
+        },
+        "de": {
+          "question": "Warum beschleunigten die öffentlichen Labore, nachdem Celera Genomics auftauchte?",
+          "options": [
+            "Sie fürchteten, eine Firma würde menschliche Gene patentieren und den Zugang sperren",
+            "Ihre Maschinen waren ausgefallen",
+            "Ihre Finanzierung lief aus",
+            "Die Regierung hatte angeordnet, vor einer Wahl fertig zu werden"
+          ],
+          "explanation": "Viele Forscher fürchteten, eine Firma würde Gene patentieren und für den Zugang Geld verlangen, daher bekam das öffentliche Projekt mehr Geld, beschleunigte und veröffentlichte zuerst einen Rohentwurf."
+        }
+      }
+    },
+    {
+      "chapter_index": 4,
+      "question": "What surprised scientists about the number of human genes?",
+      "options": [
+        "There were more than a million of them",
+        "There was exactly one for each body part",
+        "Humans turned out to have none of their own",
+        "Only about 20,000, far fewer than the roughly 100,000 expected"
+      ],
+      "explanation": "Many scientists had expected about 100,000 genes. The real number is only about 20,000, around the same as a mouse.",
+      "correct_answer": 3,
+      "vertalingen": {
+        "nl": {
+          "question": "Wat verraste wetenschappers aan het aantal menselijke genen?",
+          "options": [
+            "Het waren er meer dan een miljoen",
+            "Er was er precies één voor elk lichaamsdeel",
+            "Mensen bleken er geen eigen te hebben",
+            "Slechts zo'n 20.000, veel minder dan de verwachte ongeveer 100.000"
+          ],
+          "explanation": "Veel wetenschappers hadden ongeveer 100.000 genen verwacht. Het echte aantal is maar zo'n 20.000, ongeveer evenveel als bij een muis."
+        },
+        "fr": {
+          "question": "Qu'est-ce qui a surpris les chercheurs au sujet du nombre de gènes humains ?",
+          "options": [
+            "Il y en avait plus d'un million",
+            "Il y en avait exactement un par partie du corps",
+            "Les humains n'en avaient aucun en propre",
+            "Seulement environ 20 000, bien moins que les 100 000 attendus"
+          ],
+          "explanation": "Beaucoup de chercheurs attendaient environ 100 000 gènes. Le nombre réel n'est que d'environ 20 000, à peu près autant qu'une souris."
+        },
+        "de": {
+          "question": "Was überraschte die Forscher an der Zahl der menschlichen Gene?",
+          "options": [
+            "Es waren mehr als eine Million",
+            "Es gab genau eines für jeden Körperteil",
+            "Menschen hatten gar keine eigenen",
+            "Nur etwa 20.000, weit weniger als die erwarteten rund 100.000"
+          ],
+          "explanation": "Viele Forscher hatten etwa 100.000 Gene erwartet. Die tatsächliche Zahl liegt nur bei rund 20.000, ungefähr so viel wie bei einer Maus."
+        }
+      }
+    },
+    {
+      "chapter_index": 5,
+      "question": "Why can a genome be read today for well under a thousand dollars, when the first one cost billions?",
+      "options": [
+        "Computers learned to guess the letters",
+        "The project pushed companies to build much faster machines",
+        "DNA became simpler over time",
+        "Governments pay for every reading"
+      ],
+      "explanation": "The race to finish the project drove companies to build ever faster sequencing machines, and the cost fell faster than almost anything in computing.",
+      "correct_answer": 1,
+      "vertalingen": {
+        "nl": {
+          "question": "Waarom kan een genoom nu voor ruim minder dan duizend dollar worden gelezen, terwijl het eerste miljarden kostte?",
+          "options": [
+            "Computers leerden de letters te raden",
+            "Het project zette bedrijven aan veel snellere machines te bouwen",
+            "Dna werd in de loop der tijd eenvoudiger",
+            "Overheden betalen voor elke meting"
+          ],
+          "explanation": "De race om het project af te maken zette bedrijven aan steeds snellere sequentiemachines te bouwen, en de kosten daalden sneller dan bijna al het andere in de informatica."
+        },
+        "fr": {
+          "question": "Pourquoi peut-on aujourd'hui lire un génome pour bien moins de mille dollars, alors que le premier a coûté des milliards ?",
+          "options": [
+            "Les ordinateurs ont appris à deviner les lettres",
+            "Le projet a poussé les entreprises à construire des machines bien plus rapides",
+            "L'ADN est devenu plus simple avec le temps",
+            "Les États paient chaque lecture"
+          ],
+          "explanation": "La course pour terminer le projet a poussé les entreprises à construire des séquenceurs toujours plus rapides, et le coût a baissé plus vite que presque tout en informatique."
+        },
+        "de": {
+          "question": "Warum lässt sich ein Genom heute für weit unter tausend Dollar lesen, obwohl das erste Milliarden kostete?",
+          "options": [
+            "Computer lernten, die Buchstaben zu erraten",
+            "Das Projekt brachte Firmen dazu, viel schnellere Maschinen zu bauen",
+            "DNA wurde mit der Zeit einfacher",
+            "Staaten bezahlen jede Lesung"
+          ],
+          "explanation": "Das Rennen um den Abschluss des Projekts trieb Firmen dazu, immer schnellere Sequenziergeräte zu bauen, und die Kosten fielen schneller als fast alles andere in der Informatik."
+        }
+      }
+    }
+  ],
+  "vertalingen": []
+}

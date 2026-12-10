@@ -1,0 +1,4511 @@
+{
+ "naam": "phoxy-apollo-enveloppen",
+ "titel": "Why the Apollo 11 Crew Signed Hundreds of Envelopes",
+ "stem": {
+  "model": "eleven_v4",
+  "tempo": 1.1,
+  "maxpauze": 0.17,
+  "zinpauze": 0.15,
+  "importeer": {
+   "mp3": "stem.mp3",
+   "json": "stem.json"
+  }
+ },
+ "accent": "^(insurance|insurers|envelopes?|signed?|sign|moon|ink|postmarked|quarantine|hundreds|reportedly|funeral|history|rocket|families|bills|odd|clever|collector's|serious|never|home|safely|worth|piece)$",
+ "omslag": {
+  "shot": "s02",
+  "t": 1.0,
+  "regel1": "NO INSURANCE",
+  "regel2": "SIGN HERE",
+  "fs": 124
+ },
+ "zinnen": [
+  {
+   "id": "z1",
+   "tekst": "You fly to the Moon tomorrow, and no insurance company will cover you."
+  },
+  {
+   "id": "z2",
+   "tekst": "So you sign your name. On envelopes.",
+   "pauzeVoor": 0.3
+  },
+  {
+   "id": "z3",
+   "tekst": "It's July 1969. Three men are about to ride a rocket to the Moon."
+  },
+  {
+   "id": "z4",
+   "tekst": "Life insurers, reportedly, wanted no part of it."
+  },
+  {
+   "id": "z5",
+   "tekst": "And the astronauts had families. If something went wrong, who would pay the bills?"
+  },
+  {
+   "id": "z6",
+   "tekst": "So Neil Armstrong, Buzz Aldrin and Michael Collins did something odd."
+  },
+  {
+   "id": "z7",
+   "tekst": "While locked away in quarantine before launch, they signed their names, over and over, on envelopes."
+  },
+  {
+   "id": "z8",
+   "tekst": "Hundreds of them.",
+   "pauzeVoor": 0.35
+  },
+  {
+   "id": "z9",
+   "tekst": "Why? A signature from the first men on the Moon would be worth a lot, if they never came home."
+  },
+  {
+   "id": "z10",
+   "tekst": "Their families could sell the envelopes. A life insurance policy made of ink."
+  },
+  {
+   "id": "z11",
+   "tekst": "Then came the clever part. The envelopes were postmarked at the Kennedy Space Center, many on launch day, the sixteenth of July."
+  },
+  {
+   "id": "z12",
+   "tekst": "Some carried the landing date instead."
+  },
+  {
+   "id": "z13",
+   "tekst": "That date made each envelope a piece of history."
+  },
+  {
+   "id": "z14",
+   "tekst": "Think about that. They were not just flying to the Moon. They were leaving their funeral money behind.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z15",
+   "tekst": "Nobody wanted to need those envelopes."
+  },
+  {
+   "id": "z16",
+   "tekst": "Eight days after launch, the crew splashed down safely in the Pacific."
+  },
+  {
+   "id": "z17",
+   "tekst": "The backup plan was never used.",
+   "pauzeVoor": 0.5
+  },
+  {
+   "id": "z18",
+   "tekst": "Today those signed covers are collector's items, and some reportedly sell for serious money."
+  },
+  {
+   "id": "z19",
+   "tekst": "So, smart planning, or a sign that nobody believed the Moon was safe? Tell me below."
+  },
+  {
+   "id": "z20",
+   "tekst": "Comment HISTORY, and I'll send you the full story."
+  }
+ ],
+ "staart": 1.0,
+ "controle": {
+  "hookObject": "Phoxy in astronautenpak houdt een getekende envelop omhoog; enveloppen vallen op een tafel voor de Saturn V op het lanceerplatform; tekst NO INSURANCE in frame 0 (shot s01)",
+  "eindSlaatTerug": "s36 (CTA): zelfde camera, tafel, raket en vallende enveloppen als s01, maar nu zet Phoxy zelf de handtekening"
+ },
+ "posten": {
+  "app": "The Moon Landing (event, twintigste eeuw) en Neil Armstrong; de enveloppen staan nog niet in de app (Sven voegt een alinea toe).",
+  "feiten": [],
+  "slagingskans": "zie posten.md"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.1,
+      1.5,
+      7.6
+     ],
+     "kijk": [
+      -0.2,
+      2.0,
+      -9
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.15,
+      1.5,
+      7.0
+     ],
+     "kijk": [
+      -0.1,
+      2.0,
+      -9
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -0.1,
+      0.6
+     ],
+     "h": 2.5,
+     "actie": "enveloptoon",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -2.3,
+      0,
+      -8.5
+     ],
+     "h": 8.5
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.6,
+      0.44,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      1.8,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.8500000000000001,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      2.35,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      1.2,
+      0.5,
+      1.4
+     ],
+     "h": 0.4
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      1.9,
+      1.9,
+      1.4
+     ],
+     "h": 0.45,
+     "anim": "val",
+     "herhaal": 4,
+     "sterkte": 1.2,
+     "titel": "getekend"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "NO INSURANCE",
+     "top": 330,
+     "van": 0,
+     "fs": 118
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.05
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.35,
+     "t": 1.0
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.15,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": {
+    "zin": "z2",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      2.0,
+      9.2
+     ],
+     "kijk": [
+      0.3,
+      2.0,
+      0.5
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      2.0,
+      9.0
+     ],
+     "kijk": [
+      0.3,
+      2.0,
+      0.5
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.5
+     ],
+     "h": 2.3,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -3.2,
+      0,
+      -11
+     ],
+     "h": 9
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.5,
+      0.44,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      2.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.35,
+      0.22,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.35,
+      0.22,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      -0.7,
+      0.5,
+      0.9
+     ],
+     "h": 0.4
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      0.45,
+      0.5,
+      0.45
+     ],
+     "h": 0.7,
+     "titel": "leeg"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.125,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": {
+    "zin": "z3",
+    "woord": 0
+   },
+   "muziek": "mars",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      0.8,
+      6.5
+     ],
+     "kijk": [
+      -0.5,
+      3.6,
+      -8
+     ],
+     "fov": 50
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.0,
+      6.0
+     ],
+     "kijk": [
+      -0.4,
+      3.8,
+      -8
+     ],
+     "fov": 50
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": {
+      "van": [
+       -3.4,
+       1.0
+      ],
+      "naar": [
+       -0.2,
+       1.0
+      ]
+     },
+     "h": 2.5,
+     "actie": "loopt",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": {
+      "van": [
+       -4.6,
+       0.7
+      ],
+      "naar": [
+       -1.4,
+       0.7
+      ]
+     },
+     "h": 2.5,
+     "actie": "loopt"
+    },
+    {
+     "wie": "astronaut",
+     "i": 2,
+     "pos": {
+      "van": [
+       -5.8,
+       1.1
+      ],
+      "naar": [
+       -2.6,
+       1.1
+      ]
+     },
+     "h": 2.5,
+     "actie": "loopt"
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -2.0,
+      0,
+      -8
+     ],
+     "h": 9.5
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "JULY 1969",
+     "top": 330,
+     "van": 0,
+     "fs": 130
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "laars",
+     "vol": 0.3,
+     "t": 0.2
+    },
+    {
+     "naam": "laars",
+     "vol": 0.3,
+     "t": 0.65
+    },
+    {
+     "naam": "laars",
+     "vol": 0.3,
+     "t": 1.1
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.15,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": {
+    "zin": "z3",
+    "woord": 6
+   },
+   "muziek": "mars",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.2,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      3.2,
+      -6
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.2,
+      7.4
+     ],
+     "kijk": [
+      0.0,
+      3.6,
+      -6
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": [
+      -1.7,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "omhoog"
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      1.0
+     ],
+     "h": 2.5,
+     "actie": "omhoog",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 2,
+     "pos": [
+      1.7,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "omhoog"
+    }
+   ],
+   "props": [
+    {
+     "type": "raket",
+     "pos": [
+      0.3,
+      0,
+      -7
+     ],
+     "h": 9.0
+    },
+    {
+     "type": "lantaarn",
+     "pos": [
+      -4.5,
+      0,
+      -6
+     ],
+     "h": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.2,
+     "t": 0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.18,
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": {
+    "zin": "z4",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#BBA980"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.4,
+      8.6
+     ],
+     "kijk": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.4,
+      8.0
+     ],
+     "kijk": [
+      0.1,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "verzekeraar",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.4,
+     "actie": "nee"
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -1.0,
+      0.8
+     ],
+     "h": 2.4,
+     "actie": "bezorgd",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "afstempel",
+     "pos": [
+      0,
+      2.35,
+      -2.9
+     ],
+     "h": 1.25,
+     "titel": "DENIED",
+     "anim": "puls"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "REPORTEDLY",
+     "top": 330,
+     "vanOp": "z4.1",
+     "fs": 124
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.4,
+     "t": 0.15
+    },
+    {
+     "naam": "fout",
+     "vol": 0.25,
+     "t": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": {
+    "zin": "z5",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.5,
+      8.2
+     ],
+     "kijk": [
+      0.2,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.4,
+      1.5,
+      7.6
+     ],
+     "kijk": [
+      0.3,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      -0.7,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "bezorgd"
+    },
+    {
+     "wie": "kind",
+     "i": 0,
+     "pos": [
+      0.6,
+      0.9
+     ],
+     "h": 1.5,
+     "actie": "somber"
+    },
+    {
+     "wie": "kind",
+     "i": 1,
+     "pos": [
+      1.35,
+      0.8
+     ],
+     "h": 1.4,
+     "actie": "somber"
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      -2.4,
+      1.2,
+      -2.9
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.4,
+      0.44,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      2.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.44999999999999996,
+      0.22,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.25,
+      0.22,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "rekening",
+     "pos": [
+      0.4,
+      0.5,
+      1.9
+     ],
+     "h": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": {
+    "zin": "z5",
+    "woord": 10
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.4,
+      1.5,
+      6.4
+     ],
+     "kijk": [
+      -0.4,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      -0.4,
+      1.5,
+      5.9
+     ],
+     "kijk": [
+      -0.4,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      -0.5,
+      0.6
+     ],
+     "h": 2.5,
+     "actie": "schrik"
+    }
+   ],
+   "props": [
+    {
+     "type": "rekening",
+     "pos": [
+      -0.9,
+      3.2,
+      0.9
+     ],
+     "h": 0.9,
+     "anim": "val",
+     "herhaal": 4,
+     "sterkte": 2.5
+    },
+    {
+     "type": "rekening",
+     "pos": [
+      0.2,
+      3.6,
+      1.0
+     ],
+     "h": 0.8,
+     "anim": "val",
+     "herhaal": 3,
+     "sterkte": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "vol": 0.35,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 0.8
+    },
+    {
+     "naam": "gil",
+     "vol": 0.12,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": {
+    "zin": "z6",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      2.2,
+      -4
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.4,
+      7.7
+     ],
+     "kijk": [
+      0.0,
+      2.3,
+      -4
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": [
+      -1.5,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "staan",
+     "fasen": [
+      {
+       "vanaf": 0.5,
+       "actie": "zwaai"
+      },
+      {
+       "vanaf": 1.2,
+       "actie": "staan"
+      },
+      {
+       "vanaf": 2.8,
+       "actie": "schouders"
+      }
+     ]
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "staan",
+     "pose": {
+      "vos": true
+     },
+     "fasen": [
+      {
+       "vanaf": 1.2,
+       "actie": "zwaai",
+       "pose": {
+        "vos": true
+       }
+      },
+      {
+       "vanaf": 1.9,
+       "actie": "staan",
+       "pose": {
+        "vos": true
+       }
+      },
+      {
+       "vanaf": 2.8,
+       "actie": "schouders",
+       "pose": {
+        "vos": true
+       }
+      }
+     ]
+    },
+    {
+     "wie": "astronaut",
+     "i": 2,
+     "pos": [
+      1.5,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "staan",
+     "fasen": [
+      {
+       "vanaf": 1.9,
+       "actie": "zwaai"
+      },
+      {
+       "vanaf": 2.5,
+       "actie": "staan"
+      },
+      {
+       "vanaf": 2.8,
+       "actie": "schouders"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "raket",
+     "pos": [
+      0.2,
+      0,
+      -7.5
+     ],
+     "h": 9.5
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "popop",
+     "vol": 0.25,
+     "t": 0.5
+    },
+    {
+     "naam": "popop",
+     "vol": 0.25,
+     "t": 1.2
+    },
+    {
+     "naam": "popop",
+     "vol": 0.25,
+     "t": 1.9
+    },
+    {
+     "naam": "giechel",
+     "vol": 0.15,
+     "t": 3.0
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": {
+    "zin": "z7",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B9D0C0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.6,
+      9.6
+     ],
+     "kijk": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.6,
+      9.0
+     ],
+     "kijk": [
+      0.1,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": [
+      -1.7,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "teken"
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0,
+      0.6
+     ],
+     "h": 2.5,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 2,
+     "pos": [
+      1.7,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "teken"
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      -3.2,
+      1.3,
+      -2.9
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "raam",
+     "pos": [
+      3.2,
+      1.3,
+      -2.9
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      0.44,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#B8834F",
+     "schaal": [
+      6.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -2.85,
+      0.22,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      2.85,
+      0.22,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      -1.7,
+      0.5,
+      1.5
+     ],
+     "h": 0.6
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0,
+      0.5,
+      1.5
+     ],
+     "h": 0.6
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      1.7,
+      0.5,
+      1.5
+     ],
+     "h": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "QUARANTINE",
+     "top": 330,
+     "vanOp": "z7.2",
+     "fs": 126
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.1,
+     "t": 0.1
+    },
+    {
+     "naam": "krabbel",
+     "vol": 0.087,
+     "t": 1.2
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.25,
+     "t": 2.2
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": {
+    "zin": "z7",
+    "woord": 8
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B9D0C0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.2,
+      6.8
+     ],
+     "kijk": [
+      0.2,
+      1.1,
+      0.5
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.2,
+      6.3
+     ],
+     "kijk": [
+      0.2,
+      1.1,
+      0.5
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -0.3,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0.5,
+      0.44,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#B8834F",
+     "schaal": [
+      2.4,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.5499999999999999,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.55,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      0.9,
+      0.5,
+      1.4
+     ],
+     "h": 0.6,
+     "titel": "leeg"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.125,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": {
+    "zin": "z7",
+    "woord": 12
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B9D0C0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -0.3,
+      1.3,
+      6.5
+     ],
+     "kijk": [
+      -0.3,
+      1.0,
+      0.5
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.3,
+      6.0
+     ],
+     "kijk": [
+      0.2,
+      1.0,
+      0.5
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -0.4,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": [
+      1.4,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "teken"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0.4,
+      0.44,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#B8834F",
+     "schaal": [
+      3.4,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -1.15,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.9500000000000002,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      -0.9,
+      0.5,
+      1.4
+     ],
+     "h": 1.3,
+     "onthul": {
+      "van": 1,
+      "naar": 9,
+      "t0": 0,
+      "t1": 3.2
+     }
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      1.3,
+      0.5,
+      1.4
+     ],
+     "h": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.113,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 1.9
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 2.9
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": {
+    "zin": "z8",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B9D0C0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.7,
+      8.0
+     ],
+     "kijk": [
+      0,
+      1.9,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0,
+      1.7,
+      7.4
+     ],
+     "kijk": [
+      0,
+      1.9,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      1.5
+     ],
+     "h": 1.7,
+     "actie": "schrik",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "stapel",
+     "pos": [
+      -2.0,
+      0,
+      -0.2
+     ],
+     "h": 2.8
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0.1,
+      0,
+      -0.9
+     ],
+     "h": 3.6
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      2.1,
+      0,
+      -0.2
+     ],
+     "h": 2.8
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      -0.8,
+      4.6,
+      0.4
+     ],
+     "h": 0.6,
+     "anim": "val",
+     "herhaal": 5,
+     "sterkte": 3.5,
+     "titel": "getekend"
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      1.0,
+      4.6,
+      0.4
+     ],
+     "h": 0.6,
+     "anim": "val",
+     "herhaal": 4,
+     "sterkte": 3.5,
+     "titel": "getekend"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.35,
+     "t": 0.5
+    },
+    {
+     "naam": "gil",
+     "vol": 0.12,
+     "t": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": {
+    "zin": "z9",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#B9D0C0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0,
+      1.4,
+      7.2
+     ],
+     "kijk": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.4,
+      6.8
+     ],
+     "kijk": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.6
+     ],
+     "h": 2.5,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "envelop",
+     "pos": [
+      -1.6,
+      1.4,
+      0.2
+     ],
+     "h": 0.8,
+     "anim": "zweef",
+     "sterkte": 0.1,
+     "titel": "getekend"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "WHY?",
+     "top": 330,
+     "van": 0,
+     "fs": 210
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.05
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.15,
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": {
+    "zin": "z9",
+    "woord": 1
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "buiten",
+    "grond": "#6A9E4C",
+    "avond": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.3,
+      1.4,
+      6.8
+     ],
+     "kijk": [
+      0.3,
+      1.6,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.5,
+      1.5,
+      6.3
+     ],
+     "kijk": [
+      0.4,
+      1.7,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.5,
+      0.7
+     ],
+     "h": 2.5,
+     "actie": "enveloptoon",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      -3.2,
+      7.0,
+      -26
+     ],
+     "h": 13
+    },
+    {
+     "type": "ster",
+     "pos": [
+      1.9,
+      1.6,
+      0.6
+     ],
+     "h": 0.4,
+     "anim": "fonkel",
+     "herhaal": 5
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -0.7,
+      1.3,
+      0.6
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.12,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": {
+    "zin": "z9",
+    "woord": 10
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#7A3E4A"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.5,
+      7.9
+     ],
+     "kijk": [
+      0.1,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      1.3,
+      0.9
+     ],
+     "h": 2.2,
+     "actie": "toon",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "vitrine",
+     "pos": [
+      -0.7,
+      0,
+      0.4
+     ],
+     "h": 3.4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -1.7,
+      2.9,
+      0.9
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      0.5,
+      3.0,
+      0.9
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    }
+   ],
+   "stil": true
+  },
+  {
+   "id": "s16",
+   "start": {
+    "zin": "z9",
+    "woord": 16
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "buiten",
+    "grond": "#6A9E4C",
+    "avond": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.3,
+      7.6
+     ],
+     "kijk": [
+      0.0,
+      2.1,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      7.0
+     ],
+     "kijk": [
+      0.0,
+      2.4,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.5,
+     "actie": "somber",
+     "pose": {
+      "kijk": [
+       0.3,
+       -0.9
+      ],
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "maan",
+     "pos": [
+      2.4,
+      6.2,
+      -24
+     ],
+     "h": 11
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#6F7FC8",
+     "o": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.25,
+     "t": 0
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.12,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": {
+    "zin": "z10",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.5,
+      7.6
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.5,
+      7.0
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.7
+     ],
+     "h": 2.5,
+     "actie": "enveloptoon"
+    },
+    {
+     "wie": "kind",
+     "i": 0,
+     "pos": [
+      -1.5,
+      0.5
+     ],
+     "h": 1.5,
+     "actie": "somber"
+    },
+    {
+     "wie": "kind",
+     "i": 1,
+     "pos": [
+      1.5,
+      0.5
+     ],
+     "h": 1.4,
+     "actie": "somber"
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      -2.6,
+      1.2,
+      -2.9
+     ],
+     "h": 2.2
+    },
+    {
+     "type": "gordijn",
+     "pos": [
+      -2.6,
+      0.6,
+      -2.85
+     ],
+     "h": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "vol": 0.35,
+     "t": 0.4
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.15,
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "start": {
+    "zin": "z10",
+    "woord": 7
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.2,
+      6.8
+     ],
+     "kijk": [
+      0.2,
+      1.1,
+      0.5
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.2,
+      6.3
+     ],
+     "kijk": [
+      0.2,
+      1.1,
+      0.5
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -0.3,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0.5,
+      0.44,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      2.4,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.5499999999999999,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.55,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      0.9,
+      0.5,
+      1.4
+     ],
+     "h": 0.65,
+     "titel": "getekend"
+    },
+    {
+     "type": "druppel",
+     "pos": [
+      1.1,
+      1.6,
+      1.4
+     ],
+     "h": 0.22,
+     "anim": "val",
+     "herhaal": 4,
+     "sterkte": 1.0,
+     "kleur": "#2F6FB0"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.113,
+     "t": 0.1
+    },
+    {
+     "naam": "druppel",
+     "vol": 0.25,
+     "t": 1.0
+    },
+    {
+     "naam": "druppel",
+     "vol": 0.25,
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "start": {
+    "zin": "z11",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      7.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.4,
+      6.9
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.6,
+     "actie": "wijs",
+     "pose": {
+      "mond": "grijns",
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "ster",
+     "pos": [
+      -1.2,
+      2.5,
+      0.5
+     ],
+     "h": 0.4,
+     "anim": "fonkel",
+     "herhaal": 4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      1.3,
+      2.6,
+      0.5
+     ],
+     "h": 0.4,
+     "anim": "fonkel",
+     "herhaal": 4
+    },
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -3.5,
+      0,
+      -10
+     ],
+     "h": 8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:papier",
+     "vol": 0.2,
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "start": {
+    "zin": "z11",
+    "woord": 5
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#D8C8A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.2,
+      1.5,
+      8.2
+     ],
+     "kijk": [
+      0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.5,
+      7.7
+     ],
+     "kijk": [
+      0.3,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "postbeambte",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": {
+      "naam": "stempelt",
+      "per": 30
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      -1.2,
+      0.8
+     ],
+     "h": 2.4,
+     "actie": "enveloptoon",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      -2.7,
+      1.3,
+      -2.9
+     ],
+     "h": 2.0
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.9,
+      0.44,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      2.6,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.25,
+      0.22,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      2.0500000000000003,
+      0.22,
+      1.5
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0.6,
+      0.5,
+      1.5
+     ],
+     "h": 0.8
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      1.5,
+      0.5,
+      1.5
+     ],
+     "h": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.4,
+     "t": 0.5
+    },
+    {
+     "naam": "klap",
+     "vol": 0.4,
+     "t": 1.5
+    },
+    {
+     "naam": "klap",
+     "vol": 0.4,
+     "t": 2.5
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": {
+    "zin": "z11",
+    "woord": 9
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#D8C8A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.2,
+      5.0
+     ],
+     "kijk": [
+      0.0,
+      1.0,
+      0.6
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.2,
+      4.6
+     ],
+     "kijk": [
+      0.0,
+      1.0,
+      0.6
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "postbeambte",
+     "i": 0,
+     "pos": [
+      1.3,
+      0.3
+     ],
+     "h": 2.6,
+     "actie": {
+      "naam": "stempelt",
+      "per": 40
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      0.44,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      3.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -1.35,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.35,
+      0.22,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      -0.4,
+      0.5,
+      1.4
+     ],
+     "h": 1.5,
+     "titel": "getekend",
+     "tot": 0.9
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      -0.4,
+      0.5,
+      1.4
+     ],
+     "h": 1.5,
+     "titel": "stempel",
+     "van": 0.9
+    },
+    {
+     "type": "poststempel",
+     "pos": [
+      0.4,
+      1.2,
+      1.2
+     ],
+     "h": 1.5,
+     "van": 0.9,
+     "anim": "puls"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.55,
+     "t": 0.9
+    },
+    {
+     "naam": "t:hout",
+     "vol": 0.35,
+     "t": 0.9
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.25,
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": {
+    "zin": "z11",
+    "woord": 13
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      2.0,
+      -2
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      7.6
+     ],
+     "kijk": [
+      0.0,
+      2.0,
+      -2
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      1.5,
+      0.8
+     ],
+     "h": 2.4,
+     "actie": "wijs",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "kalender",
+     "pos": [
+      -0.5,
+      0.0,
+      0.6
+     ],
+     "h": 3.4,
+     "kleur": "JULY",
+     "titel": "16"
+    },
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -4.5,
+      0,
+      -9
+     ],
+     "h": 8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "start": {
+    "zin": "z12",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#6A9E4C",
+    "avond": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      2.2,
+      -2
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      7.5
+     ],
+     "kijk": [
+      0.0,
+      2.2,
+      -2
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      1.5,
+      0.8
+     ],
+     "h": 2.4,
+     "actie": "wijs",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "kalender",
+     "pos": [
+      -0.5,
+      0.0,
+      0.6
+     ],
+     "h": 3.4,
+     "kleur": "JULY",
+     "titel": "20"
+    },
+    {
+     "type": "maan",
+     "pos": [
+      2.8,
+      6.0,
+      -22
+     ],
+     "h": 11
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#B79AE0",
+     "o": 0.16
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.4,
+     "t": 0.2
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.15,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": {
+    "zin": "z13",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#7A3E4A"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.5,
+      7.7
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      1.3,
+      0.9
+     ],
+     "h": 2.3,
+     "actie": "toon",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "vitrine",
+     "pos": [
+      -0.7,
+      0,
+      0.4
+     ],
+     "h": 3.4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -1.7,
+      2.9,
+      0.9
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      0.5,
+      3.0,
+      0.9
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    }
+   ],
+   "stil": true
+  },
+  {
+   "id": "s25",
+   "start": {
+    "zin": "z14",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "buiten",
+    "grond": "#6A9E4C",
+    "avond": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.3,
+      6.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.3,
+      5.6
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.6
+     ],
+     "h": 2.6,
+     "actie": "bezorgd",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#8FA2E6",
+     "o": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.25,
+     "t": 0
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.12,
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "start": {
+    "zin": "z14",
+    "woord": 4
+   },
+   "muziek": "mars",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      0.5,
+      9.0
+     ],
+     "kijk": [
+      0.0,
+      3.0,
+      0
+     ],
+     "fov": 50
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      0.8,
+      9.0
+     ],
+     "kijk": [
+      0.0,
+      9.0,
+      0
+     ],
+     "fov": 50
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      0.1,
+      -3.0
+     ],
+     "h": 0,
+     "kleur": "#9A9EA6",
+     "schaal": [
+      3.6,
+      0.3,
+      2.4
+     ]
+    },
+    {
+     "type": "raket",
+     "pos": {
+      "van": [
+       0,
+       0.3,
+       -3.0
+      ],
+      "naar": [
+       0,
+       16,
+       -3.0
+      ],
+      "t0": 0.3,
+      "ease": "zacht"
+     },
+     "h": 9.0
+    },
+    {
+     "type": "uitlaat",
+     "pos": {
+      "van": [
+       0,
+       -3.2,
+       -2.9
+      ],
+      "naar": [
+       0,
+       12.8,
+       -2.9
+      ],
+      "t0": 0.3,
+      "ease": "zacht"
+     },
+     "h": 3.4,
+     "anim": "puls"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "gloed",
+     "kleur": "rgba(255,170,80,.35)",
+     "o": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "w:vuur",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "w:whoosh",
+     "vol": 0.2,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "start": {
+    "zin": "z14",
+    "woord": 12
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      7.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.5,
+      6.9
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      -0.8,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "omhoog"
+    },
+    {
+     "wie": "kind",
+     "i": 0,
+     "pos": [
+      0.7,
+      0.8
+     ],
+     "h": 1.5,
+     "actie": "omhoog"
+    },
+    {
+     "wie": "kind",
+     "i": 1,
+     "pos": [
+      1.4,
+      0.7
+     ],
+     "h": 1.4,
+     "actie": "omhoog"
+    }
+   ],
+   "props": [
+    {
+     "type": "raam",
+     "pos": [
+      0.0,
+      1.0,
+      -2.9
+     ],
+     "h": 3.2
+    },
+    {
+     "type": "raket",
+     "pos": {
+      "van": [
+       0.0,
+       1.3,
+       -2.7
+      ],
+      "naar": [
+       0.0,
+       2.7,
+       -2.7
+      ]
+     },
+     "h": 1.0
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.4,
+      0.44,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      1.8,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.35,
+      0.22,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.1500000000000001,
+      0.22,
+      1.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0.4,
+      0.5,
+      1.9
+     ],
+     "h": 0.5
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#E8A070",
+     "o": 0.18
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:whoosh",
+     "vol": 0.2,
+     "t": 0.2
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.12,
+     "t": 1.8
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.15,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "start": {
+    "zin": "z15",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.3,
+      6.4
+     ],
+     "kijk": [
+      0.0,
+      1.0,
+      0.4
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.3,
+      5.8
+     ],
+     "kijk": [
+      0.0,
+      1.0,
+      0.4
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      -0.9,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "somber",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0.6,
+      0.44,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      2.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -0.25,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.4500000000000002,
+      0.22,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0.6,
+      0.5,
+      1.3
+     ],
+     "h": 0.9
+    },
+    {
+     "type": "rekening",
+     "pos": [
+      1.2,
+      0.5,
+      1.3
+     ],
+     "h": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.15,
+     "t": 0.3
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.25,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "start": {
+    "zin": "z16",
+    "woord": 0
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "zee"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.3,
+      6.5
+     ],
+     "kijk": [
+      0.0,
+      3.0,
+      -6
+     ],
+     "fov": 48
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.3,
+      6.0
+     ],
+     "kijk": [
+      0.0,
+      2.4,
+      -6
+     ],
+     "fov": 48
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "capsule",
+     "pos": {
+      "van": [
+       0,
+       3.4,
+       -6
+      ],
+      "naar": [
+       0,
+       0.6,
+       -6
+      ],
+      "ease": "zacht"
+     },
+     "h": 5.0
+    }
+   ],
+   "overlay": [
+    {
+     "type": "badge",
+     "tekst": "8 DAYS",
+     "top": 330,
+     "van": 0,
+     "fs": 170
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.25,
+     "t": 0
+    },
+    {
+     "naam": "zeil",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "meeuw",
+     "vol": 0.15,
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "start": {
+    "zin": "z16",
+    "woord": 7
+   },
+   "muziek": "teder",
+   "setting": {
+    "type": "zee"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.1,
+      7.2
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      -3
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.1,
+      6.6
+     ],
+     "kijk": [
+      0.1,
+      1.3,
+      -3
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.2,
+      2.4
+     ],
+     "h": 1.6,
+     "actie": "juich",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "astronaut",
+     "i": 1,
+     "pos": [
+      -1.2,
+      0.2,
+      2.4
+     ],
+     "h": 1.5,
+     "actie": "juich"
+    },
+    {
+     "wie": "astronaut",
+     "i": 2,
+     "pos": [
+      1.2,
+      0.2,
+      2.4
+     ],
+     "h": 1.5,
+     "actie": "juich"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      0.1,
+      2.4
+     ],
+     "h": 0,
+     "kleur": "#EE7A3E",
+     "schaal": [
+      4.6,
+      0.22,
+      1.5
+     ]
+    },
+    {
+     "type": "capsule",
+     "pos": [
+      1.8,
+      -0.35,
+      -3.2
+     ],
+     "h": 2.6,
+     "titel": "water",
+     "anim": "zweef",
+     "sterkte": 0.08
+    },
+    {
+     "type": "vliegdekschip",
+     "pos": [
+      -5.5,
+      -0.5,
+      -26
+     ],
+     "h": 5.2
+    },
+    {
+     "type": "plons",
+     "pos": [
+      1.8,
+      0,
+      -3.0
+     ],
+     "h": 0.9,
+     "anim": "puls"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "plons",
+     "vol": 0.4,
+     "t": 0.1
+    },
+    {
+     "naam": "w:zee",
+     "vol": 0.3,
+     "t": 0
+    },
+    {
+     "naam": "meeuw",
+     "vol": 0.2,
+     "t": 1.4
+    },
+    {
+     "naam": "w:menigte",
+     "vol": 0.15,
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "start": {
+    "zin": "z17",
+    "woord": 0
+   },
+   "muziek": "stil",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#E8C9A0"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      6.8
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.4,
+      6.3
+     ],
+     "kijk": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "vrouw",
+     "i": 0,
+     "pos": [
+      -0.5,
+      0.7
+     ],
+     "h": 2.4,
+     "actie": "lach"
+    },
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.7,
+      0.7
+     ],
+     "h": 2.5,
+     "actie": "lach",
+     "pose": {
+      "vos": true
+     }
+    },
+    {
+     "wie": "kind",
+     "i": 0,
+     "pos": [
+      -1.5,
+      0.5
+     ],
+     "h": 1.4,
+     "actie": "juich"
+    },
+    {
+     "wie": "kind",
+     "i": 1,
+     "pos": [
+      1.7,
+      0.5
+     ],
+     "h": 1.4,
+     "actie": "juich"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      -2.9,
+      0.44,
+      -1.2
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      1.2,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -3.35,
+      0.22,
+      -1.2
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -2.4499999999999997,
+      0.22,
+      -1.2
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      -2.9,
+      0.5,
+      -1.2
+     ],
+     "h": 0.5
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FFE6B0",
+     "o": 0.12
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "giechel",
+     "vol": 0.2,
+     "t": 0.7
+    },
+    {
+     "naam": "popop",
+     "vol": 0.2,
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "start": {
+    "zin": "z18",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#7A3E4A"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.4
+     ],
+     "kijk": [
+      0.0,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.2,
+      1.5,
+      7.9
+     ],
+     "kijk": [
+      0.1,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "veilingmeester",
+     "i": 0,
+     "pos": [
+      0.7,
+      0.6
+     ],
+     "h": 2.4,
+     "actie": "hamert"
+    },
+    {
+     "wie": "burger",
+     "i": 0,
+     "pos": [
+      -2.3,
+      1.0
+     ],
+     "h": 2.2,
+     "actie": "toon",
+     "spiegel": true
+    }
+   ],
+   "props": [
+    {
+     "type": "vitrine",
+     "pos": [
+      -1.0,
+      0,
+      0.3
+     ],
+     "h": 3.2
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.7,
+      0.45,
+      1.4
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      1.4,
+      0.9,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:hout",
+     "vol": 0.45,
+     "t": 0.6
+    },
+    {
+     "naam": "t:hout",
+     "vol": 0.45,
+     "t": 1.5
+    },
+    {
+     "naam": "w:menigte",
+     "vol": 0.12,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "start": {
+    "zin": "z18",
+    "woord": 9
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#7A3E4A"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      6.6
+     ],
+     "kijk": [
+      0.0,
+      1.6,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.5,
+      6.1
+     ],
+     "kijk": [
+      0.0,
+      1.6,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "veilingmeester",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.6
+     ],
+     "h": 2.5,
+     "actie": "hamert"
+    }
+   ],
+   "props": [
+    {
+     "type": "afstempel",
+     "pos": [
+      0.0,
+      2.3,
+      -2.9
+     ],
+     "h": 1.3,
+     "titel": "SOLD",
+     "anim": "puls",
+     "kleur": "#2E8C5A"
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.0,
+      0.45,
+      1.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      1.6,
+      0.9,
+      0.7
+     ]
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -1.6,
+      3.4,
+      0.8
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    },
+    {
+     "type": "ster",
+     "pos": [
+      1.6,
+      3.4,
+      0.8
+     ],
+     "h": 0.3,
+     "anim": "fonkel",
+     "herhaal": 4
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:hout",
+     "vol": 0.5,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "start": {
+    "zin": "z19",
+    "woord": 0
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.4,
+      7.2
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.1,
+      1.4,
+      6.7
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "h": 2.6,
+     "actie": "enveloptoon",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -3.8,
+      0,
+      -10
+     ],
+     "h": 8
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "popop",
+     "vol": 0.3,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "start": {
+    "zin": "z19",
+    "woord": 3
+   },
+   "muziek": "komisch",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      8.0
+     ],
+     "kijk": [
+      0.0,
+      2.6,
+      -3
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      7.4
+     ],
+     "kijk": [
+      0.0,
+      2.6,
+      -3
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.9,
+      0.9
+     ],
+     "h": 2.5,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -2.3,
+      0,
+      -8.5
+     ],
+     "h": 8.5
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "popop",
+     "vol": 0.25,
+     "t": 0.2
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.15,
+     "t": 0
+    },
+    {
+     "naam": "giechel",
+     "vol": 0.12,
+     "t": 2.2
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "start": {
+    "zin": "z20",
+    "woord": 0
+   },
+   "muziek": "finale",
+   "setting": {
+    "type": "buiten",
+    "grond": "#7BBF52"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.1,
+      1.5,
+      7.6
+     ],
+     "kijk": [
+      -0.2,
+      2.0,
+      -9
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.15,
+      1.5,
+      7.0
+     ],
+     "kijk": [
+      -0.1,
+      2.0,
+      -9
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "astronaut",
+     "i": 0,
+     "pos": [
+      0.55,
+      0.5
+     ],
+     "h": 2.5,
+     "actie": "teken",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "lanceerplatform",
+     "pos": [
+      -2.3,
+      0,
+      -8.5
+     ],
+     "h": 8.5
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.95,
+      0.44,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#A87040",
+     "schaal": [
+      2.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.09999999999999995,
+      0.22,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      1.8,
+      0.22,
+      0.9
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "stapel",
+     "pos": [
+      0.15,
+      0.5,
+      0.9
+     ],
+     "h": 0.4
+    },
+    {
+     "type": "envelop",
+     "pos": [
+      0.9,
+      0.5,
+      0.45
+     ],
+     "h": 0.75,
+     "titel": "leeg"
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "krabbel",
+     "vol": 0.1,
+     "t": 0.1
+    },
+    {
+     "naam": "t:papier",
+     "vol": 0.3,
+     "t": 0.9
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.12,
+     "t": 0
+    }
+   ]
+  }
+ ]
+}

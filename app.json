@@ -20,6 +20,9 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.chronicles.historyapp",
       "usesAppleSignIn": true,
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.chronicles.historyapp"]
+      },
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
@@ -71,6 +74,7 @@
       ],
       "expo-localization",
       "expo-apple-authentication",
+      "@bacons/apple-targets",
       [
         "react-native-android-widget",
         {

@@ -391,7 +391,7 @@ export const theMongolEmpire: Verhaal = {
   volgorde: 14,
   tijdperkId: 'middeleeuwen',
   themas: ['mongolen', 'steppe', 'veroveringen', 'zijderoute', 'china'],
-  leestijdMinuten: 7,
+  leestijdMinuten: 6,
   // Een event heeft geen personage; het veld is verplicht en draagt de titel.
   personage: { naam: 'The Mongol Empire' },
   chapters: [
@@ -642,7 +642,7 @@ export const hundredYearsWar: Verhaal = {
   volgorde: 16,
   tijdperkId: 'middeleeuwen',
   themas: ['engeland', 'frankrijk', 'oorlog', 'langboog', 'jeanne darc'],
-  leestijdMinuten: 7,
+  leestijdMinuten: 6,
   // Een event heeft geen personage; het veld is verplicht en draagt de titel.
   personage: { naam: 'The Hundred Years\' War' },
   chapters: [
@@ -843,4 +843,92 @@ export const thePrintingPress: Verhaal = {
   ],
 };
 
-export const middeleeuwenEvents: Verhaal[] = [charlemagnesEmpire, battleOfHastings, theCrusades, theMongolEmpire, malisGoldenAge, hundredYearsWar, thePrintingPress];
+export const magnaCarta: Verhaal = {
+  id: 'magna-carta',
+  beginJaar: 1215,
+  toegevoegdOp: '2026-12-10',
+  titel: { en: 'Magna Carta' },
+  ondertitel: { en: 'How rebel barons made a king promise to obey the law' },
+  teaser: { en: 'In the summer of 1215 an English king was forced to sit down in a field with rebel barons and agree to rules he hated. Within weeks the pope declared the deal void and civil war broke out. And yet this failed peace treaty became one of the most famous documents in the history of freedom. This event follows King John from his lost French lands to the meadow at Runnymede, shows what the charter really said and explains why it outlived him.' },
+  jaar: 1215,
+  periodeLabel: '1215',
+  soort: 'gebeurtenis',
+  afbeelding: CHARACTER_IMAGES['magna-carta'],
+  portretKleur: '#7A6A48',
+  uitgelicht: false,
+  volgorde: 18,
+  tijdperkId: 'middeleeuwen',
+  themas: ['wet', 'koning', 'rechten', 'Engeland', 'opstand'],
+  leestijdMinuten: 5,
+  // Een event heeft geen personage; het veld is verplicht en draagt de titel.
+  personage: { naam: 'Magna Carta' },
+  chapters: [
+    {
+      id: 1,
+      titel: { en: 'A King Short of Money and Friends' },
+      afbeelding: SCENE_IMAGES['magna-carta-1'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['magna-carta-1'], alt: { en: 'A stern king in a red robe with a gold circlet sits at a long table in a stone castle hall, counting coins from open chests, while grim barons in chainmail stand along the wall with folded arms.' }, bijschrift: { en: 'England, about 1214: a king who needs money, and barons who are tired of paying.' } },
+        { type: 'tekst', inhoud: { en: 'John became King of England in 1199, after the death of his brother Richard the Lionheart. He ruled not only England but also a large part of western France. In 1204 the French king, Philip II, took Normandy from him, and John spent the next ten years trying to win it back. Wars cost money, and the king looked for it in his barons\' pockets.' } },
+        { type: 'tekst', inhoud: { en: 'He raised taxes again and again, charged heavy fees when an heir took over his father\'s land, and fined nobles for small offences. He also quarrelled with Pope Innocent III over who should be Archbishop of Canterbury, and from 1208 to 1214 most church services in England were stopped. Then, in July 1214, his allies lost the Battle of Bouvines in France, and his hopes of getting Normandy back were over.' } },
+        { type: 'kop', tekst: { en: 'Rising Anger' } },
+        { type: 'tekst', inhoud: { en: 'John was clever and hard-working, and he took a close interest in the courts and the accounts. But he was also suspicious and cruel, and he was known for punishing barons by seizing their land or taking their sons as hostages. By the winter of 1214 many nobles had decided that the king would have to be forced to change.' } },
+        { type: 'sleutelmoment', jaar: 1214, tekst: { en: 'The defeat at Bouvines ends John\'s hope of winning back Normandy.' } },
+      ],
+    },
+    {
+      id: 2,
+      titel: { en: 'The Rebels Take London' },
+      afbeelding: SCENE_IMAGES['magna-carta-2'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['magna-carta-2'], alt: { en: 'Armed barons on horseback in colourful surcoats ride through the gate of a medieval walled city under a spring sky, townspeople cheering from the street, with the Thames and a stone bridge in the background.' }, bijschrift: { en: 'May 1215: the rebel barons ride into London.' } },
+        { type: 'tekst', inhoud: { en: 'In May 1215 a group of barons from the north and east of England, backed by others, formally broke their ties with the king. Their demands were collected in a list, later called the Articles of the Barons. On 17 May the rebels entered London, the richest city in the kingdom, and its citizens opened the gates to them.' } },
+        { type: 'tekst', inhoud: { en: 'John was suddenly weak. He had few troops he could trust, and the capital was in enemy hands. Stephen Langton, the Archbishop of Canterbury, who had at last been allowed to take up his post, worked as a go-between. Talks began, broke off and began again for weeks.' } },
+        { type: 'kop', tekst: { en: 'A Meeting by the River' } },
+        { type: 'tekst', inhoud: { en: 'The two sides chose a flat meadow beside the Thames at Runnymede, between the royal castle of Windsor and the rebel camp at Staines. Both sides brought armed men, and neither trusted the other.' } },
+        { type: 'sleutelmoment', jaar: 1215, tekst: { en: 'On 17 May the rebels take London, and the king has to negotiate.' } },
+      ],
+    },
+    {
+      id: 3,
+      titel: { en: 'Runnymede' },
+      afbeelding: SCENE_IMAGES['magna-carta-3'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['magna-carta-3'], alt: { en: 'On a green water-meadow beside a wide river, a king in a red robe presses a heavy seal into wax on a large parchment lying on a table, while barons in chainmail and bishops in long robes look on, with tents and pavilions behind them in soft spring light.' }, bijschrift: { en: 'Runnymede, 15 June 1215: the king puts his seal on the charter.' } },
+        { type: 'tekst', inhoud: { en: 'On 15 June 1215 King John agreed to the barons\' terms. He did not sign: kings did not sign their names in those days. Instead he pressed his great seal into hot wax on a parchment written in Latin by the clerks of the royal chancery. Copies were made and sent to sheriffs and bishops around the country, and a few days later the barons renewed their oaths of loyalty.' } },
+        { type: 'tekst', inhoud: { en: 'The charter has 63 clauses in the version historians number today. The original document carried neither that numbering nor the name Magna Carta, \'the Great Charter\'. The name came later, when a shorter charter about the royal forests was issued and people needed a way to tell the two apart.' } },
+        { type: 'kop', tekst: { en: 'Who Held the Pen' } },
+        { type: 'tekst', inhoud: { en: 'Archbishop Langton and a group of bishops and nobles shaped the wording, and the clerks drew on an older text: the Charter of Liberties that Henry I had issued when he was crowned in 1100. John\'s promises were not new inventions. They were old customs, now put into writing under pressure.' } },
+        { type: 'sleutelmoment', jaar: 1215, tekst: { en: 'On 15 June, at Runnymede, King John seals the charter.' } },
+      ],
+    },
+    {
+      id: 4,
+      titel: { en: 'What the Charter Said' },
+      afbeelding: SCENE_IMAGES['magna-carta-4'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['magna-carta-4'], alt: { en: 'A scribe in a plain robe sits at a slanted wooden desk and writes with a quill on a large sheet of parchment by candlelight, with a narrow stone window, ink pots and a rolled stack of other parchments beside him.' }, bijschrift: { en: 'The charter was a long list of specific promises, written in Latin.' } },
+        { type: 'tekst', inhoud: { en: 'Most of Magna Carta is not about grand ideas. It deals with practical complaints: how much an heir must pay to inherit land, what happens to a widow\'s property, how the king may use the royal forests, and which weights and measures traders must use. Many clauses protect the Church. Most of the promises were meant for the barons, who were few.' } },
+        { type: 'tekst', inhoud: { en: 'Two clauses became famous. Clause 39 said that no free man could be arrested, imprisoned or stripped of his rights except by the lawful judgement of his equals or by the law of the land. Clause 40 promised: \'To no one will we sell, to no one deny or delay right or justice.\' Another clause said that the king could not raise certain taxes without the agreement of the kingdom\'s leading men, the \'common counsel of the realm\'.' } },
+        { type: 'kop', tekst: { en: 'Who Was Free?' } },
+        { type: 'tekst', inhoud: { en: 'The word \'free\' mattered. A large part of the population were unfree peasants, tied to their lord\'s land, and the charter did little for them. Clause 61 went further than any king could accept for long: a committee of twenty-five barons was allowed to seize the king\'s castles and goods if he broke the charter.' } },
+        { type: 'sleutelmoment', jaar: 1215, tekst: { en: 'Clause 39: no free man may be imprisoned except by lawful judgement or the law of the land.' } },
+      ],
+    },
+    {
+      id: 5,
+      titel: { en: 'A Charter That Outlived Its King' },
+      afbeelding: SCENE_IMAGES['magna-carta-5'],
+      blokken: [
+        { type: 'afbeelding', bron: SCENE_IMAGES['magna-carta-5'], alt: { en: 'An old parchment charter with a brown wax seal lies on a stone table inside a vaulted cathedral library, lit by a narrow window, with a modern glass display case and a magnifying glass beside it.' }, bijschrift: { en: 'Only four copies of the 1215 charter survive today.' } },
+        { type: 'tekst', inhoud: { en: 'John never meant to keep it. In August 1215 Pope Innocent III declared the charter void, calling it shameful and forced by violence, and the civil war that the charter was meant to prevent began instead. The barons offered the crown to Prince Louis of France, who landed in England in 1216 with an army. John died in October 1216 at Newark, aged 49, in the middle of the war.' } },
+        { type: 'tekst', inhoud: { en: 'His son, Henry III, was nine. The men who ruled for him reissued Magna Carta in his name in 1216 and again in 1217, shorter and with some of the harshest limits removed, and the barons came back to his side. The version of 1225 became the standard one. Later kings reissued it again and again, often as the price for agreeing to taxes.' } },
+        { type: 'kop', tekst: { en: 'From Legend to Law' } },
+        { type: 'tekst', inhoud: { en: 'In 1297 King Edward I confirmed it and entered it on the statute roll, so that it became part of English law. In the 1600s lawyers such as Sir Edward Coke used it to argue that even a king must obey the law, and Parliament cited it against the Stuart kings. The American colonists knew it well, and its ideas echo in the US Bill of Rights, which protects people from being punished without a fair legal process. Most clauses have since been repealed. Three still form part of the law of England and Wales.' } },
+        { type: 'sleutelmoment', jaar: 1297, tekst: { en: 'Edward I confirms the charter and it becomes part of English statute law.' } },
+      ],
+    },
+  ],
+};
+
+export const middeleeuwenEvents: Verhaal[] = [charlemagnesEmpire, battleOfHastings, theCrusades, theMongolEmpire, malisGoldenAge, hundredYearsWar, thePrintingPress, magnaCarta];

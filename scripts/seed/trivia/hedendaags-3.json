@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 2,
+    "question": "Why did many lenders hand out risky subprime mortgages without worrying whether they would be repaid?",
+    "options": ["The government guaranteed every loan","Lenders were sure house prices would fall","They did not keep the loans but sold them on to Wall Street banks, which bundled them into securities","Borrowers had to pay everything up front"],
+    "correct_answer": 2,
+    "explanation": "Rating agencies gave many bundles their highest grade, and banks borrowed heavily to buy them. In 2006 prices turned, defaults rose, and by 2007 nobody knew which banks held the bad ones.",
+    "bron": "Financial Crisis of 2008 event, ch. 1: subprime mortgages.",
+    "vertalingen": {
+      "nl": { "question": "Waarom verstrekten veel geldschieters riskante subprime-hypotheken zonder zich zorgen te maken of ze zouden worden terugbetaald?", "options": ["De overheid garandeerde elke lening","De geldschieters waren zeker dat de huizenprijzen zouden dalen","Ze hielden de leningen niet zelf maar verkochten ze door aan banken op Wall Street, die ze in effecten bundelden","Leners moesten alles vooraf betalen"], "explanation": "Ratingbureaus gaven veel pakketten hun hoogste beoordeling en banken leenden fors om ze te kopen. In 2006 keerden de prijzen, namen wanbetalingen toe, en in 2007 wist niemand welke banken de slechte hadden." },
+      "fr": { "question": "Pourquoi de nombreux prêteurs accordaient-ils des prêts hypothécaires à risque (subprime) sans se soucier du remboursement ?", "options": ["L'État garantissait chaque prêt","Les prêteurs étaient sûrs que les prix de l'immobilier allaient baisser","Ils ne gardaient pas les prêts mais les revendaient à des banques de Wall Street, qui les regroupaient en titres","Les emprunteurs devaient tout payer d'avance"], "explanation": "Les agences de notation donnèrent leur meilleure note à bien des paquets, et les banques s'endettèrent lourdement pour les acheter. En 2006, les prix se retournèrent, les défauts augmentèrent, et en 2007 personne ne savait quelles banques détenaient les mauvais." },
+      "de": { "question": "Warum vergaben viele Kreditgeber riskante Subprime-Hypotheken, ohne sich um die Rückzahlung zu sorgen?", "options": ["Der Staat garantierte jeden Kredit","Die Kreditgeber waren sicher, dass die Hauspreise fallen würden","Sie behielten die Kredite nicht, sondern verkauften sie an Wall-Street-Banken, die sie zu Wertpapieren bündelten","Kreditnehmer mussten alles im Voraus zahlen"], "explanation": "Ratingagenturen gaben vielen Paketen die Bestnote, und Banken verschuldeten sich stark, um sie zu kaufen. 2006 drehten die Preise, Zahlungsausfälle stiegen, und 2007 wusste niemand, welche Banken die schlechten hielten." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the bankruptcy of Lehman Brothers cause such panic?",
+    "options": ["Banks stopped trusting each other: if a giant could vanish overnight, who would be next?","It destroyed the stock exchange building","It made the dollar worthless at once","It closed all banks by law"],
+    "correct_answer": 0,
+    "explanation": "The next day the insurer AIG needed an 85 billion dollar loan, and a money market fund that savers thought as safe as a bank account lost value. Congress then passed a 700 billion dollar rescue fund on 3 October.",
+    "bron": "Financial Crisis of 2008 event, ch. 3: Lehman Falls, 15 September 2008.",
+    "vertalingen": {
+      "nl": { "question": "Waarom veroorzaakte het faillissement van Lehman Brothers zo'n paniek?", "options": ["Banken vertrouwden elkaar niet meer: als een gigant van de ene op de andere dag kon verdwijnen, wie was dan de volgende?","Het vernietigde het gebouw van de beurs","Het maakte de dollar meteen waardeloos","Het sloot per wet alle banken"], "explanation": "De volgende dag had verzekeraar AIG een lening van 85 miljard dollar nodig, en een geldmarktfonds dat spaarders even veilig vonden als een bankrekening verloor waarde. Op 3 oktober nam het Congres een reddingsfonds van 700 miljard dollar aan." },
+      "fr": { "question": "Pourquoi la faillite de Lehman Brothers provoqua-t-elle une telle panique ?", "options": ["Les banques ne se faisaient plus confiance : si un géant pouvait disparaître du jour au lendemain, qui serait le suivant ?","Elle détruisit le bâtiment de la Bourse","Elle rendit aussitôt le dollar sans valeur","Elle ferma toutes les banques par la loi"], "explanation": "Le lendemain, l'assureur AIG eut besoin d'un prêt de 85 milliards de dollars, et un fonds monétaire que les épargnants croyaient aussi sûr qu'un compte en banque perdit de la valeur. Le Congrès adopta ensuite le 3 octobre un fonds de sauvetage de 700 milliards." },
+      "de": { "question": "Warum löste die Pleite von Lehman Brothers solche Panik aus?", "options": ["Die Banken misstrauten einander: Wenn ein Gigant über Nacht verschwinden konnte, wer wäre der Nächste?","Sie zerstörte das Gebäude der Börse","Sie machte den Dollar sofort wertlos","Sie schloss per Gesetz alle Banken"], "explanation": "Am nächsten Tag brauchte der Versicherer AIG einen Kredit von 85 Milliarden Dollar, und ein Geldmarktfonds, den Sparer für so sicher wie ein Bankkonto hielten, verlor an Wert. Am 3. Oktober verabschiedete der Kongress einen Rettungsfonds von 700 Milliarden Dollar." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Iceland's three biggest banks all fail within a week in October 2008?",
+    "options": ["They had all been robbed on the same day","The government had closed them for tax fraud","They had lent too much to Greece","They had grown to about ten times the size of the national economy, financed with borrowed money from abroad"],
+    "correct_answer": 3,
+    "explanation": "Iceland chose to let the banks go bankrupt instead of rescuing them and protected savers at home. The economy shrank sharply but within a few years it was growing again.",
+    "bron": "Financial Crisis of 2008 event, ch. 4: Iceland and Greece.",
+    "vertalingen": {
+      "nl": { "question": "Waarom gingen IJslands drie grootste banken in oktober 2008 allemaal binnen een week failliet?", "options": ["Ze waren allemaal op dezelfde dag beroofd","De regering had ze gesloten wegens belastingfraude","Ze hadden te veel aan Griekenland uitgeleend","Ze waren uitgegroeid tot ongeveer tien keer de omvang van de nationale economie, gefinancierd met geleend geld uit het buitenland"], "explanation": "IJsland koos ervoor de banken failliet te laten gaan in plaats van ze te redden en beschermde spaarders in eigen land. De economie kromp sterk, maar groeide enkele jaren later weer." },
+      "fr": { "question": "Pourquoi les trois plus grandes banques d'Islande firent-elles toutes faillite en une semaine en octobre 2008 ?", "options": ["Elles avaient toutes été braquées le même jour","Le gouvernement les avait fermées pour fraude fiscale","Elles avaient trop prêté à la Grèce","Elles avaient atteint environ dix fois la taille de l'économie nationale, financées par de l'argent emprunté à l'étranger"], "explanation": "L'Islande choisit de laisser les banques faire faillite au lieu de les sauver et protégea les épargnants du pays. L'économie se contracta fortement, mais repartit quelques années plus tard." },
+      "de": { "question": "Warum gingen Islands drei größte Banken im Oktober 2008 alle binnen einer Woche pleite?", "options": ["Sie waren alle am selben Tag ausgeraubt worden","Die Regierung hatte sie wegen Steuerbetrugs geschlossen","Sie hatten Griechenland zu viel geliehen","Sie waren auf etwa das Zehnfache der Volkswirtschaft angewachsen, finanziert mit geliehenem Geld aus dem Ausland"], "explanation": "Island ließ die Banken pleitegehen, statt sie zu retten, und schützte die Sparer im Land. Die Wirtschaft schrumpfte stark, wuchs aber nach einigen Jahren wieder." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did investors stop lending to Greece in 2009 and 2010?",
+    "options": ["Greece had refused to join the euro","A new government admitted the budget deficit was far larger than had been reported","A civil war had broken out","Greece had stopped using money"],
+    "correct_answer": 1,
+    "explanation": "In May 2010 the other eurozone countries and the IMF agreed a 110 billion euro loan tied to harsh cuts. Greece's economy shrank by about a quarter and unemployment rose above 25 per cent.",
+    "bron": "Financial Crisis of 2008 event, ch. 4: Greece, 2009-2010.",
+    "vertalingen": {
+      "nl": { "question": "Waarom stopten beleggers in 2009 en 2010 met het uitlenen van geld aan Griekenland?", "options": ["Griekenland had geweigerd tot de euro toe te treden","Een nieuwe regering gaf toe dat het begrotingstekort veel groter was dan eerder gemeld","Er was een burgeroorlog uitgebroken","Griekenland was gestopt met het gebruik van geld"], "explanation": "In mei 2010 spraken de andere eurolanden en het IMF een lening van 110 miljard euro af, gekoppeld aan harde bezuinigingen. De Griekse economie kromp met ongeveer een kwart en de werkloosheid steeg boven de 25 procent." },
+      "fr": { "question": "Pourquoi les investisseurs cessèrent-ils de prêter à la Grèce en 2009 et 2010 ?", "options": ["La Grèce avait refusé d'adopter l'euro","Un nouveau gouvernement avoua que le déficit budgétaire était bien plus grand que ce qui avait été annoncé","Une guerre civile avait éclaté","La Grèce avait cessé d'utiliser de l'argent"], "explanation": "En mai 2010, les autres pays de la zone euro et le FMI convinrent d'un prêt de 110 milliards d'euros assorti de coupes sévères. L'économie grecque se contracta d'environ un quart et le chômage dépassa 25 %." },
+      "de": { "question": "Warum liehen Investoren Griechenland 2009 und 2010 kein Geld mehr?", "options": ["Griechenland hatte den Beitritt zum Euro abgelehnt","Eine neue Regierung räumte ein, dass das Haushaltsdefizit weit größer war als gemeldet","Ein Bürgerkrieg war ausgebrochen","Griechenland hatte aufgehört, Geld zu benutzen"], "explanation": "Im Mai 2010 vereinbarten die anderen Euroländer und der IWF einen Kredit von 110 Milliarden Euro, gekoppelt an harte Einschnitte. Griechenlands Wirtschaft schrumpfte um etwa ein Viertel, die Arbeitslosigkeit stieg über 25 Prozent." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did governments order lockdowns in spring 2020?",
+    "options": ["To make the virus disappear in a week","To slow the spread so that hospitals would not be flooded with patients all at once","To test the new vaccines","To save money on schools"],
+    "correct_answer": 1,
+    "explanation": "The slogan was \"flatten the curve\". The measures worked in many places, but they also cost jobs, caused loneliness and hurt education, and countries disagreed on how strict they should be.",
+    "bron": "COVID-19 pandemic event, ch. 2: lockdowns and \"flatten the curve\".",
+    "vertalingen": {
+      "nl": { "question": "Waarom beval de overheid in het voorjaar van 2020 lockdowns?", "options": ["Om het virus in een week te laten verdwijnen","Om de verspreiding te vertragen zodat ziekenhuizen niet in één keer door patiënten werden overspoeld","Om de nieuwe vaccins te testen","Om geld op scholen te besparen"], "explanation": "De slogan was \"flatten the curve\". De maatregelen werkten op veel plaatsen, maar kostten ook banen, veroorzaakten eenzaamheid en schaadden het onderwijs, en landen waren het oneens over hoe streng ze moesten zijn." },
+      "fr": { "question": "Pourquoi les gouvernements ordonnèrent-ils des confinements au printemps 2020 ?", "options": ["Pour faire disparaître le virus en une semaine","Pour ralentir la propagation afin que les hôpitaux ne soient pas submergés de patients d'un coup","Pour tester les nouveaux vaccins","Pour économiser sur les écoles"], "explanation": "Le slogan était « aplatir la courbe ». Les mesures fonctionnèrent dans bien des endroits, mais elles coûtèrent aussi des emplois, causèrent de la solitude et nuisirent à l'éducation, et les pays divergeaient sur leur sévérité." },
+      "de": { "question": "Warum ordneten Regierungen im Frühjahr 2020 Lockdowns an?", "options": ["Um das Virus in einer Woche verschwinden zu lassen","Um die Ausbreitung zu verlangsamen, damit Krankenhäuser nicht auf einen Schlag von Patienten überflutet wurden","Um die neuen Impfstoffe zu testen","Um bei den Schulen Geld zu sparen"], "explanation": "Der Slogan lautete „flatten the curve\". Die Maßnahmen wirkten vielerorts, kosteten aber auch Arbeitsplätze, verursachten Einsamkeit und schadeten der Bildung, und die Länder waren uneins über ihre Strenge." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why could COVID-19 vaccines be developed in months when earlier vaccines took years?",
+    "options": ["Safety trials were skipped entirely","The vaccine was copied from an older flu vaccine","Only one team worked on it","The virus's genetic code was known in January, many teams started at once, and governments and companies took the financial risk of producing doses before the trials ended"],
+    "correct_answer": 3,
+    "explanation": "Before 2020 the fastest vaccine had taken about four years. On 9 November 2020 a Pfizer and BioNTech trial showed protection in over 90 per cent of volunteers, and regulators reviewed enormous amounts of data.",
+    "bron": "COVID-19 pandemic event, ch. 4: the race for a vaccine.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden COVID-19-vaccins in maanden worden ontwikkeld terwijl eerdere vaccins jaren kostten?", "options": ["Veiligheidstests werden helemaal overgeslagen","Het vaccin was gekopieerd van een ouder griepvaccin","Er werkte maar één team aan","De genetische code van het virus was in januari bekend, veel teams begonnen meteen, en overheden en bedrijven namen het financiële risico om doses te produceren vóór het einde van de trials"], "explanation": "Vóór 2020 had het snelste vaccin ongeveer vier jaar gekost. Op 9 november 2020 toonde een trial van Pfizer en BioNTech bescherming bij meer dan 90 procent van de vrijwilligers, en toezichthouders beoordeelden enorme hoeveelheden gegevens." },
+      "fr": { "question": "Pourquoi les vaccins contre le COVID-19 purent-ils être mis au point en quelques mois alors que les précédents avaient pris des années ?", "options": ["Les essais de sécurité furent entièrement sautés","Le vaccin fut copié d'un ancien vaccin contre la grippe","Une seule équipe y travaillait","Le code génétique du virus était connu en janvier, de nombreuses équipes se lancèrent aussitôt, et États et entreprises prirent le risque financier de produire des doses avant la fin des essais"], "explanation": "Avant 2020, le vaccin le plus rapide avait pris environ quatre ans. Le 9 novembre 2020, un essai de Pfizer et BioNTech montra une protection chez plus de 90 % des volontaires, et les autorités examinèrent d'énormes quantités de données." },
+      "de": { "question": "Warum ließen sich COVID-19-Impfstoffe in Monaten entwickeln, während frühere Jahre brauchten?", "options": ["Sicherheitsstudien wurden ganz übersprungen","Der Impfstoff wurde von einem älteren Grippeimpfstoff kopiert","Nur ein einziges Team arbeitete daran","Der genetische Code des Virus war im Januar bekannt, viele Teams starteten sofort, und Staaten und Firmen trugen das finanzielle Risiko, Dosen vor Ende der Studien herzustellen"], "explanation": "Vor 2020 hatte der schnellste Impfstoff etwa vier Jahre gebraucht. Am 9. November 2020 zeigte eine Studie von Pfizer und BioNTech Schutz bei über 90 Prozent der Freiwilligen, und die Behörden prüften riesige Datenmengen." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why could countries lift their COVID-19 rules even though Omicron infected huge numbers of people?",
+    "options": ["Many people were now vaccinated or had had the disease, so fewer became seriously ill","Omicron had been proven harmless to everyone","The virus had completely disappeared","Hospitals had been built to hold millions of patients"],
+    "correct_answer": 0,
+    "explanation": "On 5 May 2023, more than three years after it had declared one, the WHO announced that COVID-19 was no longer a global health emergency.",
+    "bron": "COVID-19 pandemic event, ch. 5: Omicron and the end of the emergency, 2023.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden landen hun COVID-19-regels opheffen, hoewel omikron enorme aantallen mensen besmette?", "options": ["Veel mensen waren inmiddels gevaccineerd of hadden de ziekte gehad, dus werden minder mensen ernstig ziek","Omikron bleek voor iedereen onschadelijk","Het virus was volledig verdwenen","Ziekenhuizen waren gebouwd voor miljoenen patiënten"], "explanation": "Op 5 mei 2023, ruim drie jaar nadat ze er een had afgekondigd, verklaarde de WHO dat COVID-19 geen wereldwijde gezondheidsnoodsituatie meer was." },
+      "fr": { "question": "Pourquoi les pays purent-ils lever leurs règles COVID-19 alors qu'Omicron infectait un très grand nombre de personnes ?", "options": ["Beaucoup de gens étaient désormais vaccinés ou avaient eu la maladie, donc moins tombaient gravement malades","Omicron s'était révélé inoffensif pour tous","Le virus avait totalement disparu","Les hôpitaux avaient été construits pour des millions de patients"], "explanation": "Le 5 mai 2023, plus de trois ans après en avoir déclaré une, l'OMS annonça que le COVID-19 n'était plus une urgence de santé mondiale." },
+      "de": { "question": "Warum konnten Länder ihre COVID-19-Regeln aufheben, obwohl Omikron riesige Zahlen von Menschen infizierte?", "options": ["Viele Menschen waren inzwischen geimpft oder genesen, sodass weniger schwer erkrankten","Omikron hatte sich für alle als harmlos erwiesen","Das Virus war völlig verschwunden","Krankenhäuser waren für Millionen Patienten gebaut worden"], "explanation": "Am 5. Mai 2023, mehr als drei Jahre nach der Ausrufung, erklärte die WHO COVID-19 nicht mehr zu einer gesundheitlichen Notlage von internationaler Tragweite." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Vint Cerf and Bob Kahn design a common language for networks in 1974?",
+    "options": ["ARPANET was running out of electricity","The government wanted to ban email","Different networks used different rules and could not talk to one another","Computers could only speak to machines of the same size"],
+    "correct_answer": 2,
+    "explanation": "On 1 January 1983 ARPANET switched to TCP and IP. From that day any network that followed its rules could join, and the word \"Internet\", short for inter-network, came into use.",
+    "bron": "Birth of the Internet event, ch. 2: Cerf and Kahn, TCP/IP, 1 January 1983.",
+    "vertalingen": {
+      "nl": { "question": "Waarom ontwierpen Vint Cerf en Bob Kahn in 1974 een gemeenschappelijke taal voor netwerken?", "options": ["ARPANET raakte zonder stroom","De overheid wilde e-mail verbieden","Verschillende netwerken gebruikten verschillende regels en konden niet met elkaar praten","Computers konden alleen met machines van dezelfde grootte praten"], "explanation": "Op 1 januari 1983 stapte ARPANET over op TCP en IP. Vanaf die dag kon elk netwerk dat de regels volgde meedoen, en het woord \"Internet\", kort voor inter-network, kwam in gebruik." },
+      "fr": { "question": "Pourquoi Vint Cerf et Bob Kahn conçurent-ils en 1974 un langage commun pour les réseaux ?", "options": ["ARPANET manquait d'électricité","Le gouvernement voulait interdire le courriel","Les différents réseaux utilisaient des règles différentes et ne pouvaient pas communiquer entre eux","Les ordinateurs ne pouvaient parler qu'à des machines de même taille"], "explanation": "Le 1er janvier 1983, ARPANET passa à TCP et IP. Dès lors, tout réseau suivant ses règles pouvait se joindre, et le mot « Internet », abréviation d'inter-network, entra en usage." },
+      "de": { "question": "Warum entwarfen Vint Cerf und Bob Kahn 1974 eine gemeinsame Sprache für Netzwerke?", "options": ["Dem ARPANET ging der Strom aus","Die Regierung wollte E-Mail verbieten","Verschiedene Netzwerke nutzten unterschiedliche Regeln und konnten nicht miteinander sprechen","Computer konnten nur mit gleich großen Maschinen sprechen"], "explanation": "Am 1. Januar 1983 stellte das ARPANET auf TCP und IP um. Von da an konnte jedes Netz, das die Regeln befolgte, beitreten, und das Wort „Internet\", kurz für Inter-Network, kam in Gebrauch." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "What was the effect of CERN's decision of 30 April 1993 to make the web software free for anyone?",
+    "options": ["The web was shut down for a year","CERN became the only company allowed to run websites","Browsers were banned in Europe","Anyone could build on the web without fees or restrictions, and the number of websites grew from a handful to many thousands within two years"],
+    "correct_answer": 3,
+    "explanation": "That same year a team at a university in Illinois released Mosaic, a browser that showed pictures next to text. The web is what made the Internet something that ordinary people wanted.",
+    "bron": "Birth of the Internet event, ch. 4: CERN and the free web, 30 April 1993.",
+    "vertalingen": {
+      "nl": { "question": "Wat was het gevolg van het besluit van CERN op 30 april 1993 om de websoftware voor iedereen gratis te maken?", "options": ["Het web werd een jaar lang stilgelegd","CERN werd het enige bedrijf dat websites mocht beheren","Browsers werden in Europa verboden","Iedereen kon op het web voortbouwen zonder kosten of beperkingen, en het aantal websites groeide binnen twee jaar van een handvol naar vele duizenden"], "explanation": "Datzelfde jaar bracht een team van een universiteit in Illinois Mosaic uit, een browser die plaatjes naast tekst toonde. Het web maakte van het internet iets wat gewone mensen wilden." },
+      "fr": { "question": "Quel fut l'effet de la décision du CERN, le 30 avril 1993, de rendre le logiciel du Web libre pour tous ?", "options": ["Le Web fut interrompu pendant un an","Le CERN devint la seule entreprise autorisée à gérer des sites","Les navigateurs furent interdits en Europe","Chacun put bâtir sur le Web sans frais ni restrictions, et le nombre de sites passa de quelques-uns à plusieurs milliers en deux ans"], "explanation": "La même année, une équipe d'une université de l'Illinois lança Mosaic, un navigateur qui affichait des images à côté du texte. C'est le Web qui fit d'Internet quelque chose que les gens ordinaires voulaient." },
+      "de": { "question": "Was war die Folge der CERN-Entscheidung vom 30. April 1993, die Web-Software für alle freizugeben?", "options": ["Das Web wurde ein Jahr lang abgeschaltet","CERN wurde die einzige Firma, die Websites betreiben durfte","Browser wurden in Europa verboten","Jeder konnte ohne Gebühren oder Beschränkungen auf dem Web aufbauen, und die Zahl der Websites wuchs binnen zwei Jahren von wenigen auf viele Tausende"], "explanation": "Im selben Jahr veröffentlichte ein Team an einer Universität in Illinois Mosaic, einen Browser, der Bilder neben Text zeigte. Das Web machte das Internet zu etwas, das normale Menschen wollten." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the Twin Towers collapse after the planes hit them?",
+    "options": ["Bombs had been planted in the basements","The burning jet fuel weakened the towers' steel frames","The towers had been built on sand","The elevators fell and pulled the towers down"],
+    "correct_answer": 1,
+    "explanation": "The South Tower collapsed 56 minutes after being hit, at 9.59 a.m., and the North Tower at 10.28 a.m. Among the dead were 343 firefighters of the New York Fire Department.",
+    "bron": "September 11 attacks event, ch. 2: the collapse of the towers.",
+    "vertalingen": {
+      "nl": { "question": "Waarom stortten de Twin Towers in nadat de vliegtuigen ze hadden geraakt?", "options": ["In de kelders waren bommen geplaatst","De brandende kerosine verzwakte het stalen frame van de torens","De torens waren op zand gebouwd","De liften vielen naar beneden en trokken de torens mee"], "explanation": "De Zuidertoren stortte 56 minuten na de klap in, om 9.59 uur, en de Noordertoren om 10.28 uur. Onder de doden waren 343 brandweerlieden van de brandweer van New York." },
+      "fr": { "question": "Pourquoi les tours jumelles s'effondrèrent-elles après avoir été frappées par les avions ?", "options": ["Des bombes avaient été posées dans les sous-sols","Le kérosène en feu affaiblit l'ossature d'acier des tours","Les tours avaient été bâties sur du sable","Les ascenseurs tombèrent et entraînèrent les tours"], "explanation": "La tour sud s'effondra 56 minutes après l'impact, à 9 h 59, et la tour nord à 10 h 28. Parmi les morts figuraient 343 pompiers de New York." },
+      "de": { "question": "Warum stürzten die Zwillingstürme ein, nachdem die Flugzeuge sie getroffen hatten?", "options": ["In den Kellern waren Bomben angebracht worden","Das brennende Kerosin schwächte die Stahlrahmen der Türme","Die Türme standen auf Sand","Die Aufzüge stürzten ab und rissen die Türme mit"], "explanation": "Der Südturm stürzte 56 Minuten nach dem Einschlag um 9.59 Uhr ein, der Nordturm um 10.28 Uhr. Unter den Toten waren 343 Feuerwehrleute der New Yorker Feuerwehr." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why do people say the passengers of Flight 93 saved many lives?",
+    "options": ["They landed the plane safely","They shot down the hijackers","They rushed the cockpit and the plane crashed in a field in Pennsylvania instead of reaching its likely target in Washington","They warned the Pentagon in time"],
+    "correct_answer": 2,
+    "explanation": "After learning by phone about the other attacks, they voted to act. The plane crashed at 10.03 a.m. near Shanksville, about twenty minutes' flying time from Washington. The likely target was the Capitol or the White House.",
+    "bron": "September 11 attacks event, ch. 3: Flight 93.",
+    "vertalingen": {
+      "nl": { "question": "Waarom zegt men dat de passagiers van vlucht 93 veel levens hebben gered?", "options": ["Ze landden het vliegtuig veilig","Ze schoten de kapers neer","Ze bestormden de cockpit en het toestel stortte neer op een veld in Pennsylvania in plaats van het waarschijnlijke doel in Washington te bereiken","Ze waarschuwden het Pentagon op tijd"], "explanation": "Nadat ze via de telefoon van de andere aanslagen hadden gehoord, besloten ze te stemmen over ingrijpen. Het toestel stortte om 10.03 uur neer bij Shanksville, zo'n twintig minuten vliegen van Washington. Het waarschijnlijke doel was het Capitool of het Witte Huis." },
+      "fr": { "question": "Pourquoi dit-on que les passagers du vol 93 ont sauvé de nombreuses vies ?", "options": ["Ils posèrent l'avion en sécurité","Ils abattirent les pirates","Ils se ruèrent sur le cockpit et l'avion s'écrasa dans un champ de Pennsylvanie au lieu d'atteindre sa cible probable à Washington","Ils alertèrent le Pentagone à temps"], "explanation": "Après avoir appris par téléphone les autres attaques, ils votèrent pour agir. L'avion s'écrasa à 10 h 03 près de Shanksville, à environ vingt minutes de vol de Washington. La cible probable était le Capitole ou la Maison-Blanche." },
+      "de": { "question": "Warum sagt man, die Passagiere von Flug 93 hätten viele Leben gerettet?", "options": ["Sie landeten das Flugzeug sicher","Sie erschossen die Entführer","Sie stürmten das Cockpit, und das Flugzeug stürzte auf ein Feld in Pennsylvania, statt das wahrscheinliche Ziel in Washington zu erreichen","Sie warnten rechtzeitig das Pentagon"], "explanation": "Nachdem sie per Telefon von den anderen Anschlägen erfahren hatten, stimmten sie über ein Eingreifen ab. Die Maschine stürzte um 10.03 Uhr bei Shanksville ab, etwa zwanzig Flugminuten von Washington entfernt. Das wahrscheinliche Ziel war das Kapitol oder das Weiße Haus." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did IBM lose control of its own personal computer standard?",
+    "options": ["The PC was built from ordinary parts, so other companies copied it, and the clones all ran Microsoft's system, which Microsoft could sell to anyone","IBM sold the design to Apple","The US government forced IBM to give away the PC","The PC was too expensive to copy"],
+    "correct_answer": 0,
+    "explanation": "To build the PC quickly, IBM used an Intel chip and software from other companies. Microsoft kept the right to sell the same system to other makers, so the chip makers and Microsoft gained the standard.",
+    "bron": "Computer in Your Pocket event, ch. 4: IBM, Microsoft and the PC clones (1981-1982).",
+    "vertalingen": {
+      "nl": { "question": "Waarom verloor IBM de controle over zijn eigen pc-standaard?", "options": ["De pc was uit gewone onderdelen gebouwd, dus andere bedrijven kopieerden hem, en alle klonen draaiden op het systeem van Microsoft, dat Microsoft aan iedereen mocht verkopen","IBM verkocht het ontwerp aan Apple","De Amerikaanse overheid dwong IBM de pc weg te geven","De pc was te duur om te kopiëren"], "explanation": "Om de pc snel te bouwen gebruikte IBM een Intel-chip en software van andere bedrijven. Microsoft hield het recht hetzelfde systeem aan andere fabrikanten te verkopen, waardoor de chipmakers en Microsoft de standaard in handen kregen." },
+      "fr": { "question": "Pourquoi IBM perdit-il le contrôle de sa propre norme de micro-ordinateur ?", "options": ["Le PC était fait de pièces ordinaires, d'autres entreprises le copièrent, et tous les clones fonctionnaient avec le système de Microsoft, que Microsoft pouvait vendre à tous","IBM vendit la conception à Apple","Le gouvernement américain obligea IBM à céder le PC","Le PC était trop cher à copier"], "explanation": "Pour fabriquer vite le PC, IBM utilisa une puce Intel et des logiciels d'autres sociétés. Microsoft garda le droit de vendre le même système à d'autres fabricants, si bien que les fabricants de puces et Microsoft s'emparèrent du standard." },
+      "de": { "question": "Warum verlor IBM die Kontrolle über seinen eigenen PC-Standard?", "options": ["Der PC bestand aus Standardteilen, andere Firmen kopierten ihn, und alle Klone liefen mit Microsofts System, das Microsoft an jeden verkaufen durfte","IBM verkaufte den Entwurf an Apple","Die US-Regierung zwang IBM, den PC freizugeben","Der PC war zu teuer zum Kopieren"], "explanation": "Um den PC schnell zu bauen, nutzte IBM einen Intel-Chip und Software anderer Firmen. Microsoft behielt das Recht, dasselbe System an andere Hersteller zu verkaufen, sodass die Chiphersteller und Microsoft den Standard gewannen." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the phone become the thing people used most within a few years of the iPhone?",
+    "options": ["An online shop opened in 2008 where anyone could offer apps, so phones took over maps, photos, banking, games and messages","Phone calls became free","Computers were banned from offices","Phones were given away by governments"],
+    "correct_answer": 0,
+    "explanation": "The first iPhone could not run programs by other makers. That changed in 2008, and in the same year the first Android phones appeared, so the market split between two systems.",
+    "bron": "Computer in Your Pocket event, ch. 5: the iPhone and the App Store, 2007-2008.",
+    "vertalingen": {
+      "nl": { "question": "Waarom werd de telefoon binnen enkele jaren na de iPhone het apparaat dat mensen het meest gebruikten?", "options": ["In 2008 opende een online winkel waar iedereen apps kon aanbieden, zodat telefoons kaarten, foto's, bankieren, spellen en berichten overnamen","Bellen werd gratis","Computers werden op kantoren verboden","Overheden deelden telefoons gratis uit"], "explanation": "De eerste iPhone kon geen programma's van andere makers draaien. Dat veranderde in 2008, en datzelfde jaar verschenen de eerste Android-telefoons, waardoor de markt zich over twee systemen verdeelde." },
+      "fr": { "question": "Pourquoi le téléphone devint-il l'objet le plus utilisé en quelques années après l'iPhone ?", "options": ["Une boutique en ligne ouvrit en 2008 où chacun pouvait proposer des applications, et les téléphones remplacèrent cartes, photos, banque, jeux et messages","Les appels devinrent gratuits","Les ordinateurs furent interdits dans les bureaux","Les gouvernements distribuaient des téléphones"], "explanation": "Le premier iPhone ne pouvait pas exécuter de programmes d'autres éditeurs. Cela changea en 2008, et la même année apparurent les premiers téléphones Android, si bien que le marché se partagea entre deux systèmes." },
+      "de": { "question": "Warum wurde das Telefon wenige Jahre nach dem iPhone zum meistgenutzten Gerät?", "options": ["2008 öffnete ein Online-Shop, in dem jeder Apps anbieten konnte, sodass Telefone Karten, Fotos, Banking, Spiele und Nachrichten übernahmen","Telefonieren wurde kostenlos","Computer wurden in Büros verboten","Regierungen verschenkten Telefone"], "explanation": "Das erste iPhone konnte keine Programme anderer Hersteller ausführen. Das änderte sich 2008, und im selben Jahr erschienen die ersten Android-Telefone, sodass sich der Markt auf zwei Systeme aufteilte." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the Afghan government collapse within days in August 2021?",
+    "options": ["The Taliban had a far larger army","The president had been killed in battle","Foreign soldiers, air support and contractors had left, and local commanders negotiated while soldiers stopped fighting","The Afghan army joined the Americans in leaving"],
+    "correct_answer": 2,
+    "explanation": "Intelligence agencies had estimated that the government could hold out for months. On 15 August the Taliban entered Kabul and President Ghani left the country.",
+    "bron": "War in Afghanistan event, ch. 5: the fall of Kabul, August 2021.",
+    "vertalingen": {
+      "nl": { "question": "Waarom stortte de Afghaanse regering in augustus 2021 binnen enkele dagen in?", "options": ["De Taliban hadden een veel groter leger","De president was in de strijd gedood","Buitenlandse soldaten, luchtsteun en aannemers waren vertrokken, en lokale commandanten onderhandelden terwijl soldaten stopten met vechten","Het Afghaanse leger vertrok samen met de Amerikanen"], "explanation": "Inlichtingendiensten hadden geschat dat de regering maanden kon standhouden. Op 15 augustus trokken de Taliban Kabul binnen en verliet president Ghani het land." },
+      "fr": { "question": "Pourquoi le gouvernement afghan s'effondra-t-il en quelques jours en août 2021 ?", "options": ["Les talibans avaient une armée bien plus nombreuse","Le président avait été tué au combat","Les soldats étrangers, l'appui aérien et les sous-traitants étaient partis, et des chefs locaux négociaient tandis que les soldats cessaient de se battre","L'armée afghane était partie avec les Américains"], "explanation": "Les services de renseignement avaient estimé que le gouvernement tiendrait des mois. Le 15 août, les talibans entrèrent dans Kaboul et le président Ghani quitta le pays." },
+      "de": { "question": "Warum brach die afghanische Regierung im August 2021 innerhalb weniger Tage zusammen?", "options": ["Die Taliban hatten ein weit größeres Heer","Der Präsident war im Kampf getötet worden","Ausländische Soldaten, Luftunterstützung und Vertragsfirmen waren abgezogen, und lokale Kommandeure verhandelten, während Soldaten das Kämpfen einstellten","Die afghanische Armee zog mit den Amerikanern ab"], "explanation": "Geheimdienste hatten geschätzt, die Regierung könne monatelang durchhalten. Am 15. August zogen die Taliban in Kabul ein, und Präsident Ghani verließ das Land." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Tim Berners-Lee propose linking documents with clickable links at CERN in 1989?",
+    "options": ["The government ordered CERN to build a public library","His colleagues kept losing track of documents and data, and every kind of information lived in its own place","He wanted to sell a browser","The Internet had just been banned"],
+    "correct_answer": 1,
+    "explanation": "His boss wrote on the proposal that it was \"vague, but exciting\". By the end of 1990 Berners-Lee had written the first browser, the first server and the first web page.",
+    "bron": "Birth of the Internet event, ch. 4: Tim Berners-Lee at CERN, 1989.",
+    "vertalingen": {
+      "nl": { "question": "Waarom stelde Tim Berners-Lee in 1989 bij CERN voor documenten met aanklikbare links te verbinden?", "options": ["De overheid beval CERN een openbare bibliotheek te bouwen","Zijn collega's raakten voortdurend documenten en gegevens kwijt, en elk soort informatie stond op zijn eigen plek","Hij wilde een browser verkopen","Het internet was net verboden"], "explanation": "Zijn baas schreef op het voorstel dat het \"vaag, maar spannend\" was. Eind 1990 had Berners-Lee de eerste browser, de eerste server en de eerste webpagina geschreven." },
+      "fr": { "question": "Pourquoi Tim Berners-Lee proposa-t-il en 1989, au CERN, de relier des documents par des liens cliquables ?", "options": ["Le gouvernement avait ordonné au CERN de construire une bibliothèque publique","Ses collègues perdaient sans cesse la trace de documents et de données, et chaque type d'information vivait à sa propre place","Il voulait vendre un navigateur","Internet venait d'être interdit"], "explanation": "Son patron écrivit sur la proposition qu'elle était « vague, mais enthousiasmante ». Fin 1990, Berners-Lee avait écrit le premier navigateur, le premier serveur et la première page web." },
+      "de": { "question": "Warum schlug Tim Berners-Lee 1989 am CERN vor, Dokumente durch anklickbare Links zu verbinden?", "options": ["Die Regierung hatte CERN befohlen, eine öffentliche Bibliothek zu bauen","Seine Kollegen verloren ständig den Überblick über Dokumente und Daten, und jede Art von Information lag an ihrem eigenen Ort","Er wollte einen Browser verkaufen","Das Internet war gerade verboten worden"], "explanation": "Sein Chef schrieb auf den Vorschlag, er sei „vage, aber spannend\". Bis Ende 1990 hatte Berners-Lee den ersten Browser, den ersten Server und die erste Webseite geschrieben." }
+    }
+  }
+]

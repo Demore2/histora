@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 2,
+    "question": "Why was the Newcomen engine a success at coal mines but too costly almost anywhere else?",
+    "options": ["It could only be built from iron found at mines","It was too heavy to move on roads","It wasted most of its heat by cooling the cylinder with every stroke, which only did not matter where small coal was almost free","It could only run for an hour a day"],
+    "correct_answer": 2,
+    "explanation": "The first Newcomen engine pumped water at a colliery near Dudley Castle in 1712. By the 1760s there were well over a hundred of them, mostly in mines.",
+    "bron": "Age of Steam event, ch. 1: the Newcomen engine.",
+    "vertalingen": {
+      "nl": { "question": "Waarom was de stoommachine van Newcomen een succes bij kolenmijnen maar bijna overal elders te duur?", "options": ["Ze kon alleen van ijzer uit mijnen worden gebouwd","Ze was te zwaar om over wegen te vervoeren","Ze verspilde het grootste deel van haar warmte doordat de cilinder bij elke slag werd afgekoeld, wat alleen niet uitmaakte waar kolengruis bijna gratis was","Ze kon maar een uur per dag draaien"], "explanation": "De eerste machine van Newcomen pompte in 1712 water bij een kolenmijn bij Dudley Castle. In de jaren 1760 waren er al ruim honderd, vooral in mijnen." },
+      "fr": { "question": "Pourquoi la machine de Newcomen réussit-elle dans les mines de charbon mais coûtait-elle trop cher presque partout ailleurs ?", "options": ["Elle ne pouvait être construite qu'avec du fer trouvé dans les mines","Elle était trop lourde pour être déplacée sur les routes","Elle gaspillait l'essentiel de sa chaleur en refroidissant le cylindre à chaque coup, ce qui n'importait que là où le menu charbon était presque gratuit","Elle ne pouvait fonctionner qu'une heure par jour"], "explanation": "La première machine de Newcomen pompa de l'eau dans une houillère près de Dudley Castle en 1712. Dans les années 1760, il y en avait déjà bien plus d'une centaine, surtout dans les mines." },
+      "de": { "question": "Warum war die Newcomen-Maschine in Kohlebergwerken ein Erfolg, fast überall sonst aber zu teuer?", "options": ["Sie konnte nur aus Eisen aus Bergwerken gebaut werden","Sie war zu schwer für Straßen","Sie verschwendete den Großteil ihrer Wärme, weil der Zylinder bei jedem Hub abgekühlt wurde, was nur dort nicht zählte, wo Kleinkohle fast nichts kostete","Sie konnte nur eine Stunde pro Tag laufen"], "explanation": "Die erste Newcomen-Maschine pumpte 1712 Wasser in einem Bergwerk bei Dudley Castle. In den 1760er-Jahren gab es schon weit über hundert davon, meist in Bergwerken." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why could mills and factories be built in towns after the 1780s instead of only beside fast rivers?",
+    "options": ["Watt added gears so that steam engines could turn a wheel and drive almost any machine","Towns had more waterfalls than the countryside","The government had banned waterwheels","Steam engines were free to run"],
+    "correct_answer": 0,
+    "explanation": "From the 1780s Boulton and Watt engines began to turn mill machinery. Towns such as Manchester grew very fast, and between 1800 and 1830 Britain's coal output more than doubled.",
+    "bron": "Age of Steam event, ch. 2-3: rotary motion and the cotton mills.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden molens en fabrieken na de jaren 1780 in steden worden gebouwd in plaats van alleen langs snelle rivieren?", "options": ["Watt voegde tandwielen toe zodat stoommachines een wiel konden laten draaien en bijna elke machine konden aandrijven","Steden hadden meer watervallen dan het platteland","De overheid had waterraderen verboden","Stoommachines waren gratis in gebruik"], "explanation": "Vanaf de jaren 1780 gingen machines van Boulton en Watt molenwerktuigen aandrijven. Steden als Manchester groeiden razendsnel, en tussen 1800 en 1830 verdubbelde de Britse kolenproductie meer dan." },
+      "fr": { "question": "Pourquoi put-on construire moulins et usines en ville après les années 1780, et non plus seulement au bord de rivières rapides ?", "options": ["Watt ajouta des engrenages pour que la machine à vapeur fasse tourner une roue et entraîne presque n'importe quelle machine","Les villes avaient plus de chutes d'eau que la campagne","Le gouvernement avait interdit les roues à aubes","Les machines à vapeur fonctionnaient gratuitement"], "explanation": "Dès les années 1780, les machines de Boulton et Watt entraînèrent les métiers des filatures. Des villes comme Manchester grandirent très vite, et entre 1800 et 1830 la production britannique de charbon fit plus que doubler." },
+      "de": { "question": "Warum konnten Mühlen und Fabriken nach den 1780er-Jahren in Städten gebaut werden und nicht mehr nur an schnellen Flüssen?", "options": ["Watt fügte Zahnräder hinzu, sodass Dampfmaschinen ein Rad drehen und fast jede Maschine antreiben konnten","Städte hatten mehr Wasserfälle als das Land","Die Regierung hatte Wasserräder verboten","Dampfmaschinen liefen kostenlos"], "explanation": "Ab den 1780er-Jahren trieben Maschinen von Boulton und Watt Mühlenwerke an. Städte wie Manchester wuchsen rasant, und zwischen 1800 und 1830 verdoppelte sich Großbritanniens Kohleförderung mehr als." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the war in Spain drain France for six years?",
+    "options": ["The Spanish navy kept blockading French ports","Napoleon had decided to stay in Spain himself","Spain's armies won every battle","Villagers and small bands kept attacking supply lines, so France had to keep hundreds of thousands of men there"],
+    "correct_answer": 3,
+    "explanation": "Spanish armies were beaten again and again, but the \"little war\", guerrilla, never stopped. Britain sent Wellesley's army, which pushed the French back over six years.",
+    "bron": "Napoleonic Wars event, ch. 3: the war in Spain (1808-1814).",
+    "vertalingen": {
+      "nl": { "question": "Waarom putte de oorlog in Spanje Frankrijk zes jaar lang uit?", "options": ["De Spaanse marine bleef Franse havens blokkeren","Napoleon had besloten zelf in Spanje te blijven","De Spaanse legers wonnen elke slag","Dorpelingen en kleine bendes bleven bevoorradingslijnen aanvallen, zodat Frankrijk er honderdduizenden man moest houden"], "explanation": "Spaanse legers werden telkens verslagen, maar de \"kleine oorlog\", guerrilla, hield nooit op. Groot-Brittannië stuurde het leger van Wellesley, dat de Fransen in zes jaar terugdreef." },
+      "fr": { "question": "Pourquoi la guerre d'Espagne saigna-t-elle la France pendant six ans ?", "options": ["La marine espagnole bloquait sans cesse les ports français","Napoléon avait décidé de rester lui-même en Espagne","Les armées espagnoles gagnaient toutes les batailles","Des villageois et de petites bandes attaquaient sans cesse les lignes de ravitaillement, et la France dut y maintenir des centaines de milliers d'hommes"], "explanation": "Les armées espagnoles furent battues encore et encore, mais la « petite guerre », la guérilla, ne cessa jamais. La Grande-Bretagne envoya l'armée de Wellesley, qui repoussa les Français en six ans." },
+      "de": { "question": "Warum zehrte der Krieg in Spanien Frankreich sechs Jahre lang aus?", "options": ["Die spanische Marine blockierte unablässig französische Häfen","Napoleon hatte beschlossen, selbst in Spanien zu bleiben","Die spanischen Heere gewannen jede Schlacht","Dorfbewohner und kleine Banden griffen ständig die Nachschublinien an, sodass Frankreich Hunderttausende Mann dort halten musste"], "explanation": "Spanische Heere wurden immer wieder geschlagen, doch der „kleine Krieg\", die Guerilla, hörte nie auf. Großbritannien schickte Wellesleys Armee, die die Franzosen in sechs Jahren zurückdrängte." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Napoleon's huge army collapse in Russia in 1812, according to historians today?",
+    "options": ["The French soldiers refused to cross the Niemen","Bad supply, huge distances, the Russian choice to retreat and disease, not only the winter","The Russian army destroyed it in a single great battle at Moscow","Britain sank its supply ships"],
+    "correct_answer": 1,
+    "explanation": "Disease killed more men than the cold in the first weeks. Napoleon waited five weeks in an empty, burning Moscow for a peace offer that never came, and the retreat began on 19 October.",
+    "bron": "Napoleonic Wars event, ch. 4: Russia 1812.",
+    "vertalingen": {
+      "nl": { "question": "Waarom stortte het enorme leger van Napoleon in 1812 in Rusland in, volgens historici van nu?", "options": ["De Franse soldaten weigerden de Njemen over te steken","Slechte bevoorrading, enorme afstanden, de Russische keuze om zich terug te trekken en ziekte, niet alleen de winter","Het Russische leger vernietigde het in één grote slag bij Moskou","Groot-Brittannië liet de bevoorradingsschepen zinken"], "explanation": "Ziekte doodde in de eerste weken meer mannen dan de kou. Napoleon wachtte vijf weken in een lege, brandende stad Moskou op een vredesaanbod dat nooit kwam, en op 19 oktober begon de terugtocht." },
+      "fr": { "question": "Pourquoi l'immense armée de Napoléon s'effondra-t-elle en Russie en 1812, selon les historiens d'aujourd'hui ?", "options": ["Les soldats français refusèrent de franchir le Niémen","Mauvais ravitaillement, distances énormes, choix russe de reculer et maladies, et pas seulement l'hiver","L'armée russe la détruisit en une seule grande bataille devant Moscou","La Grande-Bretagne coula ses navires de ravitaillement"], "explanation": "Les maladies tuèrent plus d'hommes que le froid pendant les premières semaines. Napoléon attendit cinq semaines dans Moscou vide et en flammes une offre de paix qui ne vint jamais, et la retraite commença le 19 octobre." },
+      "de": { "question": "Warum brach Napoleons riesiges Heer 1812 in Russland zusammen, nach heutiger Ansicht von Historikern?", "options": ["Die französischen Soldaten weigerten sich, die Memel zu überqueren","Schlechter Nachschub, riesige Entfernungen, die russische Entscheidung zum Rückzug und Krankheiten, nicht nur der Winter","Das russische Heer vernichtete es in einer einzigen großen Schlacht bei Moskau","Großbritannien versenkte die Nachschubschiffe"], "explanation": "Krankheiten töteten in den ersten Wochen mehr Männer als die Kälte. Napoleon wartete fünf Wochen im leeren, brennenden Moskau auf ein Friedensangebot, das nie kam, und am 19. Oktober begann der Rückzug." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "What was the effect of Nelson's victory at Trafalgar on Napoleon's plans?",
+    "options": ["It made Napoleon give up the throne","It ended the threat of invasion, so Napoleon turned his army east to fight on land","It gave France control of the Channel","It ended the war at once"],
+    "correct_answer": 1,
+    "explanation": "The British captured or destroyed about twenty ships and lost none. Trafalgar gave Britain control of the seas for a hundred years, but not an end to the war.",
+    "bron": "Napoleonic Wars event, ch. 1: Trafalgar, 21 October 1805.",
+    "vertalingen": {
+      "nl": { "question": "Wat was het gevolg van Nelsons overwinning bij Trafalgar voor Napoleons plannen?", "options": ["Het deed Napoleon de troon opgeven","Het maakte een eind aan de dreiging van een invasie, dus Napoleon keerde zijn leger naar het oosten om op land te vechten","Het gaf Frankrijk de controle over het Kanaal","Het maakte meteen een eind aan de oorlog"], "explanation": "De Britten veroverden of vernietigden ongeveer twintig schepen en verloren er geen. Trafalgar gaf Groot-Brittannië een eeuw lang de heerschappij op zee, maar maakte geen einde aan de oorlog." },
+      "fr": { "question": "Quel effet la victoire de Nelson à Trafalgar eut-elle sur les plans de Napoléon ?", "options": ["Elle poussa Napoléon à abdiquer","Elle mit fin à la menace d'invasion, et Napoléon tourna son armée vers l'est pour combattre sur terre","Elle donna à la France le contrôle de la Manche","Elle mit aussitôt fin à la guerre"], "explanation": "Les Britanniques capturèrent ou détruisirent une vingtaine de navires sans en perdre un seul. Trafalgar donna à la Grande-Bretagne la maîtrise des mers pour cent ans, mais pas la fin de la guerre." },
+      "de": { "question": "Welche Folge hatte Nelsons Sieg bei Trafalgar für Napoleons Pläne?", "options": ["Er brachte Napoleon dazu, den Thron aufzugeben","Er beendete die Invasionsgefahr, und Napoleon wandte sein Heer nach Osten, um zu Lande zu kämpfen","Er gab Frankreich die Kontrolle über den Ärmelkanal","Er beendete den Krieg sofort"], "explanation": "Die Briten nahmen etwa zwanzig Schiffe gefangen oder zerstörten sie und verloren kein einziges. Trafalgar gab Großbritannien für hundert Jahre die Herrschaft über die Meere, aber kein Ende des Krieges." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the Emancipation Proclamation change the course of the war even though it did not free everyone?",
+    "options": ["It ended slavery in every state at once","It made the Confederacy surrender","It gave the vote to all Americans","Freedom became a goal of the fight, and the Union army could now enlist Black men"],
+    "correct_answer": 3,
+    "explanation": "It applied only to Confederate states in rebellion, not to the border states. About 180,000 Black men then served in the Union army, and slavery ended nationwide only with the 13th Amendment in December 1865.",
+    "bron": "American Civil War event, ch. 3: the Emancipation Proclamation, 1 January 1863.",
+    "vertalingen": {
+      "nl": { "question": "Waarom veranderde de Emancipatieproclamatie het verloop van de oorlog, hoewel ze niet iedereen bevrijdde?", "options": ["Ze maakte meteen in alle staten een einde aan de slavernij","Ze deed de Confederatie capituleren","Ze gaf alle Amerikanen stemrecht","Vrijheid werd een doel van de strijd, en het Noordelijke leger kon nu zwarte mannen werven"], "explanation": "Ze gold alleen voor opstandige Zuidelijke staten, niet voor de grensstaten. Daarna dienden zo'n 180.000 zwarte mannen in het leger van de Unie, en de slavernij eindigde landelijk pas met het 13e amendement in december 1865." },
+      "fr": { "question": "Pourquoi la proclamation d'émancipation changea-t-elle le cours de la guerre alors qu'elle ne libérait pas tout le monde ?", "options": ["Elle mit fin à l'esclavage dans tous les États à la fois","Elle fit capituler la Confédération","Elle donna le droit de vote à tous les Américains","La liberté devint un but de la lutte, et l'armée de l'Union put désormais enrôler des hommes noirs"], "explanation": "Elle ne s'appliquait qu'aux États confédérés en rébellion, pas aux États frontaliers. Quelque 180 000 hommes noirs servirent ensuite dans l'armée de l'Union, et l'esclavage ne prit fin dans tout le pays qu'avec le 13e amendement en décembre 1865." },
+      "de": { "question": "Warum veränderte die Emanzipationsproklamation den Kriegsverlauf, obwohl sie nicht alle befreite?", "options": ["Sie beendete die Sklaverei sofort in allen Staaten","Sie ließ die Konföderation kapitulieren","Sie gab allen Amerikanern das Wahlrecht","Freiheit wurde zum Kriegsziel, und die Unionsarmee konnte nun Schwarze anwerben"], "explanation": "Sie galt nur für die aufständischen Südstaaten, nicht für die Grenzstaaten. Danach dienten etwa 180.000 Schwarze in der Unionsarmee, und die Sklaverei endete landesweit erst mit dem 13. Zusatzartikel im Dezember 1865." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the fall of Vicksburg on 4 July 1863 matter so much?",
+    "options": ["The Union then controlled the whole Mississippi and cut the Confederacy in two","It captured the Confederate capital","It ended the war in the east","It freed Fort Sumter"],
+    "correct_answer": 0,
+    "explanation": "Grant besieged the fortress for weeks. The same summer Lee's charge at Gettysburg failed, and the war turned in the Union's favour.",
+    "bron": "American Civil War event, ch. 4: Vicksburg, 4 July 1863.",
+    "vertalingen": {
+      "nl": { "question": "Waarom was de val van Vicksburg op 4 juli 1863 zo belangrijk?", "options": ["De Unie beheerste daarna de hele Mississippi en sneed de Confederatie in tweeën","Daarmee werd de Zuidelijke hoofdstad veroverd","Daarmee eindigde de oorlog in het oosten","Daarmee werd Fort Sumter bevrijd"], "explanation": "Grant belegerde het fort weken. Dezelfde zomer mislukte Lees aanval bij Gettysburg, en de oorlog keerde in het voordeel van de Unie." },
+      "fr": { "question": "Pourquoi la chute de Vicksburg le 4 juillet 1863 fut-elle si importante ?", "options": ["L'Union contrôlait dès lors tout le Mississippi et coupait la Confédération en deux","Elle fit prendre la capitale confédérée","Elle mit fin à la guerre dans l'Est","Elle libéra Fort Sumter"], "explanation": "Grant assiégea la forteresse pendant des semaines. Le même été, la charge de Lee à Gettysburg échoua, et la guerre tourna en faveur de l'Union." },
+      "de": { "question": "Warum war der Fall von Vicksburg am 4. Juli 1863 so wichtig?", "options": ["Die Union kontrollierte danach den ganzen Mississippi und schnitt die Konföderation entzwei","Dadurch wurde die konföderierte Hauptstadt erobert","Dadurch endete der Krieg im Osten","Dadurch wurde Fort Sumter befreit"], "explanation": "Grant belagerte die Festung wochenlang. Im selben Sommer scheiterte Lees Angriff bei Gettysburg, und der Krieg wendete sich zugunsten der Union." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did General Sherman march his army 450 kilometres to the sea at Savannah?",
+    "options": ["To rescue Union prisoners in Savannah","To meet a fleet carrying Lincoln","To break the South's ability and will to fight by destroying railways, warehouses and plantation property","To find a new route for the railway"],
+    "correct_answer": 2,
+    "explanation": "His march freed many enslaved people who followed his army, and ruined many white Southern families. Historians still debate how harsh it really was.",
+    "bron": "American Civil War event, ch. 5: Sherman's March to the Sea.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet generaal Sherman zijn leger 450 kilometer naar de zee bij Savannah marcheren?", "options": ["Om Noordelijke krijgsgevangenen in Savannah te bevrijden","Om een vloot met Lincoln te ontmoeten","Om het vermogen en de wil van het Zuiden om te vechten te breken door spoorwegen, pakhuizen en plantages te verwoesten","Om een nieuwe route voor de spoorweg te zoeken"], "explanation": "Zijn mars bevrijdde veel slaafgemaakten die zijn leger volgden en ruïneerde veel blanke Zuidelijke families. Historici debatteren nog over hoe hard het echt was." },
+      "fr": { "question": "Pourquoi le général Sherman fit-il marcher son armée sur 450 kilomètres jusqu'à la mer, à Savannah ?", "options": ["Pour libérer des prisonniers de l'Union à Savannah","Pour rejoindre une flotte transportant Lincoln","Pour briser la capacité et la volonté de combattre du Sud en détruisant voies ferrées, entrepôts et biens des plantations","Pour trouver un nouveau tracé de chemin de fer"], "explanation": "Sa marche libéra de nombreux esclaves qui suivirent son armée et ruina bien des familles blanches du Sud. Les historiens débattent encore de sa véritable dureté." },
+      "de": { "question": "Warum ließ General Sherman sein Heer 450 Kilometer zum Meer bei Savannah marschieren?", "options": ["Um Unionsgefangene in Savannah zu befreien","Um eine Flotte mit Lincoln zu treffen","Um Kampfkraft und Kampfwillen des Südens zu brechen, indem er Eisenbahnen, Lagerhäuser und Plantagen zerstörte","Um eine neue Eisenbahnroute zu finden"], "explanation": "Sein Marsch brachte vielen Versklavten, die seinem Heer folgten, die Freiheit und ruinierte viele weiße Südstaatenfamilien. Historiker streiten noch darüber, wie hart er wirklich war." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Edison's direct-current system need a power station every few streets?",
+    "options": ["The stations could only hold a few lamps","The cables were made of paper","The city allowed only small stations","Low-voltage DC lost too much energy in the wires, so a station could serve customers only within about a mile"],
+    "correct_answer": 3,
+    "explanation": "The Pearl Street station began supplying power on 4 September 1882 to about 85 customers. Farms and small towns could not be reached at all.",
+    "bron": "War of the Currents event, ch. 2: Pearl Street and the limits of direct current.",
+    "vertalingen": {
+      "nl": { "question": "Waarom had het gelijkstroomsysteem van Edison om de paar straten een centrale nodig?", "options": ["De centrales konden maar een paar lampen aan","De kabels waren van papier gemaakt","De stad stond alleen kleine centrales toe","Gelijkstroom op lage spanning verloor te veel energie in de draden, zodat een centrale alleen klanten binnen ongeveer anderhalve kilometer kon bedienen"], "explanation": "De centrale in Pearl Street begon op 4 september 1882 stroom te leveren aan zo'n 85 klanten. Boerderijen en kleine plaatsen waren helemaal niet te bereiken." },
+      "fr": { "question": "Pourquoi le système à courant continu d'Edison exigeait-il une centrale toutes les quelques rues ?", "options": ["Les centrales ne pouvaient alimenter que quelques lampes","Les câbles étaient en papier","La ville n'autorisait que de petites centrales","Le courant continu à basse tension perdait trop d'énergie dans les fils, si bien qu'une centrale ne desservait que dans un rayon d'environ un mile"], "explanation": "La centrale de Pearl Street commença à fournir du courant le 4 septembre 1882 à environ 85 clients. Les fermes et petites villes étaient hors d'atteinte." },
+      "de": { "question": "Warum brauchte Edisons Gleichstromsystem alle paar Straßen ein Kraftwerk?", "options": ["Die Kraftwerke konnten nur wenige Lampen speisen","Die Kabel waren aus Papier","Die Stadt erlaubte nur kleine Kraftwerke","Gleichstrom mit niedriger Spannung verlor in den Leitungen zu viel Energie, sodass ein Kraftwerk nur Kunden im Umkreis von etwa einer Meile versorgen konnte"], "explanation": "Das Kraftwerk in der Pearl Street begann am 4. September 1882, etwa 85 Kunden mit Strom zu versorgen. Bauernhöfe und Kleinstädte waren gar nicht erreichbar." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Britain and France declare war on Russia in 1854?",
+    "options": ["Russia had invaded Britain","They feared a Russian victory would give Russia Constantinople and a road to the Mediterranean, threatening the route to India","The Sultan had asked them to rule the Ottoman Empire","They wanted to protect Orthodox pilgrims in Jerusalem"],
+    "correct_answer": 1,
+    "explanation": "A quarrel over the Christian holy places in Jerusalem had been the excuse. After Russia destroyed an Ottoman squadron at Sinope in November 1853, both declared war in March 1854.",
+    "bron": "Crimean War event, ch. 1: the causes of the war (Sinope, 1853).",
+    "vertalingen": {
+      "nl": { "question": "Waarom verklaarden Groot-Brittannië en Frankrijk in 1854 de oorlog aan Rusland?", "options": ["Rusland was Groot-Brittannië binnengevallen","Ze vreesden dat een Russische overwinning Rusland Constantinopel en een weg naar de Middellandse Zee zou geven, wat de route naar India bedreigde","De sultan had hen gevraagd het Ottomaanse Rijk te besturen","Ze wilden orthodoxe pelgrims in Jeruzalem beschermen"], "explanation": "Een ruzie over de christelijke heilige plaatsen in Jeruzalem was de aanleiding. Nadat Rusland in november 1853 bij Sinope een Ottomaans eskader vernietigde, verklaarden beiden in maart 1854 de oorlog." },
+      "fr": { "question": "Pourquoi la Grande-Bretagne et la France déclarèrent-elles la guerre à la Russie en 1854 ?", "options": ["La Russie avait envahi la Grande-Bretagne","Elles craignaient qu'une victoire russe donne à la Russie Constantinople et une route vers la Méditerranée, menaçant la route des Indes","Le sultan leur avait demandé de gouverner l'Empire ottoman","Elles voulaient protéger les pèlerins orthodoxes à Jérusalem"], "explanation": "Une querelle sur les lieux saints chrétiens de Jérusalem avait servi de prétexte. Après la destruction d'une escadre ottomane par la Russie à Sinope en novembre 1853, les deux déclarèrent la guerre en mars 1854." },
+      "de": { "question": "Warum erklärten Großbritannien und Frankreich 1854 Russland den Krieg?", "options": ["Russland war in Großbritannien eingefallen","Sie fürchteten, ein russischer Sieg gebe Russland Konstantinopel und einen Weg ins Mittelmeer und bedrohe die Route nach Indien","Der Sultan hatte sie gebeten, das Osmanische Reich zu regieren","Sie wollten orthodoxe Pilger in Jerusalem schützen"], "explanation": "Ein Streit um die christlichen heiligen Stätten in Jerusalem war der Vorwand gewesen. Nachdem Russland im November 1853 bei Sinope ein osmanisches Geschwader vernichtet hatte, erklärten beide im März 1854 den Krieg." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did the death rate at the hospital in Scutari fall sharply in spring 1855?",
+    "options": ["The war ended and the wounded went home","New medicines cured cholera","A Sanitary Commission flushed the sewers, cleaned the drains and let in fresh air","Fewer soldiers were sent to the hospital"],
+    "correct_answer": 2,
+    "explanation": "In February about four of every ten patients had died. Nightingale later concluded that bad hygiene, not just lack of supplies, had killed so many, and that she regretted not seeing it sooner.",
+    "bron": "Crimean War event, ch. 4: the Sanitary Commission at Scutari, 1855.",
+    "vertalingen": {
+      "nl": { "question": "Waarom daalde het sterftecijfer in het ziekenhuis van Scutari in het voorjaar van 1855 sterk?", "options": ["De oorlog eindigde en de gewonden gingen naar huis","Nieuwe medicijnen genazen cholera","Een Sanitaire Commissie spoelde de riolen door, maakte de afvoeren schoon en liet frisse lucht binnen","Er werden minder soldaten naar het ziekenhuis gestuurd"], "explanation": "In februari was ongeveer vier van de tien patiënten overleden. Nightingale concludeerde later dat slechte hygiëne, en niet alleen een gebrek aan voorraden, zoveel mensen had gedood, en dat ze er spijt van had dat ze dat niet eerder zag." },
+      "fr": { "question": "Pourquoi le taux de mortalité à l'hôpital de Scutari chuta-t-il fortement au printemps 1855 ?", "options": ["La guerre finit et les blessés rentrèrent chez eux","De nouveaux médicaments guérirent le choléra","Une commission sanitaire fit curer les égouts, nettoyer les canalisations et aérer les salles","On envoya moins de soldats à l'hôpital"], "explanation": "En février, environ quatre patients sur dix étaient morts. Nightingale conclut plus tard que le manque d'hygiène, et pas seulement de provisions, avait tué tant de monde, et regretta de ne pas l'avoir vu plus tôt." },
+      "de": { "question": "Warum sank die Sterberate im Lazarett von Scutari im Frühjahr 1855 stark?", "options": ["Der Krieg endete und die Verwundeten gingen heim","Neue Medikamente heilten die Cholera","Eine Sanitätskommission spülte die Abwasserkanäle, reinigte die Abflüsse und sorgte für frische Luft","Es wurden weniger Soldaten ins Lazarett geschickt"], "explanation": "Im Februar waren etwa vier von zehn Patienten gestorben. Nightingale schloss später, dass schlechte Hygiene und nicht nur fehlender Nachschub so viele getötet hatte, und bedauerte, es nicht früher erkannt zu haben." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Edison's side stage public demonstrations in which animals were killed with alternating current?",
+    "options": ["To make the public believe that AC was deadly and turn them against Westinghouse","To test a new kind of lamp","To prove that DC was cheaper","Because the city had ordered the tests"],
+    "correct_answer": 0,
+    "explanation": "The campaign did not work: people kept buying AC because it was cheaper and could reach further, but both companies came close to ruin from the cost of the fight.",
+    "bron": "War of the Currents event, ch. 4: the campaign of fear (Harold Brown, 1888).",
+    "vertalingen": {
+      "nl": { "question": "Waarom hield Edisons kamp openbare demonstraties waarbij dieren met wisselstroom werden gedood?", "options": ["Om het publiek te laten geloven dat wisselstroom dodelijk was en tegen Westinghouse op te zetten","Om een nieuw soort lamp te testen","Om te bewijzen dat gelijkstroom goedkoper was","Omdat de stad de proeven had bevolen"], "explanation": "De campagne werkte niet: mensen bleven wisselstroom kopen omdat het goedkoper was en verder reikte, maar beide bedrijven raakten door de kosten van de strijd bijna failliet." },
+      "fr": { "question": "Pourquoi le camp d'Edison organisa-t-il des démonstrations publiques où des animaux étaient tués au courant alternatif ?", "options": ["Pour faire croire au public que le courant alternatif était mortel et le retourner contre Westinghouse","Pour tester un nouveau type de lampe","Pour prouver que le courant continu coûtait moins cher","Parce que la ville avait ordonné les essais"], "explanation": "La campagne échoua : les gens continuèrent d'acheter du courant alternatif, moins cher et d'une portée plus grande, mais les deux entreprises frôlèrent la ruine à cause du coût du combat." },
+      "de": { "question": "Warum veranstaltete Edisons Lager öffentliche Vorführungen, bei denen Tiere mit Wechselstrom getötet wurden?", "options": ["Um die Öffentlichkeit glauben zu machen, Wechselstrom sei tödlich, und sie gegen Westinghouse aufzubringen","Um eine neue Lampenart zu testen","Um zu beweisen, dass Gleichstrom billiger war","Weil die Stadt die Versuche angeordnet hatte"], "explanation": "Die Kampagne scheiterte: Die Leute kauften weiter Wechselstrom, weil er billiger war und weiter reichte, doch beide Firmen standen durch die Kosten des Kampfes nahe am Ruin." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Boulton and Watt first sell their engines to mines in Cornwall?",
+    "options": ["Coal was expensive there, so the huge saving in coal was worth a lot, and they were often paid a share of the coal saved","Cornwall had the only iron foundries","The king ordered it","Cornish miners had invented the condenser"],
+    "correct_answer": 0,
+    "explanation": "Watt had joined the Birmingham manufacturer Matthew Boulton in 1775, who had the factory, the money and the skill at selling.",
+    "bron": "Age of Steam event, ch. 2: Boulton and Watt and Cornish mines.",
+    "vertalingen": {
+      "nl": { "question": "Waarom verkochten Boulton en Watt hun machines eerst aan mijnen in Cornwall?", "options": ["Kolen waren er duur, dus de enorme kolenbesparing was veel waard, en ze kregen vaak een deel van de bespaarde kolen als betaling","Cornwall had de enige ijzergieterijen","De koning had het bevolen","Mijnwerkers uit Cornwall hadden de condensor uitgevonden"], "explanation": "Watt had zich in 1775 aangesloten bij de fabrikant Matthew Boulton uit Birmingham, die de fabriek, het geld en de verkoopkunst had." },
+      "fr": { "question": "Pourquoi Boulton et Watt vendirent-ils d'abord leurs machines aux mines de Cornouailles ?", "options": ["Le charbon y était cher, si bien que l'énorme économie de charbon valait beaucoup, et on les payait souvent d'une part du charbon économisé","La Cornouailles avait les seules fonderies de fer","Le roi l'avait ordonné","Les mineurs de Cornouailles avaient inventé le condenseur"], "explanation": "Watt s'était associé en 1775 au fabricant de Birmingham Matthew Boulton, qui avait l'usine, l'argent et le talent de vendeur." },
+      "de": { "question": "Warum verkauften Boulton und Watt ihre Maschinen zuerst an Bergwerke in Cornwall?", "options": ["Kohle war dort teuer, die enorme Kohleersparnis also viel wert, und sie bekamen oft einen Anteil der eingesparten Kohle als Bezahlung","Cornwall hatte die einzigen Eisengießereien","Der König hatte es befohlen","Bergleute aus Cornwall hatten den Kondensator erfunden"], "explanation": "Watt hatte sich 1775 mit dem Fabrikanten Matthew Boulton aus Birmingham zusammengetan, der Fabrik, Geld und Verkaufstalent hatte." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Napoleon invade Russia in 1812?",
+    "options": ["Russia had invaded Poland","Russia had allied with Britain at Trafalgar","Tsar Alexander I was ignoring the Continental System, and Napoleon wanted to force him back in line","Napoleon wanted to reach India"],
+    "correct_answer": 2,
+    "explanation": "Napoleon crossed the River Niemen in June with the largest army Europe had ever seen. The Russians kept retreating and burning the land behind them.",
+    "bron": "Napoleonic Wars event, ch. 4: why Napoleon invaded Russia in 1812.",
+    "vertalingen": {
+      "nl": { "question": "Waarom viel Napoleon in 1812 Rusland binnen?", "options": ["Rusland was Polen binnengevallen","Rusland had zich bij Trafalgar met Groot-Brittannië verbonden","Tsaar Alexander I negeerde het Continentaal Stelsel, en Napoleon wilde hem weer in het gelid dwingen","Napoleon wilde India bereiken"], "explanation": "Napoleon stak in juni de Njemen over met het grootste leger dat Europa ooit had gezien. De Russen bleven zich terugtrekken en verbrandden het land achter zich." },
+      "fr": { "question": "Pourquoi Napoléon envahit-il la Russie en 1812 ?", "options": ["La Russie avait envahi la Pologne","La Russie s'était alliée à la Grande-Bretagne à Trafalgar","Le tsar Alexandre Ier ignorait le Blocus continental, et Napoléon voulait le ramener à l'ordre","Napoléon voulait atteindre l'Inde"], "explanation": "Napoléon franchit le Niémen en juin avec la plus grande armée que l'Europe eût jamais vue. Les Russes reculèrent sans cesse en brûlant le pays derrière eux." },
+      "de": { "question": "Warum fiel Napoleon 1812 in Russland ein?", "options": ["Russland war in Polen eingefallen","Russland hatte sich bei Trafalgar mit Großbritannien verbündet","Zar Alexander I. ignorierte die Kontinentalsperre, und Napoleon wollte ihn wieder auf Linie zwingen","Napoleon wollte Indien erreichen"], "explanation": "Napoleon überschritt im Juni die Memel mit der größten Armee, die Europa je gesehen hatte. Die Russen zogen sich ständig zurück und verbrannten das Land hinter sich." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Westinghouse win the contract to light the 1893 World's Columbian Exposition in Chicago?",
+    "options": ["Edison had refused to bid","He made a lower bid and could use Tesla's patents","The fair's organisers owned Westinghouse","He was the only one with light bulbs"],
+    "correct_answer": 1,
+    "explanation": "About 100,000 lamps lit the \"White City\" for some 27 million visitors. The final proof came in 1896, when Niagara Falls power travelled about 42 kilometres to Buffalo.",
+    "bron": "War of the Currents event, ch. 5: the 1893 Chicago world fair and Niagara.",
+    "vertalingen": {
+      "nl": { "question": "Waarom won Westinghouse de opdracht om de Wereldtentoonstelling van 1893 in Chicago te verlichten?", "options": ["Edison had geweigerd mee te bieden","Hij deed een lager bod en kon Tesla's patenten gebruiken","De organisatoren van de beurs waren eigenaar van Westinghouse","Hij was de enige met gloeilampen"], "explanation": "Zo'n 100.000 lampen verlichtten de \"Witte Stad\" voor zo'n 27 miljoen bezoekers. Het definitieve bewijs kwam in 1896, toen stroom van de Niagarawatervallen zo'n 42 kilometer naar Buffalo reisde." },
+      "fr": { "question": "Pourquoi Westinghouse remporta-t-il le contrat d'éclairage de l'Exposition universelle de Chicago en 1893 ?", "options": ["Edison avait refusé de soumissionner","Il fit une offre moins chère et pouvait utiliser les brevets de Tesla","Les organisateurs de l'exposition possédaient Westinghouse","Il était le seul à avoir des ampoules"], "explanation": "Quelque 100 000 lampes éclairèrent la « Ville blanche » pour environ 27 millions de visiteurs. La preuve définitive vint en 1896, quand le courant des chutes du Niagara parcourut environ 42 kilomètres jusqu'à Buffalo." },
+      "de": { "question": "Warum gewann Westinghouse den Auftrag, die Weltausstellung 1893 in Chicago zu beleuchten?", "options": ["Edison hatte sich geweigert mitzubieten","Er gab das günstigere Angebot ab und konnte Teslas Patente nutzen","Die Organisatoren der Messe besaßen Westinghouse","Er war der Einzige mit Glühbirnen"], "explanation": "Etwa 100.000 Lampen beleuchteten die „Weiße Stadt\" für rund 27 Millionen Besucher. Der endgültige Beweis kam 1896, als Strom von den Niagarafällen etwa 42 Kilometer nach Buffalo floss." }
+    }
+  }
+]

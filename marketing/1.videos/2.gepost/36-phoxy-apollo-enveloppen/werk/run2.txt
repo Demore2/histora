@@ -1,0 +1,55 @@
+
+> toon
+> node scripts/toon.mjs ../1.videos/1.te-posten/36-phoxy-apollo-enveloppen
+
+2026-12-10 12:54:50  === toon-machine 36-phoxy-apollo-enveloppen 
+2026-12-10 12:54:51  video.json ok: 20 zinnen, 36 shots
+2026-12-10 12:54:51  stem: alle zinnen hebben al audio (geen ElevenLabs-credits)
+2026-12-10 12:54:54  recept: 237 woorden, 3.18 woorden/s, 36 shots = 27.8 wissels/min, duur 75.6 s
+2026-12-10 12:54:54  WAARSCHUWING: woorden/s 3.18 valt buiten 3,3-3,8
+2026-12-10 12:54:54  render: 0 shots uit cache, 36 opnieuw (s01 s02 s03 s04 s05 s06 s07 s08 s09 s10 s11 s12 s13 s14 s15 s16 s17 s18 s19 s20 s21 s22 s23 s24 s25 s26 s27 s28 s29 s30 s31 s32 s33 s34 s35 s36)
+2026-12-10 12:55:05  bundel klaar in 10 s
+2026-12-10 12:55:16    shot s01 (110 fr) klaar in 9.4 s
+2026-12-10 12:55:23    shot s02 (70 fr) klaar in 6.9 s
+2026-12-10 12:55:34    shot s03 (86 fr) klaar in 11.3 s
+2026-12-10 12:55:43    shot s04 (61 fr) klaar in 9.0 s
+2026-12-10 12:55:52    shot s05 (87 fr) klaar in 9.4 s
+2026-12-10 12:56:03    shot s06 (92 fr) klaar in 11.0 s
+2026-12-10 12:56:07    shot s07 (33 fr) klaar in 4.0 s
+2026-12-10 12:56:23    shot s08 (126 fr) klaar in 15.3 s
+2026-12-10 12:56:33    shot s09 (73 fr) klaar in 10.1 s
+2026-12-10 12:56:38    shot s10 (48 fr) klaar in 5.0 s
+2026-12-10 12:56:45    shot s11 (63 fr) klaar in 7.4 s
+2026-12-10 12:56:49    shot s12 (22 fr) klaar in 3.7 s
+2026-12-10 12:56:52    shot s13 (14 fr) klaar in 2.8 s
+2026-12-10 12:56:58    shot s14 (59 fr) klaar in 5.7 s
+2026-12-10 12:57:03    shot s15 (44 fr) klaar in 5.0 s
+2026-12-10 12:57:07    shot s16 (33 fr) klaar in 4.3 s
+2026-12-10 12:57:15    shot s17 (61 fr) klaar in 8.2 s
+2026-12-10 12:57:21    shot s18 (61 fr) klaar in 5.6 s
+2026-12-10 12:57:25    shot s19 (38 fr) klaar in 4.6 s
+2026-12-10 12:57:31    shot s20 (40 fr) klaar in 5.7 s
+2026-12-10 12:57:35    shot s21 (28 fr) klaar in 3.7 s
+2026-12-10 12:57:42    shot s22 (93 fr) klaar in 7.4 s
+2026-12-10 12:57:48    shot s23 (62 fr) klaar in 5.7 s
+2026-12-10 12:57:55    shot s24 (87 fr) klaar in 7.5 s
+2026-12-10 12:57:59    shot s25 (27 fr) klaar in 4.0 s
+2026-12-10 12:58:05    shot s26 (54 fr) klaar in 5.5 s
+2026-12-10 12:58:14    shot s27 (70 fr) klaar in 9.4 s
+2026-12-10 12:58:19    shot s28 (56 fr) klaar in 5.1 s
+2026-12-10 12:58:25    shot s29 (63 fr) klaar in 5.5 s
+2026-12-10 12:58:33    shot s30 (53 fr) klaar in 8.5 s
+2026-12-10 12:58:43    shot s31 (52 fr) klaar in 9.4 s
+2026-12-10 12:58:52    shot s32 (92 fr) klaar in 9.0 s
+2026-12-10 12:58:58    shot s33 (69 fr) klaar in 5.8 s
+2026-12-10 12:59:02    shot s34 (29 fr) klaar in 4.2 s
+2026-12-10 12:59:11    shot s35 (114 fr) klaar in 9.3 s
+2026-12-10 12:59:19    shot s36 (98 fr) klaar in 8.2 s
+2026-12-10 12:59:23  mix: SFX-piek begrensd op -11.1 dB (stem gemiddeld + 6); 15 cue(s) zachter gezet
+2026-12-10 12:59:23  audio: ongewijzigd, master uit cache
+2026-12-10 13:02:02  luidheid -14 LUFS, piek -1.4 dBFS
+2026-12-10 13:02:05  freezedetect: 0 plekken 
+2026-12-10 13:02:24  OK  235/236 woorden gelijk, 1 afwijkend, tijdverschil mediaan 0.10s max 0.43s
+   - beeld 'sixteenth' @43.49s  <>  stem '16th' @43.36s
+2026-12-10 13:02:35  omslag.png gemaakt
+2026-12-10 13:02:35  KLAAR: G:\History App\marketing\1.videos\1.te-posten\36-phoxy-apollo-enveloppen\phoxy-apollo-enveloppen.mp4 (42.9 MB), ig 43.9 MB, yt 8.6 MB, 1 waarschuwing(en)

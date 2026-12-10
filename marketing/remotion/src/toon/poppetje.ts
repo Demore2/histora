@@ -3,7 +3,7 @@
  * Eigen ontwerp: warme huidkleur, knoopneus, blosjes, wantenhanden. Voeten op y = 0, omhoog is negatief.
  */
 export type Mond = 'gaap' | 'gil' | 'grijns' | 'recht' | 'oh' | 'lach';
-export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet' | 'stahl' | 'schirm' | 'doek';
+export type Hoed = 'helm' | 'tulband' | 'muts' | 'kap' | 'band' | 'kroon' | 'bloot' | 'krans' | 'steek' | 'brodie' | 'pet' | 'grijs' | 'zuster' | 'kepi' | 'pickel' | 'cilinder' | 'baret' | 'platpet' | 'stahl' | 'schirm' | 'doek' | 'snoopy';
 export type Pose = {
   hoed: Hoed;
   tuniek: string;
@@ -33,7 +33,7 @@ export type Pose = {
   /** voeten: laars (standaard), sok, bleek (koude voeten) of bloot */
   voet?: 'laars' | 'sok' | 'bleek' | 'bloot';
   /** voorwerp aan de rechterhand */
-  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi' | 'stro' | 'meetlint' | 'kaart' | 'verrekijker' | 'stokjes' | 'aansteker' | 'horloge' | 'thee' | 'plaat' | 'baret';
+  prop?: 'laars' | 'sok' | 'sokken' | 'blik' | 'brief' | 'pakket' | 'breien' | 'kooi' | 'stro' | 'meetlint' | 'kaart' | 'verrekijker' | 'stokjes' | 'aansteker' | 'horloge' | 'thee' | 'plaat' | 'baret' | 'pen' | 'envelop' | 'stempel' | 'hamer';
   /** hoed af (Phoxy neemt zijn baret af) */
   hoedAf?: boolean;
   propN?: number;
@@ -156,6 +156,13 @@ const hoed = (c: C, p: Pose) => {
     lijn(c, 'M-110 -526 Q-50 -586 40 -604', 7, '#2F7FB0');
     vlak(c, new Path2D('M-140 -470 Q0 -524 140 -470 L138 -500 Q0 -552 -138 -500Z'), '#D9A93B', { lijn: 8, dx: -16 });
     vlak(c, ovaal(0, -520, 17, 15), '#2F7FB0', { lijn: 6, dx: -3 });
+  } else if (p.hoed === 'snoopy') {
+    // Apollo-astronaut: witte "Snoopy cap" (communicatiekap), hoog op de schedel, ogen vrij; bruine band, zwarte oorschelpen
+    vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#F6F6F0');
+    lijn(c, 'M0 -624 L0 -526', 6, '#BDBDB2');
+    vlak(c, new Path2D('M-140 -470 Q0 -524 140 -470 L138 -500 Q0 -552 -138 -500Z'), a, { lijn: 8, dx: -16 });
+    for (const k of [-1, 1]) vlak(c, ovaal(k * 132, -490, 18, 34), '#2B2B33', { lijn: 7, dx: -4 });
+    vlak(c, ovaal(0, -632, 9, 7), '#BDBDB2', { lijn: 6, dx: 0 });
   } else if (p.hoed === 'pet') {
     // Britse soldaat 1915: zachte pet met klep, geen helm
     vlak(c, new Path2D('M-132 -484 C-138 -590 -70 -626 0 -626 C70 -626 138 -590 132 -484 Q0 -526 -132 -484Z'), '#8A8450');
@@ -539,6 +546,33 @@ const handVoorwerp = (c: C, p: Pose, kl: string): boolean => {
   } else if (w === 'baret') {
     vlak(c, new Path2D('M-62 -6 Q-70 -46 -26 -56 Q0 -66 30 -54 Q72 -44 66 -6 Q0 12 -62 -6Z'), '#C8B07C', { lijn: 9, dx: -10 });
     vlak(c, ovaal(2, -60, 9, 7), '#C8B07C', { lijn: 6, dx: -2 });
+  } else if (w === 'pen') {
+    // vulpen, schuin; punt linksonder
+    lijn(c, 'M30 -160 L-12 10', 24, INKT);
+    lijn(c, 'M30 -160 L-12 10', 12, '#2F6FB0');
+    lijn(c, 'M-6 -16 L-12 10', 12, '#E3B13F');
+    lijn(c, 'M26 -150 L22 -120', 8, '#F4EEDA');
+  } else if (w === 'envelop') {
+    c.save();
+    c.rotate(-0.1);
+    vlak(c, new Path2D('M-120 -190 L120 -190 L120 -20 L-120 -20Z'), '#F6EBCB', { lijn: 9 });
+    lijn(c, 'M-120 -190 L0 -100 L120 -190', 7, '#8E7F78');
+    vlak(c, new Path2D('M64 -176 L108 -176 L108 -136 L64 -136Z'), '#EE7A3E', { lijn: 5, dx: -3 });
+    lijn(c, 'M-86 -64 q22 -34 40 -4 q16 22 36 -14 q18 -26 36 6', 7, '#2F6FB0');
+    c.restore();
+  } else if (w === 'stempel') {
+    vlak(c, new Path2D('M-16 -168 L16 -168 L16 -84 L-16 -84Z'), '#8A5A33', { lijn: 8, dx: -6 });
+    vlak(c, ovaal(0, -176, 24, 20), '#8A5A33', { lijn: 8, dx: -4 });
+    vlak(c, new Path2D('M-54 -84 L54 -84 L54 -28 L-54 -28Z'), '#2F3E8F', { lijn: 9, dx: -10 });
+    lijn(c, 'M-54 -28 L54 -28', 10, '#1B2560');
+  } else if (w === 'hamer') {
+    lijn(c, 'M0 8 L-6 -120', 18, INKT);
+    lijn(c, 'M0 8 L-6 -120', 9, '#A87040');
+    c.save();
+    c.translate(-8, -128);
+    vlak(c, new Path2D('M-62 -34 L62 -34 L62 34 L-62 34Z'), '#7A4F2E', { lijn: 9, dx: -10 });
+    lijn(c, 'M-30 -34 L-30 34 M30 -34 L30 34', 8, '#4A2E1A');
+    c.restore();
   } else return false;
   return true;
 };

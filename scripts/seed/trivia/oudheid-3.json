@@ -1,0 +1,197 @@
+[
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Augustus call himself only \"princeps\", first citizen, and refuse to be called king?",
+    "options": ["The Senate had passed a law that banned all titles","He was not yet old enough to rule","Romans had driven out their kings and still hated the word","Kings were only allowed to rule in Egypt"],
+    "correct_answer": 2,
+    "explanation": "After the last king, Tarquin the Proud, was driven out, the word rex stayed one of the most dangerous insults in Roman politics. Augustus kept the old offices and never used the word.",
+    "bron": "Rome event, ch. 3 and 6: Tarquin the Proud, Augustus as princeps.",
+    "vertalingen": {
+      "nl": { "question": "Waarom noemde Augustus zichzelf alleen \"princeps\", eerste burger, en weigerde hij koning genoemd te worden?", "options": ["De Senaat had een wet aangenomen die alle titels verbood","Hij was nog niet oud genoeg om te regeren","De Romeinen hadden hun koningen verjaagd en haatten het woord nog steeds","Koningen mochten alleen in Egypte regeren"], "explanation": "Nadat de laatste koning, Tarquinius de Trotse, was verjaagd, bleef het woord rex een van de gevaarlijkste scheldwoorden in de Romeinse politiek. Augustus hield de oude ambten in stand en gebruikte het woord nooit." },
+      "fr": { "question": "Pourquoi Auguste se fit-il appeler seulement « princeps », premier citoyen, et refusa-t-il le titre de roi ?", "options": ["Le Sénat avait voté une loi interdisant tous les titres","Il n'avait pas encore l'âge de régner","Les Romains avaient chassé leurs rois et détestaient toujours ce mot","Les rois n'avaient le droit de régner qu'en Égypte"], "explanation": "Après l'expulsion du dernier roi, Tarquin le Superbe, le mot rex resta l'une des pires insultes de la politique romaine. Auguste garda les anciennes magistratures et n'employa jamais ce mot." },
+      "de": { "question": "Warum nannte sich Augustus nur „princeps\", erster Bürger, und lehnte den Königstitel ab?", "options": ["Der Senat hatte ein Gesetz erlassen, das alle Titel verbot","Er war noch nicht alt genug zum Regieren","Die Römer hatten ihre Könige vertrieben und hassten das Wort noch immer","Könige durften nur in Ägypten herrschen"], "explanation": "Nach der Vertreibung des letzten Königs, Tarquinius Superbus, blieb das Wort rex eine der gefährlichsten Beleidigungen der römischen Politik. Augustus behielt die alten Ämter und benutzte das Wort nie." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the Romans fit their new warships with a boarding bridge, the corvus?",
+    "options": ["It turned sea fights into land fights, which Roman soldiers were good at","It let the ships ram enemy hulls at full speed","It allowed ships to carry war elephants","It helped the ships unload grain in Sicily"],
+    "correct_answer": 0,
+    "explanation": "Rome had hardly any warships and no sea tradition, so it built a fleet from scratch and played to its strength. After 23 years Carthage gave up and Sicily became Rome's first province outside Italy.",
+    "bron": "Rome event, ch. 4: Rome against Carthage (First Punic War, the corvus).",
+    "vertalingen": {
+      "nl": { "question": "Waarom gaven de Romeinen hun nieuwe oorlogsschepen een enterbrug, de corvus?", "options": ["Zo werden zeegevechten landgevechten, waar Romeinse soldaten goed in waren","Zo konden de schepen op volle snelheid vijandelijke rompen rammen","Zo konden de schepen oorlogsolifanten vervoeren","Zo konden de schepen graan op Sicilië lossen"], "explanation": "Rome had nauwelijks oorlogsschepen en geen zeetraditie, dus bouwde het een vloot uit het niets en speelde het zijn sterkste kaart uit. Na 23 jaar gaf Carthago het op en werd Sicilië de eerste Romeinse provincie buiten Italië." },
+      "fr": { "question": "Pourquoi les Romains équipèrent-ils leurs nouveaux navires de guerre d'une passerelle d'abordage, le corbeau ?", "options": ["Elle transformait les combats navals en combats terrestres, où les soldats romains excellaient","Elle permettait d'éperonner les coques ennemies à pleine vitesse","Elle permettait aux navires de transporter des éléphants de guerre","Elle aidait à décharger le blé en Sicile"], "explanation": "Rome avait à peine des navires de guerre et aucune tradition maritime : elle construisit une flotte de toutes pièces et joua sur sa force. Après 23 ans, Carthage céda et la Sicile devint la première province romaine hors d'Italie." },
+      "de": { "question": "Warum rüsteten die Römer ihre neuen Kriegsschiffe mit einer Enterbrücke, dem Corvus, aus?", "options": ["Er machte Seeschlachten zu Landschlachten, in denen römische Soldaten gut waren","Er erlaubte es, feindliche Rümpfe mit voller Fahrt zu rammen","Er erlaubte den Schiffen, Kriegselefanten zu transportieren","Er half, Getreide auf Sizilien zu entladen"], "explanation": "Rom hatte kaum Kriegsschiffe und keine Seetradition, also baute es eine Flotte von Grund auf und spielte seine Stärke aus. Nach 23 Jahren gab Karthago auf, und Sizilien wurde Roms erste Provinz außerhalb Italiens." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "What did the Spartacus revolt show about Rome, and what was its effect?",
+    "options": ["Rome ended slavery soon afterwards","Rome gave up its armies and relied on the Senate alone","Rome moved its capital out of Italy","Rome depended on a few powerful generals, and Crassus and Pompey gained power from it"],
+    "correct_answer": 3,
+    "explanation": "The revolt did not end slavery. It left the Romans afraid for generations, and the generals who crushed it came out with more fame, and soon more power than the Senate liked.",
+    "bron": "Rome event, ch. 5: the Spartacus revolt (Crassus, Pompey).",
+    "vertalingen": {
+      "nl": { "question": "Wat liet de opstand van Spartacus zien over Rome, en wat was het gevolg?", "options": ["Rome schafte kort daarna de slavernij af","Rome gaf zijn legers op en vertrouwde alleen op de Senaat","Rome verplaatste zijn hoofdstad buiten Italië","Rome was afhankelijk van een paar machtige generaals, en Crassus en Pompeius kregen er macht door"], "explanation": "De opstand maakte geen einde aan de slavernij. Hij liet de Romeinen generaties lang bang achter, en de generaals die hem neersloegen kregen meer roem en weldra meer macht dan de Senaat prettig vond." },
+      "fr": { "question": "Que révéla la révolte de Spartacus sur Rome, et quel en fut l'effet ?", "options": ["Rome abolit l'esclavage peu après","Rome renonça à ses armées et ne s'appuya plus que sur le Sénat","Rome déplaça sa capitale hors d'Italie","Rome dépendait de quelques généraux puissants, et Crassus et Pompée y gagnèrent du pouvoir"], "explanation": "La révolte n'abolit pas l'esclavage. Elle laissa les Romains effrayés pendant des générations, et les généraux qui l'écrasèrent en sortirent plus célèbres et bientôt plus puissants que le Sénat ne le souhaitait." },
+      "de": { "question": "Was zeigte der Spartacus-Aufstand über Rom, und was war seine Folge?", "options": ["Rom schaffte bald darauf die Sklaverei ab","Rom gab seine Heere auf und verließ sich allein auf den Senat","Rom verlegte seine Hauptstadt aus Italien","Rom hing von wenigen mächtigen Feldherren ab, und Crassus und Pompeius gewannen dadurch Macht"], "explanation": "Der Aufstand beendete die Sklaverei nicht. Er ließ die Römer für Generationen in Angst zurück, und die Feldherren, die ihn niederschlugen, gewannen mehr Ruhm und bald mehr Macht, als dem Senat lieb war." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Caesar lead his army across the Rubicon in 49 BC, knowing it meant war?",
+    "options": ["The Senate had ordered him to march on Rome","His governorship was ending and his enemies planned to put him on trial once he came home without soldiers","Pompey had invaded his province of Gaul","He wanted to reach Egypt before Cleopatra did"],
+    "correct_answer": 1,
+    "explanation": "Roman law forbade a general to cross that river with an army. Crossing meant war against the Republic, which he won, but it led to his dictatorship and his murder.",
+    "bron": "Rome event, ch. 6: Caesar and the Rubicon.",
+    "vertalingen": {
+      "nl": { "question": "Waarom voerde Caesar in 49 v.Chr. zijn leger over de Rubicon, wetend dat dit oorlog betekende?", "options": ["De Senaat had hem bevolen naar Rome op te trekken","Zijn gouverneurschap liep af en zijn vijanden wilden hem berechten zodra hij zonder soldaten thuiskwam","Pompeius was zijn provincie Gallië binnengevallen","Hij wilde Egypte bereiken vóór Cleopatra"], "explanation": "De Romeinse wet verbood een generaal die rivier met een leger over te steken. Oversteken betekende oorlog tegen de Republiek. Hij won die oorlog, maar ze leidde tot zijn dictatuur en zijn moord." },
+      "fr": { "question": "Pourquoi César franchit-il le Rubicon avec son armée en 49 av. J.-C., sachant que c'était la guerre ?", "options": ["Le Sénat lui avait ordonné de marcher sur Rome","Son mandat de gouverneur touchait à sa fin et ses ennemis voulaient le juger dès son retour sans soldats","Pompée avait envahi sa province de Gaule","Il voulait atteindre l'Égypte avant Cléopâtre"], "explanation": "La loi romaine interdisait à un général de franchir cette rivière avec une armée. La franchir, c'était faire la guerre à la République ; il la gagna, mais cela mena à sa dictature et à son assassinat." },
+      "de": { "question": "Warum führte Caesar 49 v. Chr. sein Heer über den Rubikon, obwohl er wusste, dass es Krieg bedeutete?", "options": ["Der Senat hatte ihm befohlen, auf Rom zu marschieren","Seine Statthalterschaft lief ab, und seine Feinde wollten ihn vor Gericht stellen, sobald er ohne Soldaten heimkehrte","Pompeius war in seine Provinz Gallien eingefallen","Er wollte Ägypten vor Kleopatra erreichen"], "explanation": "Das römische Gesetz verbot es einem Feldherrn, den Fluss mit einem Heer zu überqueren. Der Übertritt bedeutete Krieg gegen die Republik; er gewann ihn, doch er führte zu seiner Diktatur und zu seiner Ermordung." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the Goths who were let across the Danube rise in revolt in 377?",
+    "options": ["Emperor Valens had promised them Rome itself","Corrupt Roman officers took bribes, let in more people than they could feed and sold them dog meat for slaves","The Huns had arrived to lead them","They refused to serve in the Roman army"],
+    "correct_answer": 1,
+    "explanation": "What began as an act of mercy by Valens turned into a war inside the empire. The Romans had no answer to it, and in 378 it led to the disaster at Adrianople.",
+    "bron": "Fall of Rome event, ch. 1: Ammianus Marcellinus on the Danube crossing, 376-377.",
+    "vertalingen": {
+      "nl": { "question": "Waarom kwamen de Goten die de Donau over mochten in 377 in opstand?", "options": ["Keizer Valens had hun Rome zelf beloofd","Corrupte Romeinse officieren namen steekpenningen aan, lieten meer mensen binnen dan ze konden voeden en verkochten hongerigen hondenvlees in ruil voor slaven","De Hunnen waren gekomen om hen te leiden","Ze weigerden in het Romeinse leger te dienen"], "explanation": "Wat begon als een daad van barmhartigheid van Valens werd een oorlog binnen het rijk. De Romeinen hadden er geen antwoord op, en in 378 leidde het tot de ramp bij Adrianopel." },
+      "fr": { "question": "Pourquoi les Goths autorisés à passer le Danube se révoltèrent-ils en 377 ?", "options": ["L'empereur Valens leur avait promis Rome elle-même","Des officiers romains corrompus acceptèrent des pots-de-vin, firent entrer plus de gens qu'ils ne pouvaient nourrir et leur vendirent de la viande de chien contre des esclaves","Les Huns étaient venus les conduire","Ils refusaient de servir dans l'armée romaine"], "explanation": "Ce qui avait commencé comme un geste de clémence de Valens devint une guerre à l'intérieur de l'empire. Les Romains n'y trouvèrent pas de réponse, et en 378 elle mena au désastre d'Andrinople." },
+      "de": { "question": "Warum erhoben sich die über die Donau gelassenen Goten 377 zum Aufstand?", "options": ["Kaiser Valens hatte ihnen Rom selbst versprochen","Korrupte römische Offiziere nahmen Bestechung, ließen mehr Menschen ein, als sie ernähren konnten, und verkauften den Hungernden Hundefleisch gegen Sklaven","Die Hunnen waren gekommen, um sie anzuführen","Sie weigerten sich, im römischen Heer zu dienen"], "explanation": "Was als Akt der Gnade von Valens begann, wurde zu einem Krieg im Inneren des Reiches. Die Römer hatten keine Antwort darauf, und 378 führte er zur Katastrophe von Adrianopel." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "What new arrangement did Emperor Theodosius make with the Goths in 382, after Adrianople?",
+    "options": ["They were sent back across the Danube for ever","They were all made slaves on Roman farms","They received the city of Rome as a gift","They settled inside the empire under their own leaders and served in the Roman army as allies"],
+    "correct_answer": 3,
+    "explanation": "A whole people keeping its own leaders and army inside the empire was new, and many more such arrangements followed. The empire now had armed groups of foreigners inside its borders.",
+    "bron": "Fall of Rome event, ch. 2: Adrianople and the treaty of 382.",
+    "vertalingen": {
+      "nl": { "question": "Welke nieuwe regeling trof keizer Theodosius in 382 met de Goten, na Adrianopel?", "options": ["Ze werden voorgoed teruggestuurd over de Donau","Ze werden allemaal slaven op Romeinse boerderijen","Ze kregen de stad Rome cadeau","Ze vestigden zich binnen het rijk onder hun eigen leiders en dienden als bondgenoten in het Romeinse leger"], "explanation": "Een heel volk dat zijn eigen leiders en leger binnen het rijk hield was nieuw, en er volgden nog veel van zulke regelingen. Het rijk had nu gewapende groepen buitenlanders binnen zijn grenzen." },
+      "fr": { "question": "Quel nouvel arrangement l'empereur Théodose conclut-il avec les Goths en 382, après Andrinople ?", "options": ["Ils furent renvoyés définitivement au-delà du Danube","Ils furent tous réduits en esclavage dans des fermes romaines","Ils reçurent la ville de Rome en cadeau","Ils s'installèrent dans l'empire sous leurs propres chefs et servirent comme alliés dans l'armée romaine"], "explanation": "Un peuple entier gardant ses chefs et son armée à l'intérieur de l'empire était une nouveauté, et beaucoup d'accords semblables suivirent. L'empire avait désormais des groupes armés d'étrangers dans ses frontières." },
+      "de": { "question": "Welche neue Regelung traf Kaiser Theodosius 382 nach Adrianopel mit den Goten?", "options": ["Sie wurden für immer über die Donau zurückgeschickt","Sie wurden alle zu Sklaven auf römischen Gütern","Sie bekamen die Stadt Rom geschenkt","Sie siedelten im Reich unter eigenen Anführern und dienten als Verbündete im römischen Heer"], "explanation": "Ein ganzes Volk, das seine eigenen Anführer und sein Heer im Reich behielt, war neu, und viele ähnliche Abkommen folgten. Das Reich hatte nun bewaffnete Gruppen von Fremden innerhalb seiner Grenzen." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Alaric march on Rome in 408?",
+    "options": ["He felt cheated: he wanted a regular post and pay for his men, and Stilicho had been executed","He wanted to be crowned emperor in Rome","The Pope had insulted his religion","He was chasing Attila out of Italy"],
+    "correct_answer": 0,
+    "explanation": "Rome bought him off with gold, silver, silk and pepper. When the emperor in Ravenna still refused his demands, Alaric came back, and on 24 August 410 his men entered the city.",
+    "bron": "Fall of Rome event, ch. 3: Alaric and the sack of 410.",
+    "vertalingen": {
+      "nl": { "question": "Waarom trok Alaric in 408 naar Rome?", "options": ["Hij voelde zich bedrogen: hij wilde een vast ambt en soldij voor zijn mannen, en Stilicho was geëxecuteerd","Hij wilde in Rome tot keizer gekroond worden","De paus had zijn geloof beledigd","Hij joeg Attila uit Italië weg"], "explanation": "Rome kocht hem af met goud, zilver, zijde en peper. Toen de keizer in Ravenna zijn eisen nog steeds afwees, kwam Alaric terug, en op 24 augustus 410 drongen zijn mannen de stad binnen." },
+      "fr": { "question": "Pourquoi Alaric marcha-t-il sur Rome en 408 ?", "options": ["Il se sentait floué : il voulait un poste régulier et une solde pour ses hommes, et Stilicon avait été exécuté","Il voulait être couronné empereur à Rome","Le pape avait insulté sa religion","Il chassait Attila hors d'Italie"], "explanation": "Rome l'acheta avec de l'or, de l'argent, de la soie et du poivre. Comme l'empereur retranché à Ravenne refusait toujours ses exigences, Alaric revint, et le 24 août 410 ses hommes entrèrent dans la ville." },
+      "de": { "question": "Warum zog Alarich 408 vor Rom?", "options": ["Er fühlte sich betrogen: Er wollte ein festes Amt und Sold für seine Männer, und Stilicho war hingerichtet worden","Er wollte in Rom zum Kaiser gekrönt werden","Der Papst hatte seinen Glauben beleidigt","Er jagte Attila aus Italien"], "explanation": "Rom kaufte ihn mit Gold, Silber, Seide und Pfeffer ab. Als der Kaiser in Ravenna seine Forderungen weiter ablehnte, kam Alarich zurück, und am 24. August 410 drangen seine Männer in die Stadt ein." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "How did the sack of Rome in 410 lead Augustine to write \"The City of God\"?",
+    "options": ["The Goths had burned his library","The emperor asked him to write a law code","Pagans blamed Christianity for angering the old gods, and he answered them","He wanted to record the route of the Goths"],
+    "correct_answer": 2,
+    "explanation": "Rome was no longer the capital, so politics changed little, but the shock was huge. Even Jerome in Bethlehem said that the city that had taken the whole world had itself been taken.",
+    "bron": "Fall of Rome event, ch. 3: Jerome and Augustine, The City of God.",
+    "vertalingen": {
+      "nl": { "question": "Hoe leidde de plundering van Rome in 410 ertoe dat Augustinus \"De stad van God\" schreef?", "options": ["De Goten hadden zijn bibliotheek verbrand","De keizer vroeg hem een wetboek te schrijven","Heidenen gaven het christendom de schuld dat de oude goden waren vertoornd, en hij antwoordde hun","Hij wilde de route van de Goten vastleggen"], "explanation": "Rome was niet meer de hoofdstad, dus de politiek veranderde weinig, maar de schok was enorm. Zelfs Hieronymus in Bethlehem zei dat de stad die de hele wereld had genomen zelf was genomen." },
+      "fr": { "question": "Comment le sac de Rome en 410 poussa-t-il Augustin à écrire « La Cité de Dieu » ?", "options": ["Les Goths avaient brûlé sa bibliothèque","L'empereur lui avait demandé d'écrire un code de lois","Les païens accusaient le christianisme d'avoir irrité les anciens dieux, et il leur répondit","Il voulait consigner l'itinéraire des Goths"], "explanation": "Rome n'était plus la capitale, la politique changea donc peu, mais le choc fut immense. Même Jérôme, à Bethléem, dit que la ville qui avait pris le monde entier avait été prise." },
+      "de": { "question": "Wie führte die Plünderung Roms 410 dazu, dass Augustinus „Der Gottesstaat\" schrieb?", "options": ["Die Goten hatten seine Bibliothek verbrannt","Der Kaiser bat ihn, ein Gesetzbuch zu schreiben","Heiden gaben dem Christentum die Schuld am Zorn der alten Götter, und er antwortete ihnen","Er wollte den Weg der Goten festhalten"], "explanation": "Rom war nicht mehr Hauptstadt, die Politik änderte sich also wenig, aber der Schock war riesig. Selbst Hieronymus in Bethlehem sagte, die Stadt, die die ganze Welt genommen hatte, sei selbst genommen worden." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did the soldiers in Italy turn on Orestes and choose Odoacer in 476?",
+    "options": ["Orestes had sold Italy to Attila","They wanted Romulus Augustulus to rule alone","He had stopped the grain shipments from Africa","Orestes refused to give them a third of the land of Italy as pay"],
+    "correct_answer": 3,
+    "explanation": "Odoacer killed Orestes, deposed the boy emperor and sent the imperial insignia to Constantinople. He ruled Italy as a king, and hardly anyone at the time thought a great age had ended.",
+    "bron": "Fall of Rome event, ch. 5: 476, Orestes, Odoacer.",
+    "vertalingen": {
+      "nl": { "question": "Waarom keerden de soldaten in Italië zich in 476 tegen Orestes en kozen ze Odoaker?", "options": ["Orestes had Italië aan Attila verkocht","Ze wilden dat Romulus Augustulus alleen regeerde","Hij had de graanleveringen uit Afrika stopgezet","Orestes weigerde hun een derde van het land van Italië als soldij te geven"], "explanation": "Odoaker doodde Orestes, zette de jonge keizer af en stuurde de keizerlijke insignes naar Constantinopel. Hij regeerde Italië als koning, en bijna niemand dacht toen dat een groot tijdperk ten einde was." },
+      "fr": { "question": "Pourquoi les soldats d'Italie se retournèrent-ils contre Oreste et choisirent-ils Odoacre en 476 ?", "options": ["Oreste avait vendu l'Italie à Attila","Ils voulaient que Romulus Augustule règne seul","Il avait arrêté les livraisons de blé d'Afrique","Oreste refusait de leur donner un tiers des terres d'Italie en guise de solde"], "explanation": "Odoacre tua Oreste, déposa le jeune empereur et envoya les insignes impériaux à Constantinople. Il gouverna l'Italie en roi, et presque personne ne pensa alors qu'une grande époque s'achevait." },
+      "de": { "question": "Warum wandten sich die Soldaten in Italien 476 gegen Orestes und wählten Odoaker?", "options": ["Orestes hatte Italien an Attila verkauft","Sie wollten, dass Romulus Augustulus allein regierte","Er hatte die Getreidelieferungen aus Afrika gestoppt","Orestes weigerte sich, ihnen ein Drittel des Landes Italiens als Sold zu geben"], "explanation": "Odoaker tötete Orestes, setzte den Knabenkaiser ab und schickte die kaiserlichen Insignien nach Konstantinopel. Er regierte Italien als König, und kaum jemand dachte damals, dass ein großes Zeitalter geendet hatte." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Croesus of Lydia march against Cyrus and cross the river Halys?",
+    "options": ["Cyrus had stolen his gold dust","The oracle at Delphi said a great empire would be destroyed, and he took it as a good sign","The Greek cities had asked him for help against Babylon","He wanted to build a new capital in Persia"],
+    "correct_answer": 1,
+    "explanation": "The empire that fell was his own: Sardis was taken after a short siege, probably in 546 BC. Cyrus then had the Greek cities of the Aegean coast conquered one by one.",
+    "bron": "Persian Empire event, ch. 2: Croesus and the oracle at Delphi (Herodotus).",
+    "vertalingen": {
+      "nl": { "question": "Waarom trok Croesus van Lydië tegen Cyrus op en stak hij de rivier de Halys over?", "options": ["Cyrus had zijn goudstof gestolen","Het orakel van Delphi zei dat een groot rijk zou worden vernietigd, en hij zag dat als een goed teken","De Griekse steden hadden hem om hulp gevraagd tegen Babylon","Hij wilde een nieuwe hoofdstad in Perzië bouwen"], "explanation": "Het rijk dat viel was zijn eigen: Sardes werd na een kort beleg ingenomen, waarschijnlijk in 546 v.Chr. Daarna liet Cyrus de Griekse steden aan de Egeïsche kust een voor een veroveren." },
+      "fr": { "question": "Pourquoi Crésus de Lydie marcha-t-il contre Cyrus et franchit-il le fleuve Halys ?", "options": ["Cyrus lui avait volé sa poudre d'or","L'oracle de Delphes annonçait qu'un grand empire serait détruit, et il y vit un bon présage","Les cités grecques lui avaient demandé de l'aide contre Babylone","Il voulait bâtir une nouvelle capitale en Perse"], "explanation": "L'empire qui tomba fut le sien : Sardes fut prise après un court siège, probablement en 546 av. J.-C. Cyrus fit ensuite conquérir une à une les cités grecques de la côte égéenne." },
+      "de": { "question": "Warum zog Krösus von Lydien gegen Kyros und überschritt den Fluss Halys?", "options": ["Kyros hatte ihm seinen Goldstaub gestohlen","Das Orakel von Delphi sagte, ein großes Reich werde zerstört, und er deutete es als gutes Zeichen","Die griechischen Städte hatten ihn um Hilfe gegen Babylon gebeten","Er wollte in Persien eine neue Hauptstadt bauen"], "explanation": "Das Reich, das fiel, war sein eigenes: Sardes wurde nach kurzer Belagerung eingenommen, wohl 546 v. Chr. Danach ließ Kyros die griechischen Städte an der Ägäisküste eine nach der anderen erobern." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why could royal messengers cross the Persian Empire in about a week, while a normal traveller needed three months?",
+    "options": ["They travelled by ship down the Euphrates","They had wings on their saddles","The Royal Road had stations with fresh horses along the way","The empire was much smaller than people think"],
+    "correct_answer": 2,
+    "explanation": "Darius built the Royal Road, about 2,500 kilometres from Sardis to Susa, to hold the empire together. He also set up satrap governors, royal inspectors, the gold daric coin and Aramaic as a language of administration.",
+    "bron": "Persian Empire event, ch. 4: the Royal Road, satraps, daric.",
+    "vertalingen": {
+      "nl": { "question": "Waarom konden koninklijke boodschappers het Perzische Rijk in ongeveer een week doorkruisen, terwijl een gewone reiziger drie maanden nodig had?", "options": ["Ze reisden per schip over de Eufraat","Ze hadden vleugels aan hun zadels","Langs de Koninklijke Weg lagen posten met verse paarden","Het rijk was veel kleiner dan men denkt"], "explanation": "Darius legde de Koninklijke Weg aan, zo'n 2.500 kilometer van Sardes naar Susa, om het rijk bijeen te houden. Hij stelde ook satrapen als gouverneurs aan, koninklijke inspecteurs, de gouden dariek als munt en het Aramees als bestuurstaal." },
+      "fr": { "question": "Pourquoi les messagers royaux pouvaient-ils traverser l'Empire perse en une semaine environ, alors qu'un voyageur ordinaire mettait trois mois ?", "options": ["Ils voyageaient en bateau sur l'Euphrate","Leurs selles avaient des ailes","La route royale comptait des relais avec des chevaux frais","L'empire était bien plus petit qu'on ne le croit"], "explanation": "Darius fit construire la route royale, longue d'environ 2 500 kilomètres entre Sardes et Suse, pour tenir l'empire ensemble. Il créa aussi des gouverneurs, les satrapes, des inspecteurs royaux, la darique en or et l'araméen comme langue administrative." },
+      "de": { "question": "Warum konnten königliche Boten das Perserreich in etwa einer Woche durchqueren, während ein normaler Reisender drei Monate brauchte?", "options": ["Sie reisten per Schiff den Euphrat hinab","Ihre Sättel hatten Flügel","Entlang der Königsstraße gab es Stationen mit frischen Pferden","Das Reich war viel kleiner, als man denkt"], "explanation": "Dareios baute die Königsstraße, rund 2.500 Kilometer von Sardes nach Susa, um das Reich zusammenzuhalten. Er richtete auch Satrapen als Statthalter, königliche Inspektoren, die goldene Dareike als Münze und Aramäisch als Verwaltungssprache ein." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did nobody in Pompeii treat the tremors before the eruption as a warning?",
+    "options": ["Tremors were frequent in Campania, and Romans did not think of Vesuvius as a volcano","The tremors only happened at night","A priest had promised the gods would protect the town","Nobody had felt the earthquake of 62"],
+    "correct_answer": 0,
+    "explanation": "Seventeen years earlier an earthquake had badly damaged the town. Pompeii was still rebuilding in 79, and archaeologists found walls being repainted when the city died.",
+    "bron": "Pompeii event, ch. 1-2: the earthquake of 62, Seneca, Pliny the Younger.",
+    "vertalingen": {
+      "nl": { "question": "Waarom beschouwde niemand in Pompeii de trillingen vóór de uitbarsting als een waarschuwing?", "options": ["Aardbevingen kwamen vaak voor in Campanië, en de Romeinen zagen de Vesuvius niet als vulkaan","De trillingen kwamen alleen 's nachts voor","Een priester had beloofd dat de goden de stad zouden beschermen","Niemand had de aardbeving van 62 gevoeld"], "explanation": "Zeventien jaar eerder had een aardbeving de stad zwaar beschadigd. Pompeii was in 79 nog aan het herbouwen, en archeologen vonden muren die net opnieuw geschilderd werden toen de stad stierf." },
+      "fr": { "question": "Pourquoi personne à Pompéi ne vit-il dans les secousses d'avant l'éruption un avertissement ?", "options": ["Les secousses étaient fréquentes en Campanie et les Romains ne voyaient pas le Vésuve comme un volcan","Les secousses n'avaient lieu que la nuit","Un prêtre avait promis que les dieux protégeraient la ville","Personne n'avait ressenti le tremblement de terre de 62"], "explanation": "Dix-sept ans plus tôt, un séisme avait gravement endommagé la ville. Pompéi se reconstruisait encore en 79, et des archéologues ont trouvé des murs en cours de repeinture quand la ville est morte." },
+      "de": { "question": "Warum sah in Pompeji niemand die Beben vor dem Ausbruch als Warnung?", "options": ["Beben waren in Kampanien häufig, und die Römer hielten den Vesuv nicht für einen Vulkan","Die Beben traten nur nachts auf","Ein Priester hatte versprochen, die Götter würden die Stadt schützen","Niemand hatte das Erdbeben von 62 gespürt"], "explanation": "Siebzehn Jahre zuvor hatte ein Erdbeben die Stadt schwer beschädigt. Pompeji befand sich 79 noch im Wiederaufbau, und Archäologen fanden Wände, die gerade neu bemalt wurden, als die Stadt starb." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "What killed the people who were still in Pompeii on the second morning of the eruption?",
+    "options": ["Scorching pyroclastic surges of gas and ash that travel faster than a car on a motorway","Lava flowing slowly down the streets","A tsunami in the Bay of Naples","Poisoned water in the fountains"],
+    "correct_answer": 0,
+    "explanation": "The surges reached Pompeii early on the second morning. They were cooler than at Herculaneum but still a few hundred degrees, and anyone indoors or outdoors died within minutes.",
+    "bron": "Pompeii event, ch. 4: pyroclastic surges at Herculaneum and Pompeii.",
+    "vertalingen": {
+      "nl": { "question": "Wat doodde de mensen die op de tweede ochtend van de uitbarsting nog in Pompeii waren?", "options": ["Gloeiend hete pyroclastische stromen van gas en as die sneller gaan dan een auto op de snelweg","Lava die langzaam door de straten stroomde","Een tsunami in de Baai van Napels","Vergiftigd water in de fonteinen"], "explanation": "De stromen bereikten Pompeii vroeg op de tweede ochtend. Ze waren koeler dan bij Herculaneum maar nog enkele honderden graden heet, en wie nog binnen of buiten was stierf binnen enkele minuten." },
+      "fr": { "question": "Qu'est-ce qui tua les personnes encore à Pompéi le deuxième matin de l'éruption ?", "options": ["Des nuées ardentes de gaz et de cendres, plus rapides qu'une voiture sur l'autoroute","De la lave coulant lentement dans les rues","Un tsunami dans la baie de Naples","L'eau empoisonnée des fontaines"], "explanation": "Les nuées atteignirent Pompéi tôt le deuxième matin. Elles étaient plus froides qu'à Herculanum mais atteignaient encore quelques centaines de degrés, et quiconque restait, dedans ou dehors, mourait en quelques minutes." },
+      "de": { "question": "Was tötete die Menschen, die am zweiten Morgen des Ausbruchs noch in Pompeji waren?", "options": ["Glühend heiße pyroklastische Ströme aus Gas und Asche, schneller als ein Auto auf der Autobahn","Lava, die langsam durch die Straßen floss","Ein Tsunami im Golf von Neapel","Vergiftetes Wasser in den Brunnen"], "explanation": "Die Ströme erreichten Pompeji früh am zweiten Morgen. Sie waren kühler als in Herculaneum, aber noch einige hundert Grad heiß, und wer noch drinnen oder draußen war, starb binnen Minuten." }
+    }
+  },
+  {
+    "moeilijkheid": 3,
+    "question": "Why did Tutankhamun's tomb survive almost intact while nearly all other royal tombs were robbed?",
+    "options": ["It was guarded by a curse that scared off robbers","It was built inside the Great Pyramid","It was small and hurriedly made, and later rubble and workmen's huts hid the entrance","It was sealed with solid gold doors"],
+    "correct_answer": 2,
+    "explanation": "Because he died suddenly, the tomb was small and hasty. Howard Carter found it on 4 November 1922. The \"curse of the pharaohs\" is a myth: most of those who worked on the tomb lived long lives.",
+    "bron": "Pyramids event, ch. 6: Tutankhamun and the hidden tomb (Howard Carter, 1922).",
+    "vertalingen": {
+      "nl": { "question": "Waarom bleef het graf van Toetanchamon bijna intact, terwijl bijna alle andere koninklijke graven werden geplunderd?", "options": ["Een vloek hield grafrovers op een afstand","Het was gebouwd in de Grote Piramide","Het was klein en haastig gemaakt, en later puin en hutten van arbeiders verborgen de ingang","Het was afgesloten met deuren van massief goud"], "explanation": "Omdat hij plotseling stierf, was het graf klein en haastig klaargemaakt. Howard Carter vond het op 4 november 1922. De \"vloek van de farao's\" is een mythe: de meeste mensen die aan het graf werkten, werden oud." },
+      "fr": { "question": "Pourquoi la tombe de Toutânkhamon est-elle restée presque intacte alors que presque toutes les autres tombes royales furent pillées ?", "options": ["Une malédiction éloignait les pillards","Elle était construite à l'intérieur de la Grande Pyramide","Elle était petite et préparée à la hâte, et des gravats puis des huttes d'ouvriers cachèrent l'entrée","Elle était fermée par des portes en or massif"], "explanation": "Comme il mourut subitement, la tombe était petite et hâtive. Howard Carter la trouva le 4 novembre 1922. La « malédiction des pharaons » est un mythe : la plupart de ceux qui travaillèrent sur la tombe vécurent longtemps." },
+      "de": { "question": "Warum blieb das Grab des Tutanchamun fast unversehrt, während fast alle anderen Königsgräber geplündert wurden?", "options": ["Ein Fluch schreckte Grabräuber ab","Es lag im Inneren der Großen Pyramide","Es war klein und hastig angelegt, und später verbargen Schutt und Arbeiterhütten den Eingang","Es war mit Türen aus massivem Gold verschlossen"], "explanation": "Weil er plötzlich starb, war das Grab klein und eilig vorbereitet. Howard Carter fand es am 4. November 1922. Der „Fluch der Pharaonen\" ist ein Mythos: Die meisten, die am Grab arbeiteten, wurden alt." }
+    }
+  },
+  {
+    "moeilijkheid": 2,
+    "question": "Why did Crassus have about 6,000 captured rebels crucified along the road from Capua to Rome?",
+    "options": ["Because the rebels had refused to surrender","As a warning to every enslaved person in the empire","To honour Spartacus","Because there was no room in the prisons"],
+    "correct_answer": 1,
+    "explanation": "Spartacus died in the last battle in 71 BC and his body was never identified. The revolt did not end slavery, but it left the Romans afraid for generations.",
+    "bron": "Rome event, ch. 5: Crassus and the crucified rebels along the Appian Way.",
+    "vertalingen": {
+      "nl": { "question": "Waarom liet Crassus zo'n 6.000 gevangen opstandelingen kruisigen langs de weg van Capua naar Rome?", "options": ["Omdat de rebellen weigerden zich over te geven","Als waarschuwing aan elke tot slaaf gemaakte in het rijk","Om Spartacus te eren","Omdat er geen plaats was in de gevangenissen"], "explanation": "Spartacus stierf in de laatste slag in 71 v.Chr. en zijn lichaam werd nooit geïdentificeerd. De opstand maakte geen einde aan de slavernij, maar liet de Romeinen generaties lang bang achter." },
+      "fr": { "question": "Pourquoi Crassus fit-il crucifier environ 6 000 rebelles capturés le long de la route de Capoue à Rome ?", "options": ["Parce que les rebelles avaient refusé de se rendre","Pour avertir tous les esclaves de l'empire","Pour honorer Spartacus","Parce qu'il n'y avait plus de place dans les prisons"], "explanation": "Spartacus mourut dans la dernière bataille en 71 av. J.-C. et son corps ne fut jamais identifié. La révolte n'abolit pas l'esclavage, mais laissa les Romains effrayés pendant des générations." },
+      "de": { "question": "Warum ließ Crassus etwa 6.000 gefangene Aufständische entlang der Straße von Capua nach Rom kreuzigen?", "options": ["Weil die Aufständischen sich geweigert hatten, sich zu ergeben","Als Warnung an jeden Versklavten im Reich","Um Spartacus zu ehren","Weil in den Gefängnissen kein Platz mehr war"], "explanation": "Spartacus starb 71 v. Chr. in der letzten Schlacht, und sein Leichnam wurde nie identifiziert. Der Aufstand beendete die Sklaverei nicht, ließ die Römer aber für Generationen in Angst zurück." }
+    }
+  }
+]

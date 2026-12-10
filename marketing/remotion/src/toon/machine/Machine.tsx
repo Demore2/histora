@@ -73,7 +73,7 @@ const Overlay = ({ o, f, n }: { o: OverlaySpec; f: number; n: number }) => {
   if (o.type === 'gloed') return <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 55%, ${o.kleur ?? 'rgba(255,214,120,.55)'}, transparent 70%)`, opacity: val(o.o ?? 1, f, n) }} />;
   if (o.type === 'badge') {
     const lf = f - (o.van ?? 0) * FPS;
-    return <div style={{ position: 'absolute', left: 0, right: 0, top: o.top ?? 330, textAlign: 'center', fontFamily: DIK, fontSize: 150, lineHeight: 1, color: ONDERTITEL_ACCENT, WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `scale(${0.6 + veer(lf, 0) * 0.4}) rotate(${-3 + Math.sin(f * 0.2) * 1}deg)` }}>{o.tekst}</div>;
+    return <div style={{ position: 'absolute', left: 0, right: 0, top: o.top ?? 330, textAlign: 'center', fontFamily: DIK, fontSize: o.fs ?? 150, lineHeight: 1, color: ONDERTITEL_ACCENT, WebkitTextStroke: '26px #2B1A1C', paintOrder: 'stroke fill', transform: `scale(${0.6 + veer(lf, 0) * 0.4}) rotate(${-3 + Math.sin(f * 0.2) * 1}deg)` }}>{o.tekst}</div>;
   }
   if (o.type === 'kracht') {
     // twee balken: hoeveel trekkracht (geen getallen; w = 0..1 van de volle breedte)

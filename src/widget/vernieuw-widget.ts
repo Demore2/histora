@@ -1,5 +1,7 @@
 import { Platform } from 'react-native';
 
+import { schrijfIosWidget } from '@/widget/ios-widget';
+
 type WidgetSdk = typeof import('react-native-android-widget');
 type Maker = typeof import('@/widget/maak-streak-widget');
 
@@ -33,6 +35,8 @@ function laad() {
  * volgende update van 30 minuten te blijven smeken. Geen widget op het homescreen: niets.
  */
 export function vernieuwStreakWidget(): void {
+  // iOS (1.5.5): schrijft de tijdlijn naar de App Group; op Android en web meteen `null`.
+  schrijfIosWidget();
   const l = laad();
   if (!l) return;
   void l.sdk
