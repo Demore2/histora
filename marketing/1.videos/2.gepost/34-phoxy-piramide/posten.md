@@ -34,3 +34,6 @@ Vervangt de mensversie van 27-toon-piramide-zand. Caption/reactie/titel/beschrij
 - Instagram: gewone reel, queue-id c308b82e-54c4-498e-a35e-dfae5a9f77a2 (gepland 11 dec 17:00, caption + eerste reactie uit 27). Oude b3f30f9c geannuleerd.
 - YouTube Short: nieuw id BenFFKoqKoM (https://youtube.com/shorts/BenFFKoqKoM), openbaar gepland 11 dec 17:00, niet voor kinderen, omslag.png als thumbnail. Oude N0OU_U1VY7g definitief verwijderd. Vastgezette reactie pas als live.
 - TikTok: gepland 11 dec 17:00 (GMT+1 Amsterdam), iedereen, caption "Why Egyptian pyramid builders poured water on the desert sand. Comment HISTORY and I'll send you the full story. #history #ancientegypt #pyramids #historytok", cover = omslag.png. Oude geplande post (mens-cover) verwijderd; 1 piramidepost over (vos-cover).
+
+## 11 dec ~17:35 (Dave): live-check
+Alle drie live. IG: eerste reactie via queue, vastgezet. YT: reactie geplaatst + vastgezet. TikTok: reactie geplaatst, NIET vastgezet (web heeft geen pin-knop, eigenaar doet dat in de app).

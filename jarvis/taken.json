@@ -1,0 +1,108 @@
+{
+  "_uitleg": "De takenlijst van Jarvis. Dave werkt deze bij (status: open | bezig | klaar | wacht). Zo verdwijnt niets meer in een chat.",
+  "doel": {
+    "titel": "Instagram-volgers",
+    "doel": 10000,
+    "_uitleg": "Hoofddoel onderaan het dashboard; eigenaar kiest zelf het getal."
+  },
+  "taken": [
+    {
+      "id": "jarvis-praten",
+      "titel": "Jarvis: typen + praten in het dashboard (lokale server -> Claude Code)",
+      "wie": "Dave",
+      "status": "klaar",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "jarvis-deploy",
+      "titel": "Twee Supabase-functies deployen (stats voor Jarvis)",
+      "wie": "Eigenaar",
+      "status": "klaar",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "ig-insights",
+      "titel": "Instagram-sleutel vernieuwen met inzichtrechten (reel-stats geweigerd, code 10)",
+      "wie": "Eigenaar + Dave",
+      "status": "klaar",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "conc-bron",
+      "titel": "Concurrenten: business discovery vraagt een gekoppelde FB-pagina (kost MBS-muziek) -> andere route kiezen",
+      "wie": "Dave",
+      "status": "open",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "admob-check",
+      "titel": "AdMob: maar 1 vertoning in 7 dagen, uitzoeken",
+      "wie": "Denzel + Sven",
+      "status": "open",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "jarvis-youtube",
+      "titel": "YouTube Analytics koppelen (retentiegrafiek per short)",
+      "wie": "Dave + eigenaar (1x inloggen)",
+      "status": "open",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "jarvis-tiktok",
+      "titel": "TikTok-cijfers via Chrome-script",
+      "wie": "Dave + eigenaar (1x inloggen)",
+      "status": "open",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "eigen-manychat",
+      "titel": "Eigen ManyChat: DM op elke comment (Meta-app + edge function)",
+      "wie": "Dave",
+      "status": "open",
+      "sinds": "2026-12-11"
+    },
+    {
+      "id": "weekanalyse",
+      "titel": "Weekanalyse + video voor 15 dec bouwen (Youp -> Matje)",
+      "wie": "Youp, Matje",
+      "status": "open",
+      "deadline": "2026-12-13"
+    },
+    {
+      "id": "script-regels",
+      "titel": "Illusion of Novelty + open/sluit-lussen op het volgende script",
+      "wie": "Matje",
+      "status": "open",
+      "deadline": "2026-12-13"
+    },
+    {
+      "id": "trial-loop",
+      "titel": "Beslissen: 6 trial reels per dag, beste gaat de dag erna live",
+      "wie": "Eigenaar + Denzel (kosten)",
+      "status": "open",
+      "deadline": "2026-12-13"
+    },
+    {
+      "id": "apollo-app",
+      "titel": "App-alinea Apollo-enveloppen in event moon-landing",
+      "wie": "Sven",
+      "status": "wacht",
+      "sinds": "2026-12-10"
+    },
+    {
+      "id": "ios-widget",
+      "titel": "iOS-widget meenemen in 1.5.5",
+      "wie": "Sven",
+      "status": "wacht",
+      "sinds": "2026-12-10"
+    },
+    {
+      "id": "demore",
+      "titel": "Apple-overdracht naar Demore: wacht op antwoord",
+      "wie": "Eigenaar",
+      "status": "wacht",
+      "sinds": "2026-12-07"
+    }
+  ]
+}

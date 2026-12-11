@@ -20,6 +20,7 @@
  *       -> direct posten (fase 1): container, pollen tot FINISHED, publiceren. Duurt het > ~110 s dan
  *          komt er { status: 'verwerken', id } terug en gaat het door met 'verder'.
  *   { action: 'verder', id } -> hervat een directe rij die op 'verwerken' staat.
+ *   { action: 'stats', aantal?, concurrenten?: string[] } -> alleen lezen, voor Jarvis (`jarvis/scout.mjs`).
  *
  * Bewust zo:
  * - **Nooit automatisch opnieuw posten.** Op 3 dec 2026 gaf een post 546 WORKER_RESOURCE_LIMIT terug
@@ -123,6 +124,63 @@ async function graph(pad: string, init: { method?: string; body?: Record<string,
 }
 
 const igId = () => Deno.env.get('IG_USER_ID')?.trim() || 'me';
+
+/**
+ * Jarvis-scout (11 dec 2026): eigen account + laatste reels met insights, en concurrenten via
+ * business_discovery (werkt alleen op graph.facebook.com). Alleen GET-aanroepen; elke fout per
+ * onderdeel komt als tekst terug en neemt de rest niet mee.
+ */
+async function stats(aantal: number, concurrenten: string[]) {
+  const n = Math.min(Math.max(aantal, 1), 30);
+  const uit: Record<string, unknown> = { opgehaald: new Date().toISOString() };
+  try {
+    uit.account = await graph(`/${igId()}?fields=username,followers_count,follows_count,media_count`);
+  } catch (e) {
+    uit.account = { fout: String((e as Error).message) };
+  }
+  try {
+    const lijst = await graph(
+      `/${igId()}/media?fields=id,caption,media_product_type,timestamp,permalink,like_count,comments_count&limit=${n}`,
+    );
+    uit.media = await Promise.all(
+      (lijst.data ?? []).map(async (m: any) => {
+        const rij: Record<string, unknown> = { ...m, caption: String(m.caption ?? '').slice(0, 120) };
+        const metrics = m.media_product_type === 'REELS'
+          ? 'views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time'
+          : 'views,reach,likes,comments,shares,saved,total_interactions';
+        try {
+          const ins = await graph(`/${m.id}/insights?metric=${metrics}`);
+          for (const r of ins.data ?? []) rij[r.name] = r.values?.[0]?.value ?? r.total_value?.value ?? null;
+        } catch (e) {
+          rij.insights_fout = String((e as Error).message).slice(0, 160);
+        }
+        return rij;
+      }),
+    );
+  } catch (e) {
+    uit.media = { fout: String((e as Error).message) };
+  }
+  uit.concurrenten = await Promise.all(
+    concurrenten.slice(0, 12).map(async (naam) => {
+      const h = String(naam).replace(/[^A-Za-z0-9._]/g, '');
+      try {
+        const r = await graph(
+          `/${igId()}?fields=business_discovery.username(${h}){username,followers_count,media_count,` +
+            `media.limit(12){caption,media_product_type,timestamp,permalink,like_count,comments_count,view_count}}`,
+        );
+        const b = r.business_discovery ?? {};
+        return {
+          username: b.username ?? h,
+          followers_count: b.followers_count ?? null,
+          media: (b.media?.data ?? []).map((m: any) => ({ ...m, caption: String(m.caption ?? '').slice(0, 120) })),
+        };
+      } catch (e) {
+        return { username: h, fout: String((e as Error).message).slice(0, 160) };
+      }
+    }),
+  );
+  return uit;
+}
 const fouttekst = (e: unknown) => (e instanceof Error ? e.message : String(e));
 /** Meta weigert de toegang zelf (ontwikkelaarsaccount op slot, sleutel ongeldig): er is dan zeker niets gemaakt. */
 const isBlokkade = (e: unknown) => e instanceof GraphFout && /\(code (190(\/\d+)?|200\/5258005)\)/.test(e.message);
@@ -706,6 +764,11 @@ Deno.serve(async (req: Request) => {
     }
     if (body?.action === 'ochtendtest') {
       return antwoord(200, await ochtendtest(admin));
+    }
+
+    // ---- Jarvis-scout: alleen lezen (eigen reels + concurrenten) --------------------------------
+    if (body?.action === 'stats') {
+      return antwoord(200, await stats(Number(body.aantal) || 15, Array.isArray(body.concurrenten) ? body.concurrenten : []));
     }
 
     // ---- wachtrij beheren ---------------------------------------------------------------------

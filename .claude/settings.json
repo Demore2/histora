@@ -12,7 +12,8 @@
       "ClaudeInChromeDomain(admob.google.com)",
       "ClaudeInChromeDomain(bit.ly)",
       "ClaudeInChromeDomain(apple.co)",
-      "ClaudeInChromeDomain(apps.apple.com)"
+      "ClaudeInChromeDomain(apps.apple.com)",
+      "ClaudeInChromeDomain(127.0.0.1:8765)"
     ],
     "fileOperations": {
       "canRead": true,

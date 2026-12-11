@@ -61,6 +61,18 @@ Exitcodes: `0` klaar · `10` video.json ongeldig of te lang (> 81 s) · `20` ste
 
 **Uitbreiden**: een nieuw personage/actie = één regel in `catalogus.ts`; een nieuwe prop = een tekenfunctie in `props.tsx` + naam in `PROPS`; een nieuwe setting = een component in `settings.tsx` + naam in `SETTINGS`. De machine (`scripts/toon.mjs`, `Machine.tsx`) blijft gelijk. Het script laadt `catalogus.ts` zelf, dus een tikfout in video.json faalt vóór er iets betaald of gerenderd wordt. Wijzig je de bibliotheek, dan verandert de motor-hash en worden alle shots opnieuw gerenderd; wijzig je één shot of één zin, dan alleen de geraakte shots.
 
+## Scriptregels (eigenaar, 11 dec; vanaf het eerstvolgende script)
+
+Elk script wordt vóór de stem tegen deze twee lijstjes gelegd; Matje zet in `posten.md` per punt de zin die het waarmaakt.
+
+**Illusion of Novelty** (Kallaway): het onderwerp hoeft niet spannend te zijn, het moet *nieuw voelen*.
+1. **Nieuwe onthulling**: iets wat de kijker nog niet gehoord heeft, in de eerste zin.
+2. **Contrast**: zet het tegen wat de kijker denkt te weten ("not on the workers, on the sand").
+3. **Urgentie**: een klok of inzet (wat ging er mis als ze het niet deden, hoe lang nog, wie wint).
+4. **Echte bron**: één concreet bewijs (graf, studie, jaartal), zonder exacte getallen die we niet kunnen staven.
+
+**Open/sluit-lussen** (seo.bros-reel): elke zin beantwoordt de vraag van de vorige zin én opent een nieuwe "wacht, wat?". Nooit twee zinnen achter elkaar zonder open vraag; het antwoord op de hook pas na de laatste lus.
+
 ## Controles die de run laten falen of waarschuwen
 
 * **Fout (exit 10/50)**: > 81 s; laatste zin ≠ CTA; onbekende naam; shot zonder geluid; ondertitel ≠ stem; `freezedetect n=0.001:d=0.2` vindt bevroren beeld; luidheid niet -14 ± 1,5 LUFS of piek > -1 dBFS.

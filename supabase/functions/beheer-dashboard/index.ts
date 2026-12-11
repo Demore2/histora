@@ -68,6 +68,14 @@ function env(naam: string): string | undefined {
 }
 
 /** Welke secrets ontbreken. Leeg = deze bron kan aan. */
+/** Vergelijkt twee geheimen in constante tijd. */
+function gelijk(a: string, b: string): boolean {
+  if (!a || a.length !== b.length) return false;
+  let verschil = 0;
+  for (let i = 0; i < a.length; i++) verschil |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return verschil === 0;
+}
+
 function ontbrekend(...namen: string[]): string[] {
   return namen.filter((n) => !env(n));
 }
@@ -569,21 +577,29 @@ Deno.serve(async (req: Request) => {
   const serviceKey = env('SUPABASE_SERVICE_ROLE_KEY');
   if (!url || !serviceKey) return antwoord(500, { error: 'server_niet_geconfigureerd' });
 
+  const admin = createClient(url, serviceKey, { auth: { persistSession: false } });
+
+  // Jarvis (lokaal script, 11 dec 2026) heeft geen inlog: het stuurt het IG_TRIAL_SECRET mee, net als
+  // `ig-trial-post`. Daarvoor draait deze function met --no-verify-jwt; het bord blijft hieronder
+  // gewoon via token + `beheerders` lopen.
+  const geheim = env('IG_TRIAL_SECRET');
+  const jarvis = !!geheim && gelijk(req.headers.get('x-trial-secret') ?? '', geheim);
+
   const auth = req.headers.get('Authorization') ?? '';
   const token = auth.toLowerCase().startsWith('bearer ') ? auth.slice(7).trim() : '';
-  if (!token) return antwoord(401, { error: 'geen_token' });
-
-  const admin = createClient(url, serviceKey, { auth: { persistSession: false } });
+  if (!jarvis && !token) return antwoord(401, { error: 'geen_token' });
 
   // Dezelfde regel als `is_beheerder()`: het e-mailadres van een geverifieerd token staat in
   // `beheerders`. `getUser(token)` laat GoTrue het token controleren; zelf decoderen zou een
   // vervalst token accepteren.
-  const { data: gebruiker, error: tokenFout } = await admin.auth.getUser(token);
-  const email = gebruiker?.user?.email?.toLowerCase();
-  if (tokenFout || !email) return antwoord(401, { error: 'ongeldig_token' });
-  const { data: beheerders } = await admin.from('beheerders').select('email');
-  if (!(beheerders ?? []).some((b: { email: string }) => b.email?.toLowerCase() === email)) {
-    return antwoord(403, { error: 'geen_beheerder' });
+  if (!jarvis) {
+    const { data: gebruiker, error: tokenFout } = await admin.auth.getUser(token);
+    const email = gebruiker?.user?.email?.toLowerCase();
+    if (tokenFout || !email) return antwoord(401, { error: 'ongeldig_token' });
+    const { data: beheerders } = await admin.from('beheerders').select('email');
+    if (!(beheerders ?? []).some((b: { email: string }) => b.email?.toLowerCase() === email)) {
+      return antwoord(403, { error: 'geen_beheerder' });
+    }
   }
 
   const body = await req.json().catch(() => ({}));

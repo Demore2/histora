@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>J.A.R.V.I.S. · Histora</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #050b10; --paneel: #08141b; --lijn: #12333d; --accent: #3fe0c5; --accent2: #1fa58f;
+    --tekst: #cfe9e4; --zacht: #6f8f8a; --goud: #f0b43c; --rood: #ff6b6b; --groen: #4ee08a;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--tekst); font: 13px/1.45 var(--mono); }
+  body {
+    background-image: linear-gradient(rgba(63,224,197,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(63,224,197,.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .rooster { display: grid; grid-template-columns: 330px 1fr 380px; grid-template-rows: auto auto minmax(0, 1fr) minmax(0, 30vh); gap: 12px; padding: 14px 22px; height: 100vh; }
+  header { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: flex-start; }
+  h1 { margin: 0; font-size: 30px; letter-spacing: .32em; color: var(--accent); font-weight: 600; }
+  .sub { color: var(--zacht); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
+  .doelregel { margin-top: 6px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .doelregel b { color: var(--goud); font-weight: 600; }
+  .chips { display: flex; gap: 8px; margin-top: 10px; }
+  .chip { border: 1px solid var(--lijn); padding: 3px 10px; font-size: 11px; letter-spacing: .12em; color: var(--accent); }
+  .chip::before { content: "●"; margin-right: 6px; color: var(--groen); }
+  .chip.uit::before { color: var(--goud); }
+  .klok { text-align: right; }
+  .klok .tijd { font-size: 40px; color: var(--accent); letter-spacing: .06em; }
+  .kolom { display: flex; flex-direction: column; gap: 12px; min-width: 0; min-height: 0; }
+  .kolom > .paneel:last-child, .midden > .paneel { flex: 1; min-height: 0; overflow: auto; }
+  .paneel.scroll { overflow: auto; min-height: 0; }
+  .paneel { background: rgba(8,20,27,.88); border: 1px solid var(--lijn); padding: 14px 16px; position: relative; min-width: 0; }
+  .paneel h2 { margin: 0 0 10px; font-size: 11px; letter-spacing: .24em; color: var(--zacht); font-weight: 600; text-transform: uppercase; }
+  .vital { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: baseline; }
+  .vital .naam { color: var(--zacht); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+  .vital .waarde { color: var(--tekst); font-size: 15px; text-align: right; }
+  .vital .waarde.groot { color: var(--accent); }
+  .log { font-size: 11.5px; color: var(--groen); white-space: pre-wrap; }
+  .log .fout { color: var(--rood); } .log .grijs { color: var(--zacht); }
+  .midden { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 8px; min-height: 0; min-width: 0; }
+  #bol { width: 200px; height: 200px; flex: none; }
+  .status { color: var(--zacht); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; text-align: center; }
+  .groet { font-size: 13px; text-align: center; max-width: 620px; white-space: pre-wrap; max-height: 7.5em; overflow: auto; }
+  button { background: transparent; color: var(--accent); border: 1px solid var(--accent2); font: inherit; letter-spacing: .16em; padding: 8px 18px; cursor: pointer; text-transform: uppercase; font-size: 11px; }
+  button:hover { background: rgba(63,224,197,.08); }
+  .acties ol { margin: 0; padding-left: 20px; } .acties li { margin-bottom: 8px; }
+  .acties .waarom { color: var(--zacht); font-size: 11.5px; display: block; }
+  .check { margin-top: 10px; border-top: 1px dashed var(--lijn); padding-top: 8px; font-size: 11.5px; }
+  .check .ja { color: var(--groen); } .check .nee { color: var(--rood); }
+  .bron { display: flex; justify-content: space-between; font-size: 12px; padding: 2px 0; }
+  .ok { color: var(--groen); } .waarsch { color: var(--goud); } .rood { color: var(--rood); }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th { text-align: right; color: var(--zacht); font-weight: 500; letter-spacing: .08em; padding: 3px 6px; border-bottom: 1px solid var(--lijn); }
+  th:first-child, td:first-child { text-align: left; }
+  td { text-align: right; padding: 3px 6px; border-bottom: 1px solid rgba(18,51,61,.5); white-space: nowrap; }
+  td:first-child { max-width: 260px; overflow: hidden; text-overflow: ellipsis; }
+  a { color: var(--tekst); text-decoration: none; } a:hover { color: var(--accent); }
+  .taak { display: grid; grid-template-columns: 62px 1fr; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(18,51,61,.5); font-size: 12px; }
+  .taak .st { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+  .st.open { color: var(--goud); } .st.bezig { color: var(--accent); } .st.klaar { color: var(--groen); } .st.wacht { color: var(--zacht); }
+  .taak .wie { color: var(--zacht); font-size: 11px; }
+  .onder { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; min-height: 0; }
+  .onder > .paneel { overflow: auto; min-height: 0; }
+  header h1 { font-size: 26px; } .klok .tijd { font-size: 34px; }
+  .doelbalk { grid-column: 1 / -1; border: 1px solid var(--goud); padding: 8px 16px; background: rgba(240,180,60,.05); display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; }
+  .doelbalk .label { font-size: 10px; letter-spacing: .22em; color: var(--goud); text-transform: uppercase; }
+  .doelbalk .stand { font-size: 22px; color: var(--goud); }
+  .segm { display: flex; gap: 3px; } .segm i { flex: 1; height: 14px; background: rgba(63,224,197,.12); }
+  .segm i.aan { background: var(--accent); }
+  .leeg { color: var(--zacht); font-style: italic; }
+  .vraag { display: flex; gap: 8px; width: min(620px, 100%); }
+  .vraag input { flex: 1; background: rgba(8,20,27,.9); border: 1px solid var(--accent2); color: var(--tekst); font: inherit; padding: 8px 12px; outline: none; }
+  .vraag input:focus { border-color: var(--accent); }
+  .vraag button { padding: 8px 12px; }
+  #mic.aan { background: rgba(255,107,107,.15); border-color: var(--rood); color: var(--rood); }
+  .concgroep { color: var(--zacht); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; margin: 8px 0 4px; }
+  
+</style>
+</head>
+<body>
+<div class="rooster">
+  <header>
+    <div>
+      <h1>J.A.R.V.I.S.</h1>
+      <div class="sub">Just A Rather Very Intelligent System · Histora</div>
+      <div class="doelregel">Opdracht: <b>van content naar app-installs</b></div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="klok"><div class="tijd" id="tijd">--:--:--</div><div class="sub" id="datum"></div></div>
+  </header>
+
+  <div class="doelbalk">
+    <div><div class="label">Hoofddoel</div><div class="stand" id="doelstand">–</div></div>
+    <div class="segm" id="segm"></div>
+    <div class="sub" id="doelpct"></div>
+  </div>
+
+  <div class="kolom">
+    <section class="paneel"><h2>App-vitals · 7 dagen</h2><div class="vital" id="vitals"></div></section>
+    <section class="paneel"><h2>Telemetrie</h2><div class="log" id="log"></div></section>
+  </div>
+
+  <div class="midden">
+    <canvas id="bol" width="680" height="680"></canvas>
+    <div class="status" id="status">Standby</div>
+    <div class="groet" id="groet"></div>
+    <div style="display:flex;gap:10px">
+      <button id="brief">▶ Morning brief</button>
+      <button id="stil">■ Stil</button>
+    </div>
+    <div class="vraag">
+      <input id="invoer" placeholder="Vraag het Jarvis... (Enter)" autocomplete="off">
+      <button id="mic" title="Inspreken">🎙</button>
+      <button id="stuur">Stuur</button>
+    </div>
+    <section class="paneel" style="width:100%"><h2>Takenlijst</h2><div id="taken"></div></section>
+  </div>
+
+  <div class="kolom">
+    <section class="paneel acties"><h2>Advisor · 3 acties vandaag</h2><div id="advies"></div></section>
+    <section class="paneel"><h2>Koppelingen</h2><div id="bronnen"></div></section>
+  </div>
+
+  <div class="onder">
+    <section class="paneel"><h2>Instagram · laatste reels</h2><div id="reels"></div></section>
+    <section class="paneel"><h2>Concurrenten · wat ontploft (top 3)</h2><div id="conc"></div></section>
+  </div>
+
+</div>
+
+<script src="data/data.js"></script>
+<script>
+const J = window.JARVIS || {};
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const nl = (n, d = 0) => (n == null || isNaN(n) ? '–' : Number(n).toLocaleString('nl-NL', { maximumFractionDigits: d, minimumFractionDigits: d }));
+const geld = (n, v = '€') => (n == null ? '–' : `${v === 'USD' ? '$' : v === 'EUR' ? '€' : v}${nl(n, 2)}`);
+const B = J.cijfers?.bronnen || {};
+const app = B.app?.bronnen || {};
+const ig = B.instagram || {};
+
+// ---- klok
+function klok() {
+  const d = new Date();
+  $('tijd').textContent = d.toLocaleTimeString('nl-NL');
+  $('datum').textContent = d.toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }).toUpperCase()
+    + (J.cijfers ? ` · SCOUT ${new Date(J.cijfers.opgehaald).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })}` : ' · GEEN SCOUT-RUN');
+}
+klok(); setInterval(klok, 1000);
+
+// ---- chips
+const versHeid = J.cijfers ? (Date.now() - new Date(J.cijfers.opgehaald)) / 36e5 : Infinity;
+$('chips').innerHTML = [
+  ['ONLINE', true], ['LOKAAL', true], [versHeid < 12 ? 'DATA VERS' : 'DATA OUD', versHeid < 12], [J.advies ? 'ADVIES KLAAR' : 'GEEN ADVIES', !!J.advies],
+].map(([t, ok]) => `<span class="chip${ok ? '' : ' uit'}">${t}</span>`).join('');
+
+// ---- vitals
+const d = (naam) => (app[naam]?.status === 'ok' ? app[naam].data : null);
+const rc = d('revenuecat'), ga = d('analytics'), am = d('admob'), pl = d('play'), as = d('appstore');
+const vitals = [
+  ['MRR', rc ? geld(rc.mrr, rc.valuta) : '–', true],
+  ['Abonnementen', rc ? nl(rc.actieve_abonnementen) : '–'],
+  ['Proeven', rc ? nl(rc.actieve_proeven) : '–'],
+  ['Actieve lezers', ga ? nl(ga.totaal?.actief) : '–', true],
+  ['Nieuwe lezers', ga ? nl(ga.totaal?.nieuw) : '–'],
+  ['Installs Android', pl ? nl(pl.totaal?.installaties) : '–'],
+  ['Installs iOS', as ? nl(as.totaal?.installaties) : '–'],
+  ['AdMob', am ? geld(am.totaal?.verdiensten, 'EUR') : '–'],
+  ['IG-volgers', ig.account?.followers_count != null ? nl(ig.account.followers_count) : '–', true],
+];
+$('vitals').innerHTML = vitals.map(([n, w, g]) => `<span class="naam">${n}</span><span class="waarde${g ? ' groot' : ''}">${w}</span>`).join('');
+
+// ---- telemetrie
+const logRegels = J.cijfers?.log || ['[--:--:--] Nog geen scout-run. Zeg: "Jarvis, hoe staan we ervoor?"'];
+$('log').innerHTML = logRegels.map((r) => `<div class="${/FOUT/.test(r) ? 'fout' : /NIET GEKOPPELD/.test(r) ? 'grijs' : ''}">${esc(r)}</div>`).join('');
+
+// ---- koppelingen
+const regel = (naam, st) => {
+  const klas = st === 'ok' ? 'ok' : st === 'fout' ? 'rood' : 'waarsch';
+  const tekst = { ok: 'OK', fout: 'FOUT', niet_geconfigureerd: 'NIET INGESTELD', niet_gekoppeld: 'NIET GEKOPPELD', deels: 'DEELS (GEEN INZICHTEN)' }[st] || (st || 'ONBEKEND').toUpperCase();
+  return `<div class="bron"><span>${naam} ${'.'.repeat(Math.max(2, 18 - naam.length))}</span><span class="${klas}">${tekst}</span></div>`;
+};
+$('bronnen').innerHTML = [
+  ['RevenueCat', app.revenuecat?.status ?? B.app?.status], ['Analytics', app.analytics?.status ?? B.app?.status],
+  ['AdMob', app.admob?.status ?? B.app?.status], ['Google Play', app.play?.status ?? B.app?.status],
+  ['App Store', app.appstore?.status ?? B.app?.status], ['Instagram', B.instagram?.status === 'ok' && Array.isArray(ig.media) && ig.media.length && ig.media.every((m) => m.insights_fout) ? 'deels' : B.instagram?.status],
+  ['YouTube', B.youtube?.status], ['TikTok', B.tiktok?.status],
+].map(([n, s]) => regel(n, s)).join('');
+
+// ---- advies
+const adv = J.advies;
+$('advies').innerHTML = adv
+  ? `<ol>${(adv.acties || []).map((a) => `<li>${esc(a.actie)}<span class="waarom">${esc(a.waarom || '')}${a.wie ? ' · ' + esc(a.wie) : ''}</span></li>`).join('')}</ol>`
+    + (adv.gisteren?.length ? `<div class="check"><div class="sub">Check gisteren</div>${adv.gisteren.map((g) => `<div><span class="${g.gedaan ? 'ja' : 'nee'}">${g.gedaan ? '✔' : '✘'}</span> ${esc(g.actie)}</div>`).join('')}</div>` : '')
+    + `<div class="sub" style="margin-top:8px">${esc(adv.datum || '')}</div>`
+  : '<div class="leeg">Nog geen advies. Zeg in de chat: "Jarvis, hoe staan we ervoor?"</div>';
+
+// ---- taken
+const volgorde = { bezig: 0, open: 1, wacht: 2, klaar: 3 };
+$('taken').innerHTML = (J.taken || []).slice().sort((a, b) => (volgorde[a.status] ?? 9) - (volgorde[b.status] ?? 9))
+  .map((t) => `<div class="taak"><span class="st ${esc(t.status)}">${esc(t.status)}</span><span>${esc(t.titel)}<span class="wie"> · ${esc(t.wie || '')}${t.deadline ? ' · vóór ' + esc(t.deadline.slice(5)) : ''}</span></span></div>`).join('')
+  || '<div class="leeg">Geen taken.</div>';
+
+// ---- reels
+const media = Array.isArray(ig.media) ? ig.media : [];
+const MND = ['JAN','FEB','MRT','APR','MEI','JUN','JUL','AUG','SEP','OKT','NOV','DEC'];
+function dagNaam(t) { const d = new Date(t); return isNaN(d) ? '–' : `${d.getDate()} ${MND[d.getMonth()]}`; }
+const geenInzicht = media.length && media.every((m) => m.insights_fout);
+$('reels').innerHTML = media.length
+  ? (geenInzicht ? '<div class="waarsch" style="margin-bottom:8px;font-size:11.5px">Views, kijktijd, shares en saves: Meta geeft ze nog niet vrij. Wacht op de nieuwe Instagram-sleutel met inzichtrechten.</div>' : '') + `<table><tr><th>Reel</th><th>Datum</th><th>Views</th><th>Kijktijd</th><th>Likes</th><th>Shares</th><th>Saves</th><th>Reacties</th></tr>${media.map((m) => `<tr>
+      <td><a href="${esc(m.permalink)}" target="_blank" title="${esc(m.caption)}">${esc((m.caption || '').split('\n')[0] || m.media_product_type)}</a></td>
+      <td>${dagNaam(m.timestamp)}</td><td>${nl(m.views)}</td>
+      <td>${m.ig_reels_avg_watch_time != null ? nl(m.ig_reels_avg_watch_time / 1000, 1) + 's' : '–'}</td>
+      <td>${nl(m.likes ?? m.like_count)}</td><td>${nl(m.shares)}</td><td>${nl(m.saved)}</td><td>${nl(m.comments ?? m.comments_count)}</td></tr>`).join('')}</table>`
+  : `<div class="leeg">${esc(B.instagram?.melding || ig.media?.fout || 'Nog geen Instagram-cijfers.')}</div>`;
+
+// ---- concurrenten: top 3 posts van de laatste 7 dagen per groep (views, anders likes)
+const week = Date.now() - 7 * 864e5;
+const score = (m) => m.view_count ?? m.like_count ?? 0;
+const conc = Array.isArray(ig.concurrenten) ? ig.concurrenten : [];
+const topVan = (groep) => conc.filter((c) => c.groep === groep).flatMap((c) => (c.media || []).map((m) => ({ ...m, wie: c.username, volgers: c.followers_count })))
+  .filter((m) => new Date(m.timestamp) > week).sort((a, b) => score(b) - score(a)).slice(0, 3);
+const concFouten = conc.filter((c) => c.fout).map((c) => c.username);
+$('conc').innerHTML = conc.length && conc.every((c) => c.fout)
+  ? '<div class="leeg">Volgt zondag: concurrenten via een Chrome-script (5 grote, 5 kleine kanalen).</div>'
+  : conc.length
+  ? ['groot', 'klein'].map((g) => `<div class="concgroep">${g === 'groot' ? 'Grote kanalen' : 'Kleine kanalen'}</div>` + (topVan(g).map((m) =>
+      `<div class="bron"><a href="${esc(m.permalink)}" target="_blank" title="${esc(m.caption)}">@${esc(m.wie)} · ${esc((m.caption || '').slice(0, 46))}</a><span class="ok">${nl(score(m))}${m.view_count != null ? ' views' : ' likes'}</span></div>`).join('') || '<div class="leeg">Niets deze week.</div>')).join('')
+    + (concFouten.length ? `<div class="sub" style="margin-top:8px">Niet gelezen: ${concFouten.map(esc).join(', ')}</div>` : '')
+  : '<div class="leeg">Nog geen concurrenten gelezen.</div>';
+
+// ---- doelbalk
+const doel = J.doel || { titel: 'Doel', doel: 1 };
+const stand = doel.titel === 'Instagram-volgers' ? ig.account?.followers_count : null;
+const pct = stand != null ? Math.min(1, stand / doel.doel) : 0;
+$('doelstand').textContent = `${stand != null ? nl(stand) : '–'} / ${nl(doel.doel)} ${doel.titel.toLowerCase()}`;
+$('segm').innerHTML = Array.from({ length: 30 }, (_, i) => `<i class="${i < Math.round(pct * 30) ? 'aan' : ''}"></i>`).join('');
+$('doelpct').textContent = `${nl(pct * 100, 1)}%`;
+
+// ---- groet + spraak (browserstem, gratis en lokaal)
+const uur = new Date().getHours();
+const groet = (uur < 12 ? 'Goedemorgen' : uur < 18 ? 'Goedemiddag' : 'Goedenavond') + '. ' +
+  (J.advies?.samenvatting || (J.cijfers ? 'De cijfers staan klaar.' : 'Mission control online. Nog geen scout-run.'));
+$('groet').textContent = groet;
+let praat = false;
+function spreek(tekst) {
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(tekst);
+  const stemmen = speechSynthesis.getVoices();
+  // Jarvis = zware Britse mannenstem (eigenaar 11 dec). Edge: gratis "Ryan/Thomas Natural"; Chrome: "Google UK English Male".
+  const gb = stemmen.filter((v) => /^en-GB/i.test(v.lang));
+  u.voice = gb.find((v) => /(ryan|thomas).*natural/i.test(v.name)) || gb.find((v) => /natural/i.test(v.name) && /male|ryan|thomas|alfie|elliot|oliver/i.test(v.name))
+    || gb.find((v) => /google uk english male/i.test(v.name)) || gb.find((v) => /george|male/i.test(v.name)) || gb[0] || null;
+  u.lang = 'en-GB'; u.rate = 0.95; u.pitch = 0.8;
+  u.onstart = () => { praat = true; $('status').textContent = 'Spreekt'; };
+  u.onend = () => { praat = false; $('status').textContent = 'Standby'; };
+  speechSynthesis.speak(u);
+}
+$('brief').onclick = () => {
+  const dag = uur < 12 ? 'Good morning' : uur < 18 ? 'Good afternoon' : 'Good evening';
+  spreek(J.advies?.spraak ? `${dag}, sir. ${J.advies.spraak}` : `${dag}, sir. Mission control is online. ${J.cijfers ? 'The figures are ready on your screen.' : 'No scout run yet.'}`);
+};
+$('stil').onclick = () => { speechSynthesis.cancel(); praat = false; $('status').textContent = 'Standby'; };
+
+// ---- praten met Jarvis (via jarvis/server.mjs -> Claude Code)
+const viaServer = location.protocol.startsWith('http');
+const invoer = $('invoer');
+let gesprek = JSON.parse(sessionStorage.getItem('jarvis-gesprek') || '[]');
+const laatste = gesprek.filter((g) => g.wie === 'jarvis').at(-1);
+if (laatste) $('groet').textContent = laatste.tekst;
+if (!viaServer) { invoer.placeholder = 'Praten kan alleen via Jarvis.cmd (http://localhost:7777)'; invoer.disabled = true; $('stuur').disabled = true; $('mic').disabled = true; $('status').textContent = 'Alleen-lezen: open Jarvis.cmd om te praten'; }
+let denkt = false;
+async function stuur() {
+  const tekst = invoer.value.trim();
+  if (!tekst || denkt || !viaServer) return;
+  invoer.value = ''; denkt = true; praat = true;
+  $('status').textContent = 'Jarvis denkt na...';
+  $('groet').textContent = '› ' + tekst;
+  try {
+    const r = await fetch('/vraag', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tekst, geschiedenis: gesprek }) });
+    const a = await r.json();
+    gesprek.push({ wie: 'jij', tekst }, { wie: 'jarvis', tekst: a.tekst });
+    gesprek = gesprek.slice(-12);
+    sessionStorage.setItem('jarvis-gesprek', JSON.stringify(gesprek));
+    $('groet').textContent = a.tekst;
+    denkt = false;
+    // na het voorlezen de pagina verversen, zodat nieuwe cijfers, taken en advies zichtbaar zijn
+    const ververs = () => setTimeout(() => location.reload(), 600);
+    if (a.spraak && 'speechSynthesis' in window) {
+      spreek(a.spraak);
+      const u = speechSynthesis; const wacht = setInterval(() => { if (!u.speaking) { clearInterval(wacht); ververs(); } }, 500);
+    } else { praat = false; $('status').textContent = 'Standby'; ververs(); }
+  } catch (e) {
+    denkt = false; praat = false;
+    $('status').textContent = 'Standby';
+    $('groet').textContent = 'Geen verbinding met de Jarvis-server. Draait Jarvis.cmd nog?';
+  }
+}
+$('stuur').onclick = stuur;
+invoer.addEventListener('keydown', (e) => { if (e.key === 'Enter') stuur(); });
+// microfoon: spraakherkenning van de browser (Nederlands)
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!SR) $('mic').style.display = 'none';
+else {
+  const herk = new SR(); herk.lang = 'nl-NL'; herk.interimResults = true;
+  let luistert = false;
+  herk.onresult = (e) => { invoer.value = [...e.results].map((r) => r[0].transcript).join(''); };
+  herk.onend = () => { luistert = false; $('mic').classList.remove('aan'); if (invoer.value.trim()) stuur(); };
+  $('mic').onclick = () => { if (luistert) return herk.stop(); speechSynthesis.cancel(); luistert = true; $('mic').classList.add('aan'); herk.start(); };
+}
+
+// ---- deeltjesbol
+const cv = $('bol'), cx = cv.getContext('2d');
+const N = 420, P = [];
+for (let i = 0; i < N; i++) { const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), t = i * 2.39996; P.push([Math.cos(t) * r, y, Math.sin(t) * r]); }
+let hoek = 0;
+function teken(t) {
+  cx.clearRect(0, 0, 680, 680);
+  const puls = praat ? 1 + Math.sin(t / 90) * 0.06 + Math.random() * 0.03 : 1 + Math.sin(t / 900) * 0.015;
+  const R = 170 * puls; hoek += praat ? 0.008 : 0.003;
+  cx.strokeStyle = 'rgba(63,224,197,.25)'; cx.lineWidth = 2;
+  cx.beginPath(); cx.arc(340, 340, 300, -1.2 + hoek, 1.3 + hoek); cx.stroke();
+  cx.beginPath(); cx.arc(340, 340, 300, 2.1 + hoek, 3.6 + hoek); cx.stroke();
+  cx.strokeStyle = 'rgba(63,224,197,.12)'; cx.beginPath(); cx.arc(340, 340, 255, 0, 7); cx.stroke();
+  const c = Math.cos(hoek), s = Math.sin(hoek);
+  for (const [x, y, z] of P) {
+    const X = x * c - z * s, Z = x * s + z * c, d = (Z + 1.6) / 2.6;
+    cx.fillStyle = `rgba(63,224,197,${0.25 + d * 0.7})`;
+    cx.beginPath(); cx.arc(340 + X * R, 340 + y * R, 1.2 + d * 1.6, 0, 7); cx.fill();
+  }
+  requestAnimationFrame(teken);
+}
+requestAnimationFrame(teken);
+</script>
+</body>
+</html>
