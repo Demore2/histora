@@ -72,4 +72,8 @@ http.createServer(async (req, res) => {
   if (!pad.startsWith(HIER) || !fs.existsSync(pad) || fs.statSync(pad).isDirectory()) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(pad)] ?? 'application/octet-stream', 'Cache-Control': 'no-store' });
   fs.createReadStream(pad).pipe(res);
+}).on('error', (e) => {
+  // draait al (autostart bij inloggen): dan is deze tweede kopie niet nodig
+  if (e.code === 'EADDRINUSE') { console.log('Jarvis draait al op deze pc.'); process.exit(0); }
+  throw e;
 }).listen(POORT, '127.0.0.1', () => console.log(`Jarvis draait op http://localhost:${POORT}`));
