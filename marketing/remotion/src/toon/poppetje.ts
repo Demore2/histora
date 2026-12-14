@@ -8,6 +8,8 @@ export type Pose = {
   hoed: Hoed;
   tuniek: string;
   accent?: string;
+  /** kleur van de omgeslagen rand van een muts (standaard crème, gestreept) */
+  mutsRand?: string;
   huid?: string;
   mond?: Mond;
   /** 0 = dicht, 1 = open, 1.4 = schrik */
@@ -129,9 +131,11 @@ const hoed = (c: C, p: Pose) => {
     c.fill(ovaal(-5, -619, 7, 9));
   } else if (p.hoed === 'muts') {
     vlak(c, new Path2D('M-118 -520 C-112 -640 -60 -664 0 -664 C60 -664 112 -640 118 -520Z'), a);
-    vlak(c, new Path2D('M-136 -484 C-156 -520 -140 -566 -104 -566 Q0 -596 104 -566 C140 -566 156 -520 136 -484 Q0 -534 -136 -484Z'), '#F4E8CF', { dx: -22 });
-    lijn(c, 'M-112 -512 Q-40 -570 40 -576', 6, '#9A8877');
-    lijn(c, 'M-20 -520 Q60 -560 122 -546', 6, '#9A8877');
+    vlak(c, new Path2D('M-136 -484 C-156 -520 -140 -566 -104 -566 Q0 -596 104 -566 C140 -566 156 -520 136 -484 Q0 -534 -136 -484Z'), p.mutsRand ?? '#F4E8CF', { dx: -22 });
+    if (!p.mutsRand) {
+      lijn(c, 'M-112 -512 Q-40 -570 40 -576', 6, '#9A8877');
+      lijn(c, 'M-20 -520 Q60 -560 122 -546', 6, '#9A8877');
+    }
   } else if (p.hoed === 'kap') {
     vlak(c, new Path2D('M-112 -520 C-104 -690 -40 -748 40 -742 C136 -730 196 -620 178 -470 C160 -440 134 -450 130 -486 Q120 -520 110 -520Z'), '#FBF4E6', { dx: -30 });
     vlak(c, new Path2D('M-134 -484 Q0 -536 134 -484 L128 -532 Q0 -584 -128 -532Z'), '#E3A93B', { lijn: 9 });

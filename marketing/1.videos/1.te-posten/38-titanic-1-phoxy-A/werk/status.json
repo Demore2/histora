@@ -1,0 +1,12 @@
+{
+ "bezig": false,
+ "start": "2026-12-14T10:42:38.917Z",
+ "stap": "klaar",
+ "exitcode": 0,
+ "fout": null,
+ "bijgewerkt": "2026-12-14 10:43:48",
+ "waarschuwingen": [
+  "woorden/s 2.99 valt buiten 3,3-3,8",
+  "29.9 framewissels/min valt buiten 24-29"
+ ]
+}

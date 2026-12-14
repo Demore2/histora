@@ -58,6 +58,16 @@ export const PERSONAGES: Record<string, PersoonFn> = {
   kapitein: () => ({ hoed: 'tulband', tuniek: '#2F8C82', accent: '#C43A31', snor: '#2A1A18', huid: '#E9B486' }),
   sultan: () => ({ hoed: 'tulband', tuniek: '#B8352F', accent: '#8E2433', mantel: '#244E8C', baard: '#5A2E1E', huid: '#F0BD90' }),
   keizer: () => ({ hoed: 'kroon', tuniek: '#7A2E8E', accent: '#F2BD3F', mantel: '#B8352F', baard: '#8A6244' }),
+  // Sovjet-onderzeeër B-59 (Cubacrisis 1962) + Amerikaanse jagers
+  sovmatroos: (i) => ({ hoed: 'platpet', tuniek: ['#2B3F6B', '#33487A', '#26385F'][i % 3], accent: '#C9352E', huid: ['#F0BC90', '#E3AE80', '#D49C70'][i % 3], snor: i % 2 ? '#4A2C22' : undefined }),
+  sovkapitein: () => ({ hoed: 'schirm', tuniek: '#2B3F6B', accent: '#D9A93B', huid: '#F0BC90', snor: '#3A2A22', brauw: -1 }),
+  sovcommissaris: () => ({ hoed: 'schirm', tuniek: '#3A4A5E', accent: '#C9352E', huid: '#E3AE80', snor: '#4A2C22' }),
+  // Titanic 1912: uitkijk met wollen muts, scheepsofficier
+  uitkijk: () => ({ hoed: 'muts', tuniek: '#2E3F66', accent: '#27397A', mutsRand: '#1A2658', huid: '#F0BC90' }),
+  // mens-variant van de uitkijk (trial 4/5): bruine wollen muts, bruine jas
+  uitkijkM: () => ({ hoed: 'muts', tuniek: '#5E4838', accent: '#7A5A3A', mutsRand: '#5A4230', huid: '#F0BC90', snor: '#6A4A32' }),
+  zeeofficier: () => ({ hoed: 'schirm', tuniek: '#1F2D4A', accent: '#D9A93B', huid: '#F0BC90', snor: '#4A2C22' }),
+  amerikaan: (i) => ({ hoed: 'platpet', tuniek: '#F2F4F6', accent: '#2B3F6B', huid: ['#F2BE90', '#E3AE80', '#D49C70'][i % 3] }),
 };
 
 // ---------- acties: een naam die per frame een stuk pose teruggeeft ----------
@@ -170,8 +180,19 @@ const E = {
 };
 Object.assign(ACTIES, E);
 
-export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand', 'maatlat', 'stankwolk', 'brug', 'lantaarn', 'kade', 'raket', 'lanceerplatform', 'uitlaat', 'envelop', 'stapel', 'poststempel', 'afstempel', 'kalender', 'capsule', 'vliegdekschip', 'vitrine', 'rekening'] as const;
-export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn', 'normandie', 'theems'] as const;
+// ---------- Titanic-uitkijk: de bel luiden, alarm roepen ----------
+const T = {
+  /** trekt aan het belkoord: arm op en neer, mond open */
+  bellen: (f: number, _n: number, o: ActieOpt): Uitkomst => ({ mond: 'gil', ogen: 1.15, brauw: 0.9, kijk: [-0.9, 0], armR: [150, -560 + Math.abs(sw(f, o.per ?? 9, 120))], kantel: sw(f, o.per ?? 9, 0.05) }),
+  /** hand boven de ogen, tuurt in het donker */
+  tuur: (f: number): Uitkomst => ({ mond: 'recht', ogen: 1.1, brauw: 0.5, kijk: [-0.9, 0], armR: [60, -520 + sw(f, 50, 8)], kantel: sw(f, 44, 0.015) }),
+  /** staat verstijfd, handen open langs het lijf (leeg) */
+  leeg: (f: number): Uitkomst => ({ mond: 'recht', ogen: 1, brauw: 0.6, kijk: [-0.8, 0], armL: [-170, -160 + sw(f, 40, 8)], armR: [170, -160 + sw(f, 40, 8, 1)], kantel: sw(f, 50, 0.015) }),
+};
+Object.assign(ACTIES, T);
+
+export const PROPS = ['laars', 'sok', 'blik', 'deksel', 'damp', 'druppel', 'ster', 'zon', 'wolk', 'kruis', 'vlam', 'glas', 'raam', 'bord', 'doos', 'paal', 'slede', 'beeld', 'golf', 'plons', 'pyramide', 'schildering', 'bak', 'strozak', 'vliegtuig', 'maan', 'flits', 'luidspreker', 'telefoon', 'tank', 'schip', 'gordijn', 'parlement', 'pomp', 'riool', 'stank', 'roeiboot', 'raamwand', 'maatlat', 'stankwolk', 'brug', 'lantaarn', 'kade', 'raket', 'lanceerplatform', 'uitlaat', 'envelop', 'stapel', 'poststempel', 'afstempel', 'kalender', 'capsule', 'vliegdekschip', 'vitrine', 'rekening', 'torpedo', 'torpedobuis', 'buizen', 'meter', 'noodlamp', 'duikboot', 'dieptebom', 'bel', 'kastje', 'sleutel', 'titanic', 'telegram', 'schuim'] as const;
+export const SETTINGS = ['greppel', 'kamer', 'buiten', 'heuvel', 'zee', 'vlak', 'v1', 'woestijn', 'normandie', 'theems', 'berg', 'kraaiennest'] as const;
 export const OVERLAYS = ['tint', 'sneeuw', 'badge', 'gloed', 'kaartje', 'kracht'] as const;
 export const ITEMS = ['tekst', 'stempel', 'voet', 'sok', 'laars', 'klok', 'brief', 'pakket', 'trein', 'kaart', 'grond'] as const;
 export const MUZIEK: Record<string, { bestand: string; vol: number }> = {

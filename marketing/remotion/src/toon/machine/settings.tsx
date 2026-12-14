@@ -1,6 +1,6 @@
 import { useMemo, type ReactNode } from 'react';
 import { random } from 'remotion';
-import { BOL, DOOS, Heuvel, hoogte, padX, PAAL, type Plek, Schip, Toneel, Vorm, Water, type V3 } from '../wereld';
+import { BOL, DOOS, Heuvel, hoogte, KEGEL, padX, PAAL, type Plek, Schip, Toneel, Vorm, Water, type V3 } from '../wereld';
 import { val } from './hulp';
 
 /** 3D-settings (decor + toneelinstellingen). Elke setting krijgt de opties uit video.json en rendert zijn decor. */
@@ -54,11 +54,11 @@ const Greppel = ({ water = 0, z0 = -34, z1 = 16 }: { water?: number; z0?: number
 };
 
 /** Kamer (thuis, school, veldhospitaal): vloer, achterwand en lambrisering. */
-const Kamer = ({ kleur = '#E8D2A8' }: { kleur?: string }) => (
+const Kamer = ({ kleur = '#E8D2A8', vloer = '#B8834F', plint = '#9B6F42' }: { kleur?: string; vloer?: string; plint?: string }) => (
   <>
-    <Vorm geo={DOOS} kleur="#B8834F" pos={[0, -0.1, 0]} schaal={[14, 0.2, 14]} dikte={0} />
+    <Vorm geo={DOOS} kleur={vloer} pos={[0, -0.1, 0]} schaal={[14, 0.2, 14]} dikte={0} />
     <Vorm geo={DOOS} kleur={kleur} pos={[0, 5, -3.2]} schaal={[14, 10, 0.3]} dikte={0} />
-    <Vorm geo={DOOS} kleur="#9B6F42" pos={[0, 0.5, -3.0]} schaal={[14, 1, 0.1]} dikte={0} />
+    <Vorm geo={DOOS} kleur={plint} pos={[0, 0.5, -3.0]} schaal={[14, 1, 0.1]} dikte={0} />
   </>
 );
 
@@ -105,6 +105,58 @@ const Theems = ({ water = '#857A3C' }: { water?: string }) => (
   </>
 );
 
+/** Alpen: sneeuwgrond met een bergpad, achter een rij bergen met witte toppen. */
+const BERGEN: Plek[] = ([[-34, -64, 24, 36], [-9, -74, 28, 46], [19, -66, 24, 32], [42, -76, 30, 46], [-58, -74, 26, 34], [8, -100, 44, 64], [-26, -100, 30, 40], [58, -62, 22, 30]] as number[][]).map(([x, z, r, h], i) => ({ p: [x, h / 2 - 0.5, z] as V3, s: [r, h, r] as V3, k: i % 2 ? '#7E8AA8' : '#6F7C9C' }));
+const TOPPEN: Plek[] = ([[-34, -64, 24, 36], [-9, -74, 28, 46], [19, -66, 24, 32], [42, -76, 30, 46], [-58, -74, 26, 34], [8, -100, 44, 64], [-26, -100, 30, 40], [58, -62, 22, 30]] as number[][]).map(([x, z, r, h]) => ({ p: [x, h * 0.85 - 0.5, z] as V3, s: [r * 0.3, h * 0.3, r * 0.3] as V3, k: '#F4F8FC' }));
+const Berg = ({ grond = '#EAF1F6', pad = '#B5ADA0' }: { grond?: string; pad?: string }) => (
+  <>
+    <Vorm geo={DOOS} kleur={grond} pos={[0, -0.3, 0]} schaal={[160, 0.6, 120]} dikte={0} />
+    <Vorm geo={DOOS} kleur={pad} pos={[0, -0.01, -4]} schaal={[3.6, 0.04, 60]} dikte={0} />
+    <Vorm geo={KEGEL} plekken={BERGEN} dikte={0} />
+    <Vorm geo={KEGEL} plekken={TOPPEN} dikte={0} />
+  </>
+);
+
+
+/** IJsberg (Titanic): een witblauwe massa van kegels en blokken, voet op zeeniveau (y), h = hoogte. */
+const Ijsberg = ({ pos, h = 8, kleur = '#C9DDF0', schaduw = '#8FAECB' }: { pos: V3; h?: number; kleur?: string; schaduw?: string }) => {
+  const d: Plek[] = useMemo(() => [
+    { p: [0, h * 0.4, 0] as V3, s: [h * 1.5, h * 0.8, h * 1.1] as V3, k: schaduw },
+    { p: [h * 0.35, h * 0.62, 0.2] as V3, s: [h * 0.9, h * 1.25, h * 0.7] as V3, k: kleur },
+    { p: [-h * 0.55, h * 0.32, 0.4] as V3, s: [h * 0.9, h * 0.64, h * 0.8] as V3, k: kleur },
+    { p: [h * 0.05, h * 0.3, h * 0.55] as V3, s: [h * 1.1, h * 0.6, h * 0.6] as V3, k: '#E6F1FA' },
+    { p: [-h * 0.2, h * 0.55, -0.2] as V3, s: [h * 0.5, h * 1.0, h * 0.5] as V3, k: '#DCEAF6' },
+  ], [h, kleur, schaduw]);
+  return (
+    <group position={pos}>
+      <Vorm geo={KEGEL} plekken={d} dikte={0.02} />
+    </group>
+  );
+};
+
+/** Kraaiennest bij nacht: houten ton met reling en mast, ver beneden de zee; ijs = optioneel een ijsberg die nadert. "Vooruit" is naar links (-x). */
+const Kraaiennest = ({ f, n, s }: { f: number; n: number; s: SettingSpec }) => {
+  const HOUT = s.hout ?? '#6B4A2B', DONKER = s.donker ?? '#4A3320';
+  const ijs = s.ijs ? (val(s.ijs.pos, f, n) as V3) : null;
+  return (
+    <>
+      <Vorm geo={DOOS} kleur={HOUT} pos={[0, -0.15, 0]} schaal={[3.6, 0.3, 3.2]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={DONKER} pos={[0, -1.5, 0]} schaal={[3.4, 2.4, 3.0]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur="#8A949D" pos={[0, -0.9, 0]} schaal={[3.5, 0.12, 3.1]} dikte={0} />
+      <Vorm geo={DOOS} kleur={DONKER} pos={[0, 9, -1.9]} schaal={[0.55, 24, 0.55]} dikte={0.02} />
+      {[-1, 1].map((k) => <Vorm key={`p${k}`} geo={DOOS} kleur={DONKER} pos={[k * 1.75, 0.6, -1.5]} schaal={[0.16, 1.3, 0.16]} dikte={0.02} />)}
+      <Vorm geo={DOOS} kleur={HOUT} pos={[0, 1.2, -1.55]} schaal={[3.6, 0.14, 0.18]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={HOUT} pos={[0, 0.6, -1.55]} schaal={[3.5, 0.1, 0.12]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={HOUT} pos={[-1.75, 1.2, 0]} schaal={[0.18, 0.14, 3.2]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={HOUT} pos={[1.75, 1.2, 0]} schaal={[0.18, 0.14, 3.2]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={DONKER} pos={[-1.75, 0.6, 1.5]} schaal={[0.16, 1.3, 0.16]} dikte={0.02} />
+      <Vorm geo={DOOS} kleur={DONKER} pos={[1.75, 0.6, 1.5]} schaal={[0.16, 1.3, 0.16]} dikte={0.02} />
+      <Water f={f} y={-(s.diepte ?? 16)} />
+      {ijs && <Ijsberg pos={[ijs[0], -(s.diepte ?? 16) - 0.4, ijs[2]]} h={val(s.ijs.h ?? 9, f, n) as number} kleur={s.ijs.kleur} schaduw={s.ijs.schaduw} />}
+    </>
+  );
+};
+
 export type SettingSpec = { type: string; [k: string]: any };
 
 /** Alles wat een setting nodig heeft om het Toneel (camera, licht, schaduwbereik) in te stellen. */
@@ -120,7 +172,7 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
   if (t === 'kamer')
     return (
       <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={11} mist={[30, 80]} avond={s.avond}>
-        <Kamer kleur={s.kleur} />
+        <Kamer kleur={s.kleur} vloer={s.vloer} plint={s.plint} />
         {children}
       </Toneel>
     );
@@ -135,9 +187,17 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
   }
   if (t === 'zee')
     return (
-      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={20} avond={s.avond}>
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={20} avond={s.avond} nacht={s.nacht}>
         <Water f={f} />
+        {s.ijs && <Ijsberg pos={[(val(s.ijs.pos, f, n) as V3)[0], (val(s.ijs.pos, f, n) as V3)[1], (val(s.ijs.pos, f, n) as V3)[2]]} h={val(s.ijs.h ?? 9, f, n) as number} kleur={s.ijs.kleur} schaduw={s.ijs.schaduw} />}
         {s.schip && <Schip pos={val(s.schip.pos ?? [0, -0.1, 0], f, n)} rot={val(s.schip.rot ?? [0, 0, 0], f, n)} schaal={s.schip.schaal ?? 1} soort={s.schip.soort ?? 0} />}
+        {children}
+      </Toneel>
+    );
+  if (t === 'kraaiennest')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={s.bereik ?? 16} mist={[40, 120]} avond={s.avond} nacht={!s.avond && s.nacht !== false}>
+        <Kraaiennest f={f} n={n} s={s} />
         {children}
       </Toneel>
     );
@@ -159,6 +219,13 @@ export const Scene3D = ({ s, cam, f, n, children }: { s: SettingSpec; cam: { pos
     return (
       <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={18} mist={[50, 160]} avond={s.avond}>
         <Theems water={s.water} />
+        {children}
+      </Toneel>
+    );
+  if (t === 'berg')
+    return (
+      <Toneel pos={cam.pos} kijk={cam.kijk} fov={cam.fov} midden={[0, 0, 0]} bereik={18} mist={[45, 150]} avond={s.avond}>
+        <Berg grond={s.grond} pad={s.pad} />
         {children}
       </Toneel>
     );

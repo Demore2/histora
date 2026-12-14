@@ -129,6 +129,7 @@ function importeerStem(v) {
   });
 }
 function maakStem(v) {
+  if (v.lied) { log('lied-versie: geen stem, geen ElevenLabs'); return 0; }
   if (v.stem?.importeer && v.zinnen.some((z) => !fs.existsSync(path.join(WERK, 'stem', `${z.id}.mp3`)))) importeerStem(v); // zinnen mogen geschrapt zijn: dan zijn de losse zin-bestanden al klaar
   const ontbreekt = v.zinnen.filter((z) => !fs.existsSync(path.join(WERK, 'stem', `${z.id}.mp3`)) || !fs.existsSync(path.join(WERK, 'stem', `${z.id}.json`)));
   if (!ontbreekt.length) { log('stem: alle zinnen hebben al audio (geen ElevenLabs-credits)'); return 0; }
@@ -149,7 +150,20 @@ function maakStem(v) {
 }
 
 // ---------- 3. timing: stiltes inkorten, tempo, woordtijden uit de echte alignment ----------
+/** Versie zonder stem (video.json "lied"): zinnen hebben van/tot (s) als timing-anker; woorden gelijkmatig verdeeld; stem.wav = stilte. */
+function maakTimingLied(v) {
+  const zinT = v.zinnen.map((z) => {
+    const W = z.tekst.trim().split(/\s+/), a = z.van, span = (z.tot - z.van) * 0.92, dt = span / W.length;
+    return { id: z.id, begin: a, eind: a + span, woorden: W.map((w, i) => ({ w, a: +(a + i * dt).toFixed(3), b: +(a + (i + 1) * dt).toFixed(3) })) };
+  });
+  const eindStem = v.zinnen.at(-1).tot;
+  ffmpeg(['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', (eindStem + (v.staart ?? 1.2) + 0.5).toFixed(2), path.join(WERK, 'stem.wav')], 'stilte-stem');
+  schrijf(path.join(WERK, 'timing.json'), zinT);
+  log(`lied-versie: ${v.zinnen.length} ankerzinnen, ${v.kaarten.length} tekstkaarten, einde tekst ${eindStem.toFixed(1)} s`);
+  return { zinT, eindStem };
+}
 function maakTiming(v) {
+  if (v.lied) return maakTimingLied(v);
   const G = v.stem?.maxpauze ?? 0.17, V = v.stem?.tempo ?? 1.13, gapStd = v.stem?.zinpauze ?? 0.15;
   const stukken = []; let O = 0;
   const zinT = [];
@@ -187,6 +201,16 @@ function maakTiming(v) {
   const fg = path.join(WERK, 'stem-filter.txt'); schrijf(fg, delen.join(';\n'));
   ffmpeg([...stukken.flatMap((s) => ['-i', s.mp3]), '-/filter_complex', fg, '-map', '[o]', path.join(WERK, 'stem.wav')], 'stem samenvoegen');
   schrijf(path.join(WERK, 'timing.json'), zinT);
+  // optioneel: stemDemp = [{ van: "z6.14", tot: "z6.16", db: -4, fade: 0.06 }]: een stuk stem (woord van..tot, inclusief) zachter, met korte fades; geen nieuwe opname
+  if (v.stemDemp?.length) {
+    const wt = (ref, einde) => { const [zid, wi] = ref.split('.'); const w = zinT.find((x) => x.id === zid).woorden[+wi]; return einde ? w.b : w.a; };
+    const stemP = path.join(WERK, 'stem.wav'), ruwP = path.join(WERK, 'stem-voor-demp.wav'), tmpP = path.join(WERK, 'stem-demp.wav');
+    fs.copyFileSync(stemP, ruwP);
+    const expr = v.stemDemp.map((d) => { const t0 = wt(d.van, false), t1 = wt(d.tot, true), f = d.fade ?? 0.06, g = Math.pow(10, (d.db ?? -4) / 20); return `(1-${(1 - g).toFixed(4)}*clip(min((t-${t0.toFixed(3)})/${f},(${t1.toFixed(3)}-t)/${f}),0,1))`; }).join('*');
+    ffmpeg(['-i', ruwP, '-af', `volume=eval=frame:volume='${expr}'`, '-ar', '48000', tmpP], 'stem dempen');
+    fs.copyFileSync(tmpP, stemP);
+    log(`stem gedempt: ${v.stemDemp.map((d) => `${d.van}..${d.tot} ${d.db} dB (${wt(d.van, false).toFixed(2)}-${wt(d.tot, true).toFixed(2)} s)`).join(', ')}`);
+  }
   return { zinT, eindStem };
 }
 
@@ -209,7 +233,15 @@ function maakPlan(v, zinT, eindStem, cat) {
   const woordA = (ref) => { const [zid, wi = '0'] = String(ref).split('.'); const z = Z[zid]; if (!z) throw new Fout(10, `onbekende zin ${zid}`); const w = z.woorden[+wi]; if (!w) throw new Fout(10, `zin ${zid} heeft geen woord ${wi} (heeft ${z.woorden.length})`); return w.a; };
   const duur = fr(eindStem + (v.staart ?? 1.2));
   if (duur > MAXDUUR * FPS) throw new Fout(10, `te lang: ${(duur / FPS).toFixed(1)} s (max ${MAXDUUR} s). Schrap tekst of verhoog stem.tempo.`);
-  const blokken = maakBlokken(zinT, v.accent);
+  let blokken;
+  if (v.lied) { // tekstkaarten: hele korte zinnen, minstens 1,2 s en 0,3 s per woord
+    blokken = v.kaarten.map((k, i) => {
+      const dur = (v.kaarten[i + 1]?.van ?? duur / FPS) - k.van, nw = k.t.trim().split(/\s+/).length;
+      if (dur < 1.2 || dur < 0.3 * nw) throw new Fout(10, `kaart "${k.t}" staat ${dur.toFixed(2)} s in beeld (min 1,2 s en 0,3 s/woord = ${(0.3 * nw).toFixed(1)} s)`);
+      if (nw > 9) throw new Fout(10, `kaart "${k.t}" heeft ${nw} woorden (max 9)`);
+      return { t: k.t, a: fr(k.van), k: false, kaart: true, acc: k.acc ?? [] };
+    });
+  } else blokken = maakBlokken(zinT, v.accent);
   const vans = v.shots.map((s, i) => (i === 0 ? 0 : s.start.zin ? Math.max(0, fr(woordA(`${s.start.zin}.${s.start.woord ?? 0}`)) - 1) : fr(s.start.t)));
   vans.forEach((a, i) => { if (i > 0 && a <= vans[i - 1]) throw new Fout(10, `shot ${v.shots[i].id} begint niet na de vorige shot`); if (a >= duur) throw new Fout(10, `shot ${v.shots[i].id} begint na het einde`); });
   /** vanOp / vanafOp / totOp: "z4.13" of "z4.13+0.2" = tijd van dat woord (+ offset), omgerekend naar seconden vanaf de shotstart */
@@ -237,7 +269,7 @@ function maakPlan(v, zinT, eindStem, cat) {
     const a = vans[i] / FPS, b = (vans[i + 1] ?? duur) / FPS, l = seg.at(-1);
     if (l && l.stemming === stemmingNu) l.tot = b; else seg.push({ stemming: stemmingNu, van: a, tot: b });
   });
-  return { duur, timing: zinT, shots, blokken, cues, muziek: seg.filter((m) => m.stemming !== 'stil'), ondertitelTop: v.ondertitelTop, voorDeStaart: eindStem };
+  return { duur, timing: zinT, shots, blokken, cues, muziek: v.lied ? [] : seg.filter((m) => m.stemming !== 'stil'), ondertitelTop: v.ondertitelTop, voorDeStaart: eindStem };
 }
 
 // ---------- 5. regels uit het recept ----------
@@ -304,10 +336,10 @@ function begrensSfx(plan) {
   log(`mix: SFX-piek begrensd op ${limiet.toFixed(1)} dB (stem gemiddeld + 6); ${n} cue(s) zachter gezet`);
 }
 function mixAudio(plan) {
-  begrensSfx(plan);
+  if (!plan.lied) begrensSfx(plan);
   // cache: dezelfde stem, cues en muziek geven dezelfde master
   const hashF = path.join(WERK, 'audio.hash'), master0 = path.join(WERK, 'master.wav');
-  const h = sha({ cues: plan.cues, muziek: plan.muziekLijst, duur: plan.duur, stem: crypto.createHash('sha1').update(fs.readFileSync(path.join(WERK, 'stem.wav'))).digest('hex'), sfx: plan.cues.map((c) => fs.statSync(sfxPad(c.naam)).size) });
+  const h = sha({ cues: plan.cues, lied: plan.lied, muziek: plan.muziekLijst, duur: plan.duur, stem: crypto.createHash('sha1').update(fs.readFileSync(path.join(WERK, 'stem.wav'))).digest('hex'), sfx: plan.cues.map((c) => fs.statSync(sfxPad(c.naam)).size) });
   if (!vlag('forceer') && fs.existsSync(master0) && fs.existsSync(hashF) && fs.readFileSync(hashF, 'utf8') === h) { log('audio: ongewijzigd, master uit cache'); return master0; }
   const bronnen = [path.join(WERK, 'stem.wav')]; const idx = new Map();
   const voeg = (p) => { if (!idx.has(p)) { idx.set(p, bronnen.length); bronnen.push(p); } return idx.get(p); };
@@ -315,6 +347,10 @@ function mixAudio(plan) {
   const lijnen = [{ i: 0, ketting: 'aresample=48000,aformat=channel_layouts=stereo,volume=1.0' }];
   for (const c of plan.cues) lijnen.push({ i: voeg(sfxPad(c.naam)), ketting: `aresample=48000,aformat=channel_layouts=stereo,volume=${c.vol},adelay=${Math.round(c.at * 1000)}|${Math.round(c.at * 1000)}` });
   for (const m of plan.muziekLijst) lijnen.push({ i: voeg(m.pad), ketting: `aresample=48000,aformat=channel_layouts=stereo,atrim=${m.sf.toFixed(3)}:${(m.sf + m.len).toFixed(3)},asetpts=N/SR/TB,afade=t=in:d=0.2,afade=t=out:st=${Math.max(0, m.len - 0.27).toFixed(3)}:d=0.27,volume=${m.vol},adelay=${Math.round(m.van * 1000)}|${Math.round(m.van * 1000)}` });
+  if (plan.lied) { // één doorlopend lied (zoals Churchill-muziekversie): vanaf `vanaf` s, vaste sterkte, fade-in en nette fade-uit
+    const L = plan.lied, len = plan.duur / FPS, fu = L.fadeUit ?? 1.2;
+    lijnen.push({ i: voeg(path.join(PUB, L.pad)), ketting: `aresample=48000,aformat=channel_layouts=stereo,atrim=${L.vanaf}:${(L.vanaf + len).toFixed(3)},asetpts=N/SR/TB,afade=t=in:d=0.2,afade=t=out:st=${(len - fu).toFixed(3)}:d=${fu},volume=${L.vol ?? 0.9}` });
+  }
   const per = {}; lijnen.forEach((l) => (per[l.i] = (per[l.i] ?? 0) + 1));
   const teller = {};
   for (const [i, n] of Object.entries(per)) regels.push(n > 1 ? `[${i}:a]asplit=${n}${Array.from({ length: n }, (_, j) => `[s${i}_${j}]`).join('')}` : `[${i}:a]anull[s${i}_0]`);
@@ -427,6 +463,7 @@ async function main() {
   if (!ruw) { log('droog klaar'); return 0; }
   status({ stap: 'audio' });
   plan.muziekLijst = muziekLijst(plan);
+  plan.lied = v.lied;
   const master = mixAudio(plan);
   status({ stap: 'uitvoer' });
   const res = { recept, tekens, mb: {} };
@@ -434,9 +471,9 @@ async function main() {
   status({ stap: 'controle' });
   res.lu = loudness(eind); log(`luidheid ${res.lu.lufs} LUFS, piek ${res.lu.tp} dBFS`);
   res.bevroren = freeze(eind); log(`freezedetect: ${res.bevroren.length} plekken ${res.bevroren.join(', ')}`);
-  const bron = vlag('zonder-whisper') ? null : waarde('stem-bron', 'mp4') === 'stem' ? path.join(WERK, 'stem.wav') : eind;
-  res.sub = bron ? ondertitelCheck(bron) : { ok: true, rapport: { samenvatting: 'OVERGESLAGEN (--zonder-whisper)' } };
-  if (!bron) warn('whisper-check overgeslagen');
+  const bron = (vlag('zonder-whisper') || v.lied) ? null : waarde('stem-bron', 'mp4') === 'stem' ? path.join(WERK, 'stem.wav') : eind;
+  res.sub = bron ? ondertitelCheck(bron) : { ok: true, rapport: { samenvatting: v.lied ? 'n.v.t. (versie zonder stem; tekstkaarten gecontroleerd op leestijd)' : 'OVERGESLAGEN (--zonder-whisper)' } };
+  if (!bron && !v.lied) warn('whisper-check overgeslagen');
   const fouten = [];
   if (probeDuur(eind) > MAXDUUR) fouten.push(`duur ${probeDuur(eind).toFixed(1)} s > ${MAXDUUR} s`);
   if (res.bevroren.length) fouten.push(`bevroren beeld op ${res.bevroren.join(', ')} s`);

@@ -23,7 +23,7 @@ export type CastSpec = {
 };
 export type OverlaySpec = { type: string; van?: number; tot?: number; [k: string]: any };
 export type ShotSpec = { setting: { type: string; [k: string]: any }; camera?: CameraSpec; cast?: CastSpec[]; props?: (PropSpec & { van?: number; tot?: number })[]; overlay?: OverlaySpec[] };
-export type Blok = { t: string; a: number; k: boolean };
+export type Blok = { t: string; a: number; k: boolean; kaart?: boolean; acc?: string[] };
 export type Plan = { duur: number; shots: { id: string; van: number; dur: number; spec: ShotSpec }[]; blokken: Blok[]; ondertitelTop?: number; timing?: any[] };
 
 const klem = (x: number) => Math.min(1, Math.max(0, x));
@@ -132,6 +132,13 @@ const Ondertitel = ({ blokken, top }: { blokken: Blok[]; top: number }) => {
   if (i < 0) return null;
   const b = blokken[i];
   const sc = b.a === 0 ? 1 : zacht(f - b.a, 0, 4, 0.8, 1);
+  if (b.kaart) { // versie zonder stem: hele korte zin, max 2 regels, wit met oranje accentwoorden
+    const fs = [112, 100, 90, 80, 72, 66, 60].find((x) => Math.ceil(b.t.length / Math.floor(880 / (0.64 * x))) <= 2) ?? 56;
+    const acc = new Set((b.acc ?? []).map((x) => x.toLowerCase()));
+    return <div style={{ position: 'absolute', left: 60, right: 140, top, textAlign: 'center', fontFamily: DIK, fontSize: fs, lineHeight: 1.02, textTransform: 'uppercase', color: '#fff', WebkitTextStroke: `${Math.round(fs * 0.18)}px #2B1A1C`, paintOrder: 'stroke fill', transform: `scale(${sc})`, filter: 'drop-shadow(0 8px 0 rgba(43,26,28,.55))' }}>
+      {b.t.split(' ').map((w, j) => <span key={j} style={{ color: acc.has(w.toLowerCase().replace(/[^a-z0-9:']/g, '')) ? ONDERTITEL_ACCENT : '#fff' }}>{w}{' '}</span>)}
+    </div>;
+  }
   return <div style={{ position: 'absolute', left: 60, right: 140, top, textAlign: 'center', fontFamily: DIK, fontSize: b.t.length > 13 ? 100 : 114, lineHeight: 1, textTransform: 'uppercase', color: b.k ? ONDERTITEL_ACCENT : '#fff', WebkitTextStroke: '20px #2B1A1C', paintOrder: 'stroke fill', transform: `scale(${sc})`, filter: 'drop-shadow(0 8px 0 rgba(43,26,28,.55))' }}>{b.t}</div>;
 };
 

@@ -3,7 +3,7 @@ import { Bord, DOOS, PAAL, Vorm, type V3 } from '../wereld';
 import { PROPS } from './catalogus';
 import { val } from './hulp';
 
-const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1, maatlat: 1, stankwolk: 1, brug: 1, lantaarn: 1, kade: 1, raket: 1, lanceerplatform: 1, uitlaat: 1, envelop: 1, stapel: 1, poststempel: 1, afstempel: 1, kalender: 1, capsule: 1, vliegdekschip: 1, vitrine: 1, rekening: 1 };
+const NIEUW = { slede: 1, beeld: 1, golf: 1, plons: 1, pyramide: 1, schildering: 1, bak: 1, strozak: 1, vliegtuig: 1, maan: 1, flits: 1, luidspreker: 1, telefoon: 1, tank: 1, schip: 1, gordijn: 1, parlement: 1, pomp: 1, riool: 1, stank: 1, roeiboot: 1, raamwand: 1, maatlat: 1, stankwolk: 1, brug: 1, lantaarn: 1, kade: 1, raket: 1, lanceerplatform: 1, uitlaat: 1, envelop: 1, stapel: 1, poststempel: 1, afstempel: 1, kalender: 1, capsule: 1, vliegdekschip: 1, vitrine: 1, rekening: 1, torpedo: 1, torpedobuis: 1, buizen: 1, meter: 1, noodlamp: 1, duikboot: 1, dieptebom: 1, bel: 1, kastje: 1, sleutel: 1, titanic: 1, telegram: 1, schuim: 1 };
 /** Voorwerpen als getekend bord in de 3D-wereld (uit Loopgraaf). Eén tekening per type + kleurvariant, gedeeld over alle frames. */
 const INKT = '#2B1A1C';
 const ink = (c: CanvasRenderingContext2D, p: Path2D, kl: string, w = 9) => { c.fillStyle = kl; c.fill(p); c.strokeStyle = INKT; c.lineWidth = w; c.lineJoin = 'round'; c.stroke(p); };
@@ -498,6 +498,134 @@ const TEKEN4: Record<'raket' | 'lanceerplatform' | 'uitlaat' | 'envelop' | 'stap
   } },
 };
 for (const k of Object.keys(TEKEN4) as (keyof typeof TEKEN4)[]) (TEKEN as any)[k] = TEKEN4[k];
+
+// ---------- Cubacrisis / onderzeeer (Phoxy): torpedo, luik, buizen, meter, noodlamp, duikboot, dieptebom ----------
+const trefoil = (c: CanvasRenderingContext2D, x: number, y: number, r: number) => {
+  c.fillStyle = INKT;
+  for (let k = 0; k < 3; k++) { const a = (k * 2 * Math.PI) / 3 - Math.PI / 2; c.beginPath(); c.moveTo(x, y); c.arc(x, y, r, a - Math.PI / 6, a + Math.PI / 6); c.closePath(); c.fill(); }
+  c.beginPath(); c.arc(x, y, r * 0.2, 0, 7); c.fill();
+};
+const TEKEN5: Record<string, Teken> = {
+  /** torpedo van opzij, kernkop (geel met stralingsteken) links */
+  torpedo: { w: 760, hp: 250, f: (c) => {
+    ink(c, new Path2D('M150 60 L610 60 L610 190 L150 190Z'), '#8E9AA6', 10);
+    ink(c, new Path2D('M150 60 Q20 60 20 125 Q20 190 150 190Z'), '#F2C94C', 10);
+    trefoil(c, 92, 125, 36);
+    for (const x of [300, 450]) ink(c, new Path2D(`M${x} 60 L${x + 34} 60 L${x + 34} 190 L${x} 190Z`), '#C43A31', 8);
+    ink(c, new Path2D('M610 84 L722 96 L740 125 L722 154 L610 166Z'), '#6F7A85', 9);
+    ink(c, new Path2D('M630 60 L690 8 L716 60Z'), '#59636D', 8);
+    ink(c, new Path2D('M630 190 L690 242 L716 190Z'), '#59636D', 8);
+  } },
+  /** rond stalen torpedoluik met groot rood handwiel */
+  torpedobuis: { w: 460, hp: 460, f: (c) => {
+    c.beginPath(); c.arc(230, 230, 214, 0, 7); c.fillStyle = '#56626C'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 12; c.stroke();
+    c.beginPath(); c.arc(230, 230, 168, 0, 7); c.fillStyle = '#7B8894'; c.fill(); c.lineWidth = 9; c.stroke();
+    c.fillStyle = '#C9CED4'; for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; c.beginPath(); c.arc(230 + Math.cos(a) * 192, 230 + Math.sin(a) * 192, 9, 0, 7); c.fill(); }
+    c.strokeStyle = INKT; c.lineWidth = 30; c.beginPath(); c.arc(230, 230, 88, 0, 7); c.stroke();
+    c.strokeStyle = '#C43A31'; c.lineWidth = 16; c.beginPath(); c.arc(230, 230, 88, 0, 7); c.stroke();
+    for (let i = 0; i < 3; i++) { const a = (i / 3) * Math.PI + 0.3; for (const [w, k] of [[30, INKT], [16, '#C43A31']] as [number, string][]) { c.strokeStyle = k; c.lineWidth = w; c.beginPath(); c.moveTo(230 - Math.cos(a) * 88, 230 - Math.sin(a) * 88); c.lineTo(230 + Math.cos(a) * 88, 230 + Math.sin(a) * 88); c.stroke(); } }
+    c.beginPath(); c.arc(230, 230, 24, 0, 7); c.fillStyle = '#C9CED4'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 8; c.stroke();
+  } },
+  /** muur met buizen, flenzen en ventielwielen */
+  buizen: { w: 900, hp: 520, f: (c) => {
+    const kl = ['#9BA5AE', '#B88A4A', '#8A949D', '#9BA5AE'];
+    [50, 160, 285, 410].forEach((y, i) => {
+      ink(c, new Path2D(`M0 ${y} L900 ${y} L900 ${y + 56} L0 ${y + 56}Z`), kl[i], 9);
+      for (const x of [150, 470, 760]) ink(c, new Path2D(`M${x} ${y - 12} L${x + 30} ${y - 12} L${x + 30} ${y + 68} L${x} ${y + 68}Z`), '#59636D', 8);
+    });
+    for (const [x, y] of [[300, 120], [620, 250], [210, 360]] as [number, number][]) {
+      c.strokeStyle = INKT; c.lineWidth = 22; c.beginPath(); c.arc(x, y, 36, 0, 7); c.stroke(); c.strokeStyle = '#C43A31'; c.lineWidth = 11; c.stroke();
+      c.strokeStyle = INKT; c.lineWidth = 12; c.beginPath(); c.moveTo(x - 36, y); c.lineTo(x + 36, y); c.moveTo(x, y - 36); c.lineTo(x, y + 36); c.stroke();
+    }
+  } },
+  /** meter; titel 'heet' = naald in het rood */
+  meter: { w: 300, hp: 300, f: (c, o) => {
+    c.beginPath(); c.arc(150, 150, 136, 0, 7); c.fillStyle = '#EDEAE0'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 14; c.stroke();
+    c.strokeStyle = '#C43A31'; c.lineWidth = 16; c.beginPath(); c.arc(150, 150, 100, Math.PI * 0.05, Math.PI * 0.45); c.stroke();
+    c.strokeStyle = INKT; c.lineWidth = 5; for (let i = 0; i < 9; i++) { const a = Math.PI * 0.75 + (i / 8) * Math.PI * 1.5; c.beginPath(); c.moveTo(150 + Math.cos(a) * 112, 150 + Math.sin(a) * 112); c.lineTo(150 + Math.cos(a) * 128, 150 + Math.sin(a) * 128); c.stroke(); }
+    const a = o.titel === 'heet' ? Math.PI * 0.3 : Math.PI * 1.2; c.lineWidth = 9; c.beginPath(); c.moveTo(150, 150); c.lineTo(150 + Math.cos(a) * 96, 150 + Math.sin(a) * 96); c.stroke();
+    c.beginPath(); c.arc(150, 150, 14, 0, 7); c.fillStyle = INKT; c.fill();
+  } },
+  /** rode noodlamp in een kooi, met gloed */
+  noodlamp: { w: 220, hp: 300, f: (c) => {
+    const g = c.createRadialGradient(110, 150, 10, 110, 150, 108); g.addColorStop(0, 'rgba(255,60,40,.75)'); g.addColorStop(1, 'rgba(255,60,40,0)');
+    c.fillStyle = g; c.fillRect(0, 40, 220, 220);
+    ink(c, new Path2D('M80 20 L140 20 L140 70 L80 70Z'), '#59636D', 8);
+    c.beginPath(); c.ellipse(110, 150, 48, 62, 0, 0, 7); c.fillStyle = '#E8392E'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 9; c.stroke();
+    c.lineWidth = 6; for (const x of [80, 110, 140]) { c.beginPath(); c.moveTo(x, 94); c.lineTo(x, 208); c.stroke(); }
+    ink(c, new Path2D('M78 208 L142 208 L142 232 L78 232Z'), '#59636D', 8);
+  } },
+  /** onderzeeër aan de oppervlakte, van opzij, met schuim */
+  duikboot: { w: 1000, hp: 330, f: (c) => {
+    ink(c, new Path2D('M40 226 Q40 176 120 176 L880 176 Q960 176 960 226 Q960 276 880 284 L120 284 Q40 276 40 226Z'), '#3A4753', 10);
+    ink(c, new Path2D('M410 176 L436 96 L596 96 L626 176Z'), '#2F3A44', 10);
+    c.strokeStyle = INKT; c.lineWidth = 9; c.beginPath(); c.moveTo(500, 96); c.lineTo(500, 40); c.lineTo(540, 40); c.stroke();
+    c.fillStyle = '#F4F8FA'; c.fillRect(468, 120, 20, 28);
+    c.strokeStyle = '#8A949D'; c.lineWidth = 6; c.beginPath(); c.moveTo(130, 200); c.lineTo(880, 200); c.stroke();
+    c.fillStyle = '#F4FBFF'; for (const [x, y, r] of [[60, 296, 30], [180, 306, 26], [300, 300, 34], [440, 308, 28], [600, 300, 34], [740, 308, 28], [880, 298, 32], [950, 292, 24]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.strokeStyle = INKT; c.lineWidth = 5; c.stroke(); }
+  } },
+  /** dieptebom (oefenlading): ton met banden */
+  dieptebom: { w: 200, hp: 270, f: (c) => {
+    ink(c, new Path2D('M30 44 L170 44 L182 124 L170 236 L30 236 L18 124Z'), '#4F5B66', 10);
+    for (const y of [80, 150, 206]) ink(c, new Path2D(`M22 ${y} L178 ${y} L178 ${y + 16} L22 ${y + 16}Z`), '#2B3138', 6);
+    ink(c, new Path2D('M80 20 L120 20 L120 44 L80 44Z'), '#C43A31', 7);
+  } },
+  /** scheepsbel aan een beugel met touw (Titanic-uitkijk) */
+  bel: { w: 300, hp: 440, f: (c) => {
+    ink(c, new Path2D('M40 20 L260 20 L260 48 L40 48Z'), '#5A4026', 9);
+    ink(c, new Path2D('M146 48 L154 48 L154 110 L146 110Z'), '#3A3F47', 6);
+    ink(c, new Path2D('M150 100 C70 100 52 190 40 290 L20 320 L280 320 L260 290 C248 190 230 100 150 100Z'), '#E2B13F', 10);
+    ink(c, new Path2D('M60 300 L240 300 L246 322 L54 322Z'), '#C48F2A', 7);
+    c.beginPath(); c.arc(150, 346, 20, 0, 7); c.fillStyle = '#3A3F47'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 7; c.stroke();
+    c.strokeStyle = '#F2D681'; c.lineWidth = 8; c.beginPath(); c.moveTo(98, 150); c.quadraticCurveTo(80, 220, 74, 280); c.stroke();
+    c.strokeStyle = '#B8A27A'; c.lineWidth = 12; c.beginPath(); c.moveTo(150, 346); c.lineTo(150, 430); c.stroke();
+  } },
+  /** wandkastje met glazen deur: verrekijker erin, hangslot ervoor (kleur = hout) */
+  kastje: { w: 420, hp: 560, f: (c, o) => {
+    ink(c, new Path2D('M20 20 L400 20 L400 540 L20 540Z'), o.kleur ?? '#8A5A33', 14);
+    ink(c, new Path2D('M60 60 L360 60 L360 500 L60 500Z'), '#A9CBE0', 10);
+    c.fillStyle = 'rgba(255,255,255,.35)'; c.beginPath(); c.moveTo(80, 70); c.lineTo(150, 70); c.lineTo(80, 200); c.fill();
+    c.beginPath(); c.moveTo(210, 60); c.lineTo(210, 500); c.strokeStyle = INKT; c.lineWidth = 8; c.stroke();
+    for (const x of [120, 190]) { ink(c, new Path2D(`M${x} 170 L${x + 44} 170 L${x + 44} 330 L${x} 330Z`), '#2E3640', 8); ink(c, new Path2D(`M${x - 4} 320 L${x + 48} 320 L${x + 48} 352 L${x - 4} 352Z`), '#1B2229', 7); c.beginPath(); c.arc(x + 22, 352, 20, 0, 7); c.fillStyle = '#6FA8C8'; c.fill(); c.stroke(); }
+    ink(c, new Path2D('M130 258 L205 258 L205 276 L130 276Z'), '#1B2229', 6);
+    ink(c, new Path2D('M184 300 L236 300 L236 360 L184 360Z'), '#E2B13F', 9);
+    c.strokeStyle = INKT; c.lineWidth = 11; c.beginPath(); c.arc(210, 300, 24, Math.PI, 0); c.stroke();
+    c.fillStyle = INKT; c.beginPath(); c.arc(210, 330, 7, 0, 7); c.fill();
+  } },
+  /** grote koperen sleutel (rol draait hem) */
+  sleutel: { w: 380, hp: 190, f: (c) => {
+    c.beginPath(); c.arc(70, 96, 58, 0, 7); c.fillStyle = '#E2B13F'; c.fill(); c.strokeStyle = INKT; c.lineWidth = 10; c.stroke();
+    c.beginPath(); c.arc(70, 96, 24, 0, 7); c.fillStyle = '#2B3350'; c.fill(); c.stroke();
+    ink(c, new Path2D('M122 82 L350 82 L350 112 L122 112Z'), '#E2B13F', 9);
+    ink(c, new Path2D('M296 112 L330 112 L330 160 L296 160Z'), '#E2B13F', 9);
+    ink(c, new Path2D('M246 112 L276 112 L276 146 L246 146Z'), '#E2B13F', 9);
+    c.strokeStyle = '#FFF0B8'; c.lineWidth = 6; c.beginPath(); c.moveTo(140, 90); c.lineTo(330, 90); c.stroke();
+  } },
+  /** Titanic van opzij: zwarte romp, vier schoorstenen, verlichte ramen */
+  titanic: { w: 1400, hp: 380, f: (c) => {
+    ink(c, new Path2D('M30 250 L1370 250 L1300 340 L120 340Z'), '#1C2236', 10);
+    ink(c, new Path2D('M30 250 L1370 250 L1366 266 L34 266Z'), '#C9352E', 6);
+    ink(c, new Path2D('M170 160 L1230 160 L1250 250 L150 250Z'), '#EDE6D6', 10);
+    c.fillStyle = '#FFD98A'; for (let i = 0; i < 24; i++) c.fillRect(190 + i * 42, 184, 16, 20);
+    for (let i = 0; i < 28; i++) { c.beginPath(); c.arc(110 + i * 46, 300, 7, 0, 7); c.fillStyle = '#FFD98A'; c.fill(); }
+    for (let i = 0; i < 4; i++) { const x = 330 + i * 190; ink(c, new Path2D(`M${x} 160 L${x + 80} 160 L${x + 76} 40 L${x + 4} 40Z`), '#E5A33A', 9); ink(c, new Path2D(`M${x + 4} 40 L${x + 76} 40 L${x + 76} 16 L${x + 4} 16Z`), '#1E2230', 8); }
+    ink(c, new Path2D('M1230 250 L1370 250 L1300 170 L1250 170Z'), '#1C2236', 8);
+    c.strokeStyle = INKT; c.lineWidth = 7; c.beginPath(); c.moveTo(1180, 160); c.lineTo(1180, 60); c.moveTo(250, 160); c.lineTo(250, 70); c.stroke();
+  } },
+  /** wit schuim van brekende golven (aan de voet van een ijsberg) */
+  schuim: { w: 400, hp: 140, f: (c) => {
+    c.fillStyle = '#F4FBFF'; c.strokeStyle = INKT; c.lineWidth = 8;
+    for (const [x, y, r] of [[60, 100, 44], [130, 82, 58], [210, 90, 62], [290, 84, 54], [350, 104, 40], [170, 112, 40], [250, 116, 40]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, Math.PI, 0); c.lineTo(x + r, 126); c.lineTo(x - r, 126); c.closePath(); c.fill(); }
+    c.strokeStyle = INKT; c.lineWidth = 8; c.beginPath(); c.moveTo(14, 126); c.lineTo(390, 126); c.stroke();
+  } },
+  /** radiotelegram: papierstrook met drie regels (lijnen), onthul = aantal regels */
+  telegram: { w: 520, hp: 420, f: (c, o) => {
+    ink(c, new Path2D('M20 20 L500 20 L500 400 L20 400Z'), '#F3EAD0', 12);
+    c.fillStyle = '#C9352E'; c.fillRect(20, 20, 480, 56); c.fillStyle = '#FFF6E0'; c.textAlign = 'center'; c.font = `46px ${DIK}`; c.fillText(o.titel ?? 'ICE WARNING', 260, 62);
+    c.textAlign = 'left'; c.fillStyle = '#26304C'; c.font = `50px ${DIK}`; (o.lijnen ?? []).forEach((t, i) => { if ((o.n ?? 99) > i) c.fillText(t, 50, 150 + i * 90); });
+  } },
+};
+for (const k of Object.keys(TEKEN5)) (TEKEN as any)[k] = TEKEN5[k];
 
 
 export type PropSpec = {

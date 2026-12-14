@@ -1,0 +1,14 @@
+{
+ "bezig": false,
+ "start": "2026-12-14T12:26:50.160Z",
+ "stap": "klaar",
+ "exitcode": 0,
+ "fout": null,
+ "bijgewerkt": "2026-12-14 12:30:47",
+ "waarschuwingen": [
+  "woorden/s 3.20 valt buiten 3,3-3,8",
+  "31.6 framewissels/min valt buiten 24-29",
+  "geen zin met pauzeVoor >= 0,4 s: stilte vóór de punchline ontbreekt",
+  "shot s29 duurt 5.0 s met 1 geluid(en): elke zichtbare beweging een geluid"
+ ]
+}

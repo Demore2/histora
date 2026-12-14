@@ -1,0 +1,3063 @@
+{
+ "naam": "titanic-uitkijk-phoxy-c-v2",
+ "titel": "The Lookout Who Saw the Iceberg Too Late",
+ "stem": {
+  "model": "eleven_v4",
+  "tempo": 1.1,
+  "maxpauze": 0.17,
+  "zinpauze": 0.15
+ },
+ "accent": "^(binoculars|iceberg|key|lookout|titanic|cabinet|history|sooner|dark|empty|bell|midnight|ice|investigators|dropped|prove|senator|enough|sooner)$",
+ "zinnen": [
+  {
+   "id": "z1",
+   "tekst": "An iceberg is dead ahead, and you're the lookout. Ring the bell."
+  },
+  {
+   "id": "z2",
+   "tekst": "Why so late? Rewind. You're Frederick Fleet, high above the deck."
+  },
+  {
+   "id": "z3",
+   "tekst": "No moon, no wind, a sea as flat as glass."
+  },
+  {
+   "id": "z4",
+   "tekst": "Normally, waves breaking on an iceberg show white foam. Tonight, nothing."
+  },
+  {
+   "id": "z5",
+   "tekst": "All day, radio messages warned of ice ahead. Yet the ship keeps its speed."
+  },
+  {
+   "id": "z6",
+   "tekst": "At twenty to midnight, a dark shape rises. You ring the bell three times: \"Iceberg, right ahead!\""
+  },
+  {
+   "id": "z7",
+   "tekst": "About half a minute later, the hull scrapes along the ice."
+  },
+  {
+   "id": "z8",
+   "tekst": "So why were your hands empty?",
+   "pauzeVoor": 0.3
+  },
+  {
+   "id": "z9",
+   "tekst": "The story goes: the binoculars were locked in a cabinet, and the key went with Officer David Blair, dropped from the crew just before sailing."
+  },
+  {
+   "id": "z10",
+   "tekst": "Afterwards, a senator asks how much sooner you'd have seen it with binoculars."
+  },
+  {
+   "id": "z11",
+   "tekst": "Your answer: \"Enough to get out of the way.\"",
+   "pauzeVoor": 0.5
+  },
+  {
+   "id": "z12",
+   "tekst": "But were they really in that cabinet? Would they have saved her? Nobody can prove it.",
+   "pauzeVoor": 0.4
+  },
+  {
+   "id": "z13",
+   "tekst": "One small key, or just a very dark night? Tell me below."
+  },
+  {
+   "id": "z14",
+   "tekst": "Comment HISTORY, and I'll send you the full story."
+  }
+ ],
+ "omslag": {
+  "shot": "s01",
+  "t": 1.0,
+  "regel1": "TITANIC",
+  "regel2": "ICEBERG RIGHT AHEAD",
+  "spec": {
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.2,
+      0,
+      -9
+     ],
+     "h": 12,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.8,
+      1.9,
+      6.8
+     ],
+     "kijk": [
+      0.0,
+      2.1,
+      0
+     ],
+     "fov": 46
+    }
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.45,
+      0.4
+     ],
+     "h": 3.0,
+     "actie": "bellen",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bel",
+     "pos": [
+      -1.0,
+      1.3,
+      0.3
+     ],
+     "h": 1.4
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FF8070",
+     "o": 0.22
+    },
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ]
+  },
+  "fs": 92,
+  "top": 230
+ },
+ "staart": 1.0,
+ "stemDemp": [
+  {
+   "van": "z6.14",
+   "tot": "z6.16",
+   "db": -4,
+   "fade": 0.06
+  },
+  {
+   "van": "z1.9",
+   "tot": "z1.11",
+   "db": -4,
+   "fade": 0.06
+  }
+ ],
+ "controle": {
+  "hookObject": "ijsberg dichtbij, Phoxy luidt de bel, rode tint (s01)",
+  "eindSlaatTerug": "s29 (CTA): zelfde nest, camera en ijsberg als s01, maar nu houdt Phoxy zelf een verrekijker voor zijn ogen"
+ },
+ "posten": {
+  "app": "The Sinking of the Titanic (event, twintigste eeuw): hoofdstuk 2 noemt de uitkijken Fleet en Lee, de verrekijker en de sleutel.",
+  "feiten": [],
+  "slagingskans": "zie posten.md"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": {
+      "van": [
+       -2.1,
+       0,
+       -9.0
+      ],
+      "naar": [
+       -1.7,
+       0,
+       -5.0
+      ]
+     },
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.6,
+      1.8,
+      5.2
+     ],
+     "kijk": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.4,
+      1.8,
+      4.8
+     ],
+     "kijk": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.4,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "bellen",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bel",
+     "pos": [
+      -1.1,
+      1.4,
+      0.3
+     ],
+     "h": 1.25,
+     "anim": "zweef",
+     "sterkte": 0.05
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FF8070",
+     "o": 0.3
+    },
+    {
+     "type": "badge",
+     "tekst": "ICEBERG!",
+     "top": 150,
+     "van": 0,
+     "fs": 150
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 0.0
+    },
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 0.5
+    },
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": {
+    "zin": "z1",
+    "woord": 9
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": {
+      "van": [
+       2.4,
+       0,
+       -6.0
+      ],
+      "naar": [
+       2.0,
+       0,
+       -4.0
+      ]
+     },
+     "h": 10,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.4,
+      1.9,
+      4.6
+     ],
+     "kijk": [
+      0.5,
+      1.7,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.9,
+      4.2
+     ],
+     "kijk": [
+      0.5,
+      1.7,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.15,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "toeter",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FF8070",
+     "o": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "bel",
+     "vol": 0.3,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": {
+    "zin": "z2",
+    "woord": 3
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.0,
+      7.5
+     ],
+     "kijk": [
+      0.0,
+      1.8,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.1,
+      6.6
+     ],
+     "kijk": [
+      0.0,
+      1.8,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "titanic",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "h": 3.3,
+     "anim": "drijf",
+     "sterkte": 0.01
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "APRIL 14, 1912",
+     "top": 330,
+     "van": 0,
+     "fs": 100
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": {
+    "zin": "z2",
+    "woord": 7
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.0,
+      -3.0,
+      7.0
+     ],
+     "kijk": [
+      0.0,
+      4.0,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.9,
+      -2.0,
+      6.0
+     ],
+     "kijk": [
+      0.0,
+      3.0,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.2
+     ],
+     "h": 2.5,
+     "actie": "tuur",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "touw",
+     "vol": 0.2,
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": {
+    "zin": "z3",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      0.5,
+      6.0
+     ],
+     "kijk": [
+      0.0,
+      3.5,
+      -10
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      0.6,
+      6.0
+     ],
+     "kijk": [
+      0.0,
+      2.6,
+      -10
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "NO MOON",
+     "top": 330,
+     "van": 0,
+     "fs": 140
+    },
+    {
+     "type": "badge",
+     "tekst": "NO WIND",
+     "top": 330,
+     "vanOp": "z3.2",
+     "fs": 140
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.15,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": {
+    "zin": "z3",
+    "woord": 4
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      0.25,
+      5.0
+     ],
+     "kijk": [
+      0.0,
+      0.3,
+      -10
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      0.3,
+      4.6
+     ],
+     "kijk": [
+      0.0,
+      0.3,
+      -10
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "FLAT SEA",
+     "top": 330,
+     "van": 0,
+     "fs": 140
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "druppel",
+     "t": 0.6,
+     "vol": 0.12
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": {
+    "zin": "z4",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -0.4,
+      0,
+      -6
+     ],
+     "h": 2.6,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.8,
+      0.9,
+      6.5
+     ],
+     "kijk": [
+      -0.2,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.6,
+      1.0,
+      6.0
+     ],
+     "kijk": [
+      -0.2,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "schuim",
+     "pos": [
+      -2.0,
+      0.0,
+      -4.2
+     ],
+     "h": 1.5,
+     "anim": "zweef",
+     "sterkte": 0.06
+    },
+    {
+     "type": "schuim",
+     "pos": [
+      0.0,
+      0.0,
+      -4.0
+     ],
+     "h": 1.4,
+     "anim": "zweef",
+     "sterkte": 0.05
+    },
+    {
+     "type": "schuim",
+     "pos": [
+      1.7,
+      0.0,
+      -4.2
+     ],
+     "h": 1.5,
+     "anim": "zweef",
+     "sterkte": 0.06
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "plons",
+     "vol": 0.2,
+     "t": 0.5
+    },
+    {
+     "naam": "plons",
+     "vol": 0.2,
+     "t": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": {
+    "zin": "z4",
+    "woord": 9
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.5,
+      1.9,
+      5.0
+     ],
+     "kijk": [
+      -0.4,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.3,
+      1.9,
+      4.6
+     ],
+     "kijk": [
+      -0.4,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "tuur",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "NOTHING.",
+     "top": 330,
+     "van": 0,
+     "fs": 150
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": {
+    "zin": "z5",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#2A3550",
+    "vloer": "#1B2338",
+    "plint": "#141B2C"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.8,
+      8.2
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.8,
+      7.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "zeeofficier",
+     "i": 0,
+     "pos": [
+      1.0,
+      0.0
+     ],
+     "h": 2.5,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      -0.4,
+      0.44,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#6B4A2B",
+     "schaal": [
+      2.6,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      -1.5500000000000003,
+      0.22,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.75,
+      0.22,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "telegram",
+     "pos": [
+      -0.4,
+      0.5,
+      0.3
+     ],
+     "h": 1.5,
+     "onthul": {
+      "van": 0,
+      "naar": 3,
+      "t0": 0.4,
+      "t1": 2.2
+     },
+     "titel": "ICE WARNING",
+     "lijnen": [
+      "ICEBERGS SEEN",
+      "ICE AHEAD",
+      "BE CAREFUL"
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:tik",
+     "vol": 0.3,
+     "t": 0.2
+    },
+    {
+     "naam": "w:tik",
+     "vol": 0.3,
+     "t": 0.5
+    },
+    {
+     "naam": "w:tik",
+     "vol": 0.3,
+     "t": 0.8
+    },
+    {
+     "naam": "w:tik",
+     "vol": 0.3,
+     "t": 1.3
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.15,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": {
+    "zin": "z5",
+    "woord": 8
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      -3.0,
+      0.8,
+      7.0
+     ],
+     "kijk": [
+      1.5,
+      1.7,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      3.0,
+      0.8,
+      7.0
+     ],
+     "kijk": [
+      -1.5,
+      1.7,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "titanic",
+     "pos": [
+      -2.0,
+      0,
+      -8
+     ],
+     "h": 3.0,
+     "anim": "drijf",
+     "sterkte": 0.03
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "FULL SPEED",
+     "top": 330,
+     "van": 0.1,
+     "fs": 120
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:whoosh",
+     "vol": 0.3,
+     "t": 0.0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.25,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": {
+    "zin": "z6",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.2,
+      0,
+      -48
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.5,
+      1.8,
+      5.4
+     ],
+     "kijk": [
+      -0.3,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.4,
+      1.8,
+      5.0
+     ],
+     "kijk": [
+      -0.3,
+      1.3,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "tuur",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "11:40 PM",
+     "top": 330,
+     "van": 0,
+     "fs": 140
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "klok-kort",
+     "vol": 0.2,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": {
+    "zin": "z6",
+    "woord": 5
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": {
+      "van": [
+       -1.2,
+       0,
+       -48
+      ],
+      "naar": [
+       -2.0,
+       0,
+       -9
+      ],
+      "t0": 0.0,
+      "t1": 1.4
+     },
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.4,
+      1.7,
+      3.2
+     ],
+     "kijk": [
+      -1.0,
+      1.0,
+      -4
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      1.2,
+      1.7,
+      3.2
+     ],
+     "kijk": [
+      -1.2,
+      1.0,
+      -4
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.7,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "schrik",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.35,
+     "t": 0.0
+    },
+    {
+     "naam": "w:whoosh",
+     "vol": 0.2,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": {
+    "zin": "z6",
+    "woord": 8
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -2.0,
+      0,
+      -8
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.6,
+      1.9,
+      4.2
+     ],
+     "kijk": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.4,
+      1.9,
+      3.8
+     ],
+     "kijk": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.4,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "bellen",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bel",
+     "pos": [
+      -1.25,
+      1.35,
+      0.3
+     ],
+     "h": 1.25,
+     "anim": "zweef",
+     "sterkte": 0.06
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FF8070",
+     "o": 0.2
+    },
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 0.0
+    },
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 0.55
+    },
+    {
+     "naam": "bel",
+     "vol": 0.4,
+     "t": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": {
+    "zin": "z6",
+    "woord": 14
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -2.0,
+      0,
+      -6
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.0,
+      1.8,
+      3.4
+     ],
+     "kijk": [
+      -0.3,
+      1.8,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.8,
+      1.8,
+      3.0
+     ],
+     "kijk": [
+      -0.3,
+      1.9,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.3,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "toeter",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FF8070",
+     "o": 0.25
+    },
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "ICEBERG!",
+     "top": 330,
+     "van": 0.1,
+     "fs": 150
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "bel",
+     "vol": 0.3,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": {
+    "zin": "z7",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": {
+      "van": [
+       -7.0,
+       0,
+       -3.5
+      ],
+      "naar": [
+       -3.6,
+       0,
+       -3.5
+      ],
+      "t0": 0,
+      "t1": 1.4
+     },
+     "h": 2.4,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      3.0,
+      1.0,
+      7.5
+     ],
+     "kijk": [
+      -1.0,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      2.6,
+      1.0,
+      7.0
+     ],
+     "kijk": [
+      -1.0,
+      1.4,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "titanic",
+     "pos": [
+      2.5,
+      0,
+      -7
+     ],
+     "h": 3.0,
+     "anim": "drijf",
+     "sterkte": -0.02
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "30 SECONDS",
+     "top": 330,
+     "van": 0.1,
+     "fs": 120
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.25,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": {
+    "zin": "z7",
+    "woord": 5
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -2.4,
+      0,
+      -3.5
+     ],
+     "h": 2.4,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.8,
+      0.8,
+      6.0
+     ],
+     "kijk": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.7,
+      0.9,
+      5.8
+     ],
+     "kijk": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "titanic",
+     "pos": [
+      1.2,
+      0,
+      -7.0
+     ],
+     "h": 3.0,
+     "anim": "drijf",
+     "sterkte": -0.012
+    },
+    {
+     "type": "flits",
+     "pos": [
+      -0.9,
+      0.7,
+      -2.8
+     ],
+     "h": 1.3,
+     "anim": "puls"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "tint",
+     "kleur": "#FFFFFF",
+     "o": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "crash",
+     "vol": 0.45,
+     "t": 0.05
+    },
+    {
+     "naam": "ketting",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.4,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": {
+    "zin": "z8",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.9,
+      1.8,
+      3.4
+     ],
+     "kijk": [
+      0.0,
+      1.55,
+      0
+     ],
+     "fov": 40
+    },
+    "naar": {
+     "pos": [
+      0.6,
+      1.8,
+      3.0
+     ],
+     "kijk": [
+      0.0,
+      1.55,
+      0
+     ],
+     "fov": 40
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.1,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "leeg",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "WHY?",
+     "top": 330,
+     "van": 0,
+     "fs": 200
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "start": {
+    "zin": "z9",
+    "woord": 0
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#2A3550",
+    "vloer": "#1B2338",
+    "plint": "#141B2C"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      5.6
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      4.0
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "kastje",
+     "pos": [
+      0.0,
+      0.1,
+      -2.0
+     ],
+     "h": 3.4,
+     "kleur": "#6B4A2B"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "THE STORY GOES",
+     "top": 330,
+     "van": 0,
+     "fs": 96
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "kaart",
+     "vol": 0.25,
+     "t": 0.2
+    },
+    {
+     "naam": "t:metaal",
+     "vol": 0.3,
+     "t": 1.3
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "start": {
+    "zin": "z9",
+    "woord": 10
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "zee",
+    "avond": true,
+    "nacht": false
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.6,
+      6.0
+     ],
+     "kijk": [
+      0.0,
+      1.6,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.3,
+      1.6,
+      5.2
+     ],
+     "kijk": [
+      0.3,
+      1.6,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "zeeofficier",
+     "i": 0,
+     "pos": [
+      0.4,
+      0.7
+     ],
+     "h": 2.6,
+     "actie": "zwaai"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      -0.16,
+      0.6
+     ],
+     "h": 0,
+     "kleur": "#7A6A58",
+     "schaal": [
+      9,
+      0.4,
+      3.4
+     ]
+    },
+    {
+     "type": "titanic",
+     "pos": [
+      0.0,
+      -0.4,
+      -14
+     ],
+     "h": 4.4
+    },
+    {
+     "type": "sleutel",
+     "pos": [
+      1.6,
+      1.9,
+      0.9
+     ],
+     "h": 0.8,
+     "anim": "zweef",
+     "sterkte": 0.06,
+     "rol": 0.3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FFB87A",
+     "o": 0.28
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "ketting",
+     "vol": 0.2,
+     "t": 0.5
+    },
+    {
+     "naam": "klok-kort",
+     "vol": 0.2,
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "start": {
+    "zin": "z9",
+    "woord": 18
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "zee",
+    "avond": true,
+    "nacht": false
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.5,
+      1.5,
+      6.4
+     ],
+     "kijk": [
+      0.5,
+      1.6,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.5,
+      1.5,
+      5.6
+     ],
+     "kijk": [
+      0.5,
+      1.6,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "zeeofficier",
+     "i": 0,
+     "pos": [
+      0.0,
+      0.7
+     ],
+     "h": 2.6,
+     "actie": "schouders"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      0,
+      -0.16,
+      0.6
+     ],
+     "h": 0,
+     "kleur": "#7A6A58",
+     "schaal": [
+      9,
+      0.4,
+      3.4
+     ]
+    },
+    {
+     "type": "titanic",
+     "pos": [
+      1.2,
+      -0.4,
+      -14
+     ],
+     "h": 4.4,
+     "anim": "drijf",
+     "sterkte": 0.04
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#FFB87A",
+     "o": 0.28
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:whoosh",
+     "vol": 0.2,
+     "t": 0.2
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "start": {
+    "zin": "z10",
+    "woord": 0
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#2A3550",
+    "vloer": "#1B2338",
+    "plint": "#141B2C"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.9,
+      1.8,
+      8.6
+     ],
+     "kijk": [
+      0.9,
+      1.5,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.9,
+      1.8,
+      7.8
+     ],
+     "kijk": [
+      0.9,
+      1.5,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      -0.1,
+      1.0
+     ],
+     "h": 2.6,
+     "actie": "staan",
+     "pose": {
+      "vos": true
+     },
+     "spiegel": true
+    },
+    {
+     "wie": "politicus",
+     "i": 0,
+     "pos": [
+      1.5,
+      -0.2
+     ],
+     "h": 2.4,
+     "actie": "wijs"
+    },
+    {
+     "wie": "politicus",
+     "i": 1,
+     "pos": [
+      2.5,
+      -0.2
+     ],
+     "h": 2.4,
+     "actie": "bezorgd"
+    }
+   ],
+   "props": [
+    {
+     "type": "doos",
+     "pos": [
+      1.9,
+      0.44,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#6B4A2B",
+     "schaal": [
+      3.0,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      0.5499999999999999,
+      0.22,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    },
+    {
+     "type": "doos",
+     "pos": [
+      3.25,
+      0.22,
+      0.3
+     ],
+     "h": 0,
+     "kleur": "#8A5A33",
+     "schaal": [
+      0.12,
+      0.44,
+      0.8
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "US SENATE, 1912",
+     "top": 330,
+     "van": 0.1,
+     "fs": 96
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "plank",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.15,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "start": {
+    "zin": "z10",
+    "woord": 6
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.0,
+      0,
+      -24
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.2,
+      1.8,
+      4.2
+     ],
+     "kijk": [
+      -0.4,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.0,
+      1.8,
+      3.8
+     ],
+     "kijk": [
+      -0.4,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.3,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "verrek",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "HOW MUCH SOONER?",
+     "top": 330,
+     "van": 0.2,
+     "fs": 100
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "snuif",
+     "vol": 0.2,
+     "t": 0.3
+    },
+    {
+     "naam": "t:metaal",
+     "vol": 0.2,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s22b",
+   "start": {
+    "zin": "z11",
+    "woord": 0
+   },
+   "muziek": "treur",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.4,
+      0,
+      -14
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.9,
+      1.7,
+      5.6
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 42
+    },
+    "naar": {
+     "pos": [
+      0.7,
+      1.7,
+      5.1
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 42
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.1,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "staan",
+     "pose": {
+      "mond": "recht",
+      "brauw": 0.4,
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "\"ENOUGH TO GET",
+     "top": 240,
+     "vanOp": "z11.2",
+     "fs": 104
+    },
+    {
+     "type": "badge",
+     "tekst": "OUT OF THE WAY.\"",
+     "top": 350,
+     "vanOp": "z11.5",
+     "fs": 104
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klok-kort",
+     "vol": 0.3,
+     "t": 0.5
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "start": {
+    "zin": "z12",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#2A3550",
+    "vloer": "#1B2338",
+    "plint": "#141B2C"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.5,
+      4.4
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.5,
+      5.6
+     ],
+     "kijk": [
+      0.0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "kastje",
+     "pos": [
+      0.0,
+      0.1,
+      -2.0
+     ],
+     "h": 3.4,
+     "kleur": "#6B4A2B"
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "badge",
+     "tekst": "REALLY?",
+     "top": 330,
+     "van": 0,
+     "fs": 150
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "klap",
+     "vol": 0.25,
+     "t": 0.0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "start": {
+    "zin": "z12",
+    "woord": 7
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "zee",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -2.8,
+      0,
+      -3.5
+     ],
+     "h": 2.4,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.8,
+      0.8,
+      7.0
+     ],
+     "kijk": [
+      -0.6,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      0.8,
+      0.9,
+      6.0
+     ],
+     "kijk": [
+      -0.6,
+      1.5,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "titanic",
+     "pos": [
+      1.8,
+      0,
+      -7.0
+     ],
+     "h": 3.0,
+     "anim": "drijf",
+     "sterkte": -0.012
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "start": {
+    "zin": "z12",
+    "woord": 12
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.9,
+      1.8,
+      3.4
+     ],
+     "kijk": [
+      0.0,
+      1.55,
+      0
+     ],
+     "fov": 40
+    },
+    "naar": {
+     "pos": [
+      0.7,
+      1.8,
+      3.1
+     ],
+     "kijk": [
+      0.0,
+      1.55,
+      0
+     ],
+     "fov": 40
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.1,
+      0.4
+     ],
+     "h": 2.6,
+     "actie": "schouders",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "snuif",
+     "vol": 0.25,
+     "t": 0.2
+    },
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "start": {
+    "zin": "z13",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kamer",
+    "kleur": "#2A3550",
+    "vloer": "#1B2338",
+    "plint": "#141B2C"
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      0.0,
+      1.3,
+      5.0
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    },
+    "naar": {
+     "pos": [
+      0.0,
+      1.3,
+      4.2
+     ],
+     "kijk": [
+      0.0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    },
+    "stijl": "glide"
+   },
+   "cast": [],
+   "props": [
+    {
+     "type": "sleutel",
+     "pos": [
+      0.0,
+      0.8,
+      0.0
+     ],
+     "h": 1.1,
+     "anim": "zweef",
+     "sterkte": 0.05,
+     "rol": 0.2
+    },
+    {
+     "type": "ster",
+     "pos": [
+      -0.8,
+      1.6,
+      0.2
+     ],
+     "h": 0.22,
+     "anim": "fonkel",
+     "herhaal": 3
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "t:metaal",
+     "vol": 0.3,
+     "t": 0.3
+    },
+    {
+     "naam": "klok-kort",
+     "vol": 0.2,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "start": {
+    "zin": "z13",
+    "woord": 3
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.4,
+      1.2,
+      6.5
+     ],
+     "kijk": [
+      -0.2,
+      2.2,
+      0
+     ],
+     "fov": 46
+    },
+    "naar": {
+     "pos": [
+      1.2,
+      1.4,
+      6.0
+     ],
+     "kijk": [
+      -0.2,
+      2.2,
+      0
+     ],
+     "fov": 46
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "tuur",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    },
+    {
+     "type": "tint",
+     "kleur": "#3A4A8A",
+     "o": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "t:dreun",
+     "vol": 0.2,
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "start": {
+    "zin": "z13",
+    "woord": 9
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.4,
+      0,
+      -14
+     ],
+     "h": 11,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.5,
+      1.8,
+      5.6
+     ],
+     "kijk": [
+      -0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.3,
+      1.8,
+      5.2
+     ],
+     "kijk": [
+      -0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "wijs",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "popop",
+     "vol": 0.2,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "start": {
+    "zin": "z14",
+    "woord": 0
+   },
+   "muziek": "zorg",
+   "setting": {
+    "type": "kraaiennest",
+    "diepte": 8,
+    "hout": "#6B4A2B",
+    "donker": "#4A3320",
+    "avond": false,
+    "nacht": true,
+    "ijs": {
+     "pos": [
+      -1.4,
+      0,
+      -15
+     ],
+     "h": 12,
+     "kleur": "#B7CFE6",
+     "schaduw": "#6F8FB5"
+    }
+   },
+   "camera": {
+    "van": {
+     "pos": [
+      1.3,
+      1.8,
+      5.2
+     ],
+     "kijk": [
+      -0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "naar": {
+     "pos": [
+      1.5,
+      1.8,
+      5.6
+     ],
+     "kijk": [
+      -0.2,
+      1.2,
+      0
+     ],
+     "fov": 44
+    },
+    "stijl": "glide"
+   },
+   "cast": [
+    {
+     "wie": "uitkijk",
+     "i": 0,
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "h": 2.5,
+     "actie": "verrek",
+     "pose": {
+      "vos": true
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "bel",
+     "pos": [
+      -1.45,
+      1.1,
+      0.3
+     ],
+     "h": 1.25
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tint",
+     "kleur": "#7A93D8",
+     "o": 0.36
+    }
+   ],
+   "sfx": [
+    {
+     "naam": "w:wind",
+     "vol": 0.08,
+     "t": 0.0
+    },
+    {
+     "naam": "bel-kort",
+     "vol": 0.25,
+     "t": 0.5
+    }
+   ]
+  }
+ ]
+}

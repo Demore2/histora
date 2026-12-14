@@ -7,6 +7,45 @@
   },
   "taken": [
     {
+      "id": "history-dm-test",
+      "titel": "Testen of HISTORY-comment nog de app-link stuurt (0 iOS-installs sinds 9 dec)",
+      "wie": "Eigenaar + Wouter",
+      "status": "open",
+      "sinds": "2026-12-14",
+      "deadline": "2026-12-14"
+    },
+    {
+      "id": "titanic-trials",
+      "titel": "5 Titanic-trials: 13:00 live; 15:30, 19:00, 20:30 en 22:00 gepland",
+      "wie": "Wouter",
+      "status": "bezig",
+      "sinds": "2026-12-14",
+      "deadline": "2026-12-14"
+    },
+    {
+      "id": "titanic-reacties",
+      "titel": "Eerste reactie plaatsen bij trial 2 (15:30) en trial 3 (20:30), en bij Apollo (17:00)",
+      "wie": "Wouter",
+      "status": "open",
+      "sinds": "2026-12-14",
+      "deadline": "2026-12-14"
+    },
+    {
+      "id": "titanic-winnaar",
+      "titel": "Apollo meten (10:00), trialwinnaar kiezen (13:00) en om 17:00 posten",
+      "wie": "Youp + Wouter",
+      "status": "open",
+      "sinds": "2026-12-14",
+      "deadline": "2026-12-15"
+    },
+    {
+      "id": "titanic-bouw",
+      "titel": "5 Titanic-trials gebouwd (3 met Phoxy, 2 zonder)",
+      "wie": "Matje",
+      "status": "klaar",
+      "sinds": "2026-12-14"
+    },
+    {
       "id": "jarvis-praten",
       "titel": "Jarvis: typen + praten in het dashboard (lokale server -> Claude Code)",
       "wie": "Dave",
@@ -29,14 +68,14 @@
     },
     {
       "id": "conc-bron",
-      "titel": "Concurrenten: business discovery vraagt een gekoppelde FB-pagina (kost MBS-muziek) -> andere route kiezen",
-      "wie": "Dave",
+      "titel": "Concurrenten: 3 handles nakijken (ancient.ideal en outis.history geven een fout, squireexplains heeft maar 7 volgers)",
+      "wie": "Youp",
       "status": "open",
       "sinds": "2026-12-11"
     },
     {
       "id": "admob-check",
-      "titel": "AdMob: maar 1 vertoning in 7 dagen, uitzoeken",
+      "titel": "AdMob: 0 vertoningen in 7 dagen, uitzoeken",
       "wie": "Denzel + Sven",
       "status": "open",
       "sinds": "2026-12-11"
@@ -64,23 +103,23 @@
     },
     {
       "id": "weekanalyse",
-      "titel": "Weekanalyse + video voor 15 dec bouwen (Youp -> Matje)",
-      "wie": "Youp, Matje",
-      "status": "open",
+      "titel": "Weekanalyse: waarom zo weinig views (opening is waarschijnlijk de oorzaak)",
+      "wie": "Youp",
+      "status": "klaar",
       "deadline": "2026-12-13"
     },
     {
       "id": "script-regels",
       "titel": "Illusion of Novelty + open/sluit-lussen op het volgende script",
       "wie": "Matje",
-      "status": "open",
+      "status": "klaar",
       "deadline": "2026-12-13"
     },
     {
       "id": "trial-loop",
-      "titel": "Beslissen: 6 trial reels per dag, beste gaat de dag erna live",
-      "wie": "Eigenaar + Denzel (kosten)",
-      "status": "open",
+      "titel": "Besloten: 5 trials per dag over 1 onderwerp, beste gaat de dag erna live",
+      "wie": "Eigenaar",
+      "status": "klaar",
       "deadline": "2026-12-13"
     },
     {
