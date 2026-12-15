@@ -101,3 +101,16 @@ p-0.log
 
 # Jarvis: cijfers en advies blijven lokaal (omzet, stats)
 jarvis/data/
+
+# Video Studio (Codex): testbeelden, rapporten, zips en mixen blijven alleen lokaal
+marketing/**/*.zip
+marketing/**/*.m4a
+marketing/**/werk/*.bin
+marketing/1. Histora - Video Studio/reviews/**/*.jpg
+marketing/1. Histora - Video Studio/reviews/**/index.html
+marketing/1. Histora - Video Studio/reviews/QA-test/
+marketing/1. Histora - Video Studio/02 - In productie/*/Exports/
+marketing/1. Histora - Video Studio/02 - In productie/*/Tests/
+marketing/1. Histora - Video Studio/03 - Gepost/*/Exports/
+marketing/1. Histora - Video Studio/03 - Gepost/*/Tests/
+dev-temp-run.txt

@@ -1,0 +1,20 @@
+720 × 1280 • 30 fps • 44.5 s • 1335 frames • -21.5 LUFS • Check: Resolution, Loudness
+
+
+  Integrated loudness:
+    I:         -21.5 LUFS
+    Threshold: -31.9 LUFS
+
+  Loudness range:
+    LRA:         5.4 LU
+    Threshold: -41.9 LUFS
+    LRA low:   -25.0 LUFS
+    LRA high:  -19.6 LUFS
+
+  True peak:
+    Peak:       -2.8 dBFS
+[out#0/image2 @ 0000022061a8d700] video:1393KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#1/null @ 0000022061a8d4c0] video:0KiB audio:7666KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   89 fps= 33 q=2.0 Lsize=N/A time=00:00:44.50 bitrate=N/A speed=16.5x elapsed=0:00:02.69    
+
+Near black samples (zero based): []

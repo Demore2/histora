@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Dik;src:url(LilitaOne.ttf)}body{margin:0}canvas{display:block}</style><canvas width=1080 height=1920></canvas><script src=pop.js></script><script>
+const s=new URLSearchParams(location.search).get('s'),g=document.querySelector('canvas').getContext('2d')
+const{oval,path}=maak(g)
+const t=()=>{g.lineJoin=g.lineCap='round';g.fillStyle={app:'#79C7D6',legends:'#F7E7C6',next:'#FF9A3D'}[s];g.fillRect(0,0,1080,1920)
+// Instagram toont alleen een cirkel in het midden: alles binnen ~420 px rond (540,960)
+if(s==='app'){g.save();g.translate(540,960);g.rotate(.06);g.beginPath();g.roundRect(-215,-365,430,730,64);g.fillStyle=D;g.fill()
+g.beginPath();g.roundRect(-185,-335,370,670,40);g.fillStyle='#FF9A3D';g.fill();g.save();g.clip();g.translate(-4,20);g.scale(1.28,1.28);g.translate(0,0);pop(g,{x:0,y:346,s:1,outfit:'titanic',armen:[.1,-.1]});g.restore();g.restore()}
+if(s==='legends'){g.save();g.translate(540,1015);g.scale(1.95,1.95);hoofd(g,{outfit:'romein'});g.restore()}
+if(s==='next'){g.save();g.translate(540,960);g.scale(2.45,2.45)
+oval(0,0,124,119,'#2B2745',10);path([-118,11,-130,-51,-102,-98,-56,-115,-71,-130,2,-124,43,-139,38,-122,91,-101,122,-61,119,-10,86,-30,62,-76,25,-49,-32,-44,-10,-63,-70,-42,-92,9],D,8)
+g.font='165px Dik';g.textAlign='center';g.lineWidth=18;g.strokeStyle=D;g.strokeText('?',4,92);g.fillStyle='#FFF5DC';g.fillText('?',4,92);g.restore()}}
+document.fonts.load('40px Dik').then(t,t)</script>

@@ -1,7 +1,7 @@
 @echo off
-rem Jarvis: cijfers ophalen (scout, zonder AI), server starten (praten via Claude Code) en het dashboard openen in Chrome.
+rem Het dashboard en de server zijn sinds 15 dec 2026 uit (besluit eigenaar). Dit haalt alleen nog de cijfers op.
 cd /d "%~dp0.."
 node jarvis\scout.mjs
-start "Jarvis-server" /min node jarvis\server.mjs
-timeout /t 2 /nobreak >nul
-start "" chrome "http://localhost:7777" || start "" "http://localhost:7777"
+echo.
+echo Klaar. Vraag Dave in de chat: "hoe staan we ervoor?"
+pause

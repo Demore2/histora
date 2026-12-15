@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Dik;src:url(../../../../3.profielen/rebrand-dec/LilitaOne.ttf)}body{margin:0;background:#071a30}canvas{display:block}</style><img src=omslag-achter.jpg style="display:none"><canvas width=1080 height=1920></canvas><script src=../../../../3.profielen/rebrand-dec/pop.js></script><script>
+const g=document.querySelector('canvas').getContext('2d'),im=document.images[0]
+const t=()=>{g.fillStyle='#0b2940';g.fillRect(0,0,1080,1920);g.drawImage(im,0,-150)
+const v=g.createLinearGradient(0,1100,0,1750);v.addColorStop(0,'#0a1c3000');v.addColorStop(1,'#071527');g.fillStyle=v;g.fillRect(0,1100,1080,820)
+pop(g,{x:525,y:2230,s:2.45,outfit:'titanic',blij:false,kijk:3,armen:[-.2,.2],hoek:.04})
+g.textAlign='center';g.lineJoin='round';g.font='205px Dik'
+for(const[a,y,c]of[['HALF',430,'#FFF5DC'],['EMPTY?',622,'#EE7A3E']]){g.strokeStyle=g.fillStyle='#2B1A1C';g.lineWidth=36;g.strokeText(a,540,y+12);g.strokeText(a,540,y);g.fillStyle=c;g.fillText(a,540,y)}}
+Promise.all([document.fonts.load('40px Dik'),im.decode()]).then(t,t)</script>

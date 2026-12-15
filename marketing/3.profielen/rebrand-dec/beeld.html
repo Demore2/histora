@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Dik;src:url(LilitaOne.ttf)}body{margin:0}canvas{display:block}</style><canvas></canvas><script src=pop.js></script><script>
+const q=new URLSearchParams(location.search),soort=q.get('s'),c=document.querySelector('canvas'),g=c.getContext('2d')
+const bg=q.get('bg')||'#F7E7C6'
+const teken=()=>{
+if(soort==='foto'){c.width=c.height=1080;g.fillStyle=bg;g.fillRect(0,0,1080,1080);g.lineJoin=g.lineCap='round'
+g.save();g.translate(528,1372);g.scale(3.05,3.05);const P={outfit:'titanic'}
+g.translate(0,0);pop(g,{x:0,y:65,s:1,outfit:'titanic',armen:[.1,-.1]});g.restore()}
+else{c.width=2560;c.height=1440;g.fillStyle=bg;g.fillRect(0,0,2560,1440)
+g.fillStyle='#EFD5A4';g.fillRect(0,884,2560,534);g.fillStyle=D;g.fillRect(0,876,2560,7)
+const r=[['romein',764,0,[-.2,.2]],['loopgraaf',926,0,[-.2,1.35]],['titanic',1640,0,[-1.35,.2]],['astronaut',1801,0,[-.2,.2]]]
+for(const[o,x,h,a]of r){g.fillStyle='#17142930';g.beginPath();g.ellipse(x,880,50,8,0,0,7);g.fill();pop(g,{x,y:880,s:.525,outfit:o,hoek:0,armen:a,kijk:x<1280?6:-8})}
+g.textAlign='center';g.lineJoin='round';g.font='122px Dik';g.strokeStyle='#2B1A1C';g.lineWidth=20;g.fillStyle='#2B1A1C'
+g.strokeText('HISTORA',1280,727);g.fillText('HISTORA',1280,727);g.strokeText('HISTORA',1280,718);g.fillStyle='#ED561D';g.fillText('HISTORA',1280,718)
+g.fillStyle='#2B1A1C';g.font='41px Dik';g.fillText('You, dropped',1280,790);g.fillText('into history.',1280,836)}}
+document.fonts.load('40px Dik').then(teken,teken)</script>

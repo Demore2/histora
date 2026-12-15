@@ -1,0 +1,346 @@
+<canvas width="720" height="1280"></canvas><script type=module>
+import * as T from './node_modules/three/build/three.module.js'
+const c=document.querySelector('canvas'),g=c.getContext('2d'),r=new T.WebGLRenderer({alpha:true,antialias:false,preserveDrawingBuffer:true})
+r.setSize(720,1280)
+const cam=new T.PerspectiveCamera(51,9/16,.08,1200),s=new T.Scene(),group=()=>new T.Group(),ship=group(),boat=group(),deck=group(),sea=group()
+s.add(ship,boat,deck,sea,new T.HemisphereLight(0xbcdcff,0x596186,1.52))
+let key=new T.DirectionalLight(0xffdfb8,2);key.position.set(-6,8,2);s.add(key)
+const ink=0x12182c,white=0xb6c4d2,gold=0xffbd63,wood=0x985237
+let target=ship
+function mesh(geo,x,y,z,color,lit=false){
+let m=new T.Mesh(geo,lit?new T.MeshBasicMaterial({color}):new T.MeshLambertMaterial({color}))
+m.position.set(x,y,z);target.add(m);return m}
+function box(x,y,z,w,h,d,col,lit){return mesh(new T.BoxGeometry(w,h,d),x,y,z,col,lit)}
+function tube(x,y,z,a,h,col,b=a){return mesh(new T.CylinderGeometry(a,b,h,14),x,y,z,col)}
+function line(x,y,z,X,Y,Z,a,col){let v=new T.Vector3(X-x,Y-y,Z-z),o=tube((X+x)/2,(y+Y)/2,(Z+z)/2,a,v.length(),col);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),v.normalize());return o}
+function hull(l,w,h,col){
+let path=new T.Shape();path.moveTo(-l,0);path.bezierCurveTo(-l,-w,-l*.88,-w,0,-w);path.quadraticCurveTo(l*.7,-w,l,0);path.quadraticCurveTo(l*.7,w,0,w);path.bezierCurveTo(-l*.88,w,-l,w,-l,0)
+let m=mesh(new T.ExtrudeGeometry(path,{depth:h,bevelEnabled:false}),0,0,0,col);m.rotation.x=-Math.PI/2;return m}
+hull(74,7.8,8,ink);hull(74.2,7.9,.65,0xa63328);hull(74.1,7.85,.29,gold).position.y=7.65
+for(let j=0;j<3;j++){
+box(-3,9+j*1.65,0,104-j*6,1.7,14-j*.58,white)
+box(-3,9.82+j*1.65,0,105-j*6,.23,14.4-j*.58,ink)
+for(let i=-49+j*3;i<44-j*3;i+=1.55)box(i,9+j*1.65,7.02-j*.29,1,1,.09,i%4>3?ink:gold,true)}
+for(let j=0;j<2;j++)for(let i=-62;i<61;i+=1.95)box(i,4+j*1.6,i>0?7.84-7.8*Math.pow(i/74,4):7.8-.45*Math.pow(i/64,8),.43,.44,.12,gold,true)
+for(let x of [-32,-13,6,25]){
+box(x,13.4,0,14,2,9,white)
+tube(x,19,0,2.4,10,0xdf7833).rotation.z=.095
+tube(x-.57,25,0,2.47,3,ink).rotation.z=.095
+for(let a of [-6,6])line(x+a,13,5,x-.5,23,1,.053,ink)}
+for(let x of [-58,52]){
+tube(x,19,0,.1,29,wood,.33)
+line(x,33,0,Math.sign(x)*71,8,0,.063,ink)
+line(x,33,0,x*.5,13,0,.06,ink)}
+line(-58,33,0,52,33,0,.05,ink)
+for(let i=-43;i<39;i+=10){box(i,13.6,6,8,.95,1.7,wood);box(i,14.2,6,8.5,.4,2,white);for(let a of [-4,4])line(i+a,12,5,i+a,15,7,.13,white)}
+target=boat
+const widthAt=x=>1.48*Math.sqrt(Math.max(.000001,1-(x/5)**2))*(1-.055*x)
+function side(a,y,b,Y,d,D,col){
+const p=[],idx=[]
+for(let i=0;i<=40;i++){
+let x=5*Math.sin(Math.PI*(i/40-.5)),w=widthAt(x),v=.22*(x/5)**4
+p.push(x,y+v,w*a*d,x,Y+v,w*b*D)
+let j=i*2;if(i)idx.push(j-2,j-1,j,j,j-1,j+1)}
+let geo=new T.BufferGeometry()
+geo.setAttribute('position',new T.Float32BufferAttribute(p,3));geo.setIndex(idx);geo.computeVertexNormals()
+mesh(geo,0,0,0,col).material.side=T.DoubleSide}
+side(-1,.16,1,.16,.58,.58,0x542e23)
+for(let a of [-1,1]){
+for(let i=0;i<6;i++)side(a,.16+i*.166,a,.327+i*.166,.58+i*.07,.65+i*.07,i%2?0xa35a35:0xb96b43)
+side(a,1.15,a,1.27,1,1,white)
+side(a,1.27,a,1.27,1,.92,0xffcf84)
+side(a,1.27,a,.16,.92,.55,0x683221)
+for(let x=-4;x<=4;x+=.5)line(x,.2,a*widthAt(x)*.43,x,1.23,a*widthAt(x)*.79,.022,0xcc8650)}
+for(let x=-4;x<=4;x++){
+let w=Math.min(widthAt(x-.22),widthAt(x+.22))*1.29
+box(x,.78,0,.42,.12,w,0xe9a869)
+box(x,.46,0,.13,.61,.18,wood)}
+const ropes=[-3.5,3.5].map(x=>tube(x,9,0,.028,16,0xd3c5a5))
+target=deck
+for(let i=-17;i<12;i++)box(0,-.08,i*.24,55,.15,.234,i%2?0xae7856:0xa16b50)
+for(let i=-12;i<12;i++){
+box(i*2,2,-4,1.99,4,.2,white)
+tube(i*2,1.9,-3.84,.5,.18,0xb3743b).rotation.x=1.57
+mesh(new T.CylinderGeometry(.397,.397,.2,24),i*2,1.9,-3.81,gold,true).rotation.x=1.57
+tube(i*2+1,2,-2.5,.066,4,white)
+box(i*2,3.8,-2,.15,.24,5,ink)
+tube(i*2,0.44,1.38,.026,.88,white)}
+box(0,4,-2,52,.16,5,wood)
+for(let y of [.24,.49,.79])box(0,y,1.38,52,.037,.06,y>.7?wood:white)
+let light=new T.PointLight(0xffa455,15,7);light.position.set(1,2.8,-2);deck.add(light)
+function batch(obj){
+let sets={}
+for(let m of [...obj.children])if(m.geometry&&m.geometry.parameters&&!ropes.includes(m)){let id=m.material.type+m.material.color.getHex()+m.geometry.type
+;(sets[id]??=[]).push(m)}
+for(let ms of Object.values(sets))if(ms.length>1){
+let o=new T.InstancedMesh(ms[0].geometry,ms[0].material,ms.length)
+ms.forEach((m,i)=>{m.updateMatrix();o.setMatrixAt(i,m.matrix);obj.remove(m)});obj.add(o)}}
+// combine only identical shapes
+for(let obj of [ship,deck,boat]){for(let m of obj.children)if(m.geometry)m.geometry.type+=JSON.stringify(m.geometry.parameters);batch(obj)}
+const grid=new T.PlaneGeometry(1,1,155,155)
+grid.rotateX(-Math.PI/2)
+const pts=grid.attributes.position
+for(let j=0;j<pts.count;j++){
+const stretch=x=>x*(42+44000*x**6)
+pts.setXYZ(j,stretch(pts.getX(j)),0,stretch(pts.getZ(j))+34)}
+target=sea
+const mirror=new T.WebGLRenderTarget(360,640),refCam=cam.clone()
+const water=mesh(grid,0,0,0,ink)
+const field=new T.DataTexture(new Float32Array(144*144),144,144,T.RedFormat,T.FloatType)
+field.wrapS=field.wrapT=T.RepeatWrapping
+field.magFilter=field.minFilter=T.LinearFilter
+water.material=new T.ShaderMaterial({uniforms:{floating:{value:1},t:{value:0},waves:{value:field},reflection:{value:mirror.texture}},vertexShader:`
+uniform sampler2D waves; varying vec3 p;varying vec3 norm;
+float h(vec2 u){return texture2D(waves,u/38.+.5/144.).r+.23*texture2D(waves,u.yx/11.).r;}
+void main(){
+p=position;
+vec2 x=vec2(.26,0.);
+p.y=h(p.xz);
+norm=normalize(vec3(h(p.xz-x)-h(p.xz+x),.52,h(p.xz-x.yx)-h(p.xz+x.yx)));
+gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+fragmentShader:`uniform float floating; uniform float t; uniform sampler2D reflection; varying vec3 p;varying vec3 norm;
+void main(){
+vec2 u=p.xz-vec2(0.,34.);
+float hull=length(u/vec2(5.,1.4));
+if(hull<.64&&floating>.5)discard;
+vec3 V=normalize(cameraPosition-p);
+float d=length(cameraPosition-p);
+vec3 N=normalize(norm+vec3(.07*sin(u.x*14.+sin(u.y*8.)+4.*sin(u.x*2.+t+u.y)+t*2.),0.,.06*sin(u.y*21.+sin(u.x*5.)+5.*sin(u.y*2.+u.x+t)-t*3.))*exp(-d*.034));
+vec3 R=reflect(-V,N);
+float fres=pow(1.-clamp(dot(N,V),0.,1.),3.);
+vec3 sun=normalize(vec3(.32,.33,-1.));
+float light=dot(N,sun);
+vec3 col=mix(vec3(.009,.036,.076),vec3(.055,.29,.34),smoothstep(-.4,.95,light+p.y*.64));
+col+=vec3(.15,.26,.4)*fres;
+vec2 uv=gl_FragCoord.xy/vec2(720.,1280.);
+uv.y=1.-uv.y;
+vec4 refl=texture2D(reflection,clamp(uv+N.xz*vec2(.12,.32)+p.y*.028,.001,.999));
+col=mix(col,pow(max(vec3(.001),refl.rgb),vec3(.454)),refl.a*(.28+.4*fres));
+col+=vec3(.3,.48,.6)*pow(max(0.,dot(R,normalize(vec3(-.2,.72,.69)))),34.);float l=max(0.,dot(R,sun));
+col+=vec3(.61,.83,1.)*(pow(l,95.)*.67+pow(l,460.));
+col*=.49+.51*smoothstep(.72,1.65,hull);
+col+=vec3(.26,.55,.57)*smoothstep(.15,.36,p.y)*exp(-abs(hull-1.)*7.);
+gl_FragColor=vec4(mix(col,vec3(.13,.25,.36),smoothstep(42.,180.,d)),1.);}`})
+let rear=false
+const {sin,cos}=Math
+function oval(x,y,w,h,col,b=0){g.beginPath();g.ellipse(x,y,w,h,0,0,7);g.fillStyle=col;g.fill();if(b){g.lineWidth=b;g.stroke()}}
+function path(a,col,b=6){g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[i],a[i+1]);if(col){g.closePath();g.fillStyle=col;g.fill()}g.lineWidth=b;g.stroke()}
+function draw(g,id,time,seated){
+g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,960,1080)
+g.translate(480,1010);g.scale(1.86,1.86)
+const darkLine='#171429',hero=id===3,look=hero&&time>2.21,blink=Math.abs(time-2.16)<.064||Math.abs(time-.65)<.05,t=blink?-.08:1
+g.strokeStyle=darkLine;g.lineJoin=g.lineCap='round'
+function oval(x,y,w,h,col,b=0){g.beginPath();g.ellipse(x,y,w,h,0,0,7);g.fillStyle=col;g.fill();if(b){g.lineWidth=b;g.stroke()}}
+function path(a,col,b=6){g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[i],a[i+1]);if(col){g.closePath();g.fillStyle=col;g.fill()}g.lineWidth=b;g.stroke()}
+const lady=id===0, gent=id===1, coat=['#853457','#575269','#82614a','#176382','#426856','#704791'][id],dark='#181629',hair=['#492336','#72605b','#392634'][id]
+const clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>clamp(x)**2*(3-2*clamp(x))
+let step=hero?Math.min(5,time/.4):5,stop=hero?ease((time-1.6)/.4):1,lean=hero?ease((time-2.19)/.58):.17*sin(id+time*2),p=step%1
+const hip=seated?-95:-129+4*cos(2*Math.PI*step)*(1-stop)
+const swing=sin(Math.PI*(step+.5))*(1-stop)
+function foot(i){
+const s=Math.floor(step),moving=s%2===i
+let pos=moving? (s-.5+2*ease(p)-step)*108:54-108*p
+if(s===5)pos=i===1?-54:54
+pos+=stop*(i===0?-25:26)
+const rise=moving?29*sin(Math.PI*p):0
+let x=pos,y=-12-rise
+const L=Math.hypot(x,y-hip),a=Math.sqrt(Math.max(0,66**2-L**2/4))
+const knee=[x/2+(y-hip)*a/L,(hip+y)/2-x*a/L]
+path([0,hip,...knee,x,y],null,17)
+g.save();g.translate(x,y);g.rotate(moving?.35*sin(2*Math.PI*p):0)
+oval(8,3,21,8,darkLine,3);g.restore()}
+if(!seated){foot(0);foot(1)}
+else for(let a of [-1,1])path([a*21,hip,a*49,-75,a*49,-12,a*64,-12],null,20)
+g.save();g.translate(0,hip);g.rotate(.05+.18*lean+.018*sin(time*4))
+function arm(side){
+let angle=side*swing*.74+(seated?.25:0)
+g.save();g.translate(side*45,-100);g.rotate(-angle)
+let bend=seated? -side*48:22+lean*30
+path([0,0,-8,55,bend,93-lean*27],null,18)
+oval(bend,93-lean*27,12,13,darkLine);g.restore()}
+arm(1)
+path([-42,-122,40,-122,60,1,10,11,-54,5],coat,8)
+if(!rear){
+path([-42,-104,-23,-73,-30,-70,5,-29,-11,-115],hero?'#3c91a0':'#ded4bc',4)
+path([40,-102,28,-80,35,-73,8,-39,18,-110],hero?'#358697':'#ded4bc',4)
+for(let j of [-63,-36,-10])oval(25,j,5,5,'#ffb453',3)
+}else{path([0,-106,0,1],null,3);path([-40,-103,0,-85,41,-103,38,-120,-42,-120],coat,5)}
+if(hero){
+let flutter=8*sin(time*10)*(1-stop)
+path([-20,-112,-88+stop*45,-75+flutter,-118+stop*48,-53+flutter+stop*31,-86+stop*49,-56+flutter+stop*30,-67+stop*46,-42+flutter+stop*29,-8,-83],'#ed561d',6)
+path([-56,-128,48,-133,55,-98,10,-87,-51,-101],'#ff812a',7)}
+arm(-1)
+g.translate(7,-217);g.rotate(.035*sin(6*time)+lean*.23)
+if(!hero)g.scale(1.09,1.09)
+if(id===3){
+oval(0,0,124,119,'#b3b5ce',10);oval(8,-6,111,108,'#fff5e6')
+path([-118,11,-130,-51,-102,-98,-56,-115,-71,-130,2,-124,43,-139,38,-122,91,-101,122,-61,119,-10,86,-30,62,-76,25,-49,-32,-44,-10,-63,-70,-42,-92,9],'#573333',8)
+path([-106,-66,-73,-99,-17,-110,-54,-88],'#985539',2)
+for(let a of [-1,1]){
+let X=a*41+30-stop*16
+if(blink)path([X-17,14,X+19,14],null,6)
+else{oval(X,13,22,26,'#fff',6);oval(X+7,look?26:18,8,11,'#181429');oval(X+5,look?21:13,3,3,'white')}
+path([X-a*20,-28,X+a*14,-18],null,10)
+for(let j=0;j<3;j++)oval(X+a*(19+j*8),48+j%2*6,2.7,3,'#ba7458')}
+path([0,72,12,65,21,66,33,71],null,6)
+}else{
+if(lady)oval(-92,24,44,47,hair,7)
+if(rear)oval(0,0,97,101,hair||"#453145",8);else{
+oval(0,0,gent?92:98,101,'#b3afbf',8);oval(3,-6,gent?84:90,92,lady?'#ffebda':gent?'#edc9ad':'#cd9576')
+for(let a of [-1,1]){
+oval(a*84,-26,16,43,hair,4)
+let X=a*34+(id===2?-12:13)
+if(blink)path([X-8,12,X+8,12],null,5)
+else oval(X,12,7,12,dark)
+path([X-15,-10-a*5,X+13,-10+a*5],null,gent?9:5)
+if(gent)oval(X,12,23,23,'#ffffff14',4)
+if(lady)oval(a*91,37,8,11,'#ffecbb',3)}
+path([-12,56,1,51,19,55],null,5)
+}
+if(id===4){oval(0,-72,101,46,'#ded1a2',6);oval(0,-56,121,12,'#293948',6);oval(0,-77,11,11,'#c8943e',4)}else if(id===5){oval(0,-74,103,53,'#39243e',6);oval(68,-110,44,41,'#39243e',5);oval(54,-76,24,16,'#96649c',4);if(!rear)oval(-9,55,14,7,'#ad585c')}else if(gent){
+if(!rear)path([0,31,-16,26,-50,42,-30,49,0,41,38,50,59,38,25,26],hair,5)
+oval(0,-79,83,74,'#302c40',7)
+path([-85,-82,85,-82,85,-58,-85,-58],'#675468',4)
+oval(0,-58,117,13,'#302c40',7)}
+else if(lady){
+for(let i=-2;i<3;i++)oval(i*39,-55+9*Math.abs(i),24,23,hair,4)
+oval(-8,-88,86,53,'#863658',7)
+oval(0,-75,143,19,'#b15976',7)
+oval(-71,-122,12,43,'#ead3b0',4);oval(-93,-99,23,18,'#dca465',5)
+}else{
+oval(0,-72,109,48,'#956f55',7);path([-100,-72,-140,-48,-39,-46,93,-65],'#684336')
+path([7,-117,21,-93,24,-68],null,4)}
+}
+g.restore()}
+function actor2(parent,id,x,y,z,scale){
+let canvas=document.createElement('canvas');canvas.width=960;canvas.height=1080
+let ctx=canvas.getContext('2d'),map=new T.CanvasTexture(canvas);map.colorSpace=T.SRGBColorSpace
+const m=new T.Mesh(new T.PlaneGeometry(960*scale,1080*scale),new T.MeshBasicMaterial({map,alphaTest:.4}))
+m.position.set(x,y+470*scale,z);parent.add(m)
+return t=>{draw(ctx,id,t,parent===boat);map.needsUpdate=true;return m}}
+const hero=actor2(deck,3,0,0,-1,.00255)
+const extras=[[-3,.23,0],[-2,-.37,4],[-1,.45,2],[1,-.38,5],[2,.45,1]]
+const people=extras.map(([x,z,id])=>actor2(boat,id,x,.495,z,.00212))
+deck.visible=false;ropes.forEach(o=>o.visible=false)
+s.fog=new T.FogExp2(0x1b3555,.009)
+function level(x,z){
+const read=(i,j)=>field.image.data[((j+144)%144)*144+(i+144)%144]
+x*=144/38;z*=144/38
+const i=Math.floor(x),j=Math.floor(z),a=x-i,b=z-j
+return (1-b)*((1-a)*read(i,j)+a*read(i+1,j))+b*((1-a)*read(i,j+1)+a*read(i+1,j+1))}
+const words=`0 Titanic|.55 didn't have|1.14 enough lifeboats|2 for everyone.|2.92 So why did|3.65 some leave|4.1 half empty?|5.26 Picture yourself|6.05 on deck.|6.7 It's just|7.26 after midnight.|8.34 The lights are on.|9.37 People are|9.95 standing around|10.7 in their coats.|11.86 And someone|12.74 wants you to|13.24 climb over|14 the side.|14.96 Look down.|15.8 There's a little|16.54 wooden boat|17.23 hanging above|18 the Atlantic.|18.95 You can barely|19.79 see the water.|20.99 We know|21.41 how this ends.|22.5 They didn't.|23.46 Some passengers|24.46 were reluctant|25.25 to get in.|25.91 And early on,|26.8 some officers|27.59 were worried|28.2 about lowering|28.97 a fully loaded|29.83 boat.|30.36 One of the|30.87 first boats|31.52 had room for|32.14 sixty-five.|33.22 It left|33.8 with fewer|34.44 than half|35 that many.|36.13 Imagine watching|37.2 those empty seats|38.39 disappear|39.17 into the dark.|40.14 Want the full story?|41.14 Comment HISTORY|42.2 and I'll send you|42.95 the link to Histora.`.split('|').map(v=>[parseFloat(v),v.slice(v.indexOf(' ')+1)])
+function title(str,y,size,col){g.font='1000 '+size+'px "DejaVu Sans"';g.textAlign='center';g.lineJoin='round';g.lineWidth=12;g.strokeStyle='#0a0c1d';g.strokeText(str,360,y,635);g.fillStyle=col;g.fillText(str,360,y,635)}
+const crowd=[actor2(deck,0,-1.06,0,-1.59,.0023),actor2(deck,1,1.04,0,-1.6,.00243),actor2(deck,2,-.54,0,-2.14,.00198)]
+target=deck
+function shadow(x,z){
+const m=mesh(new T.CircleGeometry(.37,32),x,.004,z,ink,true)
+m.rotation.x=-Math.PI/2;m.scale.y=.48;m.material.transparent=true;m.material.opacity=.42;return m}
+const contact=shadow(0,-1),shadows=[shadow(-1.06,-1.59),shadow(1.04,-1.6),shadow(-.54,-2.14)]
+const cuts=[0,2.9,5.25,8.35,9.4,11.8,14.95,15.95,18.95,21,22.49,23.44,25.9,27.7,30.35,31.95,35.35,37.9,40.13,44.5]
+function capacity(t){
+ if(t<30.38||t>36.05)return
+ const orange='#EE7A3E',cream='#FFF1DC'
+ const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
+ const show=ease((t-30.38)/.3)*ease((36.05-t)/.32),load=ease((t-33.2)/.67)
+ g.save();g.globalAlpha=show;g.translate(360,288-35*(1-show))
+ g.fillStyle='rgba(18,18,28,.94)';g.beginPath();g.roundRect(-286,-114,572,228,34);g.fill()
+ g.textAlign='center';g.fillStyle=cream;g.font='bold 33px "DejaVu Sans"'
+ g.fillText('65 SEATS',0,-63)
+ g.beginPath();g.moveTo(-235,0);g.bezierCurveTo(-210,-57,170,-57,235,0);g.bezierCurveTo(170,57,-210,57,-235,0);g.closePath();g.fillStyle='#484455';g.fill()
+ g.save();g.clip();g.fillStyle=orange;g.fillRect(-235,-50,470*(1-.515*load)*ease((t-30.58)/.85),100)
+ g.strokeStyle='#1C1A16';g.lineWidth=4
+ for(let x=-200;x<=200;x+=40){g.beginPath();g.moveTo(x,-46);g.lineTo(x,46);g.stroke()}
+ g.restore()
+ g.strokeStyle=cream;g.lineWidth=3;g.setLineDash([5,4]);g.beginPath();g.moveTo(0,-46);g.lineTo(0,46);g.stroke()
+ g.fillStyle=t<33.45?cream:orange;g.font='bold 29px "DejaVu Sans"'
+ g.fillText(t<33.45?'FULL CAPACITY':'LESS THAN 50% FULL',0,87)
+ g.restore()
+}
+window.frame=(t,b64)=>{
+const n=cuts.findLastIndex(a=>a<=t),local=t-cuts[n],u=local/(cuts[n+1]-cuts[n])
+let angle=0
+deck.visible=[2,3,4,5,10,11,12].includes(n)
+ship.visible=!deck.visible;sea.visible=!deck.visible;boat.visible=!deck.visible&&![9,18].includes(n)
+rear=false
+if(deck.visible){
+let walk=n===2,groupShot=n===4||n===11,clock=walk?local:2.02+local*(n===5?.49:1)
+let x=walk?(Math.min(5,clock/.4)-2.5)*108*1.86*.00255:0
+let lead=hero(clock)
+contact.visible=lead.visible=n!==3
+lead.position.x=contact.position.x=x
+crowd.forEach((f,i)=>{const a=f(local+.42*i);a.visible=shadows[i].visible=groupShot&&(i!==2||n===4);a.rotation.z=.045*sin(t*2+i)})
+if(walk){cam.position.set(x*.92+.13,1.34,2.88);cam.lookAt(x*.92+.13,1.14,-1)}
+else if(n===3){cam.position.set(-4+u,2,1);cam.lookAt(2,2,-3)}
+else if(groupShot){cam.position.set((n===4?1:-1)*(.46-u*.76),1.69,4.55);cam.lookAt(0,1.07,-1)}
+else {cam.position.set(.56-u*.5,1.53,n===10?2.18:2.72-.19*u);cam.lookAt(.31,1.42,-1)}
+r.render(s,cam)
+}else{
+const bytes=Uint8Array.from(atob(b64),x=>x.charCodeAt(0))
+field.image.data.set(new Float32Array(bytes.buffer));field.needsUpdate=true
+water.material.uniforms.t.value=t
+let pitch=0,roll=0,H=0
+for(let x of [-3,-1,1,3])for(let z of [-1,1]){
+const h=level(x,34+z)
+pitch+=h*x/40;roll-=h*z/8;H+=h/8}
+boat.position.set(0,H-.44,34);boat.rotation.set(roll,.025*sin(t),pitch)
+const aim=new T.Vector3(0,1.1+H*.5,34)
+function shot(x,y,z,X,Y,Z){cam.position.set(x,y,z);aim.set(X,Y,Z)}
+const high=n===6||n===7||n===13
+water.material.uniforms.floating.value=high||!boat.visible?0:1;s.fog.density=boat.visible?.009:.003
+if(high){
+const lift=n===13?4.6*(1-u):6.4-(t-14.95)*.43
+boat.position.y+=lift
+boat.rotation.x*=.2;boat.rotation.z*=.2}
+ropes.forEach(o=>o.visible=high&&boat.position.y>.1)
+if(n===0){
+ const a=1.09-.38*u,dist=9+6*u
+ shot(dist*sin(a),10.7-2.8*u,34+dist*cos(a),.25,1.35,34)
+}
+if(n===1)shot(-10+5*u,7-u*3,50,0,1,34)
+if(n===6){rear=true;shot(1,24-2*u,22,0,6.6,34)}
+if(n===7)shot(9+u*2,11-2*u,49,0,boat.position.y+1,34)
+if(n===8)shot(-7,1.14+.24*u,48,0,1,34)
+if(n===9)shot(-41+u*4,24,189-u*10,0,11,0)
+if(n===13)shot(-5+u,8-4*u,53,0,boat.position.y+1,34)
+if(n===14||n===15){
+rear=n===14
+angle=rear?3.02-.62*u:1.04-.98*u
+const dist=rear?20:17+5*u
+cam.position.set(dist*sin(angle),rear?13-5*u:1.61+8.8*(1-u)**2,34+dist*cos(angle))}
+if(n===16){rear=true;shot(-7+3*u,14-4*u,17,0,1,34)}
+if(n===17){
+ rear=true
+ boat.rotation.set(.45*roll,-Math.PI/2,.45*pitch,'YXZ')
+ boat.position.z=34+u*6
+ shot(0,3.45-1.6*u,23-9*u,0,1,37)
+ s.fog.density=.04+.039*u
+ water.material.uniforms.floating.value=0
+}
+if(n===18)shot(-77+15*u,10,158+14*u,0,10,0)
+angle=Math.atan2(cam.position.x,cam.position.z-boat.position.z)
+cam.lookAt(aim)
+if(boat.visible)people.forEach((update,i)=>{const a=update((n===14||n===15?t-30.35:local)+i*.36);a.rotation.set(-.35*Math.atan2(cam.position.y-aim.y,Math.hypot(cam.position.x,cam.position.z-34)),angle-boat.rotation.y+.09*sin(t+i),0,"YXZ")})
+refCam.position.copy(cam.position);refCam.position.y*=-1
+refCam.lookAt(aim.x,-aim.y,aim.z)
+sea.visible=false;r.setRenderTarget(mirror);r.render(s,refCam)
+sea.visible=true;r.setRenderTarget(null);r.render(s,cam)
+}
+let sky=g.createLinearGradient(0,0,0,730);sky.addColorStop(0,'#050a20');sky.addColorStop(.7,'#234370');sky.addColorStop(1,'#697995')
+g.fillStyle=sky;g.fillRect(0,0,720,1280)
+for(let j=1;j<200;j++)oval((j*971.2+angle*900)%720,(j*j*17.27)%640,j%3*.65,.95,'#ddf8ff99')
+g.drawImage(r.domElement,0,0)
+if(n===17){g.fillStyle='rgba(2,8,24,'+(.025+.55*u*u)+')';g.fillRect(0,0,720,1280)}
+capacity(t)
+if(n===0){
+ g.save()
+ g.globalAlpha=Math.min(1,(2.9-t)*4)
+ title('WHY LEAVE',216,68,'#FFF1DC')
+ title('HALF EMPTY?',302,80+6*Math.exp(-t*8),'#EE7A3E')
+ g.restore()
+}
+let shade=g.createLinearGradient(0,810,0,1280);shade.addColorStop(0,'#07092000');shade.addColorStop(1,'#05061ac9');g.fillStyle=shade;g.fillRect(0,810,720,470)
+let [start,w]=words.findLast(a=>a[0]<=t)
+if(t>=41.14)title('COMMENT HISTORY',824,55,'#EE7A3E')
+if(start!==41.14)title(w,947,53+4*Math.exp(-20*(t-start)),/half|empty|sixty|Histora|down/.test(w)?'#EE7A3E':'#fff9ec')
+return c.toDataURL('image/jpeg',.94).split(',')[1]}
+</script>

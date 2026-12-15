@@ -1,0 +1,3 @@
+# bash monteer.sh <map met frames>   -> ../titanic-half-empty.mp4
+cd "$(dirname "$0")"
+ffmpeg -v error -y -framerate 30 -i "$1/%d.jpg" -i Dan.mp3 -f lavfi -i 'anoisesrc=color=pink:duration=44.5:amplitude=0.055' -filter_complex '[2:a]lowpass=f=650,tremolo=f=0.33:d=0.7[sea];[1:a]apad=whole_dur=44.5[v];[v][sea]amix=inputs=2:normalize=0,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume=14dB,aresample=192000,alimiter=limit=0.8:level=false,aresample=48000,afade=t=out:st=43.96:d=0.54[a]' -map 0:v -map '[a]' -c:v libx264 -crf 21 -preset slow -maxrate 7M -bufsize 14M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart ../titanic-half-empty.mp4

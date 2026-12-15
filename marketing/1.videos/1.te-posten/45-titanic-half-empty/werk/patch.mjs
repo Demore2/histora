@@ -1,0 +1,42 @@
+// reel-v6.html -> reel-v7.html. Elke vervanging moet precies het verwachte aantal keer raak zijn.
+import fs from 'node:fs'
+let h=fs.readFileSync('reel-v6.html','utf8')
+const v=(a,b,n=1)=>{const k=h.split(a).length-1;if(k!==n)throw Error(k+'x i.p.v. '+n+'x: '+a);h=h.split(a).join(b)}
+// 1080p
+v('<canvas width="720" height="1280">','<canvas width="1080" height="1920">')
+v('r.setSize(720,1280)','r.setSize(1080,1920);g.scale(1.5,1.5)')
+v('antialias:false','antialias:true')
+v('gl_FragCoord.xy/vec2(720.,1280.)','gl_FragCoord.xy/vec2(1080.,1920.)')
+v('new T.WebGLRenderTarget(360,640)','new T.WebGLRenderTarget(540,960)')
+v('g.drawImage(r.domElement,0,0)\n','g.drawImage(r.domElement,0,0,720,1280)\n')
+// Hoofd afgesneden: breder tekenvel (960 i.p.v. 640), en 1,5x scherper
+v('g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,640,1080)\ng.translate(320,1010)','g.setTransform(1.5,0,0,1.5,0,0);g.clearRect(0,0,960,1080)\ng.translate(480,1010)')
+v('canvas.width=640;canvas.height=1080','canvas.width=1440;canvas.height=1620')
+v('new T.PlaneGeometry(640*scale','new T.PlaneGeometry(960*scale')
+// Zwevende boot: het gat in het water schuift nu mee met de boot
+v('uniforms:{floating','uniforms:{bz:{value:34},floating')
+v('uniform float floating;','uniform float bz; uniform float floating;')
+v('p.xz-vec2(0.,34.)','p.xz-vec2(0.,bz)')
+v('let pitch=0,roll=0,H=0','const bz=34+(n===18?u*5:0);water.material.uniforms.bz.value=bz\nlet pitch=0,roll=0,H=0')
+v('level(x,34+z)','level(x,bz+z)')
+v('boat.position.set(0,H-.44,34)','boat.position.set(0,H-.44,bz)')
+v(';boat.position.z+=u*5','')
+// Opening: 1,14 s snelle duik naar het schip, dan meteen de pop in de menigte. Alle latere shots schuiven 1 op.
+v('cuts=[0,2.9,','cuts=[0,1.14,2.9,')
+v('[2,3,4,5,10,11,12].includes(n)','[1,3,4,5,6,11,12,13].includes(n)')
+v('![0,9,18].includes(n)','![0,10,19].includes(n)')
+v('let walk=n===2,groupShot=n===4||n===11','let walk=n===3,groupShot=n===1||n===5||n===12')
+v('local*(n===5?.49:1)','local*(n===6?.49:1)')
+v('contact.visible=lead.visible=n!==3','contact.visible=lead.visible=n!==4')
+v('(i!==2||n===4)','(i!==2||n!==12)')
+v('else if(n===3){cam','else if(n===4){cam')
+v('cam.position.set((n===4?1:-1)*(.46-u*.76),1.69,4.55)','n===1?cam.position.set(.5-.5*u,1.6,4.7-1.15*u):cam.position.set((n===5?1:-1)*(.46-u*.76),1.69,4.55)')
+v('n===10?1.83','n===11?1.83')
+v('const high=n===6||n===7||n===13','const high=n===7||n===8||n===14')
+v('lift=n===13','lift=n===14')
+v('if(n===0)shot(110-u*16,10+u*3,111,21,10,0)','if(n===0)shot(104-u*34,9+u*3,104-u*34,24-u*8,10,0)')
+v('(n===14||n===15?t','(n===15||n===16?t')
+v('if(n===14||n===15)','if(n===15||n===16)')
+v('rear=n===14','rear=n===15')
+for(const a of [18,17,16,13,9,8,7,6,1])v('if(n==='+a+')','if(n==='+(a+1)+')')
+fs.writeFileSync('reel-v7.html',h)
