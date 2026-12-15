@@ -5,8 +5,8 @@
 ### Ads — AdMob (`src/lib/advertenties.ts`, `ad-banner.tsx`, v1.2)
 
 `react-native-google-mobile-ads` (~17.2, **native** — a dev-client rebuild is needed after pulling).
-Placement, chosen by the owner on 2026-10-22: **a banner on Home (between "Continue reading" and the
-era rows) and on `tijdperk/[id]`, plus an interstitial after a finished story** — after the
+Placement, chosen by the owner on 2026-10-22: **a banner on Home (since 15 Dec 2026 directly under
+"Event of the week", above the trivia card; see the bullet below) and on `tijdperk/[id]`, plus an interstitial after a finished story** — after the
 character modal closes, never between chapters. **No banner in the reader**: the text is the product.
 Pro sees none of the three.
 
@@ -21,6 +21,11 @@ Pro sees none of the three.
   shows in a production build.** `__DEV__` always uses Google's `TestIds`, even when the real IDs are
   filled in: tapping your own live ad is invalid traffic and gets accounts suspended. The **app ID** is
   in `app.json` (plugin block), because it has to be in the manifest. Both platform IDs are real now (iOS since 1.5.2).
+- **Home banner moved 15 Dec 2026**: it sat under the whole "Great events" grid, where almost nobody
+  scrolls: AdMob showed 27 banner requests / 15 filled in 7 days but **0 impressions**. Now exactly one
+  `<AdBanner />` in `app/(tabs)/index.tsx`, directly under `WeekEventKaart` and above `TriviaKaart`, rendered
+  even without a week event. Spacing comes from `scrollContent` `gap: Spacing.five` on both sides. JS-only
+  change: needs an OTA to reach users.
 - `AdBanner` renders **nothing** until an ad has actually loaded (no grey placeholder strip), and it
   takes its width from its own layout, not the screen.
 - `toonInterstitial()` always resolves: `false` straight away if nothing is preloaded, so the reader
@@ -62,7 +67,7 @@ Pro sees none of the three.
 Het gratis model is: een beperkt aantal **nieuwe** verhalen per dag, plus één onderbreking aan het
 eind van een uitgelezen verhaal. Pro heft beide op. Alle schakelaars staan in
 **`src/constants/monetisatie.ts`** — `DAGELIJKSE_VERHAAL_LIMIET` (2), `VERHAAL_LIMIET_ENABLED` en
-`AD_ONDERBREKING_ENABLED`, allebei nu `false`.
+`AD_ONDERBREKING_ENABLED`; `VERHAAL_LIMIET_ENABLED` en `AD_ONDERBREKING_ENABLED` staan allebei op `true` (gecontroleerd 15 dec 2026).
 
 - **Gratis lezen kan alleen online, Pro leest ook offline** (1.2.1, keuze van de eigenaar).
   `useOnlinePoort()` (`hooks/use-online-poort.ts`) + `OfflineModal`, in `chapters.tsx` én de reader.
@@ -224,8 +229,8 @@ Het draaiboek staat in `supabase/README-billing.md`; hier de regels die code rak
   `abonnement-store` en het aanbod via `useProAanbodZichtbaar()` in `pro-access-banner.tsx`,
   nooit via de kale vlag. Zonder producten, op web of bij een netwerkfout valt alles terug op
   open, zodat er nooit een limiet staat zonder werkende aankoop. Gratis = 2 nieuwe verhalen per
-  dag, Pro = onbeperkt (keuze van de eigenaar, 2026-10-19). `AD_ONDERBREKING_ENABLED` blijft uit
-  tot er AdMob is.
+  dag, Pro = onbeperkt (keuze van de eigenaar, 2026-10-19). `AD_ONDERBREKING_ENABLED` staat sinds AdMob (v1.2)
+  aan (`true`).
 - **De stand op 2026-10-19:** de migratie is uitgevoerd en `revenuecat-sync` is gedeployd
   (`verify_jwt` uit). De secrets en de webhook staan, en het testevent gaf een 200. Het
   serviceaccount `revenuecat@historia-512118.iam.gserviceaccount.com` heeft Play-rechten. Nog

@@ -94,6 +94,12 @@ export default function OntdekScreen() {
           {/* (2) Event of the week */}
           {weekEvent ? <WeekEventKaart verhaal={weekEvent} /> : null}
 
+          {/* De enige banner op Home (v1.2). Sinds 15 dec 2026 direct onder "Event of the week" en boven de
+              trivia-kaart, ook zonder weekEvent: onder het hele raster grote events kwam bijna niemand, dus
+              0 vertoningen bij 15 gevulde verzoeken. Rendert niets voor Pro of zolang er geen echte
+              advertentie geladen is, dan sluit de `gap` gewoon aan. */}
+          <AdBanner />
+
           {/* (3) De enige ingang naar de trivia tegen Phoxy (1.4.5). */}
           <TriviaKaart />
 
@@ -101,11 +107,6 @@ export default function OntdekScreen() {
           <GroteEventsRaster />
 
           {/* De kaart "New story" staat sinds 1.4.5 op Explore, en nog maar één (wens van de eigenaar). */}
-
-          {/* De banner (v1.2) staat onder de reiskaart, de oppak-tegel en een eventuele nieuw-kaart.
-              Rendert niets voor Pro of zolang er geen echte advertentie
-              geladen is, dan sluit de `gap` gewoon aan. */}
-          <AdBanner />
 
           {/* (5) People you have met */}
           <OntmoetPersonen />
