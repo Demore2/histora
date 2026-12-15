@@ -61,7 +61,11 @@
   .taak .st { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
   .st.open { color: var(--goud); } .st.bezig { color: var(--accent); } .st.klaar { color: var(--groen); } .st.wacht { color: var(--zacht); }
   .taak .wie { color: var(--zacht); font-size: 11px; }
-  .onder { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; min-height: 0; }
+  .onder { grid-column: 1 / -1; display: grid; grid-template-columns: 1.5fr 1.1fr .9fr; gap: 12px; min-height: 0; }
+  .inzicht { padding: 4px 0 4px 10px; margin-bottom: 5px; border-left: 2px solid var(--zacht); font-size: 12px; }
+  .inzicht.alarm { border-color: var(--rood); } .inzicht.goed { border-color: var(--groen); }
+  .tabs span { cursor: pointer; margin-right: 18px; padding-bottom: 3px; } .tabs span.aan { color: var(--accent); border-bottom: 1px solid var(--accent); }
+  .curve { width: 90px; height: 18px; vertical-align: middle; } .curve polyline { fill: none; stroke: var(--accent); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
   .onder > .paneel { overflow: auto; min-height: 0; }
   header h1 { font-size: 26px; } .klok .tijd { font-size: 34px; }
   .doelbalk { grid-column: 1 / -1; border: 1px solid var(--goud); padding: 8px 16px; background: rgba(240,180,60,.05); display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; }
@@ -108,6 +112,7 @@
     <div class="groet" id="groet"></div>
     <div style="display:flex;gap:10px">
       <button id="brief">▶ Morning brief</button>
+      <button id="advies-nu" title="Jarvis schrijft een nieuw advies (kost een beetje van je Claude-limiet)">Nieuw advies</button>
       <button id="stil">■ Stil</button>
     </div>
     <div class="vraag">
@@ -124,7 +129,8 @@
   </div>
 
   <div class="onder">
-    <section class="paneel"><h2>Instagram · laatste reels</h2><div id="reels"></div></section>
+    <section class="paneel"><h2 class="tabs" id="tabs"><span data-tab="reels" class="aan">Instagram</span><span data-tab="youtube">YouTube</span><span data-tab="tiktok">TikTok</span></h2><div id="reels"></div><div id="youtube" hidden></div><div id="tiktok" hidden></div></section>
+    <section class="paneel"><h2>Live-analyse · elk kwartier</h2><div id="analyse"></div></section>
     <section class="paneel"><h2>Concurrenten · wat ontploft (top 3)</h2><div id="conc"></div></section>
   </div>
 
@@ -132,14 +138,11 @@
 
 <script src="data/data.js"></script>
 <script>
-const J = window.JARVIS || {};
+let J = window.JARVIS || {};
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const nl = (n, d = 0) => (n == null || isNaN(n) ? '–' : Number(n).toLocaleString('nl-NL', { maximumFractionDigits: d, minimumFractionDigits: d }));
 const geld = (n, v = '€') => (n == null ? '–' : `${v === 'USD' ? '$' : v === 'EUR' ? '€' : v}${nl(n, 2)}`);
-const B = J.cijfers?.bronnen || {};
-const app = B.app?.bronnen || {};
-const ig = B.instagram || {};
 
 // ---- klok
 function klok() {
@@ -150,10 +153,19 @@ function klok() {
 }
 klok(); setInterval(klok, 1000);
 
+// ---- alles tekenen; draait opnieuw zodra er nieuwe cijfers, taken of advies zijn
+function toon() {
+const B = J.cijfers?.bronnen || {};
+const app = B.app?.bronnen || {};
+const ig = B.instagram || {};
+
+// ---- live-analyse (vaste regels uit jarvis/analyse.mjs)
+$('analyse').innerHTML = (J.cijfers?.analyse || []).map((a) => `<div class="inzicht ${esc(a.soort)}">${esc(a.tekst)}</div>`).join('') || '<div class="leeg">Nog geen analyse.</div>';
+
 // ---- chips
 const versHeid = J.cijfers ? (Date.now() - new Date(J.cijfers.opgehaald)) / 36e5 : Infinity;
 $('chips').innerHTML = [
-  ['ONLINE', true], ['LOKAAL', true], [versHeid < 12 ? 'DATA VERS' : 'DATA OUD', versHeid < 12], [J.advies ? 'ADVIES KLAAR' : 'GEEN ADVIES', !!J.advies],
+  ['ONLINE', true], ['LOKAAL', true], [versHeid < 0.75 ? 'LIVE' : 'DATA OUD', versHeid < 0.75], [J.advies?.datum === vandaag() ? 'ADVIES VAN VANDAAG' : 'ADVIES OUD', J.advies?.datum === vandaag()],
 ].map(([t, ok]) => `<span class="chip${ok ? '' : ' uit'}">${t}</span>`).join('');
 
 // ---- vitals
@@ -178,6 +190,7 @@ $('log').innerHTML = logRegels.map((r) => `<div class="${/FOUT/.test(r) ? 'fout'
 
 // ---- koppelingen
 const regel = (naam, st) => {
+  if (B.app?.status === 'fout' && !['Instagram', 'YouTube', 'TikTok'].includes(naam)) st = 'fout';
   const klas = st === 'ok' ? 'ok' : st === 'fout' ? 'rood' : 'waarsch';
   const tekst = { ok: 'OK', fout: 'FOUT', niet_geconfigureerd: 'NIET INGESTELD', niet_gekoppeld: 'NIET GEKOPPELD', deels: 'DEELS (GEEN INZICHTEN)' }[st] || (st || 'ONBEKEND').toUpperCase();
   return `<div class="bron"><span>${naam} ${'.'.repeat(Math.max(2, 18 - naam.length))}</span><span class="${klas}">${tekst}</span></div>`;
@@ -209,12 +222,27 @@ const MND = ['JAN','FEB','MRT','APR','MEI','JUN','JUL','AUG','SEP','OKT','NOV','
 function dagNaam(t) { const d = new Date(t); return isNaN(d) ? '–' : `${d.getDate()} ${MND[d.getMonth()]}`; }
 const geenInzicht = media.length && media.every((m) => m.insights_fout);
 $('reels').innerHTML = media.length
-  ? (geenInzicht ? '<div class="waarsch" style="margin-bottom:8px;font-size:11.5px">Views, kijktijd, shares en saves: Meta geeft ze nog niet vrij. Wacht op de nieuwe Instagram-sleutel met inzichtrechten.</div>' : '') + `<table><tr><th>Reel</th><th>Datum</th><th>Views</th><th>Kijktijd</th><th>Likes</th><th>Shares</th><th>Saves</th><th>Reacties</th></tr>${media.map((m) => `<tr>
-      <td><a href="${esc(m.permalink)}" target="_blank" title="${esc(m.caption)}">${esc((m.caption || '').split('\n')[0] || m.media_product_type)}</a></td>
-      <td>${dagNaam(m.timestamp)}</td><td>${nl(m.views)}</td>
-      <td>${m.ig_reels_avg_watch_time != null ? nl(m.ig_reels_avg_watch_time / 1000, 1) + 's' : '–'}</td>
+  ? (geenInzicht ? '<div class="waarsch" style="margin-bottom:8px;font-size:11.5px">Views, kijktijd, shares en saves: Meta geeft ze nog niet vrij. Wacht op de nieuwe Instagram-sleutel met inzichtrechten.</div>' : '') + `<table><tr><th>Reel</th><th>Datum</th><th>Views</th><th>Per uur</th><th>Kijktijd</th><th>Bekeken</th><th>Likes</th><th>Shares</th><th>Saves</th><th>Reacties</th></tr>${media.map((m) => `<tr>
+      <td><a href="${esc(m.permalink)}" target="_blank" title="${esc(m.caption)}">${esc(m.naam || (m.caption || '').split('\n')[0] || m.media_product_type)}</a></td>
+      <td>${dagNaam(m.timestamp)}</td><td>${nl(m.views)}</td><td>${m.groei_uur > 0 ? `<span class="ok">+${nl(m.groei_uur)}</span>` : nl(m.groei_uur)}</td>
+      <td>${m.ig_reels_avg_watch_time != null ? nl(m.ig_reels_avg_watch_time / 1000, 1) + 's' : '–'}</td><td>${m.kijk_pct != null ? m.kijk_pct + '%' : '–'}</td>
       <td>${nl(m.likes ?? m.like_count)}</td><td>${nl(m.shares)}</td><td>${nl(m.saved)}</td><td>${nl(m.comments ?? m.comments_count)}</td></tr>`).join('')}</table>`
   : `<div class="leeg">${esc(B.instagram?.melding || ig.media?.fout || 'Nog geen Instagram-cijfers.')}</div>`;
+
+// ---- YouTube en TikTok (zelfde paneel, eigen tabblad)
+const tabel = (bron, kop, koppen, rij) => (bron?.videos?.length
+  ? `<div class="sub" style="margin-bottom:6px">${kop}</div>` + (bron.status === 'fout' ? `<div class="waarsch">Ophalen mislukt, dit zijn de laatste goede cijfers: ${esc(bron.melding)}</div>` : '')
+    + `<table><tr>${['Video', 'Datum', ...koppen].map((k) => `<th>${k}</th>`).join('')}</tr>${bron.videos.map((v) => `<tr><td><a href="${esc(v.link)}" target="_blank" title="${esc(v.titel)}">${esc(v.titel)}</a></td><td>${dagNaam(v.gepost)}</td>${rij(v).map((w) => `<td>${w}</td>`).join('')}</tr>`).join('')}</table>`
+  : `<div class="leeg">${esc(bron?.melding || 'Nog geen cijfers.')}</div>`);
+const proc = (n) => (n == null ? '–' : `${nl(n)}%`);
+// retentiegrafiek: hoogte = % dat nog kijkt (0 tot 150, want opnieuw kijken telt boven de 100)
+const curve = (r) => (r?.length > 1 ? `<svg class="curve" viewBox="0 0 100 100" preserveAspectRatio="none"><title>Begin ${r[0]}%, helft ${r[r.length >> 1]}%, eind ${r.at(-1)}%</title><polyline points="${r.map((p, i) => `${(i / (r.length - 1)) * 100},${100 - Math.min(p, 150) / 1.5}`).join(' ')}"/></svg>` : '–');
+const yt = B.youtube, tt = B.tiktok;
+$('youtube').innerHTML = (yt?.analytics_fout ? `<div class="waarsch">Kijktijd niet gelezen: ${esc(yt.analytics_fout)}</div>` : '')
+  + tabel(yt, `${nl(yt?.kanaal?.abonnees)} abonnees · kijktijd loopt 2-3 dagen achter`, ['Views', 'Kijktijd', 'Bekeken', 'Na 3 s', 'Retentie', 'Likes', 'Shares', 'Abo\'s', 'Reacties'],
+    (v) => [nl(v.views), v.kijktijd != null ? nl(v.kijktijd) + 's' : '–', proc(v.kijk_pct), proc(v.na_3s), curve(v.retentie), nl(v.likes), nl(v.shares), nl(v.abonnees), nl(v.reacties)]);
+$('tiktok').innerHTML = tabel(tt, `${nl(tt?.volgers)} volgers · kijktijd staat alleen in TikTok Studio`, ['Views', 'Likes', 'Shares', 'Saves', 'Reacties'],
+  (v) => [nl(v.views), nl(v.likes), nl(v.shares), nl(v.saves), nl(v.reacties)]);
 
 // ---- concurrenten: top 3 posts van de laatste 7 dagen per groep (views, anders likes)
 const week = Date.now() - 7 * 864e5;
@@ -239,11 +267,31 @@ $('doelstand').textContent = `${stand != null ? nl(stand) : '–'} / ${nl(doel.d
 $('segm').innerHTML = Array.from({ length: 30 }, (_, i) => `<i class="${i < Math.round(pct * 30) ? 'aan' : ''}"></i>`).join('');
 $('doelpct').textContent = `${nl(pct * 100, 1)}%`;
 
-// ---- groet + spraak (browserstem, gratis en lokaal)
-const uur = new Date().getHours();
-const groet = (uur < 12 ? 'Goedemorgen' : uur < 18 ? 'Goedemiddag' : 'Goedenavond') + '. ' +
-  (J.advies?.samenvatting || (J.cijfers ? 'De cijfers staan klaar.' : 'Mission control online. Nog geen scout-run.'));
-$('groet').textContent = groet;
+// ---- groet (een lopend gesprek blijft staan)
+const gezegd = gesprek.filter((g) => g.wie === 'jarvis').at(-1);
+const u = new Date().getHours();
+if (!denkt) $('groet').textContent = gezegd ? gezegd.tekst : (u < 12 ? 'Goedemorgen' : u < 18 ? 'Goedemiddag' : 'Goedenavond') + '. '
+  + (J.advies?.samenvatting || (J.cijfers ? 'De cijfers staan klaar.' : 'Nog geen scout-run.'));
+}
+
+$('tabs').onclick = (e) => {
+  const tab = e.target.dataset.tab;
+  if (!tab) return;
+  for (const s of $('tabs').children) { s.classList.toggle('aan', s === e.target); $(s.dataset.tab).hidden = s !== e.target; }
+};
+
+// ---- live: elke 30 s kijken of de scout iets nieuws heeft, zonder de pagina te herladen
+const vandaag = () => new Date().toLocaleDateString('sv-SE');
+async function laad() {
+  try {
+    const r = await fetch('data/data.js', { cache: 'no-store' });
+    const nieuw = JSON.parse((await r.text()).replace(/^window\.JARVIS = /, '').replace(/;\s*$/, ''));
+    if (nieuw.gebouwd !== J.gebouwd) { J = nieuw; klok(); }
+    toon();
+  } catch { /* server even weg: volgende keer weer */ }
+}
+
+// ---- spraak (browserstem, gratis en lokaal)
 let praat = false;
 function spreek(tekst) {
   if (!('speechSynthesis' in window)) return;
@@ -260,6 +308,7 @@ function spreek(tekst) {
   speechSynthesis.speak(u);
 }
 $('brief').onclick = () => {
+  const uur = new Date().getHours();
   const dag = uur < 12 ? 'Good morning' : uur < 18 ? 'Good afternoon' : 'Good evening';
   spreek(J.advies?.spraak ? `${dag}, sir. ${J.advies.spraak}` : `${dag}, sir. Mission control is online. ${J.cijfers ? 'The figures are ready on your screen.' : 'No scout run yet.'}`);
 };
@@ -269,16 +318,29 @@ $('stil').onclick = () => { speechSynthesis.cancel(); praat = false; $('status')
 const viaServer = location.protocol.startsWith('http');
 const invoer = $('invoer');
 let gesprek = JSON.parse(sessionStorage.getItem('jarvis-gesprek') || '[]');
-const laatste = gesprek.filter((g) => g.wie === 'jarvis').at(-1);
-if (laatste) $('groet').textContent = laatste.tekst;
 if (!viaServer) { invoer.placeholder = 'Praten kan alleen via Jarvis.cmd (http://localhost:7777)'; invoer.disabled = true; $('stuur').disabled = true; $('mic').disabled = true; $('status').textContent = 'Alleen-lezen: open Jarvis.cmd om te praten'; }
 let denkt = false;
-async function stuur() {
-  const tekst = invoer.value.trim();
+toon();
+if (viaServer) setInterval(laad, 30_000);
+
+// advies van de AI: vanzelf 1x per dag als de pagina openstaat, verder alleen via de knop
+const ADVIES = 'Hoe staan we ervoor? Schrijf het advies van vandaag. Gebruik ook het veld "analyse" in cijfers.json.';
+$('advies-nu').onclick = () => stuur(ADVIES);
+function dagAdvies() {
+  if (!viaServer || denkt || J.advies?.datum === vandaag() || localStorage.getItem('jarvis-advies-dag') === vandaag()) return;
+  localStorage.setItem('jarvis-advies-dag', vandaag()); // ook als het mislukt: nooit vaker dan 1x per dag
+  stuur(ADVIES, true);
+}
+setTimeout(dagAdvies, 3000);
+setInterval(dagAdvies, 10 * 60_000);
+
+async function stuur(opdracht, stil = false) {
+  const tekst = opdracht || invoer.value.trim();
   if (!tekst || denkt || !viaServer) return;
-  invoer.value = ''; denkt = true; praat = true;
+  if (!opdracht) invoer.value = '';
+  denkt = true; praat = true;
   $('status').textContent = 'Jarvis denkt na...';
-  $('groet').textContent = '› ' + tekst;
+  $('groet').textContent = opdracht ? 'Ik maak het advies van vandaag. Dit duurt een paar minuten.' : '› ' + tekst;
   try {
     const r = await fetch('/vraag', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tekst, geschiedenis: gesprek }) });
     const a = await r.json();
@@ -287,19 +349,16 @@ async function stuur() {
     sessionStorage.setItem('jarvis-gesprek', JSON.stringify(gesprek));
     $('groet').textContent = a.tekst;
     denkt = false;
-    // na het voorlezen de pagina verversen, zodat nieuwe cijfers, taken en advies zichtbaar zijn
-    const ververs = () => setTimeout(() => location.reload(), 600);
-    if (a.spraak && 'speechSynthesis' in window) {
-      spreek(a.spraak);
-      const u = speechSynthesis; const wacht = setInterval(() => { if (!u.speaking) { clearInterval(wacht); ververs(); } }, 500);
-    } else { praat = false; $('status').textContent = 'Standby'; ververs(); }
+    praat = false; $('status').textContent = 'Standby';
+    laad();
+    if (a.spraak && !stil) spreek(a.spraak);
   } catch (e) {
     denkt = false; praat = false;
     $('status').textContent = 'Standby';
     $('groet').textContent = 'Geen verbinding met de Jarvis-server. Draait Jarvis.cmd nog?';
   }
 }
-$('stuur').onclick = stuur;
+$('stuur').onclick = () => stuur();
 invoer.addEventListener('keydown', (e) => { if (e.key === 'Enter') stuur(); });
 // microfoon: spraakherkenning van de browser (Nederlands)
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;

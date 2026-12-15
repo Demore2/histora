@@ -3,13 +3,14 @@
  * Jarvis-scout: haalt alle cijfers op zonder AI en schrijft ze naar jarvis/data/.
  *
  *   node jarvis/scout.mjs            -> cijfers ophalen + data.js voor het dashboard
+ *   node jarvis/scout.mjs --live     -> idem, maar de rest hooguit 1x per uur (live.mjs, elk kwartier)
  *   node jarvis/scout.mjs --bouw     -> alleen data.js opnieuw bouwen (na een nieuw advies of nieuwe taken)
  *
  * Bronnen (elk los; één kapotte bron neemt de rest niet mee):
  *   app       -> edge function beheer-dashboard (RevenueCat, Analytics, AdMob, Play, App Store), 7 dagen
  *   instagram -> edge function ig-trial-post {action:'stats'} (eigen reels + concurrenten)
- *   youtube   -> nog niet gekoppeld (YouTube Analytics, OAuth)
- *   tiktok    -> nog niet gekoppeld (Chrome-script)
+ *   youtube   -> YouTube Data + Analytics API (kanalen.mjs; 1x inloggen met youtube-login.mjs)
+ *   tiktok    -> openbare profielcijfers, zonder login (kanalen.mjs)
  *
  * Geheim: IG_TRIAL_SECRET uit .env.local (zelfde waarde als het edge-secret). Uitvoer in jarvis/data/
  * staat in .gitignore: daar staan omzet en stats in.
@@ -17,6 +18,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { analyseer, code, verrijk } from './analyse.mjs';
+import { haalTiktok, haalYoutube, youtubeGekoppeld } from './kanalen.mjs';
 
 const HIER = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HIER, '..');
@@ -42,6 +45,13 @@ const leesJson = (p, standaard) => {
     return standaard;
   }
 };
+
+/** Eerst naast het bestand schrijven, dan omwisselen: het dashboard leest zo nooit een half bestand. */
+function schrijf(naam, tekst) {
+  const doel = path.join(DATA, naam);
+  fs.writeFileSync(`${doel}.nieuw`, tekst);
+  fs.renameSync(`${doel}.nieuw`, doel);
+}
 
 async function functie(naam, body, env) {
   const url = `${env.EXPO_PUBLIC_SUPABASE_URL}/functions/v1/${naam}`;
@@ -75,34 +85,73 @@ async function haalOp() {
   }
   const conc = leesJson(path.join(HIER, 'concurrenten.json'), { groot: [], klein: [] });
   const bronnen = {};
+  // bij een fout blijven de laatste goede cijfers staan, met status 'fout' erbij
+  const oud = leesJson(path.join(DATA, 'cijfers.json'), {});
+  const uurOud = !(Date.now() - new Date(oud.uur_opgehaald ?? 0) < 58 * 60_000);
+  const alles = !process.argv.includes('--live') || uurOud || oud.bronnen?.app?.status !== 'ok';
 
-  stap('SCOUT: app-cijfers ophalen (RevenueCat, Analytics, AdMob, Play, App Store)...');
-  try {
+  if (!alles) {
+    bronnen.app = oud.bronnen.app;
+    stap('APP ........ OK (1x per uur)');
+  } else try {
+    stap('SCOUT: app-cijfers ophalen (RevenueCat, Analytics, AdMob, Play, App Store)...');
     bronnen.app = { status: 'ok', ...(await functie('beheer-dashboard', { dagen: 7, vers: true }, env)) };
     stap('APP ........ OK');
   } catch (e) {
-    bronnen.app = { status: 'fout', melding: e.message };
+    bronnen.app = { ...oud.bronnen?.app, status: 'fout', melding: e.message };
     stap(`APP ........ FOUT (${e.message})`);
   }
 
   stap('SCOUT: Instagram + concurrenten ophalen...');
   try {
-    const ig = await functie('ig-trial-post', { action: 'stats', aantal: 15, concurrenten: [...conc.groot, ...conc.klein] }, env);
+    const ig = await functie('ig-trial-post', { action: 'stats', aantal: 15, concurrenten: alles ? [...conc.groot, ...conc.klein] : [] }, env);
     for (const c of ig.concurrenten ?? []) c.groep = conc.groot.includes(c.username) ? 'groot' : 'klein';
+    if (!alles) ig.concurrenten = oud.bronnen.instagram?.concurrenten ?? [];
     bronnen.instagram = { status: 'ok', ...ig };
     stap('INSTAGRAM .. OK');
   } catch (e) {
-    bronnen.instagram = { status: 'fout', melding: e.message };
+    bronnen.instagram = { ...oud.bronnen?.instagram, status: 'fout', melding: e.message };
     stap(`INSTAGRAM .. FOUT (${e.message})`);
   }
 
-  bronnen.youtube = { status: 'niet_gekoppeld', melding: 'YouTube Analytics nog koppelen (1x inloggen)' };
-  bronnen.tiktok = { status: 'niet_gekoppeld', melding: 'Chrome-script nog bouwen (1x inloggen)' };
-  stap('YOUTUBE .... NIET GEKOPPELD');
-  stap('TIKTOK ..... NIET GEKOPPELD');
+  const kanaal = async (naam, label, haal) => {
+    if (!alles && oud.bronnen?.[naam]?.status === 'ok') {
+      bronnen[naam] = oud.bronnen[naam];
+      stap(`${label} OK (1x per uur)`);
+      return;
+    }
+    try {
+      bronnen[naam] = { status: 'ok', ...(await haal()) };
+      stap(`${label} OK${bronnen[naam].analytics_fout ? ` (kijktijd: FOUT, ${bronnen[naam].analytics_fout})` : ''}`);
+    } catch (e) {
+      bronnen[naam] = { ...oud.bronnen?.[naam], status: 'fout', melding: e.message };
+      stap(`${label} FOUT (${e.message})`);
+    }
+  };
+  if (youtubeGekoppeld(env)) await kanaal('youtube', 'YOUTUBE ....', () => haalYoutube(env));
+  else {
+    bronnen.youtube = { status: 'niet_gekoppeld', melding: 'Nog 1x inloggen: node jarvis/youtube-login.mjs' };
+    stap('YOUTUBE .... NIET GEKOPPELD');
+  }
+  await kanaal('tiktok', 'TIKTOK .....', haalTiktok);
 
-  const cijfers = { opgehaald: new Date().toISOString(), bronnen, log };
-  fs.writeFileSync(path.join(DATA, 'cijfers.json'), JSON.stringify(cijfers, null, 2));
+  const nu = Date.now();
+  const ig = bronnen.instagram;
+  const media = Array.isArray(ig.media) ? ig.media : [];
+  const verloop = leesJson(path.join(DATA, 'verloop.json'), []).filter((v) => nu - v.t < 7 * 864e5);
+  if (ig.status === 'ok') verrijk(media, leesJson(path.join(HIER, 'reels.json'), {}), verloop, nu);
+  const analyse = analyseer({
+    media, volgers: ig.account?.followers_count, verloop, nu,
+    fouten: [['app', 'App-cijfers'], ['instagram', 'Instagram'], ['youtube', 'YouTube'], ['tiktok', 'TikTok']]
+      .filter(([b]) => bronnen[b].status === 'fout').map(([, naam]) => naam),
+  });
+  if (ig.status === 'ok') {
+    verloop.push({ t: nu, volgers: ig.account?.followers_count, views: Object.fromEntries(media.map((m) => [code(m), m.views])) });
+    schrijf('verloop.json', JSON.stringify(verloop));
+  }
+
+  const cijfers = { opgehaald: new Date(nu).toISOString(), uur_opgehaald: alles ? new Date(nu).toISOString() : oud.uur_opgehaald, analyse, bronnen, log };
+  schrijf('cijfers.json', JSON.stringify(cijfers, null, 2));
   fs.writeFileSync(
     path.join(DATA, 'geschiedenis', `${new Date().toISOString().slice(0, 10)}.json`),
     JSON.stringify(cijfers),
@@ -118,7 +167,7 @@ function bouw() {
     ...(({ taken = [], doel = null }) => ({ taken, doel }))(leesJson(path.join(HIER, 'taken.json'), {})),
     gebouwd: new Date().toISOString(),
   };
-  fs.writeFileSync(path.join(DATA, 'data.js'), `window.JARVIS = ${JSON.stringify(data)};\n`);
+  schrijf('data.js', `window.JARVIS = ${JSON.stringify(data)};\n`);
   console.log('Dashboard bijgewerkt: jarvis/data/data.js');
 }
 

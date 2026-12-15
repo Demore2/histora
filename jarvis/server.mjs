@@ -57,6 +57,8 @@ function vraagClaude(tekst, geschiedenis) {
 http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${POORT}`);
   if (req.method === 'POST' && url.pathname === '/vraag') {
+    // alleen het eigen dashboard: een andere website in Chrome mag Jarvis geen opdrachten geven
+    if (req.headers.origin !== `http://localhost:${POORT}`) { res.writeHead(403); return res.end('{}'); }
     let body = '';
     for await (const d of req) body += d;
     let j = {};
@@ -76,4 +78,7 @@ http.createServer(async (req, res) => {
   // draait al (autostart bij inloggen): dan is deze tweede kopie niet nodig
   if (e.code === 'EADDRINUSE') { console.log('Jarvis draait al op deze pc.'); process.exit(0); }
   throw e;
-}).listen(POORT, '127.0.0.1', () => console.log(`Jarvis draait op http://localhost:${POORT}`));
+}).listen(POORT, '127.0.0.1', () => {
+  console.log(`Jarvis draait op http://localhost:${POORT}`);
+  import('./live.mjs'); // elk kwartier verse cijfers
+});

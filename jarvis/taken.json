@@ -8,17 +8,17 @@
   "taken": [
     {
       "id": "history-dm-test",
-      "titel": "Testen of HISTORY-comment nog de app-link stuurt (0 iOS-installs sinds 9 dec)",
+      "titel": "HISTORY-comment getest: app-link werkt; er komen alleen te weinig comments",
       "wie": "Eigenaar + Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-14",
-      "deadline": "2026-12-14"
+      "deadline": "2026-12-15"
     },
     {
       "id": "titanic-trials",
-      "titel": "5 Titanic-trials: 13:00 live; 15:30, 19:00, 20:30 en 22:00 gepland",
+      "titel": "Titanic-trials: ijsberg-trial op 0 views, leek te veel op de andere (volgens eigenaar)",
       "wie": "Wouter",
-      "status": "bezig",
+      "status": "klaar",
       "sinds": "2026-12-14",
       "deadline": "2026-12-14"
     },
@@ -26,15 +26,15 @@
       "id": "titanic-reacties",
       "titel": "Eerste reactie plaatsen bij trial 2 (15:30) en trial 3 (20:30), en bij Apollo (17:00)",
       "wie": "Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-14",
       "deadline": "2026-12-14"
     },
     {
       "id": "titanic-winnaar",
-      "titel": "Apollo meten (10:00), trialwinnaar kiezen (13:00) en om 17:00 posten",
+      "titel": "Besloten: geen Titanic-winnaar posten, resultaten te slecht",
       "wie": "Youp + Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-14",
       "deadline": "2026-12-15"
     },
@@ -68,30 +68,30 @@
     },
     {
       "id": "conc-bron",
-      "titel": "Concurrenten: 3 handles nakijken (ancient.ideal en outis.history geven een fout, squireexplains heeft maar 7 volgers)",
+      "titel": "Concurrenten nagekeken: ancient.ideal en outis.history alleen op TikTok gevonden, squireexplains groot op YouTube",
       "wie": "Youp",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-11"
     },
     {
       "id": "admob-check",
-      "titel": "AdMob: 0 vertoningen in 7 dagen, uitzoeken",
+      "titel": "AdMob uitgezocht: 43 advertenties geladen, 0 in beeld (geen accountprobleem); bannerplek op Home is de volgende keuze",
       "wie": "Denzel + Sven",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-11"
     },
     {
       "id": "jarvis-youtube",
-      "titel": "YouTube Analytics koppelen (retentiegrafiek per short)",
+      "titel": "YouTube gekoppeld aan Jarvis (views, kijktijd, retentie per video)",
       "wie": "Dave + eigenaar (1x inloggen)",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-11"
     },
     {
       "id": "jarvis-tiktok",
-      "titel": "TikTok-cijfers via Chrome-script",
+      "titel": "TikTok-cijfers gekoppeld (openbaar, zonder login; kijktijd niet beschikbaar)",
       "wie": "Dave + eigenaar (1x inloggen)",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-11"
     },
     {
