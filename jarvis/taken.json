@@ -7,6 +7,22 @@
   },
   "taken": [
     {
+      "id": "spartacus-live",
+      "titel": "Spartacus live op alle 3, reactie vastgezet, reel in reels.json; nog: 24-uursmeting Titanic",
+      "wie": "Wouter",
+      "status": "open",
+      "sinds": "2026-12-16",
+      "deadline": "2026-12-16"
+    },
+    {
+      "id": "onderwerp-video-3",
+      "titel": "Tsjernobyl V4.2 ingepland op alle 3 (17 dec 16:00); na live controleren, Instagram-reactie vastzetten, reel in reels.json",
+      "wie": "Wouter",
+      "status": "open",
+      "sinds": "2026-12-16",
+      "deadline": "2026-12-17"
+    },
+    {
       "id": "jarvis-uit",
       "titel": "Jarvis-dashboard, server en opstart uitgezet; alleen het ophaalscript (scout.mjs) blijft",
       "wie": "Dave",

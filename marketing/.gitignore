@@ -14,3 +14,7 @@ vel*.jpg
 stills-*/
 masker-*
 *.log
+
+# Losse renderframes per video (honderden MB), niet in de repo
+Frames/
+Frames-*/

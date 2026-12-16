@@ -4,7 +4,18 @@ Dit is de centrale handleiding voor nieuwe Codex-chats. De lokale projectmap is 
 
 ## Begin van een chat
 
-Lees eerst STATUS.md en alleen het dossier dat bij de vraag hoort. Bij visueel werk bekijk je de character sheet. Gebruik Titanic V8 als referentie voor beeld, montage en geluid. Zoek op de dossiernaam in productie en gepost als de map is verplaatst. De oude chats zijn niet nodig. Houd de context klein. Geef bij afronding de versie, links, controles, open punten en volgende stap. Werk STATUS.md en het betreffende dossier bij. Bewaar nieuwe, herbruikbare lessen hier zodra ze bevestigd zijn.
+Lees eerst STATUS.md en alleen het dossier dat bij de vraag hoort. Bij visueel werk bekijk je de character sheet. Gebruik Titanic V8 en Spartacus V4.1 als referentie voor het personage en de afwerking. Voor wereld, camera, tempo en script geldt vanaf video 3 de sectie "Richting vanaf video 3". Zoek op de dossiernaam in productie en gepost als de map is verplaatst. De oude chats zijn niet nodig. Houd de context klein. Geef bij afronding de versie, links, controles, open punten en volgende stap. Werk STATUS.md en het betreffende dossier bij. Bewaar nieuwe, herbruikbare lessen hier zodra ze bevestigd zijn.
+
+## Automatische skillkeuze voor elke nieuwe projectchat
+
+Quinten wil de skills niet telkens zelf hoeven noemen. Open bij Histora-productie, revisie, controle, overdracht en evaluatie altijd eerst `.agents/skills/histora-production/SKILL.md` na STATUS.md. Gebruik daarnaast automatisch de passende beschikbare skill op het moment dat je die stap uitvoert.
+
+- `viral-hooks` voor de openingsvraag, het eerste beeld en de eerste drie seconden.
+- `short-form-video` voor een nieuw script, shotplan, tempo, verticale montage en retentie.
+- `thumbnail-design` voor de omslag en de combinatie van titel en beeld. Houd de Histora-omslag verticaal en gebruik het eigen beeldmateriaal.
+- `video-tool:video-understanding` voor aangeleverde referentieclips als dat lokaal kan of de clip al gedeeld is. Gebruik lokale FFmpeg en Playwright voor eigen exports. Upload geen projectbestanden naar externe diensten zonder toestemming.
+
+Gebruik de skillcatalogus van de actieve sessie. Als een aanvullende skill ontbreekt, volg de projectafspraken en ga door met wat lokaal kan. Voer alleen de gevraagde fase uit. Start bij een kleine revisie vanuit de laatst goedgekeurde versie. Bewaar expliciete keuzes van Quinten boven algemene tips van aanvullende skills.
 
 ## Taakverdeling en overdracht
 
@@ -33,6 +44,33 @@ De jonge tijdreiziger ervaart steeds een andere periode. Behoud zijn bruine kuif
 
 Gebruik de codegestuurde V8-aanpak met Three.js, Canvas en waar nuttig Blender. V8 gebruikt FFmpeg en Puppeteer. Remotion is optioneel. Geen gegenereerde stilstaande beelden als animatievervanger. Wissel totaal, reactie, detail en perspectief af. Teken voor- en achteraanzicht apart. Maak een profiel vóór een doorlopende cameradraai. Controleer bij extreme poses zowel de tekenruimte als de camerakaders. Voeten op het dek, reling ervoor, passagiers op banken binnen de romp. Laat water en objecten dezelfde golfbeweging volgen. Controleer reflecties, doorkijk en vaarrichting. Laat beeld en camera het script ondersteunen.
 
+## Richting vanaf video 3 (Quinten, 15 en 16 december 2026)
+
+**Beeld: 2,5D.** Behoud het originele getekende poppetje van Titanic en Spartacus. Plaats het in een volledig 3D-decor met Three.js, met meer detail, diepte en realistische belichting. Gebruik dynamische cameradraaien, POV-shots en vloeiende bewegingen door de omgeving. Maak lichaam en gezicht natuurlijker. De volledig geometrische proef in ThreeJS-180 vond Quinten te 3D. Squire Explains en Ricks Clips zijn de maatstaf voor beeld, montage en verhaal. Neem principes over, geen beelden of zinnen.
+
+**Verhaal vanaf video 4: de hele reis, niet één klein moment** (Quinten, 16 december 2026).
+- Kies een bekende gebeurtenis of persoon. De tijdreiziger doet mee als gewone betrokkene: soldaat, rechterhand, arbeider. De beroemde persoon blijft een apart, herkenbaar personage.
+- Vertel begin, ontsporing en afloop in ongeveer een minuut, met 5 of 6 wendingen. Blijf niet hangen op één plek.
+- Houd er één rode draad in: één doel of één vraag van de eerste tot de laatste zin. Elke wending maakt het moeilijker. Een opsomming van feiten is geen verhaal.
+- Laat de jongen bij elke wending iets kiezen, doen of verliezen. Spreek de kijker aan: wat zou jij doen?
+- Noem het bekende onderwerp binnen 3 seconden, in de stem of groot in beeld.
+
+**Script: elke zin verandert iets.**
+- Verbind zinnen met "so", "but" of "then". Schrap een zin waarin niemand iets doet.
+- Open met een vreemde handeling. Geef jaartal en plaats pas als de kijker al wil weten waarom, in één korte zin.
+- Plaats binnen 10 seconden een droge grap en rond het midden een tegenslag. Bewaar de grootste verrassing voor het eind.
+- Schrijf een slot dat iemand wil doorsturen: een oneerlijke, bizarre of onverwachte afloop.
+- Schrijf circa 3 woorden per seconde. Houd de oproep onder 4 seconden.
+
+**Montage: elke zin een nieuw beeld.**
+- Reken op gemiddeld 2 seconden per shot en nooit langer dan 3,5 seconden. Toon geen kader twee keer.
+- Wissel steeds van soort: handen, voorwerp, gezicht, iemand die op de camera af rent, POV, groot totaal.
+- Laat in elk shot iets gebeuren: pakken, vallen, breken, schrikken, rennen. Alleen staan en praten telt niet.
+- Film het hoogtepunt van dichtbij, met gezichten en geluid per actie. Laat één korte stilte vallen vóór de klap.
+- Snelheid mag de uitleg niet onleesbaar maken. Bij twijfel wint begrip.
+
+Elke video verbetert één gemeten zwak punt van de vorige. Onderbouwing staat in `04 - Viral Research/2026-12-16 - Titanic, Spartacus en Squire.md`.
+
 ## Montage en efficiëntie
 
 Render direct in 1080 × 1920 (verticaal 9:16), 30 fps, H.264 met AAC. Mix het geluid rond -14 LUFS en meet de geïntegreerde luidheid van de volledige export. Korte leesbare ondertitels met donkere rand. Gebruik oranje spaarzaam voor belangrijke woorden, cijfers en CTA. Houd ruimte voor platformknoppen. Laat zachte omgevingsgeluiden meebewegen met de scène. Controleer stem, laatste zin en eindstilte op telefoonvolume.
@@ -44,3 +82,12 @@ Controleer eerst losse kaders, dan een korte bewegingsproef voor nieuwe techniek
 Voer vanaf de projectmap voor iedere nieuwe 30fps-export `node tools/playwright/review.cjs "pad/naar/versie.mp4" "pad/naar/nieuwe-testmap"` uit met Node, Chrome, FFmpeg en FFprobe. Installeer bij een nieuwe checkout via `npm.cmd ci --prefix tools/playwright`. FFmpeg neemt elk vijftiende frame. Playwright controleert of de beelden laden, signaleert bijna zwarte beelden en maakt overview.jpg. Bekijk index.html en metrics.txt. Controleer beweging, overgangen en spraak apart.
 
 Start bij productie `node tools/playwright/watch.cjs "pad/naar/Exports"` in een aparte terminal. Schrijf eerst naar .tmp.mp4 buiten Exports en verplaats alleen afgeronde versies naar Exports. Stop vóór overdracht met Ctrl+C. Voor een eenmalige controle gebruik je --once. De controle slaat final.mp4 over. Bekijk per versie QA/*/result.json, ook voor stille proeven. Duur en geluid zijn bij korte proeven indicatief. Bekijk elke overgang in beweging en controleer audio-sync handmatig.
+
+## Feedback Quinten, 16 december 2026
+Gebruik Tsjernobyl V4.1 (de definitieve export) vanaf video 4 als extra referentie voor 2,5D, continuïteit, sfeer en afwerking. Voor het personage blijven de character sheet, Titanic V8 en Spartacus V4.1 leidend. Kies per verhaal de beste techniek. Geen vaste timer in de opening. Laat spanning en oorzaak en gevolg zoveel mogelijk uit de handeling blijken. Kwaliteit gaat vóór de dagplanning.
+
+Bekijk vóór een volledige render een overzicht van alle reacties naast elkaar, ook de laatste shots. Varieer blik, wenkbrauwen, mond, hoofdstand en gebaar per verhaalwending. Gebruik het synthetische rengeluid van de Tsjernobyl-proef nooit opnieuw. Quinten ervoer het als pijnlijk.
+
+Quinten, 16 december 2026, feedback op Tsjernobyl V1. Vervang een storend effect gericht en behoud wind, sfeer en geluid per actie. Controleer doorlopende handelingen over de cuts heen. Houd dezelfde objectvorm en toon het einde van een val of worp. Een deur draait in de ruimte. Controleer vertrek en terugkeer vanuit dezelfde omgeving. De oranje sjaal mag per scène weg. Laat bij de CTA de verteller spreken en het personage stil reageren, zonder telefoon.
+
+Controleer bij rennende figuren het laagste punt van gedragen voorwerpen inclusief armzwaai en lichaamsrotatie over de hele cyclus. Controleer bij flikkerende randen of ook afdekkende binnenwanden hetzelfde vlak raken. Bekijk opeenvolgende uitsneden uit de export op ware grootte.

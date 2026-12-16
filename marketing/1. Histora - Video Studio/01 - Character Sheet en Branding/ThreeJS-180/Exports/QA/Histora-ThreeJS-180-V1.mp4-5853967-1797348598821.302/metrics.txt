@@ -1,0 +1,31 @@
+1080 × 1920 • 30 fps • 5 s • 150 frames • Silent • Check: Duration, Silent preview
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'G:\History App\marketing\1. Histora - Video Studio\01 - Character Sheet en Branding\ThreeJS-180\Exports\Histora-ThreeJS-180-V1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.16.100
+  Duration: 00:00:05.00, start: 0.000000, bitrate: 9366 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 9361 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.24.100 libx264
+    Side data:
+      ICC Profile: (456 bytes)
+Stream mapping:
+  Stream #0:0 (h264) -> select:default
+  pad:default -> Stream #0:0 (mjpeg)
+Press [q] to stop, [?] for help
+Output #0, image2, to 'G:\History App\marketing\1. Histora - Video Studio\01 - Character Sheet en Branding\ThreeJS-180\Exports\QA\Histora-ThreeJS-180-V1.mp4-5853967-1797348598821.302\%04d.jpg':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: mjpeg, yuv420p(pc, bt709/unknown/unknown, progressive), 180x320 [SAR 1:1 DAR 9:16], q=2-31, 200 kb/s, 30 fps, 30 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 mjpeg
+    Side data:
+      ICC Profile: (456 bytes)
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/image2 @ 000001fb7a51da00] video:163KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   10 fps=0.0 q=2.0 Lsize=N/A time=00:00:04.53 bitrate=N/A speed=10.8x elapsed=0:00:00.42    
+
+Near black samples (zero based): []

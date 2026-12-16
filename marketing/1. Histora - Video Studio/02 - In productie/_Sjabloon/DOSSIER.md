@@ -2,6 +2,12 @@
 
 Startdatum, versie, status en volgende stap invullen. Gebruik Idee → Onderzoek → Script → Proef → Beoordeling → Klaar voor publicatie → Gepost.
 
+## Start en overdracht
+- Wie werkt nu in dit dossier en wat heeft Quinten al goedgekeurd?
+- Beoogde publicatiedatum en tijd in Amsterdam. Bevestigde planning per platform apart noteren.
+- Welk zwak punt uit de vorige video testen we en hoe meten we het?
+- Volg de automatische skillkeuze uit AGENTS.md en de projectskill histora-production.
+
 ## Verhaal
 - Vraag en eerste beeld
 - Rol, tijdperk en outfit
@@ -11,8 +17,16 @@ Startdatum, versie, status en volgende stap invullen. Gebruik Idee → Onderzoek
 ## Productie
 - Engels script en Dan-opname
 - Tijdcodes, camerastandpunten, acties en geluid
-- Proef, feedback en wijzigingen
+- Vier sleutelbeelden, gezichtsuitdrukkingen naast elkaar en vijf seconden proef bij nieuwe technieken
+- Feedback met tijdcode, wijziging, controle en goedgekeurde versie
+- Controleer de hele beweging, objectcontact, achtergrond, overgangen, geluidseffecten en spraaksynchronisatie
 - Laatste export, technische controle en goedkeuring
+
+## Oplevering
+- Instagram met HISTORY, TikTok en YouTube met de gedeelde Dan-CTA als die past
+- Per versie het QA-rapport, duur, frames, LUFS, piek en open punten
+- Na akkoord final.mp4, final-yt-tiktok.mp4, omslag.png en post.md. Eerste reactie alleen op Instagram.
+- Overdracht aan Claude en eerstvolgende actie
 
 ## Publicaties
 | Platform | Status | Datum | URL | CTA |

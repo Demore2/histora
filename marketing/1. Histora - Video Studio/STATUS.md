@@ -3,9 +3,17 @@
 | Dossier | Versie | Stand | Eerstvolgende actie |
 | --- | --- | --- | --- |
 | [Titanic](02%20-%20In%20productie/2026-12-14%20-%20Titanic/DOSSIER.md) | Instagram V8 | Goedgekeurd en ingepland voor 15 december 2026 om 16.00 uur (Amsterdam) | Wacht op Quintens bevestiging dat de video live staat. Noteer dan de link en verplaats het dossier naar Gepost. |
-| [Spartacus](02%20-%20In%20productie/2026-12-15%20-%20Spartacus/DOSSIER.md) · video 2 | V4.1 en omslag V5 klaar voor Claude | Ingepland door Claude voor 16 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Wacht op Quintens bevestiging dat de video live staat. Noteer dan de links en verplaats het dossier naar Gepost. |
+| [Spartacus](02%20-%20In%20productie/2026-12-15%20-%20Spartacus/DOSSIER.md) · video 2 | V4.1 en omslag V5 klaar voor Claude | Live sinds 16 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. Gecontroleerd door Claude. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
+| [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V4.2 definitief | V4.2 ingepland voor 17 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. |
+| [Napoleon](02%20-%20In%20productie/2026-12-16%20-%20Napoleon/DOSSIER.md) · video 4 | Instagram script V2 | Claude heeft overgedragen aan Codex | Bij akkoord Dan-opname, daarna vier sleutelbeelden. |
+
+## Nieuwe productie vanaf video 4
+
+Lees bij productie en evaluatie de [projectskill](.agents/skills/histora-production/SKILL.md). De automatische keuze per fase staat in [AGENTS.md](AGENTS.md). De [definitieve Tsjernobyl-versie](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/final.mp4) is de extra 2,5D-referentie. Bij verplaatsing volg je de dossiernaam in de tabel. De [losse Dan-opname voor TikTok en YouTube](01%20-%20Character%20Sheet%20en%20Branding/Audio/Dan-CTA-YT-TikTok.mp3) is beschikbaar voor dezelfde slotzin. Houd de nieuwe hoofdopname apart.
 
 ## Overdracht
+
+[Three.js-proef 180° V2](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-180/DOSSIER.md) · losse stijlproef. Beoordeeld door Quinten: te 3D. Video 3 wordt 2,5D, zie AGENTS.md onder "Richting vanaf video 3".
 
 Codex maakt de video en levert na goedkeuring `final.mp4` en het Engelstalige `post.md` aan. Claude plant en publiceert. Werk nooit tegelijk in hetzelfde videodossier. Alleen Instagram krijgt een eerste reactie.
 
@@ -22,4 +30,5 @@ De mapindeling ordent bestanden. Geef chats zelf herkenbare namen zoals 01 Chara
 ## Productie vanaf de volgende video
 
 Claude en Quinten kiezen in de chat het onderwerp en de referentielinks. Codex/Astra en Quinten maken samen een short van circa één minuut. Quinten levert voorlopig Dan uit ElevenLabs. API of MCP is een latere stap. Claude plant en publiceert. Verwerk beschikbare resultaten na 24 uur en 7 dagen via de [productieskill](.agents/skills/histora-production/SKILL.md). [Exportcontrole](tools/playwright/watch.cjs) getest met geluid en een stille proef.
+
 

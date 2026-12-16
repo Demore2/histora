@@ -107,9 +107,9 @@ Views gelezen op 15 december 2026. Kijktijd van deze video's is onbekend.
 ## Publicaties
 | Platform | Status | Datum | URL | CTA |
 | --- | --- | --- | --- | --- |
-| Instagram | Ingepland (wachtrij 8c24f1ca-a1c0-4d88-b1af-42298c4c3ce8) | 16-12-2026 16:00 | volgt na live | HISTORY |
-| TikTok | Ingepland in TikTok Studio | 16-12-2026 16:00 | volgt na live | Link in bio |
-| YouTube Shorts | Ingepland in YouTube Studio | 16-12-2026 16:00 | https://youtube.com/shorts/FBGDRzES2hM | Link in bio |
+| Instagram | Live | 16-12-2026 16:00 | https://www.instagram.com/reel/DhA4EseASnK/ | HISTORY |
+| TikTok | Live | 16-12-2026 16:00 | link nog invullen | Link in bio |
+| YouTube Shorts | Live | 16-12-2026 16:00 | https://youtube.com/shorts/FBGDRzES2hM | Link in bio |
 
 ## Samenwerking en feedback
 - Actieve bewerker: Codex/Astra vanaf de nieuwe chat
