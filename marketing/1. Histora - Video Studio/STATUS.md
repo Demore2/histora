@@ -4,11 +4,13 @@
 | --- | --- | --- | --- |
 | [Titanic](02%20-%20In%20productie/2026-12-14%20-%20Titanic/DOSSIER.md) | Instagram V8 | Goedgekeurd en ingepland voor 15 december 2026 om 16.00 uur (Amsterdam) | Wacht op Quintens bevestiging dat de video live staat. Noteer dan de link en verplaats het dossier naar Gepost. |
 | [Spartacus](02%20-%20In%20productie/2026-12-15%20-%20Spartacus/DOSSIER.md) · video 2 | V4.1 en omslag V5 klaar voor Claude | Live sinds 16 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. Gecontroleerd door Claude. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
-| [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V4.2 definitief | V4.2 ingepland voor 17 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. |
+| [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V5 klaar voor vervanging | V4.2 staat ingepland voor 17 december 2026 om 16.00 uur. V5 is lokaal gecontroleerd voor Instagram, YouTube en TikTok. | Claude vervangt de drie ingeplande versies vóór 16.00 uur en controleert de publicaties. |
 | [Napoleon](02%20-%20In%20productie/2026-12-16%20-%20Napoleon/DOSSIER.md) · video 4 | V4.1 definitief · omslag V2 | V4.1 ingepland voor 18 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. |
-| [Pompeii](02%20-%20In%20productie/2026-12-17%20-%20Pompeii/DOSSIER.md) · video 5 | Briefing V1 (Claude) | Onderwerp goedgekeurd 17 december 2026. Beoogd 19 december 2026, 16.00 uur. Eerste video met de Master Shorts kit (licht en natuur). | Codex: feiten checken, hook kiezen, script inkorten tot ~170 woorden, ter goedkeuring aan Quinten. Nog niet renderen. |
+| [Pompeii](02%20-%20In%20productie/2026-12-17%20-%20Pompeii/DOSSIER.md) · video 5 | V2.1 definitief · drie kanalen | Door Claude ingepland voor 19 december 2026, 16.00 uur (Amsterdam) op Instagram (wachtrij 7e36c723), YouTube (bn4ED_azHU0) en TikTok. Eerste video met de Master Shorts kit. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. Profielkoppelingen en HISTORY nog niet opnieuw gecontroleerd. |
 
-## Start video 5
+## Start video 6
+
+Gebruik de [goedgekeurde kwaliteit van Pompeii V2.1](.agents/skills/histora-production/references/pompeii-v21.md) naast de Napoleon-startset. Volg de projectskill vanaf de eerste beeldproef.
 
 Quinten bevestigde op 17 december 2026 dat Napoleon V4.1 op alle drie de kanalen is ingepland. Start de volgende productie in een nieuw dossier met de [geteste startset](tools/histora-v41/README.md) en [voorbeeldbeelden](tools/histora-v41/voorbeelden.jpg). De Histora-projectskill bevat de werkwijze. Napoleon blijft in productie tot bevestiging dat de video live staat.
 
@@ -35,6 +37,12 @@ De mapindeling ordent bestanden. Geef chats zelf herkenbare namen zoals 01 Chara
 ## Productie vanaf de volgende video
 
 Claude en Quinten kiezen in de chat het onderwerp en de referentielinks. Codex/Astra en Quinten maken samen een short van circa één minuut. Quinten levert voorlopig Dan uit ElevenLabs. API of MCP is een latere stap. Claude plant en publiceert. Verwerk beschikbare resultaten na 24 uur en 7 dagen via de [productieskill](.agents/skills/histora-production/SKILL.md). [Exportcontrole](tools/playwright/watch.cjs) getest met geluid en een stille proef.
+
+
+
+
+
+
 
 
 

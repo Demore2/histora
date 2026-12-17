@@ -115,3 +115,7 @@ Trek het detailniveau van de zonnige bosweg door naar alle locaties. Gebruik ook
 
 ## Vanaf video 5 · goedgekeurd startniveau Napoleon V4.1
 Quinten, 16 december 2026. Gebruik bij een nieuwe productie meteen de [geteste startset](tools/histora-v41/README.md) uit de Histora-productieskill. Bekijk de voorbeelden en gebruik de lokale kopie voor relevante technieken. Houd het niveau van de bosweg ook op zee, aan de kust en binnen vast. Neem het moeilijkste decor al mee in de eerste vier beelden. De set bevat Blender-golven, het Titanic-water met reflecties, 3D-landschappen, belichting, 28 reacties en de gecorrigeerde loopcyclus. De personages, locaties en aankleding volgen het nieuwe verhaal.
+
+## Vanaf video 6 · Pompeii V2.1 als extra kwaliteitsreferentie
+
+Quinten, 17 december 2026. Volg bij iedere nieuwe video de [Pompeii-kwaliteitsafspraken](.agents/skills/histora-production/references/pompeii-v21.md) naast de Napoleon V4.1-startset. Gebruik de volledige licht- en natuurkit vanaf de eerste beelden. Behoud het getekende personage. Vergelijk ook het moeilijkste decor en het slot met de goedgekeurde voorbeelden. Controleer reliëf, materiaaldetail, zachte bewegende rook en stof waar relevant, voorwerpcontact en de gevolgen van het verhaal in de CTA. Geef de onthulling maximaal één betekenisvolle herhaling. Controleer de leesbaarheid van de volgbelofte op telefoonformaat.

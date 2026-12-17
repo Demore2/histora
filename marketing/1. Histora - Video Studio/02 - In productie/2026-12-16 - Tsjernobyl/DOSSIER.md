@@ -1,3 +1,13 @@
+V5 klaar voor vervanging, Claude vervangt.
+
+## V5 · 17 december
+
+- [Instagram](final.mp4) 56,8 s · 1.704 frames. [YouTube en TikTok](final-yt-tiktok.mp4) 57,2 s · 1.716 frames. V4.2 staat nog ingepland tot Claude wisselt. Omslag en post.md ongewijzigd.
+- Volledig opnieuw gerenderd vanuit v4.js. Dan en beide slotzinnen op de oorspronkelijke tijden. Nieuw licht, rook, grafietworp, geluidslaag en witte tekst. [Shotlijst](Tests/V5/shotlist.md).
+- Beide 1080 × 1920, 30 fps, H.264/AAC mono. −14,1 LUFS, LRA 2,5 LU, piek −1,6 dBTP. Geen zwarte frames, afwijkende ondertitelframes of gemeten stemverschuiving. [QA Instagram](Exports/QA/Tsjernobyl-IG-V5.mp4-81270693-1797517228641.4001/index.html) · [QA YouTube en TikTok](Exports/QA/Tsjernobyl-YT-TikTok-V5.mp4-81673224-1797517252483.267/index.html).
+- V4.2-back-ups met identieke SHA-256 per origineel [Instagram](Exports/V4.2-backup-final.mp4) · [YouTube en TikTok](Exports/V4.2-backup-final-yt-tiktok.mp4).
+
+
 # Tsjernobyl: veertig seconden op het dak
 
 Video 3 · gestart 16 december 2026 · briefing door Claude klaar, daarna werkt alleen Codex in dit dossier · beoogd live 17 december 2026, 16.00 uur (Amsterdam), oplevering uiterlijk 15.30 uur. Is de 2,5D-proef niet goed genoeg, dan schuift de video een dag op.
@@ -14,6 +24,10 @@ Alle drie de kanalen staan op 17 december 2026, 16.00 uur (Amsterdam), met omsla
 - TikTok-controle: geen problemen gevonden. De YouTube-controle van V4.2 liep nog bij het inplannen, V4.1 had geen problemen.
 - Profielkoppelingen: Instagram en YouTube tonen de App Store- en Google Play-link. TikTok heeft alleen de tekst "Free app: search Histora", volgens eerder besluit van Quinten.
 - Na live: alle drie controleren, Instagram-reactie vastzetten, links invullen, reel toevoegen aan jarvis/reels.json (56,8 s). De map blijft tot dan in productie.
+
+## V5 omgewisseld door Claude · 17 december 15.40
+
+V5 vervangt V4.2 op alle drie de kanalen, 17 december 16.00. Uploadkopieën: Publicatie/ig-upload-v5.mp4 (35 MB) en Publicatie/yt-tiktok-upload-v5.mp4 (8,6 MB, HEVC). TikTok: opnieuw geüpload met omslag.png; Quinten koos de hashtags (#Chernobyl #Liquidators #HistoryTok #Histora #ChernobylDisaster) en zette hem zelf live, omdat plannen minstens 15 min vooruit moet. YouTube: omslag.png, titel en beschrijving uit Publicatie.
 
 ## Afgerond door Codex · V4.2 · 16 december
 
@@ -122,9 +136,9 @@ Neem het principe over, geen beelden of zinnen. Meer in [de analyse](../../04%20
 ## Publicaties
 | Platform | Status | Datum | URL | CTA |
 | --- | --- | --- | --- | --- |
-| Instagram | Ingepland (V4.2, wachtrij cab2befe-1970-46ae-9e22-022b119e91fb) | 17-12-2026 16:00 | volgt na live | HISTORY |
-| TikTok | V4.2 ingepland in TikTok Studio | 17-12-2026 16:00 | volgt na live | Link in bio |
-| YouTube Shorts | V4.2 ingepland in YouTube Studio | 17-12-2026 16:00 | https://youtube.com/shorts/MdYLzNYvRQE | Link in bio |
+| Instagram | Ingepland (V5, wachtrij 31a57b4b-8ca2-4e9c-81e2-b9214649f407; V4.2 cab2befe geannuleerd) | 17-12-2026 16:00 | volgt na live | HISTORY |
+| TikTok | V5 live gezet door Quinten zelf (V4.2 en eerste V5-planning verwijderd) | 17-12-2026 16:00 | volgt na live | Link in bio |
+| YouTube Shorts | V5 ingepland in YouTube Studio (V4.2 MdYLzNYvRQE op privé) | 17-12-2026 16:00 | https://youtube.com/shorts/v0YqQOLKKtg | Link in bio |
 
 ## Evaluatie per platform
 | Meetmoment | Views | Bleef kijken | Gem. kijktijd | Uitgekeken | Shares | HISTORY | Klikken | Installaties |

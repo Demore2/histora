@@ -153,3 +153,5 @@ Instagram, YouTube en TikTok staan op 18 december 2026, 16.00 uur (Amsterdam), m
 - TikTok-controle: geen problemen gevonden.
 - Profielkoppelingen en de HISTORY-automatisering zijn bij deze planning niet opnieuw gecontroleerd.
 - Na live: alle drie controleren, Instagram-reactie vastzetten, links invullen, reel toevoegen aan jarvis/reels.json (60,1 s). De map blijft tot dan in productie.
+
+17 december 2026 · Quinten bevestigt dat alle drie de kanalen zijn ingepland. Productie afgerond. De volgende video krijgt een eigen dossier.

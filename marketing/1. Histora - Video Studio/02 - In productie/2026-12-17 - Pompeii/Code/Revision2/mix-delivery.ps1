@@ -1,0 +1,2 @@
+ffmpeg -y -loglevel error -i Audio/voice.wav -i Audio/cta.wav -i Audio/bed.wav -filter_complex "[0:a]atrim=end=56.99,afade=t=out:st=56.91:d=0.07[v];[1:a]volume=8.1dB,adelay=57100:all=1[c];[v][c][2:a]amix=inputs=3:normalize=0,aresample=96000,alimiter=limit=0.795:level=false:latency=true,aresample=48000,apad=whole_dur=60.5" -c:a aac -ac 1 -b:a 160k Audio/mix-TT-YT.m4a
+ffmpeg -i Audio/mix-TT-YT.m4a -af ebur128=peak=true -f null - 2>&1 | Select-Object -Last 14
