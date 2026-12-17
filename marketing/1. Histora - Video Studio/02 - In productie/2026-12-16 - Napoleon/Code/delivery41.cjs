@@ -1,0 +1,7 @@
+const fs=require('fs')
+let s=fs.readFileSync('Code/film3.js','utf8').replace(/\[57\.09,.*?\]\]/,'[57,"Read the full story"],[58.03,"in Histora."],[59.1,"Link in bio."]]').replace('56.04,57.09','56.04,59.1')
+fs.writeFileSync('Code/social41.js',s)
+fs.writeFileSync('Code/social41.cjs',fs.readFileSync('Code/movie.cjs','utf8').replaceAll('Tests/Film','Tests/Delivery').replace('film3.js','social41.js'))
+let src=fs.readFileSync('Napoleon-IG-V4.1.srt','utf8').split(/\r?\n62\r?\n/)[0].trimEnd()
+fs.writeFileSync('Napoleon-YT-TikTok-V4.1.srt',src+'\n\n62\n00:00:57,000 --> 00:00:58,030\nRead the full story\n\n63\n00:00:58,030 --> 00:00:59,100\nin Histora.\n\n64\n00:00:59,100 --> 00:01:00,133\nLink in bio.\n')
+for(let i=0;i<1710;i++)fs.copyFileSync('Tests/V4/cache/f'+i+'.jpg','Tests/Delivery/cache/f'+i+'.jpg')

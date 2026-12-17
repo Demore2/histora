@@ -114,3 +114,10 @@ marketing/1. Histora - Video Studio/02 - In productie/*/Tests/
 marketing/1. Histora - Video Studio/03 - Gepost/*/Exports/
 marketing/1. Histora - Video Studio/03 - Gepost/*/Tests/
 dev-temp-run.txt
+
+# Video Studio: ruwe render-/audiobuffers en x265-logs (groot, reproduceerbaar)
+marketing/1. Histora - Video Studio/**/*.bin
+marketing/1. Histora - Video Studio/**/*.f32
+marketing/1. Histora - Video Studio/**/*.cutree
+marketing/1. Histora - Video Studio/**/*.tmp
+marketing/1. Histora - Video Studio/**/*.tmp.jpg

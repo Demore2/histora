@@ -91,3 +91,12 @@ Bekijk vóór een volledige render een overzicht van alle reacties naast elkaar,
 Quinten, 16 december 2026, feedback op Tsjernobyl V1. Vervang een storend effect gericht en behoud wind, sfeer en geluid per actie. Controleer doorlopende handelingen over de cuts heen. Houd dezelfde objectvorm en toon het einde van een val of worp. Een deur draait in de ruimte. Controleer vertrek en terugkeer vanuit dezelfde omgeving. De oranje sjaal mag per scène weg. Laat bij de CTA de verteller spreken en het personage stil reageren, zonder telefoon.
 
 Controleer bij rennende figuren het laagste punt van gedragen voorwerpen inclusief armzwaai en lichaamsrotatie over de hele cyclus. Controleer bij flikkerende randen of ook afdekkende binnenwanden hetzelfde vlak raken. Bekijk opeenvolgende uitsneden uit de export op ware grootte.
+
+## Feedback Napoleon V2 · Quinten, 16 december 2026
+Laat de oranje sjaal weg bij een historisch kostuum. Kuif, sproeten en gezicht zijn voldoende herkenbaar. Varieer de blik ook binnen een shot, met een bewust focuspunt. Gebruik de vorm van de figuren voor de slagschaduw en dezelfde zonrichting als in het decor. Controleer hand en gedragen rekwisiet in opeenvolgende kaders op ware grootte.
+
+## Feedback op Napoleon V3 · Quinten, 16 december 2026
+Trek het detailniveau van de zonnige bosweg door naar alle locaties. Gebruik ook op zee en in interieurs een herkenbare lichtbron, slagschaduw en meerdere dieptelagen. Bekijk bij een bewegend voertuig of schip het hele silhouet aan het begin, midden en eind van het shot. Laat laarzen met onderbeen en stap meedraaien en controleer zool en hiel in de hele cyclus. Gebruik een detailshot bewust en geef de hoofdhandeling ruimte in het volgende totaal.
+
+## Vanaf video 5 · goedgekeurd startniveau Napoleon V4.1
+Quinten, 16 december 2026. Gebruik bij een nieuwe productie meteen de [geteste startset](tools/histora-v41/README.md) uit de Histora-productieskill. Bekijk de voorbeelden en gebruik de lokale kopie voor relevante technieken. Houd het niveau van de bosweg ook op zee, aan de kust en binnen vast. Neem het moeilijkste decor al mee in de eerste vier beelden. De set bevat Blender-golven, het Titanic-water met reflecties, 3D-landschappen, belichting, 28 reacties en de gecorrigeerde loopcyclus. De personages, locaties en aankleding volgen het nieuwe verhaal.
