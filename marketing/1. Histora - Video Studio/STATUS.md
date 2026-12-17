@@ -6,6 +6,11 @@
 | [Spartacus](02%20-%20In%20productie/2026-12-15%20-%20Spartacus/DOSSIER.md) · video 2 | V4.1 en omslag V5 klaar voor Claude | Live sinds 16 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. Gecontroleerd door Claude. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
 | [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V4.2 definitief | V4.2 ingepland voor 17 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. |
 | [Napoleon](02%20-%20In%20productie/2026-12-16%20-%20Napoleon/DOSSIER.md) · video 4 | V4.1 definitief · omslag V2 | V4.1 ingepland voor 18 december 2026 om 16.00 uur (Amsterdam) op Instagram, YouTube en TikTok. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. |
+| [Pompeii](02%20-%20In%20productie/2026-12-17%20-%20Pompeii/DOSSIER.md) · video 5 | Briefing V1 (Claude) | Onderwerp goedgekeurd 17 december 2026. Beoogd 19 december 2026, 16.00 uur. Eerste video met de Master Shorts kit (licht en natuur). | Codex: feiten checken, hook kiezen, script inkorten tot ~170 woorden, ter goedkeuring aan Quinten. Nog niet renderen. |
+
+## Start video 5
+
+Quinten bevestigde op 17 december 2026 dat Napoleon V4.1 op alle drie de kanalen is ingepland. Start de volgende productie in een nieuw dossier met de [geteste startset](tools/histora-v41/README.md) en [voorbeeldbeelden](tools/histora-v41/voorbeelden.jpg). De Histora-projectskill bevat de werkwijze. Napoleon blijft in productie tot bevestiging dat de video live staat.
 
 ## Nieuwe productie vanaf video 4
 
@@ -30,6 +35,7 @@ De mapindeling ordent bestanden. Geef chats zelf herkenbare namen zoals 01 Chara
 ## Productie vanaf de volgende video
 
 Claude en Quinten kiezen in de chat het onderwerp en de referentielinks. Codex/Astra en Quinten maken samen een short van circa één minuut. Quinten levert voorlopig Dan uit ElevenLabs. API of MCP is een latere stap. Claude plant en publiceert. Verwerk beschikbare resultaten na 24 uur en 7 dagen via de [productieskill](.agents/skills/histora-production/SKILL.md). [Exportcontrole](tools/playwright/watch.cjs) getest met geluid en een stille proef.
+
 
 
 

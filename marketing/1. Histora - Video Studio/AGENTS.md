@@ -71,6 +71,21 @@ Gebruik de codegestuurde V8-aanpak met Three.js, Canvas en waar nuttig Blender. 
 
 Elke video verbetert één gemeten zwak punt van de vorige. Onderbouwing staat in `04 - Viral Research/2026-12-16 - Titanic, Spartacus en Squire.md`.
 
+## Aanvullingen uit "Master animated shorts" (Quinten, 17 december 2026)
+
+Overgenomen uit een externe skill. Alleen deze principes gelden. De Histora-regels hierboven (echte geschiedenis, de tijdreiziger, HISTORY-oproep, ~3 woorden per seconde) gaan altijd voor. Neem niets over van de "Rick look" uit die skill.
+
+1. **Drie hooks, kies de kortste.** Schrijf er drie, elk onder 20 woorden en klaar binnen 6 seconden, met één vreemd specifiek detail (getal, materiaal, lichaamsdeel) en zonder vakterm of antwoord. Formules: A) vreemde handeling + wat er op het spel staat; B) platte tegenspraak ("X is verboden in Y, toch is het overal"); C) scheve verhouding ("had bijna niets, eiste het duurste"). Zin 2 zet de kijker neer, vaak met "You see," of "Imagine".
+2. **Opbouw met tijden.** Gebruik als leidraad bij 60 s: hook 0-5 s, situatie en eerste poging tot ~20 s, tegenslag, draai, afloop, slot in de laatste 3-5 s. Soort A "uitgelachen genie" (hij, verleden tijd) of soort B "binnen in het systeem" (jij, tegenwoordige tijd) passen bij de hele-reis-aanpak.
+3. **Vaste plek voor de wendingen.** Tussen 25 en 50% gaat iets de verkeerde kant op (vals alarm, verloren race, schijnbare redding). De draai valt tussen 50 en 70%, ingeleid met een rustige tijdsaanduiding ("That winter…", "On Sunday…").
+4. **Een rijtje van drie in voorwerpen.** Bijvoorbeeld munt, papier, dicht. Eén bal, nog één, alle acht.
+5. **Elke uitgesproken bewering staat op dat moment in beeld.** Zegt de verteller "red dot", dan is er een rode stip te zien. Uitleg blijft in de wereld: doorsnede, röntgenblik, borden, kranten, krijtborden. Geen infographic-overlays.
+6. **Stem woord voor woord nakijken.** Schrijf de opname uit en vergelijk elk woord met het script; controleer een gat apart. Knip eerst stiltes, versnel alleen zo veel als nodig. Camera, ondertitels en geluid volgen de woordtijden van de definitieve opname, niet vaste tijden.
+7. **Geluidsmix.** Muziek en effecten samen 15-19 LU onder de stem, loudness range 1,8-3,5 LU (stevig comprimeren), true peak onder -1 dBTP, effectief mono. Effecten voel je meer dan dat je ze hoort.
+8. **Helderheid.** Gezichten zijn het helderste grote vlak, achtergrond hooguit half zo licht. Interieur mediaan ~80-95 (0-255), dag buiten ~115-140. Lichtbronnen gloeien, hoofden niet. Eén sterk complementair kleurschema per video, met een kleurverschuiving over het verhaal (dag, zonsondergang, nacht).
+9. **Shotlijst en eindcontrole.** Shotlijst met kolommen: Tijd | Tekst | Camera begin → eind | Overgang | Personage en uitdrukking | Grap of bord in beeld | Ondertitelrisico | Geluid. Sluit af met een eindcontrole met geslaagd/gezakt per punt (hook, tegenslag, draai op 50-70%, rijtje van drie, antwoord gegeven, beeld bij elke bewering, mix gemeten) en herstel wat zakt vóór oplevering.
+10. **Master Shorts kit** (`01 - Character Sheet en Branding/Master Shorts kit/`, buiten git, licentie: niet delen of publiceren). Gebruik bij elk nieuw decor de lichtkit (`light-kit/LIGHT.md` + `lightkit.tsx`: één zichtbare lichtbron per shot, personages vangen het licht met rand, violette schaduwen, gloed behoudt kleur, vloerreflecties) en de natuurkit (`nature/NATURE.md` + `code/nature.ts`: gras, lucht, wolken, bomen per seizoen en licht). Loop `templates/realistic-environments-template.md` na als checklist voor decor en effecten. Gebruik `acting/` en de gezichtenkit alleen als methode (vaste waarden per uitdrukking); de personages blijven die van de character sheet, nooit hun tekenstijl.
+
 ## Montage en efficiëntie
 
 Render direct in 1080 × 1920 (verticaal 9:16), 30 fps, H.264 met AAC. Mix het geluid rond -14 LUFS en meet de geïntegreerde luidheid van de volledige export. Korte leesbare ondertitels met donkere rand. Gebruik oranje spaarzaam voor belangrijke woorden, cijfers en CTA. Houd ruimte voor platformknoppen. Laat zachte omgevingsgeluiden meebewegen met de scène. Controleer stem, laatste zin en eindstilte op telefoonvolume.
