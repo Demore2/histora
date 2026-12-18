@@ -181,6 +181,14 @@
       "wie": "Eigenaar",
       "status": "wacht",
       "sinds": "2026-12-07"
+    },
+    {
+      "id": "funnel-advies",
+      "titel": "Funneltest voorstel 2 (18 dec GO): HISTORY-CTA met concrete beloning op ~75%, eerste video zondag 20 dec; meten na 24 u + 7 d: HISTORY-reacties (doel >=5) en volgers per 1.000 views (doel >=3)",
+      "wie": "Youp",
+      "status": "bezig",
+      "sinds": "2026-12-17",
+      "deadline": "2026-12-20"
     }
   ]
 }

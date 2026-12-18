@@ -90,7 +90,7 @@ Overgenomen uit een externe skill. Alleen deze principes gelden. De Histora-rege
 
 Render direct in 1080 × 1920 (verticaal 9:16), 30 fps, H.264 met AAC. Mix het geluid rond -14 LUFS en meet de geïntegreerde luidheid van de volledige export. Korte leesbare ondertitels met donkere rand. Gebruik oranje spaarzaam voor belangrijke woorden, cijfers en CTA. Houd ruimte voor platformknoppen. Laat zachte omgevingsgeluiden meebewegen met de scène. Controleer stem, laatste zin en eindstilte op telefoonvolume.
 
-Controleer eerst losse kaders, dan een korte bewegingsproef voor nieuwe technieken. Hergebruik goedgekeurde elementen. Render alleen gewijzigde shots als dat kan. Gebruik per productie een eigen framecache. De oude V8-scripts delen tijdelijke bestandsnamen. Isoleer die vóór hergebruik. Bewaar vorige goedgekeurde exports. Controleer de eindvideo rond elke overgang op afsnijding, dubbele figuren, glijdende voeten, haperingen en audio-sync. Controleer ook speelduur, resolutie en frames. Bekijk beweging daadwerkelijk voordat je die als beoordeeld beschrijft.
+Controleer losse kaders en beweging zelf tijdens het bouwen; leg ze niet ter goedkeuring voor (zie "Werkwijze vanaf video 6"). Hergebruik goedgekeurde elementen. Render alleen gewijzigde shots als dat kan. Gebruik per productie een eigen framecache. De oude V8-scripts delen tijdelijke bestandsnamen. Isoleer die vóór hergebruik. Bewaar vorige goedgekeurde exports. Controleer de eindvideo rond elke overgang op afsnijding, dubbele figuren, glijdende voeten, haperingen en audio-sync. Controleer ook speelduur, resolutie en frames. Bekijk beweging daadwerkelijk voordat je die als beoordeeld beschrijft.
 
 ## Playwright-controle
 
@@ -101,7 +101,7 @@ Start bij productie `node tools/playwright/watch.cjs "pad/naar/Exports"` in een 
 ## Feedback Quinten, 16 december 2026
 Gebruik Tsjernobyl V4.1 (de definitieve export) vanaf video 4 als extra referentie voor 2,5D, continuïteit, sfeer en afwerking. Voor het personage blijven de character sheet, Titanic V8 en Spartacus V4.1 leidend. Kies per verhaal de beste techniek. Geen vaste timer in de opening. Laat spanning en oorzaak en gevolg zoveel mogelijk uit de handeling blijken. Kwaliteit gaat vóór de dagplanning.
 
-Bekijk vóór een volledige render een overzicht van alle reacties naast elkaar, ook de laatste shots. Varieer blik, wenkbrauwen, mond, hoofdstand en gebaar per verhaalwending. Gebruik het synthetische rengeluid van de Tsjernobyl-proef nooit opnieuw. Quinten ervoer het als pijnlijk.
+Bekijk zelf vóór een volledige render een overzicht van alle reacties naast elkaar, ook de laatste shots. Varieer blik, wenkbrauwen, mond, hoofdstand en gebaar per verhaalwending. Gebruik het synthetische rengeluid van de Tsjernobyl-proef nooit opnieuw. Quinten ervoer het als pijnlijk.
 
 Quinten, 16 december 2026, feedback op Tsjernobyl V1. Vervang een storend effect gericht en behoud wind, sfeer en geluid per actie. Controleer doorlopende handelingen over de cuts heen. Houd dezelfde objectvorm en toon het einde van een val of worp. Een deur draait in de ruimte. Controleer vertrek en terugkeer vanuit dezelfde omgeving. De oranje sjaal mag per scène weg. Laat bij de CTA de verteller spreken en het personage stil reageren, zonder telefoon.
 
@@ -119,3 +119,40 @@ Quinten, 16 december 2026. Gebruik bij een nieuwe productie meteen de [geteste s
 ## Vanaf video 6 · Pompeii V2.1 als extra kwaliteitsreferentie
 
 Quinten, 17 december 2026. Volg bij iedere nieuwe video de [Pompeii-kwaliteitsafspraken](.agents/skills/histora-production/references/pompeii-v21.md) naast de Napoleon V4.1-startset. Gebruik de volledige licht- en natuurkit vanaf de eerste beelden. Behoud het getekende personage. Vergelijk ook het moeilijkste decor en het slot met de goedgekeurde voorbeelden. Controleer reliëf, materiaaldetail, zachte bewegende rook en stof waar relevant, voorwerpcontact en de gevolgen van het verhaal in de CTA. Geef de onthulling maximaal één betekenisvolle herhaling. Controleer de leesbaarheid van de volgbelofte op telefoonformaat.
+
+## Werkwijze vanaf video 6 · meteen de hele video (Quinten, 18 december 2026)
+
+Dit gaat voor elke andere regel over proeven, sleutelbeelden of stills in dit bestand en in de projectskill.
+
+1. Codex schrijft het Engelse script volgens de vaste regels hieronder en controleert de feiten. Quinten neemt Dan op in ElevenLabs.
+2. Zodra de Dan-opname er is, maakt Codex **meteen de hele video**: Instagram-versie, omslag en post.md. Geen losse stills, sleutelbeelden of proef van vijf seconden ter goedkeuring. Eigen controles (Playwright, frames bekijken, mix) doet Codex zelf.
+3. Quinten bekijkt de hele video en zegt met tijdcodes wat goed en fout is. Codex herstelt precies dat en levert een nieuwe versie.
+4. Na akkoord: final.mp4, final-yt-tiktok.mp4, omslag.png, post.md en overdracht aan Claude.
+5. Na elke video komt wat beter moet als vaste regel in dit bestand, zodat de volgende video beter start.
+
+## Vanaf video 6 · lessen uit Tsjernobyl en Spartacus (Quinten, 18 december 2026)
+
+Tsjernobyl haalde in 23 uur 2.801 Instagram-views, twee keer zoveel als Spartacus (1.361 na 47 uur). De likes per view lagen ook twee keer zo hoog: 2,1% tegen 1,0%. Kijkers haken op Instagram gemiddeld af na 15–20 s, ongeveer een derde van de video. Deze regels gaan voor "Open in de eerste seconde met het raadsel in beeld" uit Verhaal en funnel.
+
+1. **Frame 0 en omslag: een korte teaser van wat er gebeurt, in de stijl van Squire Explains** (Quinten, 18 december 2026). Twee tot vier woorden, grote letters in twee kleuren (wit + oranje), vaak als vraag of spanning. Voorbeelden van Squire: "A BURNING WING", "THREE DAYS TO LIVE", "ROME LOCKED HIM OUT", "BOILED IN SOUP?". Dus geen jaartal of datum als hoofdtekst. Voor ons bijvoorbeeld Napoleon: "ORDERED TO SHOOT?" en de maanlanding: "60 SECONDS LEFT?" of "GO OR ABORT?". De bekende naam (Apollo 11, Chernobyl) moet nog wel direct herkenbaar zijn, via het beeld, een klein label of de eerste gesproken zin. Dat was het voordeel van Tsjernobyl. Houd gezicht, ondertitels en platformknoppen vrij.
+   **Vaste omslag- en teaserstijl, voor elke video gelijk (Quinten, 18 december 2026).** Tot nu toe verschilde elke omslag: licht oranje, donker oranje, oranje met zwart, en geel met een kleurverloop bij Napoleon. Vanaf video 6 is het één lijn, zoals Squire Explains die per video hetzelfde houdt:
+   - **Twee kleuren, effen:** wit `#FFFFFF` en Histora-oranje `#EE7A3E` (Branding.md, "Video-accent op donker"). Geen geel, geen kleurverloop, geen tweede oranjetint.
+   - **Rand:** donkere omlijning `#1C1A16`, overal even dik, met een zachte schaduw eronder. Geen zwarte vlakken achter de tekst.
+   - **Opbouw:** altijd bovenin, twee regels. Regel 1 wit, regel 2 oranje en het grootst. Eventueel klein label erboven in wit, zoals "— NAPOLEON —".
+   - **Letter:** de zware, ronde hoofdletter van de Tsjernobyl-omslag, altijd dezelfde. Zet de gebruikte letter en de waarden vast in `tools/` en hergebruik ze.
+   - **Referentie:** de Tsjernobyl-omslag voor kleur en rand, Napoleon voor de opbouw met label. De tekst van frame 0 in de video gebruikt dezelfde stijl.
+2. **De eerste gesproken zin bevat een concreet getal en gevaar**, zoals "Why give you a shovel and just forty seconds?" Geen raadsel dat de kijker eerst moet ontcijferen, zoals "Why are you cutting vines…".
+3. **Een tweede haak tussen 15 en 18 s:** een wending ("but then…"), een nieuw gevaar of een vraag die nog openstaat. Benoem in shotplan en script waar die haak staat.
+4. **Eén moment dat mensen willen doorsturen:** een verbluffend echt feit of een stelling waar je over kunt discussiëren. Tsjernobyl kreeg op Instagram 0 shares. Benoem dat moment in shotplan en script.
+
+Kies bij het onderwerp bij voorkeur een bekende gebeurtenis met direct levensgevaar boven een slimme truc die weinig mensen kennen.
+
+### Test vanaf de video van zondag 20 december 2026 · oproep met beloning rond 75%
+
+Quinten, 18 december 2026. Bij Tsjernobyl en Spartacus kwam 0 keer HISTORY binnen en daarna niet één nieuwe volger. De oproep kwam pas in de laatste 3 s, toen bijna niemand nog keek.
+
+- Zet de gesproken oproep op het spanningsmoment rond 75% van de video, vóór de ontknoping, niet erna.
+- Beloof iets concreets met de naam van het verhaal. Instagram: "Comment HISTORY and I'll send you the full story of <onderwerp>." TikTok en YouTube: "The full story of <onderwerp> is in Histora. Link in bio."
+- Zet de oproep ook in beeld als tekst, leesbaar op telefoonformaat, en als regel 1 of 2 van de caption in post.md.
+- Houd de rest van het format gelijk, zodat het effect meetbaar blijft. Verander in dezelfde video niets anders aan de funnel.
+- Meten na 24 uur en 7 dagen in de evaluatietabel: aantal HISTORY-reacties (nu 0, doel ≥5) en nieuwe volgers per 1.000 views (nu ~0, doel ≥3).

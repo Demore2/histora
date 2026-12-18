@@ -1,6 +1,6 @@
 # Onderwerp
 
-Startdatum, versie, status en volgende stap invullen. Gebruik Idee → Onderzoek → Script → Proef → Beoordeling → Klaar voor publicatie → Gepost.
+Startdatum, versie, status en volgende stap invullen. Gebruik Idee → Onderzoek → Script → Hele video → Beoordeling → Klaar voor publicatie → Gepost.
 
 ## Start en overdracht
 - Wie werkt nu in dit dossier en wat heeft Quinten al goedgekeurd?
@@ -17,7 +17,7 @@ Startdatum, versie, status en volgende stap invullen. Gebruik Idee → Onderzoek
 ## Productie
 - Engels script en Dan-opname
 - Tijdcodes, camerastandpunten, acties en geluid
-- Vier sleutelbeelden, gezichtsuitdrukkingen naast elkaar en vijf seconden proef bij nieuwe technieken
+- Meteen de hele video na de Dan-opname; geen proeven ter goedkeuring (AGENTS.md, Werkwijze vanaf video 6)
 - Feedback met tijdcode, wijziging, controle en goedgekeurde versie
 - Controleer de hele beweging, objectcontact, achtergrond, overgangen, geluidseffecten en spraaksynchronisatie
 - Laatste export, technische controle en goedkeuring

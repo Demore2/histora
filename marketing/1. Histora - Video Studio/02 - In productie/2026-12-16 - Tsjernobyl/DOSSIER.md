@@ -143,7 +143,7 @@ Neem het principe over, geen beelden of zinnen. Meer in [de analyse](../../04%20
 ## Evaluatie per platform
 | Meetmoment | Views | Bleef kijken | Gem. kijktijd | Uitgekeken | Shares | HISTORY | Klikken | Installaties |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 24 uur | | | | | | | | |
+| 24 uur (18 dec 15:05, ~23 u) | IG 2.801 · YT 1.358 · TT 272 | onbekend (YT-retentie loopt 2-3 dagen achter) | IG 20,0 s (35%) | onbekend | IG 0 · TT 1 | 0 | onbekend | onbekend |
 | 7 dagen | | | | | | | | |
 
 

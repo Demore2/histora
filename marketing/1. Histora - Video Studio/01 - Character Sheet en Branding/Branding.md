@@ -15,5 +15,6 @@ Bekijk Walk.mp4 voor lopen, stoppen en naar beneden kijken. Ocean.mp4 toont de c
 | Crème | #FFF1DC |
 | Donkere basis | #1C1A16 |
 | Vachtaccent | #E8743B |
+| Omslag en teasertekst (vast, 18 dec 2026) | Wit #FFFFFF + oranje #EE7A3E, rand #1C1A16. Geen geel of kleurverloop, zie AGENTS.md |
 
 In de app staan de themakleuren in src/constants/theme.ts. Het videothema staat in marketing/remotion/src/sjabloon/theme.ts. Verander de vaste stijl pas na vergelijking met de loopproef.

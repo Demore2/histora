@@ -95,9 +95,9 @@ Het eerste beeld moet zonder geluid werken: over de loop van een trillend geweer
 ## Publicaties
 | Platform | Status | Datum | URL | CTA |
 | --- | --- | --- | --- | --- |
-| Instagram | Ingepland (V4.1, wachtrij 61ad61ce-b84c-4582-90a3-4fa66c80f4aa) | 18-12-2026 16:00 | volgt na live | HISTORY |
-| TikTok | V4.1 ingepland in TikTok Studio | 18-12-2026 16:00 | volgt na live | Link in bio |
-| YouTube Shorts | V4.1 ingepland in YouTube Studio | 18-12-2026 16:00 | https://youtube.com/shorts/-QScKJQ9W6E | Link in bio |
+| Instagram | Live (V4.1), eerste reactie geplaatst door de wachtrij | 18-12-2026 16:05 | https://www.instagram.com/reel/DhGBtwtCqB8/ | HISTORY |
+| TikTok | Live (V4.1) | 18-12-2026 16:00 | https://www.tiktok.com/@gethistora/video/7719969502959766807 | Link in bio |
+| YouTube Shorts | Live (V4.1) | 18-12-2026 16:00 | https://youtube.com/shorts/-QScKJQ9W6E | Link in bio |
 
 ## Evaluatie per platform
 | Meetmoment | Views | Bleef kijken | Gem. kijktijd | Uitgekeken | Shares | HISTORY | Klikken | Installaties |
