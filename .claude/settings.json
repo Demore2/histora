@@ -14,7 +14,9 @@
       "ClaudeInChromeDomain(apple.co)",
       "ClaudeInChromeDomain(apps.apple.com)",
       "ClaudeInChromeDomain(127.0.0.1:8765)",
-      "ClaudeInChromeDomain(localhost:7777)"
+      "ClaudeInChromeDomain(localhost:7777)",
+      "ClaudeInChromeDomain(drive.google.com)",
+      "ClaudeInChromeDomain(docs.google.com)"
     ],
     "fileOperations": {
       "canRead": true,

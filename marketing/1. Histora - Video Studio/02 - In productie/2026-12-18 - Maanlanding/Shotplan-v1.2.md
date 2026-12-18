@@ -1,0 +1,38 @@
+# Shotplan V1.2 · Instagram · seconden na montage
+
+Tijd | Tekst | Camera begin → eind | Overgang | Personage en uitdrukking | Grap of bord in beeld | Ondertitelrisico | Geluid
+---|---|---|---|---|---|---|---
+0.00–2.06 | Would you abort the Moon landing after FIVE | Schuin voor → dichterbij | direct | Eagle nadert | GO OR ABORT? | vrij van bord | motief
+2.06–3.37 | after FIVE computer alarms? | Paneel → code | cut | Eerste alarm | 1202 | vrij van bord | signaal
+3.37–4.94 | Imagine you’re in Mission Control. You hear… | Zaal → headset | cut | Tijdreiziger luistert | GUIDANCE | vrij van bord | puls
+4.94–6.63 | You hear… 1202. | Raam → luik | cut | Eagle tijdens alarm | 1202 | vrij van bord | twee piepjes
+6.63–7.74 | 1202. Great. A number. | Close → opgetrokken wenkbrauw | cut | Jongen kijkt opzij | Great. A number. | vrij van bord | stil accent
+7.74–9.73 | Eagle’s computer is overloaded. | Paneel → waarschuwing | cut | Computer overbelast | OVERLOAD | vrij van bord | puls
+9.73–11.61 | But it drops less important jobs and keeps guiding | Printplaat → actieve lijnen | cut | Taken vallen weg | GUIDANCE | vrij van bord | lage toon
+11.61–13.07 | and keeps guiding the lander. | Hoog → achtervolging | cut | Eagle vliegt verder | — | onderrand | motief
+13.07–15.93 | You grab a pencil and write down Houston’s answer. GO. | Papier → potloodpunt | cut | Jongen schrijft | GO | vrij van bord | potlood
+15.93–17.29 | Then Neil Armstrong spots the landing site. | Cockpit → ogen | cut | Tweede haak · Armstrong focust | ARMSTRONG | vrij van bord | rumoer
+17.29–18.55 | spots the landing site. Boulders. | Raam → terrein | cut | Landingspunt | LPD | vrij van bord | puls
+18.55–21.34 | Boulders. Some nearly TEN FEET across. | Langs krater → laag | cut | Rotsen onthuld | — | onderrand | ruis
+21.34–23.73 | TEN FEET across. He steers Eagle past the crater by hand. | Zijwaarts → voorbij rotsen | cut | Armstrong stuurt | — | onderrand | motief
+23.73–25.84 | by hand. The computer still controls the throttle. | Detail → meter | cut | Computer regelt gas | THROTTLE | vrij van bord | klik
+25.84–27.89 | controls the throttle. Now, the low fuel light comes on. | Paneel → rood | cut | Brandstofwaarschuwing | DES QTY | vrij van bord | signaal
+27.89–29.94 | Houston calls… 60 SECONDS. | Radio → golfvorm | cut | Houston roept | CAPCOM | vrij van bord | toon
+29.94–31.75 | Until the tank runs dry? No. | Reactie → ogen | cut | Jongen twijfelt | — | onderrand | puls
+31.75–33.73 | Until a decision called BINGO. At Bingo, | Bureau → blik omlaag | cut | Jongen rekent | BINGO | vrij van bord | lage toon
+33.73–35.53 | At Bingo, if Armstrong can’t land | Eagle rechts → frontaal | cut | Deelbaar feit · marge | — | onderrand | puls
+35.53–37.08 | if Armstrong can’t land within 20 seconds, | Cockpit → gespannen gezicht | cut | Armstrong beslist | — | onderrand | puls
+37.08–38.25 | within 20 seconds, he has to ABORT. | Console → gezicht | cut | Jongen schrikt | ABORT | vrij van bord | puls
+38.25–40.21 | Dust blows across the surface. | Onder motor → opzij | cut | Stof | — | onderrand | ruis
+40.21–41.22 | 30 SECONDS. | Radio → luidspreker | cut | Tweede oproep Houston | CAPCOM | vrij van bord | toon
+41.22–42.85 | Comment HISTORY and I’ll send you the full story | Zaal → ogen | cut | CTA · jongen wacht | COMMENT HISTORY | vrij van bord | puls
+42.85–44.36 | the full story of the Moon landing. | Links → dichterbij | cut | CTA · Eagle daalt | COMMENT HISTORY | vrij van bord | motief
+44.36–46.73 | Nine seconds after the thirty-second call, | Voet → bodem | cut | Sonde nadert | — | onderrand | puls
+46.73–48.17 | the thirty-second call, Buzz Aldrin reports contact. | Cockpit → gezicht | cut | Aldrin kijkt | ALDRIN | vrij van bord | stilte
+48.17–48.66 | reports contact. A probe has | Paneel → blauw | cut | Contactlamp | CONTACT | vrij van bord | toon
+48.66–50.42 | A probe has touched the Moon. | Laag → voet | cut | Sonde raakt grond | — | onderrand | rust
+50.42–52.28 | Eagle settles onto the surface. | Laag → frontaal | cut | Eagle zakt neer | — | onderrand | contact
+52.28–54.16 | “Houston, Tranquility Base here. | Raam → gezicht | cut | Armstrong glimlacht | ARMSTRONG | vrij van bord | radio
+54.16–55.39 | Tranquility Base here. The Eagle has landed.” | Front → omhoog | cut | Eagle staat stil | — | onderrand | akkoord
+55.39–58.04 | Back in Houston, you finally breathe out. | Gesloten ogen → glimlach | cut | Jongen ademt uit | GUIDANCE | vrij van bord | uitklank
+

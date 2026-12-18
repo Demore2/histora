@@ -1,0 +1,14 @@
+{
+  "canvas": [1080,1920],
+  "fontFamily": "Arial",
+  "fontWeight": 900,
+  "lineJoin": "round",
+  "outline": "#1C1A16",
+  "strokeWidth": 24,
+  "shadow": {"color":"rgba(0,0,0,0.42)","blur":14,"offsetY":9},
+  "label": {"fill":"#FFFFFF","size":54,"baseline":218},
+  "top": {"fill":"#FFFFFF","size":125,"baseline":365},
+  "bottom": {"fill":"#EE7A3E","size":164,"baseline":535},
+  "maxWidth": 880,
+  "centerX": 540
+}

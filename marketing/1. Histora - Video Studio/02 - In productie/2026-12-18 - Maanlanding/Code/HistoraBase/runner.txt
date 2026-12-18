@@ -1,0 +1,21 @@
+const [dur,gaps,rate]=JSON.parse(read('time.json')),style=JSON.parse(read('../../../../tools/histora-teaser-v1.json'))
+let actors=read('actors.js').split(/\r?\n/)
+let face=actors.slice(0,8).join('\n')+'\n];\n'
+face=actors.slice(0,9).join('\n')+'\nfunction face(J){let id=0,b=sin(t*4),crew=false,override=-1,u=1,prev=J;\n'+actors.slice(17,19).join('\n')+'\n'+actors.slice(53,76).join('\n')+'\nheadset();end()}'
+await p.addScriptTag({content:[read('bridge.js'),compile('L',kit('light-kit/lightkit.tsx')),compile('N',kit('nature/code/nature.ts')),read('drawing.js'),face,'const style='+JSON.stringify(style),read('moon.js')].join('\n;\n')})
+if(errors.length)throw Error(errors.join('\n'))
+console.log(await p.evaluate(()=>[typeof frame,R.getContext().getParameter(R.getContext().getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL)]))
+let list=process.argv[2]==='all'?Array.from({length:Math.ceil(dur*30)},(_,i)=>i):process.argv.slice(2).map(Number)
+fs.mkdirSync('cache',{recursive:true})
+for(let i of list){
+let f='cache/'+String(i).padStart(4,'0')+'.jpg'
+if(fs.existsSync(f)&&process.argv[2]==='all')continue
+let q=i/30*rate;for(let [a,z] of gaps)if(q>=a)q+=z-a
+let data=await p.evaluate(q=>frame(q),q)
+if(errors.length)throw Error(errors.join('\n'))
+fs.writeFileSync(f,Buffer.from(data.split(',')[1],'base64'))
+if(i===0)fs.writeFileSync('../../omslag-v1.png',Buffer.from((await p.evaluate(()=>out.toDataURL())).split(',')[1],'base64'))
+if(i%100===0)console.log(i,new Date())
+}
+}finally{await b.close()}
+})()

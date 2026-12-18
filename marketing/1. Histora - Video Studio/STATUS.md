@@ -7,7 +7,7 @@
 | [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V5 klaar voor vervanging | V4.2 staat ingepland voor 17 december 2026 om 16.00 uur. V5 is lokaal gecontroleerd voor Instagram, YouTube en TikTok. | Claude vervangt de drie ingeplande versies vóór 16.00 uur en controleert de publicaties. |
 | [Napoleon](02%20-%20In%20productie/2026-12-16%20-%20Napoleon/DOSSIER.md) · video 4 | V4.1 definitief · omslag V2 | Live sinds 18 december 2026 op Instagram (16.05 uur), YouTube en TikTok (16.00 uur). Gecontroleerd door Claude. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
 | [Pompeii](02%20-%20In%20productie/2026-12-17%20-%20Pompeii/DOSSIER.md) · video 5 | V2.1 definitief · drie kanalen | Door Claude ingepland voor 19 december 2026, 16.00 uur (Amsterdam) op Instagram (wachtrij 7e36c723), YouTube (bn4ED_azHU0) en TikTok. Eerste video met de Master Shorts kit. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. Profielkoppelingen en HISTORY nog niet opnieuw gecontroleerd. |
-| [Maanlanding](02%20-%20In%20productie/2026-12-18%20-%20Maanlanding/DOSSIER.md) · video 6 | Briefing door Claude | Onderwerp en briefing klaar, 18 december 2026. Beoogd zondag 20 december 2026, 16.00 uur, op drie kanalen. Eerste test van de oproep rond 75% (AGENTS.md, vanaf video 6). | Codex: feiten, hook en script; na de Dan-opname meteen de hele video ter beoordeling. Overdracht aan Claude uiterlijk zaterdag 19 december. |
+| [Maanlanding](02%20-%20In%20productie/2026-12-18%20-%20Maanlanding/DOSSIER.md) · video 6 | IG V1.4 ter beoordeling | Omslag V1.4 en post.md klaar, 18 december 2026. Beoogd zondag 20 december 2026, 16.00 uur, op drie kanalen. Eerste test van de oproep rond 75% (AGENTS.md, vanaf video 6). | Quinten en Claude beoordelen. Codex pauzeert. Nog losse Dan-CTA nodig voor YT/TikTok. Planning beoogd uiterlijk zaterdag 19 december. |
 
 ## Start video 6
 
@@ -53,3 +53,8 @@ Claude en Quinten kiezen in de chat het onderwerp en de referentielinks. Codex/A
 
 
 
+
+
+
+
+[Apollo Three.js V1.1](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Apollo/DOSSIER.md) · 18 december · zelfstandige stijlproef met volledig 3D-personage, 10 s. Los van de publicatie van V1.4.
