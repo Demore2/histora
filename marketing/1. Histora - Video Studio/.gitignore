@@ -1,0 +1,9 @@
+# Lokale renderbuffers en automatische controle-uitvoer
+**/__pycache__/
+**/Code/HistoraBase/cache*/
+**/Code/HistoraBase/frames*/
+**/Code/HistoraBase/full[0-9]*/
+**/Code/HistoraBase/renderV*/
+**/ThreeJS-Apollo/Exports/
+**/ThreeJS-Apollo/QA/
+**/2026-12-18 - Maanlanding/QA/
