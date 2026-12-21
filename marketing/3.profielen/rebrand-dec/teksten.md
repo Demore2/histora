@@ -1,4 +1,26 @@
-# Rebrand december 2026: LIVE op Instagram en YouTube sinds 15 dec 2026 (TikTok: wacht op captcha door eigenaar)
+# Profielteksten sinds 21 december 2026: thema "What if you were"
+
+LIVE op Instagram en YouTube. TikTok: eigenaar plakt hem zelf (captcha).
+
+**Instagram-bio**
+What if you were them? 👑
+History's biggest lives in 60 seconds.
+Who should you be next?
+Comment HISTORY for the free app 👇
+
+**TikTok-bio (max 80)**
+What if you were them? 👑 History's biggest lives in 60s. Free app: Histora 📱
+
+**YouTube-beschrijving**
+What if you were them? 👑 History's biggest lives in 60 seconds.
+
+Read the full stories in the Histora app, free on iPhone and Android.
+
+Who should you be next? Tell us in the comments.
+
+---
+
+# Vorige teksten (15 t/m 21 december 2026), foto en banner gelden nog (TikTok: wacht op captcha door eigenaar)
 
 Foto: profielfoto-oranje.png (alternatief: creme, blauw). Banner: yt-banner.png. Opnieuw maken: `node render.mjs`.
 Naam blijft **Histora | History Stories**, handle @gethistora. App-icoon blijft Phoxy.

@@ -1,0 +1,20 @@
+1080 × 1920 • 30 fps • 55.5 s • 1665 frames • -14.2 LUFS • Check: none
+
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.2 LUFS
+
+  Loudness range:
+    LRA:         1.1 LU
+    Threshold: -34.2 LUFS
+    LRA low:   -14.8 LUFS
+    LRA high:  -13.7 LUFS
+
+  True peak:
+    Peak:       -2.3 dBFS
+[out#0/image2 @ 00000254f8a6c9c0] video:1254KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#1/null @ 00000254f8a6c680] video:0KiB audio:5203KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  111 fps= 20 q=2.0 Lsize=N/A time=00:00:55.50 bitrate=N/A speed=  10x elapsed=0:00:05.53    
+
+Near black samples (zero based): []

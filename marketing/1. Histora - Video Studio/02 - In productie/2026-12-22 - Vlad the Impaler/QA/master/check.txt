@@ -1,0 +1,6 @@
+final.mp4 47634462 h264 avc1 55.5 seconds, audio identical
+final-yt-tiktok.mp4 47651486 h264 avc1 55.5 seconds, audio identical
+ig-upload.mp4 31550248 h264 avc1 55.5 seconds, audio identical
+yt-tiktok-upload.mp4 9121740 hevc hvc1 55.5 seconds, audio identical
+../omslag.png (1080, 1920) PNG
+../Publicatie/omslag-upload.jpg (1080, 1920) JPEG

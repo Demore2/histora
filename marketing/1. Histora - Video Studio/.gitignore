@@ -7,3 +7,10 @@
 **/ThreeJS-Apollo/Exports/
 **/ThreeJS-Apollo/QA/
 **/2026-12-18 - Maanlanding/QA/
+**/QA/v[0-9]*/**/[a-z][0-9]*.jpg
+**/QA/v[0-9]*/**/[a-z][0-9]*.png
+**/QA/master/**/[a-z][0-9]*.jpg
+**/QA/*.mp4-*/
+**/QA/**/[0-9]*[0-9].jpg
+**/QA/[0-9]*[0-9].jpg
+**/QA/v[0-9]*/hud*-[0-9]*.png

@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('dracula.js')
+s=p.read_text()
+for a,b in [('scene.add(sky)','sky.renderOrder=-999;sky.material.depthWrite=false;scene.add(sky)'),('n==12?.094:n==11||n==2?.115','n==12?.046:n==11||n==2?.071'),('12+12*u','10+7*u'),('-.62+u','-.46+.95*u'),('1.78*d,.07,2','1.78*d,.07,12'),('r.body.visible=true;for(let l of r.limbs)l.boot.parent.visible=true','for(let o of r.root.children)o.visible=true'),('r===','r==='),('1.87:cover','1.87:cover'),('cover?3.09','cover?3.42'),('cover?6.24','cover?6.73'),('-.39,0,.14','cover?-.12:-.39,0,.14'),('n==10?5.7-u','n==10?6.34-u'),('7-1.7*u','7.44-1.31*u'),('3.74:3','3.74:3'),('2.77,10','2.77,10'),('view(0,1.13,5.64','view(0,1.47,6.21'),('view(0,1.06,4.3','view(.23,1.06,4.3'),('s(d*1.26)','s(.26+d*1.26)'),('view(0,2.36,8.2-3.23','view(0,2.36,8.2-2.27'),('1.11+.42','1.05+.28'),('1.04+.48*u','1.04+.29*u'),('1.59-.54*u','1.45-.41*u'),('0x171326','0x171326'),('E(shadow,stone','E(shadow,new T.MeshBasicMaterial({color:0x493448})'),('n==10?4.14','n==10?4.14')]:s=s.replace(a,b)
+p.write_text(s)

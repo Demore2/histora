@@ -7,7 +7,10 @@
 | [Tsjernobyl](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/DOSSIER.md) · video 3 | V5 klaar voor vervanging | V4.2 staat ingepland voor 17 december 2026 om 16.00 uur. V5 is lokaal gecontroleerd voor Instagram, YouTube en TikTok. | Claude vervangt de drie ingeplande versies vóór 16.00 uur en controleert de publicaties. |
 | [Napoleon](02%20-%20In%20productie/2026-12-16%20-%20Napoleon/DOSSIER.md) · video 4 | V4.1 definitief · omslag V2 | Live sinds 18 december 2026 op Instagram (16.05 uur), YouTube en TikTok (16.00 uur). Gecontroleerd door Claude. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
 | [Pompeii](02%20-%20In%20productie/2026-12-17%20-%20Pompeii/DOSSIER.md) · video 5 | V2.1 definitief · drie kanalen | Door Claude ingepland voor 19 december 2026, 16.00 uur (Amsterdam) op Instagram (wachtrij 7e36c723), YouTube (bn4ED_azHU0) en TikTok. Eerste video met de Master Shorts kit. | Claude controleert na live alle drie de kanalen en zet de Instagram-reactie vast. Profielkoppelingen en HISTORY nog niet opnieuw gecontroleerd. |
-| [Maanlanding](02%20-%20In%20productie/2026-12-18%20-%20Maanlanding/DOSSIER.md) · video 6 | IG V1.4 ter beoordeling | Omslag V1.4 en post.md klaar, 18 december 2026. Beoogd zondag 20 december 2026, 16.00 uur, op drie kanalen. Eerste test van de oproep rond 75% (AGENTS.md, vanaf video 6). | Quinten en Claude beoordelen. Codex pauzeert. Nog losse Dan-CTA nodig voor YT/TikTok. Planning beoogd uiterlijk zaterdag 19 december. |
+| [Maanlanding](02%20-%20In%20productie/2026-12-18%20-%20Maanlanding/DOSSIER.md) · video 6 | V1.4 definitief | Live op Instagram sinds 20 december 2026, 16.01 uur. Gaat niet naar YouTube en TikTok (besluit Quinten, 21 december). Quinten haalt de planning zelf weg. | Meting Instagram na 24 uur door Claude. |
+| [Vast 3D-poppetje](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Basis/DOSSIER.md) · **vaste basis** | V1.1 goedgekeurd | Vastgelegd in AGENTS.md. | Hergebruik hetzelfde model en wissel alleen het kostuum. |
+| [What if you were Genghis Khan?](02%20-%20In%20productie/2026-12-21%20-%20Genghis%20Khan/DOSSIER.md) · video 7 | V2.1 definitief | Live sinds 21 december 2026, 16.00 uur, op Instagram (DhNwA4fhbYM), YouTube (MM-ls919swo) en TikTok. Gecontroleerd door Claude om 16.16 uur. | Meting na 24 uur door Claude. Na bevestiging van Quinten naar Gepost. |
+| [What if you were the real Dracula?](02%20-%20In%20productie/2026-12-22%20-%20Vlad%20the%20Impaler/DOSSIER.md) · video 8 | Definitief, V1.1 | [Instagram](02%20-%20In%20productie/2026-12-22%20-%20Vlad%20the%20Impaler/final.mp4), [YouTube en TikTok](02%20-%20In%20productie/2026-12-22%20-%20Vlad%20the%20Impaler/final-yt-tiktok.mp4) ingepland door Claude voor 22 december 2026, 16.00 uur, op alle drie. | Claude controleert na livegang alle drie en zet de YouTube-reactie vast. |
 
 ## Start video 6
 
@@ -17,7 +20,7 @@ Quinten bevestigde op 17 december 2026 dat Napoleon V4.1 op alle drie de kanalen
 
 ## Nieuwe productie vanaf video 4
 
-Lees bij productie en evaluatie de [projectskill](.agents/skills/histora-production/SKILL.md). De automatische keuze per fase staat in [AGENTS.md](AGENTS.md). De [definitieve Tsjernobyl-versie](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/final.mp4) is de extra 2,5D-referentie. Bij verplaatsing volg je de dossiernaam in de tabel. De [losse Dan-opname voor TikTok en YouTube](01%20-%20Character%20Sheet%20en%20Branding/Audio/Dan-CTA-YT-TikTok.mp3) is beschikbaar voor dezelfde slotzin. Houd de nieuwe hoofdopname apart.
+Lees bij productie en evaluatie de [projectskill](.agents/skills/histora-production/SKILL.md). De automatische keuze per fase staat in [AGENTS.md](AGENTS.md). De [definitieve Tsjernobyl-versie](02%20-%20In%20productie/2026-12-16%20-%20Tsjernobyl/final.mp4) blijft referentie voor sfeer en continuïteit. Bij verplaatsing volg je de dossiernaam in de tabel. De [losse Dan-opname voor TikTok en YouTube](01%20-%20Character%20Sheet%20en%20Branding/Audio/Dan-CTA-YT-TikTok.mp3) is beschikbaar voor dezelfde slotzin. Houd de nieuwe hoofdopname apart.
 
 ## Overdracht
 
@@ -58,3 +61,6 @@ Claude en Quinten kiezen in de chat het onderwerp en de referentielinks. Codex/A
 
 
 [Apollo Three.js V1.1](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Apollo/DOSSIER.md) · 18 december · zelfstandige stijlproef met volledig 3D-personage, 10 s. Los van de publicatie van V1.4.
+
+
+

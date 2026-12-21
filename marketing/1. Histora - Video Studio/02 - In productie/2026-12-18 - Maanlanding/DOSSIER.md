@@ -49,9 +49,9 @@ Controleer alles in de [Apollo Lunar Surface Journal](https://www.nasa.gov/histo
 ## Publicaties
 | Platform | Status | Datum | URL | CTA |
 | --- | --- | --- | --- | --- |
-| Instagram | V1.4 ter beoordeling | 20-12-2026 16:00 | | HISTORY (rond 75%) |
-| TikTok | Wacht op Instagram-versie | 20-12-2026 16:00 | | Link in bio (rond 75%) |
-| YouTube Shorts | Wacht op Instagram-versie | 20-12-2026 16:00 | | Link in bio (rond 75%) |
+| Instagram | Live (V1.4) | 20-12-2026 16:01 | https://www.instagram.com/reel/DhLLM_QR-Y3/ | HISTORY (rond 75%) |
+| TikTok | Gaat niet door (besluit Quinten 21-12-2026, hij haalt de planning zelf weg) | - | | HISTORY in video, link in bio in tekst |
+| YouTube Shorts | Gaat niet door (besluit Quinten 21-12-2026, hij haalt de planning zelf weg) | - | https://youtube.com/shorts/YsEr41lTdfM | HISTORY in video, link in bio in tekst |
 
 ## Evaluatie per platform
 | Meetmoment | Views | Bleef kijken | Gem. kijktijd | Uitgekeken | Shares | HISTORY | Klikken | Installaties |

@@ -4,7 +4,7 @@ Dit is de centrale handleiding voor nieuwe Codex-chats. De lokale projectmap is 
 
 ## Begin van een chat
 
-Lees eerst STATUS.md en alleen het dossier dat bij de vraag hoort. Bij visueel werk bekijk je de character sheet. Gebruik Titanic V8 en Spartacus V4.1 als referentie voor het personage en de afwerking. Voor wereld, camera, tempo en script geldt vanaf video 3 de sectie "Richting vanaf video 3". Zoek op de dossiernaam in productie en gepost als de map is verplaatst. De oude chats zijn niet nodig. Houd de context klein. Geef bij afronding de versie, links, controles, open punten en volgende stap. Werk STATUS.md en het betreffende dossier bij. Bewaar nieuwe, herbruikbare lessen hier zodra ze bevestigd zijn.
+Lees eerst STATUS.md en alleen het dossier dat bij de vraag hoort. Bekijk bij visueel werk de twee sheets onder Vast 3D-poppetje. Voor wereld, camera, tempo en script geldt vanaf video 3 de sectie "Richting vanaf video 3". Zoek op de dossiernaam in productie en gepost als de map is verplaatst. De oude chats zijn niet nodig. Houd de context klein. Geef bij afronding de versie, links, controles, open punten en volgende stap. Werk STATUS.md en het betreffende dossier bij. Bewaar nieuwe, herbruikbare lessen hier zodra ze bevestigd zijn.
 
 ## Automatische skillkeuze voor elke nieuwe projectchat
 
@@ -38,18 +38,40 @@ Open in de eerste seconde met het raadsel in beeld. Stel een korte vraag met een
 
 Instagram eerst. De bestaande automatisering reageert op HISTORY. Voorbeeldtekst “Want the full story? Comment HISTORY and I’ll send you the link to Histora.” Maak pas na goedkeuring de TikTok- en YouTube-versies met “Read the full story in Histora. Link in bio.” Controleer de profielkoppelingen. Houd oude posts beschikbaar tenzij anders gevraagd.
 
+## Vaste serie: "What if you were...?" (Quinten, 21 december 2026)
+
+**Dit is het thema van het account en gaat voor elke andere verhaalregel in dit bestand.** Losse verhalen in de stijl van andere kanalen leverden minder views op dan onze What-ifs.
+
+- **Eén persoon, één heel leven:** van kind tot dood in 55-57 s, in 13 tot 15 korte momenten. Geen video die op één gebeurtenis blijft hangen. Volledig hoeft het niet te zijn.
+- **De kijker is die persoon.** Jij-vorm. Het vaste 3D-poppetje draagt het kostuum en wordt zichtbaar ouder.
+- **Ook mogelijk:** een gewoon mens in een grote gebeurtenis, zoals "What if you were a soldier in World War II?". Dan ook van begin tot eind.
+- **Geen stem, wel Amour plastique**, met een teller bovenin (leeftijd, jaar of getal) en korte verhaaltekst onderin.
+- **Omslag.png altijd gelijk:** wit "WHAT IF YOU WERE", oranje de naam. Die titel komt niet in de video zelf. De video begint in frame 0 direct met een bewegend beeld en de openingsvraag, nooit met een stilstaand titelbeeld (Quinten, 21 december).
+- **Titel binnen het Instagram-raster:** het hoofdraster toont van 1080x1920 alleen y 240 tot 1680 (3:4). Zet de hele titel, inclusief rand, tussen y 320 en 1600 en controleer de omslag altijd op die uitsnede. Bij Genghis Khan stond de titel op y 205 en viel de bovenste regel weg (Quinten, 21 december).
+- **Tekst in de video: strak wit, zwart en oranje** (Quinten, 21 december, vanaf Vlad V1.1). Montserrat 700/800 met rand #1C1A16, linksboven klein label, groot gegeven en oranje pil (#EE7A3E), onderin rechtop met één oranje woord. Geen EB Garamond, cursief of goud, en geen hoofdletterzinnen. Exacte maten in het Vlad-dossier, V1.1, punt 1. Gaat vóór de tekststijl in oudere dossiers.
+- **De tekst verklapt nooit wat het beeld nog moet laten zien.**
+- Elke scène een andere plek en sfeer. **De oproep staat helemaal aan het einde**, in de laatste 4 s, over een bewegend beeld dat aansluit op frame 0 (Quinten, 21 december). Het feit dat blijft hangen komt er direct vóór.
+- Uitwerking: dossier 2026-12-21 - Genghis Khan.
+
 ## Personages en beeld
 
-De jonge tijdreiziger ervaart steeds een andere periode. Behoud zijn bruine kuif, sproeten, grote ogen en oranje accent. Wissel rol, uniform, jas en accessoires per periode. Gebruik getekende, beweegbare stickmanfiguren in een ruimtelijke wereld. Geef de figuren meer beweging en wissel gezichtsuitdrukkingen bij belangrijke verhaalwendingen. Laat blik, wenkbrauwen en mond samen reageren. Animeer het hele figuur als één geheel met gebogen knieën, voetcontact, tegengestelde armzwaai, oogreacties en meebewegende kleding. Geen los gezicht op een cilindervormig lijf. Geef omstanders verschillende silhouetten, gezichten, kleding en bewegingen. Alleen de hoofdpersoon draagt zijn kenmerkende sjaal.
+### Vast 3D-poppetje · V1.1 goedgekeurd door Quinten op 21 december 2026
 
-Gebruik de codegestuurde V8-aanpak met Three.js, Canvas en waar nuttig Blender. V8 gebruikt FFmpeg en Puppeteer. Remotion is optioneel. Geen gegenereerde stilstaande beelden als animatievervanger. Wissel totaal, reactie, detail en perspectief af. Teken voor- en achteraanzicht apart. Maak een profiel vóór een doorlopende cameradraai. Controleer bij extreme poses zowel de tekenruimte als de camerakaders. Voeten op het dek, reling ervoor, passagiers op banken binnen de romp. Laat water en objecten dezelfde golfbeweging volgen. Controleer reflecties, doorkijk en vaarrichting. Laat beeld en camera het script ondersteunen.
+**Gebruik voor alle nieuwe Histora-video’s hetzelfde Three.js-poppetje. Alleen het kostuum wisselt.** Dit vervangt de eerdere 2,5D-regel en gaat voor oudere personage-instructies in skills, startsets en dossiers.
+
+- Bekijk de [basis](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Basis/Character-sheet-3D-basis.png) en de [kostuums](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Basis/Character-sheet-3D-personen.png). Hergebruik de [vaste code](01%20-%20Character%20Sheet%20en%20Branding/ThreeJS-Basis/Code/README.md) uit ThreeJS-Basis/Code met rig.js, motion.js en props.js. Behoud het skelet, de handen, twaalf gezichten en bewegingen.
+- Behoud hoofdvorm, verhoudingen, lichte huid, grote witte ogen met kleine pupillen, wenkbrauwen, sproeten, donkere contouren en slanke ledematen. De bruine lok blijft op het voorhoofd. De kruin is rond en glad, zonder de twee uitstekende punten van V1.
+- Het poppetje speelt zelf de historische hoofdpersoon. Gebruik een bestaand kostuum of maak één los kostuumbestand voor kleding, schoenen, hoofddeksel, eventuele snor of baard en attributen. De oranje sjaal hoort uitsluitend bij de basisoutfit. Controleer het kostuum tijdens het lopen en de acties van het verhaal.
+- Varieer blik, uitdrukking, houding en gebaren per scène. Geef omstanders een eigen silhouet, gezicht, kleding en beweging.
+
+Gebruik de codegestuurde V8-aanpak met Three.js, Canvas en waar nuttig Blender. V8 gebruikt FFmpeg en Puppeteer. Remotion is optioneel. Geen gegenereerde stilstaande beelden als animatievervanger. Wissel totaal, reactie, detail en perspectief af. Controleer alle aanzichten tijdens een cameradraai. Controleer bij extreme poses zowel de tekenruimte als de camerakaders. Voeten op het dek, reling ervoor, passagiers op banken binnen de romp. Laat water en objecten dezelfde golfbeweging volgen. Controleer reflecties, doorkijk en vaarrichting. Laat beeld en camera het script ondersteunen.
 
 ## Richting vanaf video 3 (Quinten, 15 en 16 december 2026)
 
-**Beeld: 2,5D.** Behoud het originele getekende poppetje van Titanic en Spartacus. Plaats het in een volledig 3D-decor met Three.js, met meer detail, diepte en realistische belichting. Gebruik dynamische cameradraaien, POV-shots en vloeiende bewegingen door de omgeving. Maak lichaam en gezicht natuurlijker. De volledig geometrische proef in ThreeJS-180 vond Quinten te 3D. Squire Explains en Ricks Clips zijn de maatstaf voor beeld, montage en verhaal. Neem principes over, geen beelden of zinnen.
+**Beeld.** Plaats het vaste 3D-poppetje in een ruimtelijk Three.js-decor met detail, diepte en realistische belichting. Gebruik dynamische cameradraaien, POV-shots en vloeiende bewegingen door de omgeving. Maak lichaam en gezicht natuurlijker. De volledig geometrische proef in ThreeJS-180 vond Quinten te 3D. Squire Explains en Ricks Clips zijn de maatstaf voor beeld, montage en verhaal. Neem principes over, geen beelden of zinnen.
 
 **Verhaal vanaf video 4: de hele reis, niet één klein moment** (Quinten, 16 december 2026).
-- Kies een bekende gebeurtenis of persoon. De tijdreiziger doet mee als gewone betrokkene: soldaat, rechterhand, arbeider. De beroemde persoon blijft een apart, herkenbaar personage.
+- Kies een bekende gebeurtenis of persoon. Het vaste poppetje wordt via het kostuum de historische persoon.
 - Vertel begin, ontsporing en afloop in ongeveer een minuut, met 5 of 6 wendingen. Blijf niet hangen op één plek.
 - Houd er één rode draad in: één doel of één vraag van de eerste tot de laatste zin. Elke wending maakt het moeilijker. Een opsomming van feiten is geen verhaal.
 - Laat de jongen bij elke wending iets kiezen, doen of verliezen. Spreek de kijker aan: wat zou jij doen?
@@ -99,7 +121,7 @@ Voer vanaf de projectmap voor iedere nieuwe 30fps-export `node tools/playwright/
 Start bij productie `node tools/playwright/watch.cjs "pad/naar/Exports"` in een aparte terminal. Schrijf eerst naar .tmp.mp4 buiten Exports en verplaats alleen afgeronde versies naar Exports. Stop vóór overdracht met Ctrl+C. Voor een eenmalige controle gebruik je --once. De controle slaat final.mp4 over. Bekijk per versie QA/*/result.json, ook voor stille proeven. Duur en geluid zijn bij korte proeven indicatief. Bekijk elke overgang in beweging en controleer audio-sync handmatig.
 
 ## Feedback Quinten, 16 december 2026
-Gebruik Tsjernobyl V4.1 (de definitieve export) vanaf video 4 als extra referentie voor 2,5D, continuïteit, sfeer en afwerking. Voor het personage blijven de character sheet, Titanic V8 en Spartacus V4.1 leidend. Kies per verhaal de beste techniek. Geen vaste timer in de opening. Laat spanning en oorzaak en gevolg zoveel mogelijk uit de handeling blijken. Kwaliteit gaat vóór de dagplanning.
+Gebruik Tsjernobyl V4.1 (de definitieve export) vanaf video 4 als extra referentie voor continuïteit, sfeer en afwerking. Voor het personage geldt de vaste Three.js-basis V1.1. Geen vaste timer in de opening. Laat spanning en oorzaak en gevolg zoveel mogelijk uit de handeling blijken. Kwaliteit gaat vóór de dagplanning.
 
 Bekijk zelf vóór een volledige render een overzicht van alle reacties naast elkaar, ook de laatste shots. Varieer blik, wenkbrauwen, mond, hoofdstand en gebaar per verhaalwending. Gebruik het synthetische rengeluid van de Tsjernobyl-proef nooit opnieuw. Quinten ervoer het als pijnlijk.
 
@@ -118,7 +140,7 @@ Quinten, 16 december 2026. Gebruik bij een nieuwe productie meteen de [geteste s
 
 ## Vanaf video 6 · Pompeii V2.1 als extra kwaliteitsreferentie
 
-Quinten, 17 december 2026. Volg bij iedere nieuwe video de [Pompeii-kwaliteitsafspraken](.agents/skills/histora-production/references/pompeii-v21.md) naast de Napoleon V4.1-startset. Gebruik de volledige licht- en natuurkit vanaf de eerste beelden. Behoud het getekende personage. Vergelijk ook het moeilijkste decor en het slot met de goedgekeurde voorbeelden. Controleer reliëf, materiaaldetail, zachte bewegende rook en stof waar relevant, voorwerpcontact en de gevolgen van het verhaal in de CTA. Geef de onthulling maximaal één betekenisvolle herhaling. Controleer de leesbaarheid van de volgbelofte op telefoonformaat.
+Quinten, 17 december 2026. Volg bij iedere nieuwe video de [Pompeii-kwaliteitsafspraken](.agents/skills/histora-production/references/pompeii-v21.md) naast de Napoleon V4.1-startset. Gebruik de volledige licht- en natuurkit vanaf de eerste beelden. Gebruik het vaste 3D-poppetje. Vergelijk ook het moeilijkste decor en het slot met de goedgekeurde voorbeelden. Controleer reliëf, materiaaldetail, zachte bewegende rook en stof waar relevant, voorwerpcontact en de gevolgen van het verhaal in de CTA. Geef de onthulling maximaal één betekenisvolle herhaling. Controleer de leesbaarheid van de volgbelofte op telefoonformaat.
 
 ## Werkwijze vanaf video 6 · meteen de hele video (Quinten, 18 december 2026)
 
@@ -147,11 +169,11 @@ Tsjernobyl haalde in 23 uur 2.801 Instagram-views, twee keer zoveel als Spartacu
 
 Kies bij het onderwerp bij voorkeur een bekende gebeurtenis met direct levensgevaar boven een slimme truc die weinig mensen kennen.
 
-### Test vanaf de video van zondag 20 december 2026 · oproep met beloning rond 75%
+### Test vanaf de video van zondag 20 december 2026 · oproep met beloning rond 75% · GESTOPT
 
 Quinten, 18 december 2026. Bij Tsjernobyl en Spartacus kwam 0 keer HISTORY binnen en daarna niet één nieuwe volger. De oproep kwam pas in de laatste 3 s, toen bijna niemand nog keek.
 
-- Zet de gesproken oproep op het spanningsmoment rond 75% van de video, vóór de ontknoping, niet erna.
+- **Vervallen op 21 december 2026 door Quinten:** geen oproep meer rond 75%. De oproep staat alleen nog aan het einde. De punten hieronder over de beloning en het meten blijven gelden.
 - Beloof iets concreets met de naam van het verhaal. Instagram: "Comment HISTORY and I'll send you the full story of <onderwerp>." TikTok en YouTube: "The full story of <onderwerp> is in Histora. Link in bio."
 - Zet de oproep ook in beeld als tekst, leesbaar op telefoonformaat, en als regel 1 of 2 van de caption in post.md.
 - Houd de rest van het format gelijk, zodat het effect meetbaar blijft. Verander in dezelfde video niets anders aan de funnel.
