@@ -123,3 +123,23 @@ marketing/1. Histora - Video Studio/**/*.tmp
 marketing/1. Histora - Video Studio/**/*.tmp.jpg
 
 marketing/1. Histora - Video Studio/01 - Character Sheet en Branding/Master Shorts kit/
+
+# Video's, beelden en geluid van marketing blijven lokaal (22 dec 2026): niet voor de app, repo is openbaar
+marketing/**/*.jpg
+marketing/**/*.jpeg
+marketing/**/*.png
+marketing/**/*.tif
+marketing/**/*.tiff
+marketing/**/*.gif
+marketing/**/*.webp
+marketing/**/*.psd
+marketing/**/*.mp4
+marketing/**/*.mov
+marketing/**/*.webm
+marketing/**/*.mkv
+marketing/**/*.mp3
+marketing/**/*.wav
+marketing/**/*.m4a
+marketing/**/*.ogg
+marketing/**/*.flac
+marketing/**/QA/**/index.html
