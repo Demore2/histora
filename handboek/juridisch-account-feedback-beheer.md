@@ -248,6 +248,18 @@ lokaal: `npx http-server docs -p 5510`.
   aanmaken van de rij, dus hij draagt de waarde van dat moment. Dat is het bekende gat onder
   "Known gaps", geen reden om hier een tweede bron te verzinnen.
 
+### DM-automaat (`ig-dm`, `marketing/ig-dm.mjs`, 2026-12-22)
+
+Vervangt ManyChat: wie HISTORY (of APP, LINK, DOWNLOAD) reageert, krijgt binnen ongeveer een minuut een DM met beide
+storelinks en daarna een openbaar antwoord. pg_cron `ig-dm-elke-minuut` -> `ig-dm` {action:'ronde'} -> logboek `public.ig_dm`.
+
+- **Aanzetten:** eerst `npx supabase functions deploy ig-dm --project-ref nxwdhuuouhbmykgykbov --no-verify-jwt`, dan
+  `supabase/ig-dm-migratie.sql` in de SQL Editor (die start de cron).
+- **Noodstop:** `select cron.unschedule('ig-dm-elke-minuut');`
+- **Droog:** `node marketing/ig-dm.mjs droog` toont wie een DM zou krijgen en verstuurt niets.
+- Alleen de laatste 10 posts en reacties die in hun geheel een trefwoord zijn. Eén DM per persoon per post, nooit een herkansing;
+  fouten komen op Discord.
+
 ### Trial reel engine (`ig-trial-post`, `marketing/ig-trial.mjs`, fase 1, 2026-12-03)
 
 Zet een Instagram **trial reel** online via de officiële API (*Instagram API with Instagram Login*,

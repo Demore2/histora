@@ -1,6 +1,7 @@
 # Plan: eigen DM-automaat (vervangt ManyChat)
 
-Status: plan, 21 december 2026. Nog geen akkoord om te bouwen.
+Status 22 december 2026: LIVE, zie `handboek/juridisch-account-feedback-beheer.md` (DM-automaat). Test 1 geslaagd;
+test-DM kwam aan op het account van Quinten. Nog te bewijzen: een DM aan iemand zonder rol op de Meta-app. ManyChat is offline.
 
 ## Wat het doet
 Iemand reageert HISTORY op een Instagram-post. Binnen ongeveer een minuut krijgt die persoon een DM met
