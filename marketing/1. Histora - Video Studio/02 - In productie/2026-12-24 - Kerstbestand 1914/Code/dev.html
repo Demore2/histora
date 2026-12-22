@@ -1,0 +1,4 @@
+<script type=module>
+import {scene,faceMats} from './lib.js';import {front,london} from './sets.js'
+const roots=[scene,front,london],snap=roots.map(r=>new Set(r.children)),nf=faceMats.length
+window.load=async v=>{roots.forEach((r,i)=>[...r.children].forEach(c=>{if(!snap[i].has(c))r.remove(c)}));faceMats.length=nf;await import('./film.js?v='+v);return 1};window.ready=1</script>

@@ -1,11 +1,11 @@
 # What if you were the real Dracula? (Vlad the Impaler)
 
-Video 8 · fase: **Ingepland op alle drie** · dinsdag **22 december 2026, 16.00 uur (Amsterdam)** op Instagram, YouTube en TikTok.
+Video 8 · fase: **Live op alle drie** (gecontroleerd 22 december, 16.05 uur) · dinsdag **22 december 2026, 16.00 uur (Amsterdam)** op Instagram, YouTube en TikTok.
 
 **Bewerking Codex afgerond.** Ingepland door Claude op 21 december:
-- Instagram: wachtrij-id 4a90e04e-91b4-4ba6-a932-2a9076628d2c, eerste reactie gaat automatisch mee.
-- YouTube: https://youtube.com/shorts/Nwb9KxUCAwM. Reactie na livegang plaatsen en vastzetten: "Hero or monster? Tell me where you're from and what you learned about him."
-- TikTok: gepland, gezien in TikTok Studio > Posts. Geen reactie.
+- Instagram: wachtrij-id 4a90e04e-91b4-4ba6-a932-2a9076628d2c, eerste reactie gaat automatisch mee. Live: https://www.instagram.com/reel/DhQUysstYHf/, reactie staat vast.
+- YouTube: https://youtube.com/shorts/Nwb9KxUCAwM. Live, niet zichtbaar in Rusland (muziekclaim). Reactie geplaatst en vastgezet: "Hero or monster? Tell me where you're from and what you learned about him."
+- TikTok: live, zichtbaar voor iedereen. Geen reactie.
 
 ## V1.1 · correcties (Quinten en Claude, 21 december, 17.10 uur)
 Verhaal, volgorde, tijden, muziek en omslag van V1 blijven staan. Verander alleen dit. Lever `Exports/Vlad-IG-v1.1.mp4` uiterlijk **22 december 12.30 uur**. Gaat bij tegenspraak vóór de rest van dit dossier en vóór de tekststijl in AGENTS.md.
