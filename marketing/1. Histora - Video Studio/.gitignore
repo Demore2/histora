@@ -14,3 +14,7 @@
 **/QA/**/[0-9]*[0-9].jpg
 **/QA/[0-9]*[0-9].jpg
 **/QA/v[0-9]*/hud*-[0-9]*.png
+# Afgeleid van de Master Shorts kit: nooit delen
+**/QA/nature.mjs
+**/QA/**/review/
+**/QA/**/yt.txt
