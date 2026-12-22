@@ -1,0 +1,23 @@
+import {reach} from './lib.js'
+const zit=(put,r,g,p,m=1)=>{g.add(r.root);put(r,p.x,p.z,p.yaw??0,m,'sit',.9,p.y)}
+const op=(r,scene)=>{if(r.root.parent!==scene)scene.add(r.root)}
+export const poses={
+ kasteel:{beweeg:(g,t,v)=>{g.vaandels(t);g.ophaalbrug(v=='brug'?t:0);g.valhek(v=='brug'?1-t:1)},kader:{pop:{az:-.3,el:.16,d:30,c:[0,5,24]},brug:{az:.65,el:.18,d:44,c:[0,6,22]}},poppen:(g,v,{put,man,man2})=>{if(v=='pop'){put(man,1.2,25.5,.1,1,'walk',.1,1.72);put(man2,-1.4,22.6,0,2,'idle',.5,1.72)}}},
+ bunker:{beweeg:(g,t,v)=>{g.deur(v=='deur'?1:0);g.wapen(v=='pop'?-.25:0)},kader:{pop:{az:.35,el:.12,d:20,c:[0,3,5]},deur:{az:Math.PI+.3,el:.1,d:20,c:[2,3,-5]}},poppen:(g,v,{put,man,man2,man3})=>{if(v=='pop'){put(man3,1.75,3.0,0,9,'idle',.2,.12);put(man,5.2,8,-.2,1,'idle',.2)}if(v=='deur')put(man3,2.6,-5.6,Math.PI,2,'walk',.1,.1)}},
+ fabriek:{beweeg:(g,t)=>g.rook(t+20)},
+ auto:{beweeg:(g,t,v)=>{g.rij(t);g.stuur(v=='pop'?.4:t?.5*Math.sin(t*1.2):0);g.portier(v=='portier'?1:0,1)},kader:{wiel:{az:1.2,el:.05,d:14,c:[1,2,2]},pop:{az:.6,el:.1,d:17,c:[0,2.8,.6]},portier:{az:1.1,el:.12,d:20,c:[.8,2.8,0]}},poppen:(g,v,{put,man,man2,man3,scene})=>{op(man,scene);op(man2,scene);op(man3,scene);if(v=='voor'||v=='achter')return;zit(put,man,g,g.zit[0]);for(let i of [0,1])reach(man,i,i?.44:-.44,.72,.62,3);if(v=='pop')zit(put,man3,g,g.zit[1],2);if(v=='portier'){op(man2,scene);put(man2,4.4,4.4,-2.2,1,'idle',.2)}}},
+}
+const wagen=(d,cz)=>({beweeg:(g,t,v)=>{g.rij(t,1);g.stuur(v=='pop'?.0:0);g.portier?.(v=='kast'||v=='pop'?1:0,1)},kader:{pop:{az:.75,el:.12,d,c:[0,3.4,cz]},kast:{az:1.15,el:.06,d:20,c:[0,4.4,0]},stap:{az:1.45,el:.03,d:19,c:[0,2.2,cz+5]},neus:{az:.4,el:.1,d:16,c:[0,2.8,cz+5]}},poppen:(g,v,{put,man,man2,man3,scene})=>{for(let m of [man,man2,man3])op(m,scene);if(!['pop','rij','zij','kast','neus'].includes(v))return;let z=g.zit[0];zit(put,man,g,z);for(let i of [0,1])reach(man,i,i?.24:-.24,.3,.55,3);if(g.zit[1]&&v!='zij'){zit(put,man3,g,g.zit[1],2)}}})
+poses.paardEnWagen=wagen(25,1.5);poses.vaten={...wagen(25,1.5),maak:null};poses.koets=wagen(30,2)
+poses.stoomtrein={opt:{spoor:64},beweeg:(g,t,v)=>{g.rij(t);g.stoom(8+t*.2,{snelheid:v=='pop'?.5:5});g.wagons[0].deur(v=='deur'?1:0,3)},kader:{pop:{az:.75,el:.08,d:30,c:[0,4.6,14]},cabine:{az:2.1,el:.12,d:24,c:[0,6,8]},deur:{az:1.0,el:.08,d:24,c:[3,5,-10]},loc:{az:1.35,el:.05,d:25,c:[0,3.4,18]}},poppen:(g,v,{put,man,man2,man3,scene})=>{for(let m of [man,man2,man3])op(m,scene);let s=g.loc.staan;if(v=='pop'){put(man,5.2,22,.4,1,'idle',.2);put(man2,5.6,18.5,.6,2,'idle',.6)}if(v=='cabine'||v=='pop'){g.loc.add(man3.root);put(man3,s[0].x,s[0].z,.3,2,'idle',.2,s[0].y)}if(v=='deur'){let q=g.wagons[0],d=q.deuren[3];q.add(man.root);put(man,d.x-.5,d.z,Math.PI/2,1,'idle',.2,d.y);op(man2,scene);put(man2,6.2,q.position.z+d.z+2.4,-.9,2,'idle',.4);zit(put,man3,q,q.zit[q.zit.length-1],1)}}}
+
+const K=[0xeedfc2,0xe3b98a,0xd9cdb8,0xcf8f62]
+poses.straatRome={maak:p=>window.G_.straat(p,[[G_.romeinsHuis,{breedte:12,kleur:K[1],verdiepingen:2}],[G_.romeinsHuis,{}],[G_.romeinsHuis,{breedte:18,kleur:K[2],sokkel:0x3f6470,luifel:0x3f6470,verdiepingen:2}],[G_.romeinsHuisRuine,{kleur:K[3]}]])}
+poses.straatMidden={maak:p=>G_.straat(p,[[G_.vakwerkhuis,{breedte:8,kleur:0xd9a066,dak:0x7d4a3a}],[G_.vakwerkhuis,{}],[G_.vakwerkhuis,{breedte:12,verdiepingen:4,kleur:0xc9d0b8,luik:0x8a3a30,hout:0x3a2a26,dak:0x5d5860}],[G_.vakwerkhuis,{breedte:10,verdiepingen:2,kleur:0xf2ead4,luik:0x2f4f7c,deur:0x2f4f7c}],[G_.vakwerkhuisRuine,{breedte:9}]])}
+poses.straat1900={maak:p=>G_.straat(p,[[G_.stadshuis1900,{breedte:8,erker:false,kleur:0xc89a68,deur:0x8c2f33}],[G_.stadshuis1900,{}],[G_.stadshuis1900,{breedte:12.5,verdiepingen:4,kleur:0x7f4038,deur:0x2f4a7c}],[G_.stadshuis1900,{breedte:9.6,verdiepingen:2,kleur:0xd8c9a8,lijst:0xf4ecdc,deur:0x2a2a30,dak:0x6a4a42}],[G_.stadshuis1900Ruine,{}]])}
+poses.straat40={maak:p=>G_.straat(p,[[G_.huisJaren40,{breedte:12,kleur:0xb8744f,dak:0x6a4a44,deur:0x8c2f33}],[G_.huisJaren40,{}],[G_.huisJaren40,{breedte:15,kleur:0x8a4a3c,pleister:0xd8c39a,deur:0x3f6b52,tape:false}],[G_.huisJaren40Ruine,{}]],{tussen:3})}
+for(let n of ['straatRome','straatMidden','straat1900','straat40'])poses[n].kader={voor:{az:.12,el:.06,d:n=='straat40'?125:105,c:[0,9,0]},nacht:{az:.3,el:.08,d:n=='straat40'?120:100,c:[0,9,0]}}
+
+for(let n of ['romeinsHuis','vakwerkhuis','stadshuis1900','huisJaren40'])poses[n+'Ruine']={kader:{schuin:{az:-.55,el:.22}}}
+poses.vaten={...wagen(25,1.5),maak:p=>Q_.paardEnWagen(p,{lading:'vaten',paardkleur:0x4a3a38,wiel:0x2f5d6b})}
+poses.huif={...wagen(27,.5),maak:p=>Q_.paardEnWagen(p,{lading:'huif',paardkleur:0xc9b8a0,wiel:0x3f6b52})}

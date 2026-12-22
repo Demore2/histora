@@ -5,7 +5,7 @@ Handleiding voor wie hier een video maakt (Claude of Codex). Praat Nederlands me
 **Houd dit bestand kort.** Verandert een regel, vervang hem dan. Stapel geen versies en datums. Wat alleen voor één video geldt, hoort in dat dossier. De lange versie tot 21 december 2026 staat in git (commit b67b37f3).
 
 ## Taakverdeling
-- **Claude bouwt alle video's** (Hannibal goedgekeurd op 22 december 2026). Start met de `Code/`-map van Hannibal.
+- **Claude bouwt alle video's** (Hannibal goedgekeurd op 22 december 2026). Start met de `Code/`-map van Kerstbestand 1914 en pak voertuigen, wapens, gebouwen en schepen uit de [3D-bibliotheek](05%20-%203D-Bibliotheek/README.md).
 - Quinten kiest of keurt het onderwerp en beoordeelt de hele video. Claude plant en publiceert, alleen na zijn uitdrukkelijke opdracht.
 - Werk nooit met twee tegelijk in één dossier.
 
@@ -87,8 +87,9 @@ Wit "WHAT IF YOU WERE", daaronder groot in oranje de naam, met donkere rand. De 
 - Zeg eerlijk wat je niet in beweging hebt gezien of niet hebt gehoord.
 
 ## Mappen
-- `01` character sheet en branding · `02 - In productie` één map per video (`JJJJ-MM-DD - Onderwerp`, kopieer `_Sjabloon`) · `03 - Gepost` pas nadat Quinten bevestigt dat de video live staat · `04` onderzoek.
+- `01` character sheet en branding · `02 - In productie` één map per video (`JJJJ-MM-DD - Onderwerp`, kopieer `_Sjabloon`) · `03 - Gepost` pas nadat Quinten bevestigt dat de video live staat · `04` onderzoek · `05` 3D-bibliotheek.
 - `post.md` bevat Engelse titel, captions en hashtags, een eerste reactie voor Instagram en YouTube, en een geschatte slagingskans. TikTok krijgt geen reactie.
+- **Vraag standaard wie de volgende moet zijn: "Who should you be next?"** Als laatste zin van elke caption (vóór de hashtags) en van de vastgezette reactie op Instagram en YouTube. Niet in de video: daar blijft één oproep staan. Kies je een naam uit de reacties, noem dat dan in de caption van die video.
 
 ## Meten
 Na 24 uur en 7 dagen: views, bleef kijken, kijktijd, delen, HISTORY-reacties en nieuwe volgers. Verbeter per video één zwak punt. Eén meting is een vermoeden, nog geen regel.
