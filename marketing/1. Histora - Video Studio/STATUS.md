@@ -4,7 +4,7 @@ Houd alleen de actuele stand bij. Details staan in het dossier.
 
 | # | Video | Stand | Volgende stap |
 | --- | --- | --- | --- |
-| 9 | [Hannibal](02%20-%20In%20productie/2026-12-23%20-%20Hannibal/DOSSIER.md) | Goedgekeurd. Ingepland voor 23 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie vastzetten, HISTORY instellen in ManyChat. |
+| 9 | [Hannibal](02%20-%20In%20productie/2026-12-23%20-%20Hannibal/DOSSIER.md) | Goedgekeurd. Ingepland voor 23 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie vastzetten, nakijken of de eigen DM-automaat op HISTORY antwoordt (geen ManyChat meer). |
 | 8 | [The real Dracula](02%20-%20In%20productie/2026-12-22%20-%20Vlad%20the%20Impaler/DOSSIER.md) | Ingepland voor 22 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren en de YouTube-reactie vastzetten. |
 | 7 | [Genghis Khan](02%20-%20In%20productie/2026-12-21%20-%20Genghis%20Khan/DOSSIER.md) | Live sinds 21 december op alle drie. | Meting na 24 uur, vanaf 22 december 16.00 uur. |
 | 6 | [Maanlanding](02%20-%20In%20productie/2026-12-18%20-%20Maanlanding/DOSSIER.md) | Live op Instagram sinds 20 december. Gaat niet naar YouTube en TikTok (besluit Quinten). | Meting op 7 dagen. |
