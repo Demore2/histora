@@ -33,7 +33,7 @@ An animated retelling of the life of Hannibal of Carthage. Ancient writers disag
 
 ## YouTube comment (pin)
 
-Should he have marched on Rome right after Cannae? Read his full story in Histora, link in bio.
+Should he have marched on Rome right after Cannae? And who should you be next? Read his full story in Histora, link in bio.
 
 ## TikTok caption
 

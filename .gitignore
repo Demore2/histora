@@ -142,4 +142,5 @@ marketing/**/*.wav
 marketing/**/*.m4a
 marketing/**/*.ogg
 marketing/**/*.flac
+marketing/**/*.7z
 marketing/**/QA/**/index.html

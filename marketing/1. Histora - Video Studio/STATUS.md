@@ -1,9 +1,10 @@
 # Stand van zaken
 
-Houd alleen de actuele stand bij. Details staan in het dossier.
+Houd alleen de actuele stand bij. Details staan in het dossier. Vanaf 22 december 2026 geen TikTok meer (besluit Quinten); video 9 en 10 lopen daar nog gewoon uit (niet annuleren).
 
 | # | Video | Stand | Volgende stap |
 | --- | --- | --- | --- |
+| 11 | [Jesus](02%20-%20In%20productie/2026-12-25%20-%20Jesus/DOSSIER.md) | Goedgekeurd. Ingepland voor 25 december 2026, 16.00 uur, op Instagram en YouTube. | Na livegang beide controleren, YouTube-reactie plaatsen en vastzetten. |
 | 10 | [Kerstbestand 1914](02%20-%20In%20productie/2026-12-24%20-%20Kerstbestand%201914/DOSSIER.md) | Goedgekeurd. Ingepland voor 24 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie plaatsen en vastzetten. |
 | 9 | [Hannibal](02%20-%20In%20productie/2026-12-23%20-%20Hannibal/DOSSIER.md) | Goedgekeurd. Ingepland voor 23 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie vastzetten, nakijken of de eigen DM-automaat op HISTORY antwoordt (geen ManyChat meer). |
 | 8 | [The real Dracula](02%20-%20In%20productie/2026-12-22%20-%20Vlad%20the%20Impaler/DOSSIER.md) | Live sinds 22 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. Gecontroleerd, reacties op Instagram en YouTube vastgezet. | Meten na 24 uur en 7 dagen. |

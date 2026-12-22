@@ -14,7 +14,7 @@ Handleiding voor wie hier een video maakt (Claude of Codex). Praat Nederlands me
 2. Maak meteen de hele video met omslag en `post.md`. Leg geen losse beelden of proefjes ter goedkeuring voor.
 3. Controleer zelf (zie Controle) en lever de hele video op.
 4. Quinten geeft feedback met tijdcodes. Herstel precies dat, render alleen de gewijzigde shots en bewaar de vorige versie.
-5. Na akkoord: `final.mp4` (Instagram), `final-yt-tiktok.mp4`, `omslag.png` en `post.md`. Zet een blijvende les hier als vaste regel.
+5. Na akkoord: `final.mp4` (Instagram), `final-yt.mp4` (geen TikTok meer), `omslag.png` en `post.md`. Zet een blijvende les hier als vaste regel.
 
 ## De serie: "What if you were...?"
 - **Eén persoon, één heel leven**, van kind tot dood, in 13 tot 18 korte momenten. Een gewoon mens in een grote gebeurtenis mag ook, van begin tot eind.
@@ -31,7 +31,7 @@ Handleiding voor wie hier een video maakt (Claude of Codex). Praat Nederlands me
 - **De tekst verklapt nooit wat het beeld nog moet laten zien.**
 - **De oproep staat alleen aan het einde**, in de laatste 2,5 s, op een donkere laag over het bewegende beeld van frame 0. Het feit dat blijft hangen komt er direct vóór.
   - Instagram: "Comment HISTORY and I'll send you his full story"
-  - YouTube en TikTok: "His full story is in Histora. Link in bio"
+  - YouTube: "His full story is in Histora. Link in bio"
 
 ### Feiten en grenzen
 - Gebruik betrouwbare bronnen, liefst de oude bron plus een specialist. Bewaar vindplaatsen in `Bronnen.md`.
@@ -88,7 +88,7 @@ Wit "WHAT IF YOU WERE", daaronder groot in oranje de naam, met donkere rand. De 
 
 ## Mappen
 - `01` character sheet en branding · `02 - In productie` één map per video (`JJJJ-MM-DD - Onderwerp`, kopieer `_Sjabloon`) · `03 - Gepost` pas nadat Quinten bevestigt dat de video live staat · `04` onderzoek · `05` 3D-bibliotheek.
-- `post.md` bevat Engelse titel, captions en hashtags, een eerste reactie voor Instagram en YouTube, en een geschatte slagingskans. TikTok krijgt geen reactie.
+- `post.md` bevat Engelse titel, captions en hashtags, een eerste reactie voor Instagram en YouTube, en een geschatte slagingskans.
 - **Vraag standaard wie de volgende moet zijn: "Who should you be next?"** Als laatste zin van elke caption (vóór de hashtags) en van de vastgezette reactie op Instagram en YouTube. Niet in de video: daar blijft één oproep staan. Kies je een naam uit de reacties, noem dat dan in de caption van die video.
 
 ## Meten

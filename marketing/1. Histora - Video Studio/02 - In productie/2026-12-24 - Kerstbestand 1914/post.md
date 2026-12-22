@@ -33,7 +33,7 @@ An animated retelling of the 1914 Christmas truce. You, your friend and the scar
 
 ## YouTube comment (pin)
 
-You know the man in your sights. Do you shoot, or aim high? The full story is in Histora, link in bio.
+You know the man in your sights. Do you shoot, or aim high? And who should you be next? The full story is in Histora, link in bio.
 
 ## TikTok caption
 
