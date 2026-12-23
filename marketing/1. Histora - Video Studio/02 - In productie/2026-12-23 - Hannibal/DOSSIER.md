@@ -1,6 +1,6 @@
 # What if you were Hannibal?
 
-Video 9 · fase: **goedgekeurd en ingepland voor 23 december 2026, 16.00 uur**. Gebouwd door Claude. Instagram-wachtrij `00803ba9`, YouTube `6AbYCKrNw88` (muziekclaim: niet te zien in Rusland), TikTok `7722059968878284054`.
+Video 9 · fase: **live op Instagram, YouTube en TikTok sinds 23 december 2026, 16.00 uur** (gecontroleerd 16.05-16.15 uur). Gebouwd door Claude. Instagram-wachtrij `00803ba9`, YouTube `6AbYCKrNw88` (muziekclaim: niet te zien in Rusland), TikTok `7722059968878284054`.
 
 - Video: [Exports/Hannibal-IG-v2.mp4](Exports/Hannibal-IG-v2.mp4) · 56,5 s · 1080 × 1920 · 30 fps · zonder stem
 - Omslag: [omslag.png](omslag.png) · Teksten: [post.md](post.md) · Feiten en geluid: [Bronnen.md](Bronnen.md)
@@ -51,3 +51,9 @@ V1 (22 december), verwerkt in V2:
 - 47-49,5 s: echte slangen; Hannibal gooit zelf, drie duidelijk andere matrozen.
 - Slot: donkere laag met de oproep.
 - Overal nieuw licht, lucht, sneeuw, water en landschap.
+
+## Controle na livegang (23 december 2026)
+- Instagram: https://www.instagram.com/reel/DhS5mCEzSki/ · omslag en caption goed, eerste reactie geplaatst en vastgezet door de wachtrij.
+- YouTube: omslag ontbrak (automatisch frame); `Publicatie/omslag-upload.jpg` ingesteld, opgeslagen en na herladen bevestigd. Reactie uit post.md geplaatst en vastgezet.
+- TikTok: https://www.tiktok.com/@gethistora/video/7722059968878284054 · live, openbaar, met omslag. Geen reactie.
+

@@ -156,3 +156,16 @@ Gebruik voor revisies Code/film11.js, vlad11.js, render11.cjs, hud11.cjs en expo
 - [JPEG](Publicatie/omslag-upload.jpg) 1080 × 1920.
 - [Controle](QA/master/check.txt). Vier keer 55,5 s, 1080 × 1920, 30 fps en dezelfde AAC als V1.1. Playwright 111 beelden per bestand, geen zwarte beelden, −14,2 LUFS. Alleen de HEVC-upload geeft de verwachte codecwaarschuwing van de H.264-controle. FFprobe bevestigt HEVC met hvc1.
 - Geen publicatie of verzending uitgevoerd. Na bevestiging de platformlinks registreren.
+
+### 24-uursmeting (23 december 2026, 16.03 uur; Instagram-statistiekscherm rond 16.12 uur)
+
+| | Views | Gem. kijktijd | Likes | Reacties | Gedeeld | Bewaard | Volgers |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instagram | 9.593 (16.12: 9.612) | 29,3 s (53%) | 291 | 10 | 47 | 71 (16.12: 72) | 12 |
+| YouTube | 1.863 | niet uitgelezen | 23 | 4 | | | |
+| TikTok | 232 | niet beschikbaar | 16 | 0 | 0 | 1 | |
+
+- Instagram: bereik 7.579, 99% niet-volgers. Volgers = volgers uit deze reel (statistiekscherm).
+- Genghis Khan ter vergelijking, na 48 uur: 2.796 views, 22,7 s (41%), 13 keer gedeeld, 26 bewaard, 106 likes, 9 reacties.
+- HISTORY-reacties op Instagram: minstens 2 zichtbaar (verborgen reacties niet geopend).
+

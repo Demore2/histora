@@ -7,6 +7,14 @@
   },
   "taken": [
     {
+      "id": "marie-live",
+      "titel": "Marie Antoinette 27 dec 16:00: Instagram en YouTube controleren, YouTube-reactie plaatsen en vastzetten, reel in reels.json",
+      "wie": "Wouter",
+      "status": "wacht",
+      "sinds": "2026-12-23",
+      "deadline": "2026-12-27"
+    },
+    {
       "id": "stalin-live",
       "titel": "Stalin 26 dec 16:00: Instagram en YouTube controleren, YouTube-reactie plaatsen en vastzetten, reel in reels.json",
       "wie": "Wouter",
@@ -18,7 +26,7 @@
       "id": "hannibal-live",
       "titel": "Hannibal 23 dec 16:00: Instagram, YouTube en TikTok controleren, YouTube-reactie vastzetten, reel in reels.json",
       "wie": "Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-23",
       "deadline": "2026-12-23"
     },
@@ -26,7 +34,7 @@
       "id": "dracula-24u",
       "titel": "Dracula 24-uursmeting in het dossier (tussenstand 21 u: 9.010 IG-views)",
       "wie": "Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-23",
       "deadline": "2026-12-23"
     },
