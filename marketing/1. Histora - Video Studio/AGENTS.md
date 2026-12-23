@@ -59,6 +59,8 @@ Handleiding voor wie hier een video maakt (Claude of Codex). Praat Nederlands me
 - Gezichten zijn het helderste grote vlak.
 - Wissel totaal, gezicht, voorwerp en hoog of laag standpunt af. Gemiddeld 2 tot 3 s per shot. Toon geen kader twee keer.
 - Film het hoogtepunt van dichtbij en laat het voller eindigen dan het begint.
+- Linksboven staat alleen een jaartal, aantal of kort feit. Onderin staat één hele, kloppende zin die je ook zonder linksboven begrijpt. Laat een zin nooit linksboven beginnen en onderin doorlopen.
+- Geen oranje haarlok op het poppetje: gebruik `rig.js` van Stalin (26 december).
 - Houd hoofden en hoofddeksels onder de tekst linksboven en gezichten boven het onderschrift.
 - De Master Shorts kit geeft methodes voor licht en natuur. Hij staat buiten git en mag nooit gedeeld worden.
 

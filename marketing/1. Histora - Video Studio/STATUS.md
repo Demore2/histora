@@ -4,6 +4,7 @@ Houd alleen de actuele stand bij. Details staan in het dossier. Vanaf 22 decembe
 
 | # | Video | Stand | Volgende stap |
 | --- | --- | --- | --- |
+| 12 | [Stalin](02%20-%20In%20productie/2026-12-26%20-%20Stalin/DOSSIER.md) | Goedgekeurd. Ingepland voor 26 december 2026, 16.00 uur, op Instagram en YouTube. | Na livegang beide controleren, YouTube-reactie plaatsen en vastzetten. |
 | 11 | [Jesus](02%20-%20In%20productie/2026-12-25%20-%20Jesus/DOSSIER.md) | Goedgekeurd. Ingepland voor 25 december 2026, 16.00 uur, op Instagram en YouTube. | Na livegang beide controleren, YouTube-reactie plaatsen en vastzetten. |
 | 10 | [Kerstbestand 1914](02%20-%20In%20productie/2026-12-24%20-%20Kerstbestand%201914/DOSSIER.md) | Goedgekeurd. Ingepland voor 24 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie plaatsen en vastzetten. |
 | 9 | [Hannibal](02%20-%20In%20productie/2026-12-23%20-%20Hannibal/DOSSIER.md) | Goedgekeurd. Ingepland voor 23 december 2026, 16.00 uur, op Instagram, YouTube en TikTok. | Na livegang alle drie controleren, YouTube-reactie vastzetten, nakijken of de eigen DM-automaat op HISTORY antwoordt (geen ManyChat meer). |

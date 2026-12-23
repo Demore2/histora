@@ -7,10 +7,34 @@
   },
   "taken": [
     {
+      "id": "stalin-live",
+      "titel": "Stalin 26 dec 16:00: Instagram en YouTube controleren, YouTube-reactie plaatsen en vastzetten, reel in reels.json",
+      "wie": "Wouter",
+      "status": "wacht",
+      "sinds": "2026-12-23",
+      "deadline": "2026-12-26"
+    },
+    {
+      "id": "hannibal-live",
+      "titel": "Hannibal 23 dec 16:00: Instagram, YouTube en TikTok controleren, YouTube-reactie vastzetten, reel in reels.json",
+      "wie": "Wouter",
+      "status": "open",
+      "sinds": "2026-12-23",
+      "deadline": "2026-12-23"
+    },
+    {
+      "id": "dracula-24u",
+      "titel": "Dracula 24-uursmeting in het dossier (tussenstand 21 u: 9.010 IG-views)",
+      "wie": "Wouter",
+      "status": "open",
+      "sinds": "2026-12-23",
+      "deadline": "2026-12-23"
+    },
+    {
       "id": "spartacus-live",
       "titel": "Spartacus live op alle 3, reactie vastgezet, reel in reels.json; nog: 24-uursmeting Titanic",
       "wie": "Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-16",
       "deadline": "2026-12-16"
     },
@@ -18,7 +42,7 @@
       "id": "onderwerp-video-3",
       "titel": "Tsjernobyl V4.2 ingepland op alle 3 (17 dec 16:00); na live controleren, Instagram-reactie vastzetten, reel in reels.json",
       "wie": "Wouter",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-16",
       "deadline": "2026-12-17"
     },
@@ -135,9 +159,9 @@
     },
     {
       "id": "eigen-manychat",
-      "titel": "Eigen ManyChat: DM op elke comment (Meta-app + edge function)",
+      "titel": "Eigen DM-automaat live sinds 22 dec (vervangt ManyChat)",
       "wie": "Dave",
-      "status": "open",
+      "status": "klaar",
       "sinds": "2026-12-11"
     },
     {
