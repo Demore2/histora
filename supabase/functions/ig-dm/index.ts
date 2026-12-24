@@ -109,11 +109,36 @@ async function testLezen() {
   return { ok: true, host: HOST, rechten, paginas, media };
 }
 
-const DM_TEKST = `You're in. 👑 Choose your time machine:
-
-🍎 iPhone: https://apps.apple.com/app/id6830119670
+const DM_LINKS = `🍎 iPhone: https://apps.apple.com/app/id6830119670
 
 📱 Android: https://play.google.com/store/apps/details?id=com.chronicles.historyapp&referrer=utm_source%3Dinstagram%26utm_medium%3Ddm`;
+const DM_TEKST = `You're in. 👑 Choose your time machine:\n\n${DM_LINKS}`;
+
+type Verhaal = { verhaal_id: string; titel: string; tijdperk_naam: string };
+const kaal = (t: string) => t.toLowerCase().replace(/^the /, '').replace(/[^\p{L}\p{N}]/gu, '');
+
+/**
+ * Welk app-verhaal belooft deze caption? Alleen als er "full story" staat: eerst de naam na "full story of",
+ * anders de eerste hashtag (#Stalin -> Joseph Stalin). Geen of meer dan één treffer = null (algemene DM).
+ */
+function beloofdVerhaal(caption: string, verhalen: Verhaal[]): Verhaal | null {
+  if (!/full story/i.test(caption)) return null;
+  const namen = [caption.match(/full story of ([^.!?\n]+)/i)?.[1], caption.match(/#([\p{L}\p{N}_]+)/u)?.[1]];
+  for (const naam of namen) {
+    const zoek = kaal(naam ?? '');
+    if (zoek.length < 4) continue;
+    const exact = verhalen.filter((x) => kaal(x.titel) === zoek || kaal(x.verhaal_id) === zoek);
+    const treffers = exact.length ? exact : verhalen.filter((x) => kaal(x.titel).endsWith(zoek));
+    if (treffers.length === 1) return treffers[0];
+  }
+  return null;
+}
+
+function dmTekst(caption: string, verhalen: Verhaal[]): string {
+  const x = beloofdVerhaal(caption, verhalen);
+  if (!x) return DM_TEKST;
+  return `Your story is ready: ${x.titel} 👑\n\nGet the free app and find it under "${x.tijdperk_naam}":\n\n${DM_LINKS}`;
+}
 
 async function testDm(naam: string) {
   const media = (await graph(`/${IG_ID}/media?fields=id&limit=10`)).data ?? [];
@@ -161,7 +186,7 @@ async function meld(admin: SupabaseClient, tekst: string) {
 
 async function ronde(admin: SupabaseClient, droog: boolean) {
   const gelezen: any = await probeer(() =>
-    graph(`/${IG_ID}/media?fields=id,permalink,comments.limit(50){id,text,username,from,timestamp}&limit=10`),
+    graph(`/${IG_ID}/media?fields=id,permalink,caption,comments.limit(50){id,text,username,from,timestamp}&limit=10`),
   );
   if (gelezen.fout) {
     // Elke minuut melden is spam: een storing die blijft, komt eens per 3 uur op Discord.
@@ -187,7 +212,14 @@ async function ronde(admin: SupabaseClient, droog: boolean) {
       persoon: String(c.from?.id ?? c.username),
     }))
     .reverse(); // oudste eerst
-  if (droog) return { ok: true, droog: true, start: new Date(START).toISOString(), posts: gelezen.data?.length ?? 0, zou_sturen: kandidaten };
+  const captions = new Map<string, string>((gelezen.data ?? []).map((m: any) => [String(m.id), String(m.caption ?? '')]));
+  // Lukt de catalogus niet, dan gaat gewoon de algemene DM uit.
+  const { data: catalogus, error: catalogusFout } = kandidaten.length
+    ? await admin.from('story_catalog').select('verhaal_id, titel, tijdperk_naam').eq('actief', true)
+    : { data: [], error: null };
+  if (catalogusFout) console.error('[ig-dm] story_catalog:', catalogusFout.message);
+  const tekstVoor = (mediaId: string) => dmTekst(captions.get(mediaId) ?? '', (catalogus ?? []) as Verhaal[]);
+  if (droog) return { ok: true, droog: true, start: new Date(START).toISOString(), posts: gelezen.data?.length ?? 0, zou_sturen: kandidaten.map((k: any) => ({ ...k, dm: tekstVoor(k.media_id) })) };
   if (!kandidaten.length) return { ok: true, verstuurd: 0 };
 
   // Een ronde die halverwege afbrak laat 'bezig' achter: melden, nooit opnieuw versturen.
@@ -211,7 +243,7 @@ async function ronde(admin: SupabaseClient, droog: boolean) {
     if (claimFout) throw new Error(`tabel ig_dm: ${claimFout.message}`);
 
     const dm: any = await probeer(() =>
-      graph(`/${IG_ID}/messages`, { recipient: { comment_id: k.comment_id }, message: { text: DM_TEKST } }),
+      graph(`/${IG_ID}/messages`, { recipient: { comment_id: k.comment_id }, message: { text: tekstVoor(k.media_id) } }),
     );
     if (dm.fout) {
       mislukt++;

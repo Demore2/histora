@@ -7,6 +7,21 @@
   },
   "taken": [
     {
+      "id": "kijker-naar-app",
+      "titel": "Bio noemt de app (24 dec). DM per verhaal gebouwd, live sinds 24 dec. Oproep blijft aan het einde. 31 dec nameten; startpunt per 7 dagen: 109 profielbezoeken, 5 HISTORY van vreemden, 0 iPhone-installaties",
+      "wie": "Wouter",
+      "status": "bezig",
+      "sinds": "2026-12-24",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "apple-demore",
+      "titel": "Apple (case 103037259317): mail met vragen over abonnementen, Sign in with Apple en updates verstuurd 24 dec; wachten op antwoord",
+      "wie": "Apple",
+      "status": "wacht",
+      "sinds": "2026-12-24"
+    },
+    {
       "id": "marie-live",
       "titel": "Marie Antoinette 27 dec 16:00: Instagram en YouTube controleren, YouTube-reactie plaatsen en vastzetten, reel in reels.json",
       "wie": "Wouter",
@@ -71,16 +86,16 @@
     },
     {
       "id": "admob-banner-meten",
-      "titel": "AdMob nameten: levert de banner onder Event of the week vertoningen op? (OTA 15 dec)",
+      "titel": "AdMob nameten: levert de banner onder Event of the week vertoningen op? (OTA 15 dec) Tussenstand 24 dec: 14 vertoningen op 23 dec, daarvoor vrijwel 0",
       "wie": "Denzel",
-      "status": "open",
+      "status": "bezig",
       "sinds": "2026-12-15",
       "deadline": "2026-12-18"
     },
     {
       "id": "history-dm-test",
       "titel": "HISTORY-comment getest: app-link werkt; er komen alleen te weinig comments",
-      "wie": "Eigenaar + Wouter",
+      "wie": "Wouter",
       "status": "klaar",
       "sinds": "2026-12-14",
       "deadline": "2026-12-15"

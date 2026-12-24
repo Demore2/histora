@@ -251,7 +251,8 @@ lokaal: `npx http-server docs -p 5510`.
 ### DM-automaat (`ig-dm`, `marketing/ig-dm.mjs`, 2026-12-22)
 
 Vervangt ManyChat: wie HISTORY (of APP, LINK, DOWNLOAD) reageert, krijgt binnen ongeveer een minuut een DM met beide
-storelinks en daarna een openbaar antwoord. pg_cron `ig-dm-elke-minuut` -> `ig-dm` {action:'ronde'} -> logboek `public.ig_dm`.
+storelinks en daarna een openbaar antwoord. Belooft de caption een "full story", dan noemt de DM dat verhaal en tijdperk
+(uit `story_catalog`: naam na "full story of", anders de eerste hashtag; geen treffer = algemene DM). pg_cron `ig-dm-elke-minuut` -> `ig-dm` {action:'ronde'} -> logboek `public.ig_dm`.
 
 - **Aanzetten:** eerst `npx supabase functions deploy ig-dm --project-ref nxwdhuuouhbmykgykbov --no-verify-jwt`, dan
   `supabase/ig-dm-migratie.sql` in de SQL Editor (die start de cron).
